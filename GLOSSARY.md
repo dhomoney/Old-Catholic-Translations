@@ -470,3 +470,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Dominus virtutum / exercituum | the Lord of hosts (verse); the Lord of powers / of armies (where the words are discussed) | Ps. xxiii, 10 | Ps 23 |
 | nomen quatuor litterarum | the name of four letters | | Ps 23 |
 | dii per participationem | gods by participation | | Ps 23 |
+| Psalmi alphabetici | alphabetical Psalms | | Ps 24 |
+| sustinere Dominum | to wait on the Lord | Douay-Rheims 'wait on'; Latin given beside where he defines it | Ps 24 |
+| supervacue | without cause (verse); 'without cause and in vain' for *supervacue ac frustra* | Ps. xxiv, 3 | Ps 24 |
+| miseratio / misericordia | compassion / mercy | verse: 'bowels of compassion', 'mercies' | Ps 24 |
+| viscera paterna | a father's bowels | | Ps 24 |
+| testamentum / pactum | testament / covenant | the verse keeps the Douay-Rheims 'covenant' for *testamentum*; fœdus: league | Ps 24 |
+| firmamentum / fundamentum | firmament / foundation | Ps. xxiv, 15 | Ps 24 |
+| quoad praxim / intelligentia speculativa | as to practice / speculative understanding | | Ps 24 |
+| unicus | alone | Ps. xxiv, 17 | Ps 24 |
+| angustiæ | straits | | Ps 24 |
+| humilitas (= abjectio) | abjection (verse); humility where the word is discussed | Ps. xxiv, 19 | Ps 24 |
+| casus accusandi / nominativus | the accusative / nominative case | | Ps 24 |
+| abstractum pro concreto | the abstract for the concrete | | Ps 24 |
+| puncta subjicere | to set the points beneath | of the Rabbins | Ps 24 |
