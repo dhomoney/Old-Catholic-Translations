@@ -82,6 +82,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | verbum / nomen (parts of speech) | verb / noun | | Ps 2 |
 | reddere, vertere | to render, to translate | | Ps 2 |
 | Rabbini | the Rabbins | | Ps 2 |
+| Septuaginta viri | the Seventy | | Ps 3 |
+| vulgatus Interpres | the Vulgate Interpreter | | Ps 3 |
+| titulus | title | | Ps 3 |
+| figura (Christi) | figure | | Ps 3 |
+| ratione capitis / corporis | by reason of the head / of the body | Christ and the Church | Ps 3 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -131,3 +136,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | complecti | to clasp | kept apart from "embrace" in Ps. ii, 12 | Ps 2 |
 | disciplina | discipline | | Ps 2 |
 | exterminari (de via) | to be driven out | | Ps 2 |
+| tribulare, tribulatio | to afflict, tribulation | verb as Ps. iii, 1 | Ps 3 |
+| susceptor, suscipere | protector, to protect | Ps. iii, 3 and 5 | Ps 3 |
+| sustentare | to uphold | | Ps 3 |
+| clypeus | shield | | Ps 3 |
+| exaudire | to hear | | Ps 3 |
+| mons sanctus | holy hill; holy mountain | as the Douay-Rheims has it in each Psalm (Ps. iii, 4; Ps. ii, 6) | Ps 3 |
+| soporatus sum | I have taken my rest | Ps. iii, 5 | Ps 3 |
+| exsurgere | to rise up; to arise | "I have risen up" (Ps. iii, 5), "arise" (Ps. iii, 6) | Ps 3 |
+| percutere | to strike | | Ps 3 |
+| conterere (dentes) | to break | Ps. iii, 7 | Ps 3 |
+| maxilla | cheek | | Ps 3 |
+| salus | salvation | | Ps 3 |
+| confidere, sperare | to trust, to hope | | Ps 3 |
+| diffidentia | distrust | | Ps 3 |
+| sela | *sela* | kept; explained by Bellarmine as "always" | Ps 3 |
