@@ -1,6 +1,6 @@
 # PSALM XXIII.
 
-<!-- Translated from latin/psalm-023.md (Scribe branch agent/worker-scribe-ps15-24, commit b7a06ff). Source: bellermine-on-psalms-1.pdf, PDF pp. 144-147 (printed pp. 133-136). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-023.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 3cdaa48). Source: bellermine-on-psalms-1.pdf, PDF pp. 144-147 (printed pp. 133-136). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 133 (PDF 144) -->
 

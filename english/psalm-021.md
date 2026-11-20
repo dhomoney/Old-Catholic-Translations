@@ -1,6 +1,6 @@
 # PSALM XXI.
 
-<!-- Translated from latin/psalm-021.md (Scribe branch agent/worker-scribe-ps15-24, commit 68bfe64). Source: bellermine-on-psalms-1.pdf, PDF pp. 131-138 (printed pp. 120-127). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-021.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 3cdaa48). Source: bellermine-on-psalms-1.pdf, PDF pp. 131-138 (printed pp. 120-127). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 120 (PDF 131) -->
 

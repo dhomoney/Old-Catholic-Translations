@@ -1,6 +1,6 @@
 # TO THE SAME, AND TO THE PRINTERS, CONCERNING THE REVISION OF THIS WORK, THE AUTHOR'S ADMONITION
 
-<!-- Translated from latin/bellarmine-controversiae/admonitio-recognitione-003.md (Scribe branch agent/worker-scribe-controversiae, commit 560acb1). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF p. 75 (no printed folio; follows printed p. 51). Paragraphs and page markers follow the Latin file one for one. The Fèvre edition's two footnotes on this page, and their marks (1), (2), are left out (god's ruling, 2026-11-20). -->
+<!-- Translated from latin/bellarmine-controversiae/admonitio-recognitione-003.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 3cdaa48). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF p. 75 (no printed folio; follows printed p. 51). Paragraphs and page markers follow the Latin file one for one. The Fèvre edition's two footnotes on this page, and their marks (1), (2), are left out (god's ruling, 2026-11-20). -->
 
 <!-- p. [unnumbered] (PDF 75) -->
 
