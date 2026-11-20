@@ -46,6 +46,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | demerita | demerits | | Ps 2 |
 | fiducia | trust | with confidere, "to trust" (Ps. ii, 13) | Ps 2 |
 | lethalis (laqueus) | deadly | "mortal" is kept for sin | Ps 2 |
+| impeccabilis | impeccable | | Ps 4 |
+| præsumptio | presumption | | Ps 4 |
+| lex naturalis | the natural law | | Ps 4 |
+| intelligentia mystica; mystica / litteralis | the mystical understanding; mystical / literal | | Ps 4 |
+| pii | the godly | | Ps 3 |
 
 ## Terms of exposition
 
@@ -87,6 +92,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | titulus | title | | Ps 3 |
 | figura (Christi) | figure | | Ps 3 |
 | ratione capitis / corporis | by reason of the head / of the body | Christ and the Church | Ps 3 |
+| ad verbum | to the word | | Ps 4 |
+| puncta | the points | the Hebrew vowel points | Ps 4 |
+| librarii | copyists | | Ps 4 |
+| Interpres (noster) | the (our) Interpreter | the Vulgate translator | Ps 4 |
+| exemplar | exemplar | of an image | Ps 4 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -151,3 +161,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | confidere, sperare | to trust, to hope | | Ps 3 |
 | diffidentia | distrust | | Ps 3 |
 | sela | *sela* | kept; explained by Bellarmine as "always" | Ps 3 |
+| in finem | unto the end | titles | Ps 4 |
+| dilatare, dilatatio | to enlarge, enlargement | Ps. iv, 1 | Ps 4 |
+| angustiæ | straitness | | Ps 4 |
+| gravi corde | dull of heart | Ps. iv, 3; "heavy of heart" as the gloss of the Latin | Ps 4 |
+| mirificare | to make wonderful | Ps. iv, 4 | Ps 4 |
+| compungi | to be sorry | Ps. iv, 5 | Ps 4 |
+| cubilia | beds | | Ps 4 |
+| sacrificare sacrificium | to offer up the sacrifice | Ps. iv, 6 | Ps 4 |
+| ostendere (bona) | to shew | Douay-Rheims spelling in and near the verse; "show" elsewhere | Ps 4 |
+| lætitia | gladness | gaudium is "joy" | Ps 4 |
+| in idipsum | in the selfsame | | Ps 4 |
+| singulariter | singularly | | Ps 4 |
+| constituere (in spe) | to settle | Ps. iv, 10 | Ps 4 |
