@@ -347,3 +347,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | psallere | to play; "sing", "sing praises" in Douay-Rheims quotations | note at Ps. xii, 6 | Ps 12 |
 | retribuere | to render | | Ps 12 |
 | salutare (tuum) | salvation; "safety" at Ps. xi, 6 | as the Douay-Rheims in each place | Ps 11, 12 |
+| insipiens | fool | as the Douay-Rheims at Ps. xiii, 1 | Ps 13 |
+| studia (Ps. xiii) | pursuits | lemma keeps the Douay-Rheims "ways"; cf. Ps 9 | Ps 13 |
+| infidelis | unbeliever | | Ps 13 |
+| non renatus | not born again | | Ps 13 |
+| contritio (Ps. xiii, 7) | destruction | as the Douay-Rheims; conterere "to crush" | Ps 13 |
+| inops | the poor man | as the Douay-Rheims at Ps. xiii, 10 | Ps 13 |
+| confundere (consilium) | to confound | he explains it as "to mock" | Ps 13 |
+| macula | blemish | as the Douay-Rheims at Ps. xiv, 2; also of sin | Ps 14 |
+| culpa lethalis | deadly fault | | Ps 14 |
+| munera (Ps. xiv, 6) | bribes | as the Douay-Rheims | Ps 14 |
+| cupiditas (I Tim. vi, 10) | the desire of money | as the Douay-Rheims; Latin beside it | Ps 14 |
+| mansio | abode | | Ps 14 |
