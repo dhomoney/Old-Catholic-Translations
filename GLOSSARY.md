@@ -515,3 +515,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | timor castus / servilis | chaste / servile fear | | Ps 26 |
 | Neoterici | the Moderns | recent translators | Ps 26 |
 | apostrophe | apostrophe | | Ps 26 |
+| compendium | abridgment | of a longer Psalm | Ps 27 |
+| petra mea / fortis meus | my rock / my strong one | צורי | Ps 27 |
+| obsurdescere | to be deaf | St. Jerome's reading | Ps 27 |
+| oratio ecclesiastica | prayer of the Church | | Ps 27 |
+| mali male pereant | the evil come to an evil end | cf. Matt. xxi, 41 | Ps 27 |
+| secundæ causæ | second causes | | Ps 27 |
+| ædificatio | building | | Ps 27 |
+| reflorere | to flourish again | Ps. xxvii, 7 (Douay-Rheims) | Ps 27 |
+| salvationes | salvations | plural discussed; verse keeps the Douay-Rheims "salvation" | Ps 27 |
+| impassibilitas, agilitas, splendor | impassibility, agility, brightness | gifts of a glorious body | Ps 27 |
