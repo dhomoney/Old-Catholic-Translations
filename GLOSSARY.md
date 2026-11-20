@@ -493,3 +493,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | casus accusandi / nominativus | the accusative / nominative case | | Ps 24 |
 | abstractum pro concreto | the abstract for the concrete | | Ps 24 |
 | puncta subjicere | to set the points beneath | of the Rabbins | Ps 24 |
+| appellare (Deum) / provocare ad judicium | to appeal to | | Ps 25 |
+| causa cadere | to lose one's cause | | Ps 25 |
+| concilium vanitatis | the council of vanity | Ps. xxv, 4; of the meetings of idolaters | Ps 25 |
+| ecclesia malignantium / in ecclesiis | the assembly of the malignant / in the churches | Ps. xxv, 5, 12 (Douay-Rheims) | Ps 25 |
+| conventicula | conventicles | conventus: meetings, assembly | Ps 25 |
+| viri sanguinum | bloody men (verse); word for word 'men of bloods' | Ps. xxv, 9 | Ps 25 |
+| in directo / in rectitudine | in the direct way / in uprightness | Ps. xxv, 12 | Ps 25 |
+| species pro genere | the species for the genus | | Ps 25 |
+| oraculum | the oracle | of the tabernacle | Ps 25 |
