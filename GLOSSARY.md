@@ -35,6 +35,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sæculum (hoc, futurum) | this world, the world to come | | Ps 1 |
 | carnales | carnal men | | Ps 1 |
 | dogmata (Lutheranorum) | tenets | of opinions Bellarmine rejects; "dogma" is kept for Catholic dogma | Ps 1 |
+| Messias | Messias | Douay-Rheims form | Ps 2 |
+| pietas | piety | "godliness" only inside a Douay-Rheims quotation (Isa. xi, 2) | Ps 2 |
+| timor filialis / servilis | filial fear / servile fear | | Ps 2 |
+| ira, furor (of God) | anger, rage | as Ps. ii, 5; "indignation", "wrath" where the Douay-Rheims verse quoted has them (Ps. vi, 2) | Ps 2 |
+| generatio (æterna, creata) | generation (eternal, created) | | Ps 2 |
+| expositio | exposition | exponere is "to expound"; explicare stays "to explain" | Ps 2 |
+| sensus litteralis | literal sense | | Ps 2 |
+| affectus | affection | | Ps 2 |
+| demerita | demerits | | Ps 2 |
+| fiducia | trust | with confidere, "to trust" (Ps. ii, 13) | Ps 2 |
+| lethalis (laqueus) | deadly | "mortal" is kept for sin | Ps 2 |
 
 ## Terms of exposition
 
@@ -65,6 +76,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Propheta (the Psalmist) | the Prophet | | Ps 1 |
 | Apostolus (St. Paul) | the Apostle | | Ps 1 |
 | poeta profanus | a profane poet | | Ps 1 |
+| sententia (a single saying of Scripture) | sentence | beside "meaning" and "opinion" above | Ps 2 |
+| Chaldæus Paraphrastes | the Chaldee Paraphrast | | Ps 2 |
+| vox, vocabulum (of a word discussed) | word | | Ps 2 |
+| verbum / nomen (parts of speech) | verb / noun | | Ps 2 |
+| reddere, vertere | to render, to translate | | Ps 2 |
+| Rabbini | the Rabbins | | Ps 2 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -90,3 +107,27 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ambulatio | walking | | Ps 1 |
 | humor | moisture | | Ps 1 |
 | virere, viror | to be green, greenness | | Ps 1 |
+| gentes | Gentiles; nations | "Gentiles" where the verse (Ps. ii, 1 and 8) is echoed, "nations" elsewhere | Ps 2 |
+| populi | the people; peoples | "the people" in the verse (Ps. ii, 1), "peoples" in Bellarmine's prose | Ps 2 |
+| fremere, fremitus | to rage, raging | | Ps 2 |
+| meditari (inania) | to devise | Ps. ii, 1 only; otherwise "to meditate" | Ps 2 |
+| astare | to stand up | Ps. ii, 2 | Ps 2 |
+| convenire in unum | to meet together | Ps. ii, 2 | Ps 2 |
+| vincula | bonds | | Ps 2 |
+| funes | ropes | | Ps 2 |
+| funiculus | cord | "lot" only inside the Douay-Rheims quotation of Deut. xxxii, 9 | Ps 2 |
+| laquei | snares | | Ps 2 |
+| irridere, subsannare | to laugh at, to deride | nouns: laughter, derision | Ps 2 |
+| constituere (regem) | to appoint | the verse, Ps. ii, 6 | Ps 2 |
+| ordinare (regem) | to ordain | Bellarmine's word for the Hebrew reading | Ps 2 |
+| præceptum | commandment | Ps. ii, 6; "law" only inside the Douay-Rheims quotation of Ps. civ, 10 | Ps 2 |
+| decretum, statutum | decree, statute | | Ps 2 |
+| hæreditas, pars, sors, possessio | inheritance, portion, lot, possession | | Ps 2 |
+| termini terræ | the utmost parts of the earth | | Ps 2 |
+| confringere | to break in pieces | | Ps 2 |
+| erudiri, eruditio | to receive instruction (to be instructed), instruction | | Ps 2 |
+| exultare, exsultatio | to rejoice, rejoicing | | Ps 2 |
+| apprehendere (disciplinam) | to embrace | Ps. ii, 12 | Ps 2 |
+| complecti | to clasp | kept apart from "embrace" in Ps. ii, 12 | Ps 2 |
+| disciplina | discipline | | Ps 2 |
+| exterminari (de via) | to be driven out | | Ps 2 |
