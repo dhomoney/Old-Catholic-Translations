@@ -1,6 +1,6 @@
 # PSALM XXV.
 
-<!-- Translated from latin/psalm-025.md (Scribe branch agent/worker-scribe-ps25-30, commit df8a4b9). Source: bellermine-on-psalms-1.pdf, PDF pp. 157-159 (printed pp. 146-148). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-025.md (Scribe branch agent/mose-scribe--mwp7hse4, commit adb0a6c). Source: bellermine-on-psalms-1.pdf, PDF pp. 157-159 (printed pp. 146-148). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 146 (PDF 157) -->
 

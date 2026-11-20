@@ -1,6 +1,6 @@
 # PREFACE OF ROBERT BELLARMINE OF THE SOCIETY OF JESUS, TO THE DISPUTATIONS ON THE CONTROVERSIES OF THE CHRISTIAN FAITH AGAINST THE HERETICS OF THIS TIME, HELD IN THE ROMAN SCHOOL IN THE YEAR MDLXXVI.
 
-<!-- Translated from latin/bellarmine-controversiae/praefatio-004.md (Scribe branch agent/worker-scribe-controversiae, commit 31f8ead). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 76-81 (printed pp. 53-58). Part 1 of the Preface; the rest is praefatio-005. Paragraphs and page markers follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/bellarmine-controversiae/praefatio-004.md (Scribe branch agent/mose-scribe--mwp7hse4, commit adb0a6c). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 76-81 (printed pp. 53-58). Part 1 of the Preface; the rest is praefatio-005. Paragraphs and page markers follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 53 (PDF 76) -->
 
