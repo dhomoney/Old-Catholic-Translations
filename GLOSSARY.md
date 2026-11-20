@@ -407,3 +407,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | typis mandare / ad prælum | to commit to the press, to print / for the press | | Controversiae, Ad lectorem |
 | ars Typographica | the art of Printing | | Controversiae, Ad lectorem |
 | controversiarum capita | heads of the controversies | | Controversiae, Ad lectorem |
+| benignitas (of the Pope's goodness) / benignissime | kindness / most graciously | "indulgence" only of opinions and authors (row above) | Liguori, Dedicatio |
+| nostra sodalitas (Liguori) / sodales mei | our society / my companions | lower case; "congregation" is kept for congregatio | Liguori, Dedicatio |
+| S. T. (Sanctitas Tua) | thy Holiness | written out | Liguori, Dedicatio |
+| praxis | practice | | Liguori, Dedicatio |
+| respublica litteraria | the commonwealth of letters | | Liguori, Dedicatio |
