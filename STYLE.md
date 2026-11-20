@@ -4,7 +4,7 @@ Owner: the Translator. Critics check the English against these rules. Fixed word
 
 ## 1. Source
 
-- Translate from the Scribe's cleaned Latin (`latin/psalm-NNN.md`) only.
+- Translate from the Scribe's cleaned Latin (`latin/psalm-NNN.md`; for other works `latin/<work>/<unit>-NNN.md`) only. The English file has the same path under `english/`.
 - The 1866 O'Sullivan translation is not consulted by the Translator.
 - Translate what Bellarmine wrote. Do not correct, shorten, soften or expand him.
 
@@ -60,3 +60,12 @@ Owner: the Translator. Critics check the English against these rules. Fixed word
 - *Septuaginta* is "the Seventy"; *Septuaginta Interpretes* is "the Seventy Interpreters".
 - *Propheta* for the Psalmist and *Apostolus* for St. Paul take a capital: the Prophet, the Apostle.
 - Capitals otherwise follow the Latin file (Saints, Angels, Psalm, Scripture).
+
+## 8. Works other than the Psalms
+
+- The same rules hold for every work. "Bellarmine" in the rules above means the author in hand.
+- Address in the second person singular is "thou", also to the Pope and to the reader (*Sanctitas tua*, thy Holiness; *benevole lector*, kind reader ... thou).
+- Quotations the Latin file gives without quotation marks or italics (the Liguori edition prints them so) take double quotation marks in English.
+- References to authors and law are put into English words with the numbers kept: Part III, quest. 9, art. 4; Book I, no. 55. Titles of works are translated and set in italics; a title better known in Latin (the *Medulla* of Busembaum) is kept.
+- The printed edition's own footnotes, where the Latin file gives them as a block, are translated in the same place with the same mark: (1), (\*).
+- A slip of the Scribe is not noted in the English: it is reported to the Scribe, and the English follows the scan. A misprint of the printed edition is translated by the sense and gets a note.

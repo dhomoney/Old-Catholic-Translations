@@ -326,3 +326,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | pars / portio | part / portion | "portion" for pars where the Douay-Rheims has it (pars calicis, pars hæreditatis) | Ps 10 |
 | spiritus procellarum | storms of winds | as the Douay-Rheims | Ps 10 |
 | puncta | points | the Hebrew vowel points | Ps 10 |
+| benignus / rigidus (of opinions, authors) | indulgent / rigid | Liguori | Liguori, Monitum |
+| sententia / opinio (moral theology) | opinion / opinion | "sentence" is not used | Liguori, Monitum |
+| probabilis, probabilior, verior | probable, more probable, truer | technical terms; never paraphrased | Liguori, Monitum |
+| lethale peccatum / mortalia | deadly sin / mortal sins | | Liguori, Monitum |
+| tirones | beginners | | Liguori, Monitum |
+| Quæsitor | Inquisitor | | Controversiae, Ep. ded. |
+| Respublica (Christiana) | Commonwealth | | Controversiae, Ep. ded. |
+| Sodalitas nostra / Societas Jesu | our Society / the Society of Jesus | | Controversiae, Ep. ded. |
+| Sanctitas tua / Beatitudo tua | thy Holiness / thy Beatitude | | Controversiae, Ep. ded. |
+| portæ inferorum | the gates of hell | Matt. xvi, 18 | Controversiae, Ep. ded. |
+| colluvies hæresum | the sink of heresies | | Controversiae, Ep. ded. |
