@@ -82,7 +82,7 @@ From the understanding, and the good affection, for which in the verse above he 
 
 <!-- p. 79 (PDF 90) -->
 
-"For he is at my right hand, that I be not moved," that is, nor was that thought of mine false, by which I always set the Lord before the eyes of my heart; for truly he is always at my right hand, as covering my side, and going before me, as a strong helper, that I be not moved from my step, but may stand fast, and persevere unto the end.
+"For he is at my right hand, that I be not moved," that is, nor was that thought of mine false, by which I always set the Lord before the eyes of my heart; for truly he is always at my right hand, as covering my side, and going before me, as a strong helper, that I be not moved from my place, but may stand fast, and persevere unto the end.
 
 [Margin: Verse 9.]
 
