@@ -413,6 +413,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | recudere | to print again | | Controversiae, Admonitio |
 | legitima facultas | lawful licence | | Controversiae, Admonitio |
 | partus (proprii) | (his own) offspring | of an author's books | Controversiae, Admonitio |
+| stillicidia et fundi | eaves-droppings and farms | petty matters of civil law | Controversiae, Præfatio |
+| hæresis / hæreticus homo | heresy / the heretical man | | Controversiae, Præfatio |
+| pestis / lues | plague / pestilence | | Controversiae, Præfatio |
+| flagitia | enormities | with scelera, crimes | Controversiae, Præfatio |
+| Ethnici | Heathens | | Controversiae, Præfatio |
+| officinæ spiritualium pharmacorum | shops of spiritual medicines | | Controversiae, Præfatio |
+| Centuriatores | the Centuriators | | Controversiae, Præfatio |
+| Augustana Confessio | the Confession of Augsburg | | Controversiae, Præfatio |
+| amplificatio / extenuatio | amplification / extenuation | | Controversiae, Præfatio |
 | benignitas (of the Pope's goodness) / benignissime | kindness / most graciously | "indulgence" only of opinions and authors (row above) | Liguori, Dedicatio |
 | nostra sodalitas (Liguori) / sodales mei | our society / my companions | lower case; "congregation" is kept for congregatio | Liguori, Dedicatio |
 | S. T. (Sanctitas Tua) | thy Holiness | written out | Liguori, Dedicatio |
