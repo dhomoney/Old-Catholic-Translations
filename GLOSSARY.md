@@ -359,3 +359,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | munera (Ps. xiv, 6) | bribes | as the Douay-Rheims | Ps 14 |
 | cupiditas (I Tim. vi, 10) | the desire of money | as the Douay-Rheims; Latin beside it | Ps 14 |
 | mansio | abode | | Ps 14 |
+| voluntates (Ps. xv, 2) | desires | as the Douay-Rheims; benevolentia "good will", studia "zeal" | Ps 15 |
+| mirificare | to make wonderful | mirabilem reddere "to render marvellous" | Ps 15 |
+| in regimine (Hebrew grammar) | in the construct state | | Ps 15 |
+| infirmitates / infirmi | infirmities / weak | "weak" as the Douay-Rheims at Rom. v, 6 | Ps 15 |
+| conventicula / cœtus | meetings / assemblies | | Ps 15 |
+| funes, funiculi (Ps. xv, 6) | lines | as the Douay-Rheims; "cord" elsewhere | Ps 15 |
+| sors | lot | | Ps 15 |
+| præclarus (Ps. xv, 6) | goodly | as the Douay-Rheims | Ps 15 |
+| increpare / eruditio / reprehensio | to rebuke (lemma: correct) / instruction / reproof | | Ps 15 |
+| renes | reins | | Ps 15 |
+| apud inferos / limbus Patrum | in hell / the limbo of the Fathers | | Ps 15 |
+| cadaver / sepulcrum (Beza) | carcass / grave | | Ps 15 |
+| fiducia / spes | confidence / hope | | Ps 15 |
