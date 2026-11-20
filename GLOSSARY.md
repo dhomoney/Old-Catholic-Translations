@@ -51,6 +51,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | lex naturalis | the natural law | | Ps 4 |
 | intelligentia mystica; mystica / litteralis | the mystical understanding; mystical / literal | | Ps 4 |
 | pii | the godly | | Ps 3 |
+| iniquitas, iniqui | iniquity, men of iniquity | | Ps 5 |
+| injusti | the unjust | | Ps 5 |
+| malignus | the wicked | as the Douay-Rheims at Ps. v, 5 | Ps 5 |
+| pœnitentia | penance | | Ps 5 |
+| contemplari, contemplatio | to contemplate, contemplation | | Ps 5 |
+| benevolentia / beneplacitum / bona voluntas | benevolence / good pleasure / good will | | Ps 5 |
+| vocatio, justificatio, glorificatio | vocation, justification, glorification | | Ps 5 |
+| prophetia potius quam imprecatio | a prophecy rather than an imprecation | | Ps 5 |
 
 ## Terms of exposition
 
@@ -174,3 +182,20 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in idipsum | in the selfsame | | Ps 4 |
 | singulariter | singularly | | Ps 4 |
 | constituere (in spe) | to settle | Ps. iv, 10 | Ps 4 |
+| hæreditatem consequi | to obtain the inheritance | title of Ps. v | Ps 5 |
+| auribus percipere / intelligere / intendere | to give ear / to understand / to hearken | Ps. v, 1-2; in the prose percipere is "to perceive", attendere "to attend" | Ps 5 |
+| astare (tibi) | to stand before | Ps. v, 4 | Ps 5 |
+| deducere | to conduct | Ps. v, 9 | Ps 5 |
+| dirigere | to direct | | Ps 5 |
+| insidiatores, insidiari | them that lie in wait, to lie in wait | | Ps 5 |
+| vir sanguinum | the bloody man | | Ps 5 |
+| dolosus, dolose agere | deceitful, to deal deceitfully | | Ps 5 |
+| abominari | to abhor | | Ps 5 |
+| adorare (ad templum) | to worship | Ps. v, 8; "to adore" in Ps. ii, 12 | Ps 5 |
+| cogitationes (decidant a) | devices | Ps. v, 12 only; otherwise "thoughts" | Ps 5 |
+| impietates | wickedness | Ps. v, 12 | Ps 5 |
+| expellere | to cast out | | Ps 5 |
+| irritare | to provoke | | Ps 5 |
+| lætari / exultare / gloriari | to be glad / to rejoice / to glory | | Ps 5 |
+| scutum | shield | | Ps 5 |
+| coronare | to crown | | Ps 5 |
