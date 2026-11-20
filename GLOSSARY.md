@@ -73,6 +73,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | providentia | providence | | Ps 7 |
 | invidia, odium | envy, hatred | | Ps 7 |
 | animadversio (Dei) | punishment | | Ps 7 |
+| sensus allegoricus | the allegorical sense | | Ps 8 |
+| visitatio | visitation | | Ps 8 |
+| incarnatio Verbi | the incarnation of the Word | | Ps 8 |
+| impassibilis | impassible | | Ps 8 |
+| Angeli reprobi | reprobate Angels | | Ps 8 |
+| magnificentia | magnificence | | Ps 8 |
+| admiratio | wonder | admirabilis is "admirable", as Ps. viii, 1 | Ps 8 |
 
 ## Terms of exposition
 
@@ -254,3 +261,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | vertex | crown | of the head | Ps 7 |
 | confiteri Domino (Ps. vii, 18) | to give glory to the Lord | as the Douay-Rheims there; "to confess to" elsewhere | Ps 7 |
 | psallere | to sing | | Ps 7 |
+| pro torcularibus | for the presses | title of Ps. viii | Ps 8 |
+| infantes et lactentes | infants and sucklings | | Ps 8 |
+| perficere laudem | to perfect praise | | Ps 8 |
+| ultor | avenger | | Ps 8 |
+| parvuli | little ones | | Ps 8 |
+| minuere paulo minus ab | to make a little less than | Ps. viii, 6 | Ps 8 |
+| pecora campi | the beasts of the fields | | Ps 8 |
+| animantia (domestica, sylvestria) | living creatures (tame, wild) | | Ps 8 |
+| volucres cœli | the birds of the air | | Ps 8 |
+| perambulare semitas | to pass through the paths | | Ps 8 |
+| orbis terræ | the round of the earth | | Ps 8 |
