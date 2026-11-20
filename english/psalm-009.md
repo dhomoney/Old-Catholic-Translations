@@ -1,6 +1,6 @@
 # PSALM IX.
 
-<!-- Translated from latin/psalm-009.md (Scribe commit 3e96a0f). Source: bellermine-on-psalms-1.pdf, PDF pp. 62-69 (printed pp. 51-58). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-009.md (Scribe commit e131d6f). Source: bellermine-on-psalms-1.pdf, PDF pp. 62-69 (printed pp. 51-58). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 51 (PDF 62) -->
 
