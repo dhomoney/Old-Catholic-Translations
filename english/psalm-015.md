@@ -110,7 +110,7 @@ Here he setteth forth the perfect promise of the inheritance: "Thou hast made kn
 
 [^3]: Translator's note: the print has *mirificant* here, a misprint for *mirificavit*, the word of the verse.
 
-[^4]: Translator's note: Bellarmine's words (*Cum adhuc infirmi essemus, Christus pro nobis mortuus est*) differ from the Vulgate at Rom. v, 6, which ends *pro impiis mortuus est* and which the Douay-Rheims renders "For why did Christ, when as yet we were weak, according to the time, die for the ungodly?" The words "for us" are those of verse 9.
+[^4]: Translator's note: Bellarmine's words (*Cum adhuc infirmi essemus, Christus pro nobis mortuus est*) differ from the Vulgate at Rom. v, 6, which ends *pro impiis mortuus est* and which the Douay-Rheims renders "For why did Christ, when as yet we were weak, according to the time, die for the ungodly?" The words "for us" are those of verse 8, *Christus pro nobis mortuus est* (in the Douay-Rheims, "Christ died for us", at the head of verse 9).
 
 [^5]: Translator's note: the print has *corum* for *eorum* in this first place.
 
