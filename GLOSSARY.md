@@ -398,6 +398,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ab alienis (Ps. xviii, 13) | from those of others | Douay-Rheims in the verse, with a note; "from strangers" in his own explanation | Ps 18 |
 | alienis moribus | of strange manners | | Ps 18 |
 | delictum maximum | the greatest sin | Douay-Rheims | Ps 18 |
-| cupit nimis (Ps. cxi, 1) | shall delight exceedingly | Douay-Rheims, Latin beside it where he explains "cupit" | Ps 18 |
+| cupit nimis (Ps. cxi, 1, as Bellarmine quotes it) | desireth exceedingly | the Vulgate has *volet nimis*, Douay-Rheims "shall delight exceedingly": given in a note | Ps 18 |
+| intelligentia (mover of the heavens) | an Intelligence | | Ps 18 |
 | prædicatio (cœlorum) | preaching | | Ps 18 |
 | vitio scriptorum | by the fault of the scribes | | Ps 18 |
