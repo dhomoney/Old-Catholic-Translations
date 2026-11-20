@@ -459,3 +459,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | e regione / ex adverso | over against / on the opposite side | Ps. xxii, 6 | Ps 22 |
 | subaudiri / subintelligere | to be understood / to understand | of a word supplied | Ps 22 |
 | redundat | it is superfluous | of a word in a version | Ps 22 |
+| prima Sabbati | on the first day of the week | quinta: on the fifth | Ps 23 |
+| orbis terrarum / orbis terræ habitabilis | the world / the habitable world | Ps. xxiii, 1 | Ps 23 |
+| coloni | husbandmen | | Ps 23 |
+| relativum reciprocum | the reflexive pronoun | | Ps 23 |
+| puncta Rabbinorum | the points of the Rabbins | | Ps 23 |
+| (pronomen) affixum | an affix; affixed | | Ps 23 |
+| ex condigno (mereri) | (to merit) condignly | | Ps 23 |
+| prosopopœia | prosopopœia | | Ps 23 |
+| Dominus virtutum / exercituum | the Lord of hosts (verse); the Lord of powers / of armies (where the words are discussed) | Ps. xxiii, 10 | Ps 23 |
+| nomen quatuor litterarum | the name of four letters | | Ps 23 |
+| dii per participationem | gods by participation | | Ps 23 |
