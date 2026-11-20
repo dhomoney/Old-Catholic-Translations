@@ -1,6 +1,6 @@
 # PSALM XXIV.
 
-<!-- Translated from latin/psalm-024.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 3cdaa48). Source: bellermine-on-psalms-1.pdf, PDF pp. 150-155 (printed pp. 139-144). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-024.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 8fc8eb4). Source: bellermine-on-psalms-1.pdf, PDF pp. 150-155 (printed pp. 139-144). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 139 (PDF 150) -->
 
