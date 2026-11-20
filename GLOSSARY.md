@@ -372,3 +372,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | apud inferos / limbus Patrum | in hell / the limbo of the Fathers | | Ps 15 |
 | cadaver / sepulcrum (Beza) | carcass / grave | | Ps 15 |
 | fiducia / spes | confidence / hope | | Ps 15 |
+| æquitates (Ps. xvi, 3) | the things that are equitable | as the Douay-Rheims; æquitas "equity"; epicheia kept | Ps 16 |
+| probare / examinare (Ps. xvi, 4) | to prove / to try | as the Douay-Rheims | Ps 16 |
+| voluntas beneplaciti / voluntas signi | the will of good pleasure / the will of sign | | Ps 16 |
+| pupilla oculi | the apple of the eye | as the Douay-Rheims | Ps 16 |
+| viscera | bowels | as the Douay-Rheims at I John iii, 17 | Ps 16 |
+| adeps | fat | | Ps 16 |
+| prævenire (Ps. xvi, 14) | to come before | lemma keeps the Douay-Rheims "disappoint"; note | Ps 16 |
+| supplantare | to supplant | | Ps 16 |
+| framea | sword | as the Douay-Rheims | Ps 16 |
+| succidere | to cut down | | Ps 16 |
+| abscondita (tua) | hidden stores | as the Douay-Rheims | Ps 16 |
+| sæculum (mortui sæculo) | the world; "the age" where he lists senses | | Ps 16 |
