@@ -329,7 +329,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | benignus / rigidus (of opinions, authors) | indulgent / rigid | Liguori | Liguori, Monitum |
 | sententia / opinio (moral theology) | opinion / opinion | "sentence" is not used | Liguori, Monitum |
 | probabilis, probabilior, verior | probable, more probable, truer | technical terms; never paraphrased | Liguori, Monitum |
-| lethale peccatum / mortalia | deadly sin / mortal sins | | Liguori, Monitum |
+| lethale peccatum / mortalia | deadly sin / mortal sins | only in the Monitum, where he varies the word within one sentence; elsewhere lethalis of sin is "mortal" | Liguori, Monitum |
 | tirones | beginners | | Liguori, Monitum |
 | Quæsitor | Inquisitor | | Controversiae, Ep. ded. |
 | Respublica (Christiana) | Commonwealth | | Controversiae, Ep. ded. |
@@ -355,7 +355,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | inops | the poor man | as the Douay-Rheims at Ps. xiii, 10 | Ps 13 |
 | confundere (consilium) | to confound | he explains it as "to mock" | Ps 13 |
 | macula | blemish | as the Douay-Rheims at Ps. xiv, 2; also of sin | Ps 14 |
-| culpa lethalis | deadly fault | | Ps 14 |
+| culpa lethalis | mortal fault | lethalis of sin or fault is "mortal" (Ps 1 row) | Ps 14 |
 | munera (Ps. xiv, 6) | bribes | as the Douay-Rheims | Ps 14 |
 | cupiditas (I Tim. vi, 10) | the desire of money | as the Douay-Rheims; Latin beside it | Ps 14 |
 | mansio | abode | | Ps 14 |
