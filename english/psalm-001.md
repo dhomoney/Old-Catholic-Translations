@@ -1,6 +1,6 @@
 # PSALM I.
 
-<!-- Translated from latin/psalm-001.md (Scribe commit 417934f). Source: bellermine-on-psalms-1.pdf, PDF pp. 20-23 (printed pp. 9-12). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-001.md (Scribe commit a6d32e1). Source: bellermine-on-psalms-1.pdf, PDF pp. 20-23 (printed pp. 9-12). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 9 (PDF 20) -->
 
