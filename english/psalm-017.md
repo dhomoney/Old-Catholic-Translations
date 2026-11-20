@@ -232,7 +232,7 @@ The particle *quoniam* (for) is often redundant in Hebrew speech, as also the pa
 
 **33. AS FOR MY GOD, HIS WAY IS UNDEFILED: THE WORDS OF THE LORD ARE FIRE TRIED: HE IS THE PROTECTOR OF ALL THAT TRUST IN HIM.**
 
-He giveth the reason why he received from God light and strength, and why he so greatly trusteth in him, because God, good and truthful, is the protector of all that trust in him, and because he himself is the only true God and true Lord, from whom these good things can be looked for. "As for my God, his way is undefiled," that is, my God, whose way is undefiled, that is, God who is most holy, and walketh an undefiled way, that is, worketh most justly. "The words of the Lord are fire tried," that is, the promises of the Lord are most certain and most approved, as gold tried by fire: this God, I say, undefiled, and whose promise is most certain, "is the protector of all that trust in him." A clearer sense is had from the Hebrew, in which text *eloquium* (the word) is read in the singular number, and for the word *protector* there is *scutum* (a shield). Whence it appeareth that both God and his word are called the shield of them that trust in God. For so the Hebrew reading could be rendered to the letter: *Deus immaculatus in via sua, eloquium Domini igne examinatum, scutum est omnium sperantium in se* (God is spotless in his way, the word of the Lord is fire tried, he is a shield of all that trust in him). But because the Seventy Interpreters put *eloquia* (the words) in the plural number, and for the word *scutum* (shield) put *protector*, thence the sentence was darkened, which is to be made clear from the Hebrew.
+He giveth the reason why he received from God light and strength, and why he so greatly trusteth in him, because God, good and truthful, is the protector of all that trust in him, and because he himself is the only true God and true Lord, from whom these good things can be looked for. "As for my God, his way is undefiled," that is, my God, whose way is undefiled, that is, God who is most holy, and walketh an undefiled way, that is, worketh most justly. "The words of the Lord are fire tried," that is, the promises of the Lord are most certain and most proved, as gold tried by fire: this God, I say, undefiled, and whose promise is most certain, "is the protector of all that trust in him." A clearer sense is had from the Hebrew, in which text *eloquium* (the word) is read in the singular number, and for the word *protector* there is *scutum* (a shield). Whence it appeareth that both God and his word are called the shield of them that trust in God. For so the Hebrew reading could be rendered to the letter: *Deus immaculatus in via sua, eloquium Domini igne examinatum, scutum est omnium sperantium in se* (God is spotless in his way, the word of the Lord is fire tried, he is a shield of all that trust in him). But because the Seventy Interpreters put *eloquia* (the words) in the plural number, and for the word *scutum* (shield) put *protector*, thence the sentence was darkened, which is to be made clear from the Hebrew.
 
 [Margin: Verse 34.]
 
@@ -250,7 +250,7 @@ He declareth now in particular the gifts received from God,
 
 <!-- p. 99 (PDF 110) -->
 
-by which, being delivered from all enemies, he came to the kingdom. And first he saith that he received from God might and innocence, which two are very rarely joined. For mighty men are prone to do injuries. But David was truly most strong and most innocent, so that he would not kill even his enemy Saul, when he most easily could. "God," saith he, "hath girt me with strength," that is, he granted me at the same time uprightness of life.
+by which, being delivered from all enemies, he came to the kingdom. And first he saith that he received from God might and innocence, which two are very rarely joined. For mighty men are prone to do injuries. But David was truly most strong and most innocent, so that he would not kill even his enemy Saul, when he most easily could. "God," saith he, "hath girt me with strength," that is, he granted me at the same time uprightness of life.[^7]
 
 [Margin: Verse 36.]
 
@@ -306,7 +306,7 @@ with sword and breastplate, but he who clotheth him with strength and might.
 
 **44. AND THOU HAST MADE MY ENEMIES TURN THEIR BACK UPON ME, AND HAST DESTROYED THEM THAT HATED ME.**
 
-He repeateth the same in other and other words, that he may the more declare and praise the benefit of God. The sense of the verse is plain; for he signifieth that it was brought about by God that the enemies of David fled, and in that manner offered their back to be struck. But the words sound somewhat harsh.[^7] St. Jerome rendereth, *et inimicorum meorum dedisti mihi dorsum* (and thou hast given me the back of my enemies).
+He repeateth the same in other and other words, that he may the more declare and praise the benefit of God. The sense of the verse is plain; for he signifieth that it was brought about by God that the enemies of David fled, and in that manner offered their back to be struck. But the words sound somewhat harsh.[^8] St. Jerome rendereth, *et inimicorum meorum dedisti mihi dorsum* (and thou hast given me the back of my enemies).
 
 [Margin: Verse 45.]
 
@@ -344,7 +344,7 @@ He concludeth the Psalm praising God. "The Lord liveth," that is, now it hath ap
 
 [Margin: Verse 51.]
 
-**51. O GOD, WHO AVENGEST ME, AND SUBDUEST THE PEOPLE UNDER ME, MY DELIVERER FROM MY WRATHFUL ENEMIES.**[^8]
+**51. O GOD, WHO AVENGEST ME, AND SUBDUEST THE PEOPLE UNDER ME, MY DELIVERER FROM MY WRATHFUL ENEMIES.**[^9]
 
 Let God, saith he, be exalted, who hath avenged the injuries done to me, and hath subjected to me the peoples who rebelled, and hath delivered me from the ambushes and the onset of raging enemies, such as were Saul and Absalom. For the word *iracundi* (wrathful) there is in the Hebrew אף *af*, which the moderns render *et* (and), or *etiam* (also). But since that word often signifieth *the nose*, and the nose in Scripture is put in many places for wrath, which is known from the change of the nose, the Seventy Interpreters rightly rendered *iracundi* (wrathful); for in the Hebrew phrase it is the same, *ab inimicis meis nasi* (from my enemies of the nose), that is, *of wrath*, and *ab inimicis iracundis* (from wrathful enemies).
 
@@ -384,6 +384,8 @@ This conclusion standeth by itself, and the sense is: may the Lord be "giving gr
 
 [^6]: Translator's note: the words are at Ps. cxlii, 2. The reference to Psalm cxlviii is given as printed.
 
-[^7]: Translator's note: the Latin of the verse is *inimicos meos dedisti mihi dorsum*, word for word "my enemies thou hast given me the back"; it is this that sounds harsh. The Douay-Rheims smooths it.
+[^7]: Translator's note: the gloss answers to the second half of the verse ("and made my way blameless"), and "at the same time" (*simul*) joins it to the first; some words seem to have dropped out of the print between the quotation and the gloss.
 
-[^8]: Translator's note: the Douay-Rheims has "my deliverer from my enemies" and leaves the Vulgate's *iracundis* untranslated. "Wrathful" is added here, because Bellarmine's comment turns on that word.
+[^8]: Translator's note: the Latin of the verse is *inimicos meos dedisti mihi dorsum*, word for word "my enemies thou hast given me the back"; it is this that sounds harsh. The Douay-Rheims smooths it.
+
+[^9]: Translator's note: the Douay-Rheims has "my deliverer from my enemies" and leaves the Vulgate's *iracundis* untranslated. "Wrathful" is added here, because Bellarmine's comment turns on that word.
