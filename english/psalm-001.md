@@ -30,7 +30,7 @@ Here it must be carefully noted and committed to memory that it is the custom of
 
 [Margin: What is it to stand in the way?]
 
-The other part of the same verse explaineth the very same thing in other words of the same meaning. For when he saith: "Nor stood in the way of sinners," he doth not mean, Nor halted in the way of sinners, but, Nor walked in the way of sinners. For to stand in the way, in this place, is not to rest and not to walk, but, in walking, not to turn back from the way once begun. And so it is the same thing, Not to walk in the counsel of the ungodly, and, Not to stand in the way of sinners: for each signifieth that he is just who withdraweth from the way, that is, from the law and counsels, of sinners.
+The other part of the same verse explaineth the very same thing in other words of the same meaning. For when he saith: "Nor stood in the way of sinners," he doth not mean, Nor halted in the way of sinners, but, Nor walked in the way of sinners. For to stand in the way, in this place, is not to rest and not to walk, but, in walking, not to depart from the way once begun. And so it is the same thing, Not to walk in the counsel of the ungodly, and, Not to stand in the way of sinners: for each signifieth that he is just who withdraweth from the way, that is, from the law and counsels, of sinners.
 
 [Margin: What is it to sit in the chair of pestilence?]
 
@@ -38,7 +38,7 @@ And because the law of the Lord is broken not only by evil living but also by ev
 
 <!-- p. 10 (PDF 21) -->
 
-*ascre*, which word hath the form of the plural number, and is therefore rendered by some more recent writers *the beatitudes of the man*, etc. But it is more probable that the word is indeclinable, and signifieth both *blessed* and *beatitude*. For not only did the Seventy render it μακάριος ἀνήρ, that is, *blessed is the man*; but St. Jerome also rendered it from the Hebrew: *Beatus vir* (Blessed is the man). For *chair of pestilence* the Hebrew hath, to the letter, *the chair* of לצים *lezim*, that is, *of scoffers*; but the sense is altogether the same. For there is no greater pestilence than to scoff at the law of God, and at them that strive to live justly and piously. Lastly, St. Basil noteth that by the words *Blessed is the man* women are not shut out from beatitude, but included, since the man is the head of the woman, and in the head the members also are understood.
+*ascre*, which word hath the form of the plural number, and is therefore rendered by some more recent writers *beatitudines viri* (the beatitudes of the man), etc. But it is more probable that the word is indeclinable, and signifieth both *blessed* and *beatitude*. For not only did the Seventy render it μακάριος ἀνήρ, that is, *beatus vir* (blessed is the man); but St. Jerome also rendered it from the Hebrew: *Beatus vir*. For *cathedra pestilentiæ* (chair of pestilence) the Hebrew hath, to the letter, *cathedra* (chair) לצים *lezim*, that is, *derisorum* (of scoffers); but the sense is altogether the same. For there is no greater pestilence than to scoff at the law of God, and at them that strive to live justly and piously. Lastly, St. Basil noteth that by the words *Blessed is the man* women are not shut out from beatitude, but included, since the man is the head of the woman, and in the head the members also are understood.
 
 [Margin: Verse 2.]
 
