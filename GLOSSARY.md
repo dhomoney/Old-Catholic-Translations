@@ -407,6 +407,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | typis mandare / ad prælum | to commit to the press, to print / for the press | | Controversiae, Ad lectorem |
 | ars Typographica | the art of Printing | | Controversiae, Ad lectorem |
 | controversiarum capita | heads of the controversies | | Controversiae, Ad lectorem |
+| recognitio (operis) | revision (of the work) | title *Recognitio librorum* kept in Latin with the English in brackets | Controversiae, Admonitio |
+| errata / menda | errors / faults | | Controversiae, Admonitio |
+| Typographi | the Printers | | Controversiae, Admonitio |
+| recudere | to print again | | Controversiae, Admonitio |
+| legitima facultas | lawful licence | | Controversiae, Admonitio |
+| partus (proprii) | (his own) offspring | of an author's books | Controversiae, Admonitio |
 | benignitas (of the Pope's goodness) / benignissime | kindness / most graciously | "indulgence" only of opinions and authors (row above) | Liguori, Dedicatio |
 | nostra sodalitas (Liguori) / sodales mei | our society / my companions | lower case; "congregation" is kept for congregatio | Liguori, Dedicatio |
 | S. T. (Sanctitas Tua) | thy Holiness | written out | Liguori, Dedicatio |
