@@ -1,6 +1,6 @@
 # PSALM XVII.
 
-<!-- Translated from latin/psalm-017.md (Scribe branch agent/worker-scribe-ps15-24, commit 076da88). Source: bellermine-on-psalms-1.pdf, PDF pp. 103-112 (printed pp. 92-101). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-017.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 65fd3e7). Source: bellermine-on-psalms-1.pdf, PDF pp. 103-112 (printed pp. 92-101). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 92 (PDF 103) -->
 

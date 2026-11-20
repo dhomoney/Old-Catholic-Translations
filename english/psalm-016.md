@@ -1,6 +1,6 @@
 # PSALM XVI.
 
-<!-- Translated from latin/psalm-016.md (Scribe branch agent/worker-scribe-ps15-24, commit 73ffb4e). Source: bellermine-on-psalms-1.pdf, PDF pp. 93-96 (printed pp. 82-85). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-016.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 65fd3e7). Source: bellermine-on-psalms-1.pdf, PDF pp. 93-96 (printed pp. 82-85). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 82 (PDF 93) -->
 
