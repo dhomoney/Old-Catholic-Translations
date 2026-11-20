@@ -502,3 +502,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in directo / in rectitudine | in the direct way / in uprightness | Ps. xxv, 12 | Ps 25 |
 | species pro genere | the species for the genus | | Ps 25 |
 | oraculum | the oracle | of the tabernacle | Ps 25 |
+| linire / ungere; unctio | to anoint; anointing | Ps. xxvi title | Ps 26 |
+| designare (regem) | to mark out | opp. consecrare | Ps 26 |
+| illuminatio | light (verse, Douay-Rheims) | Ps. xxvi, 1 | Ps 26 |
+| castra | armies in camp (verse); camps | Ps. xxvi, 5 | Ps 26 |
+| genus femininum / neutrum | the feminine / neuter gender | | Ps 26 |
+| propitiatorium | the propitiatory | | Ps 26 |
+| voluptas (Domini) | delight | actio delectationis: the act of delighting; voluptas objectiva: objective delight | Ps 26 |
+| solidior schola | the more solid school | on beatitude in the vision of God | Ps 26 |
+| interpunctio | pointing | of a verse | Ps 26 |
+| hostia vociferationis | a sacrifice of jubilation | Ps. xxvi, 11 (Douay-Rheims) | Ps 26 |
+| timor castus / servilis | chaste / servile fear | | Ps 26 |
+| Neoterici | the Moderns | recent translators | Ps 26 |
+| apostrophe | apostrophe | | Ps 26 |
