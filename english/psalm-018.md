@@ -68,7 +68,7 @@ The second reason is drawn from strength and power, in that without weariness, w
 
 **8. THE LAW OF THE LORD IS UNSPOTTED, CONVERTING SOULS: THE TESTIMONY OF THE LORD IS FAITHFUL, GIVING WISDOM TO LITTLE ONES.**
 
-The Prophet now applieth the comparison, as if he said: Beautiful is the heaven, most beautiful the sun, but the law of the Lord is much more beautiful; bright is the heaven, most bright the sun, but the law of the Lord is much brighter; profitable is the heaven to men, most profitable the sun, but the law of the Lord is much more profitable. Now he setteth down in order six praises of the divine law. The first is: "The law of the Lord is unspotted, converting souls," that is, the law of the Lord is most beautiful, as being without any spot,[^2]
+The Prophet now applieth the comparison, as if he said: Beautiful is the heaven, most beautiful the sun, but the law of the Lord is much more beautiful; bright is the heaven, most bright the sun, but the law of the Lord is much brighter; profitable is the heaven to men, most profitable the sun, but the law of the Lord is much more profitable. Now he setteth down in order six praises of the divine law. The first is: "The law of the Lord is unspotted, converting souls," that is, the law of the Lord is most beautiful, as being without any blemish,[^2]
 
 <!-- p. 106 (PDF 117) -->
 
