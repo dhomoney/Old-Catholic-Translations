@@ -449,3 +449,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | librarii | copyists | scriptores "scribes" (Ps 18) | Ps 21 |
 | figura collectionis | the figure of collection | | Ps 21 |
 | paragogica (littera) | paragogic | | Ps 21 |
+| in via et in spe / in patria et in re | on the way and in hope / in their country and in possession | of the blessed | Ps 22 |
+| ovicula | little sheep | | Ps 22 |
+| rationabiles oves | reasonable sheep | | Ps 22 |
+| pascua / pabula | pastures / fodder | | Ps 22 |
+| refectio / requies | refreshment / rest | Ps. xxii, 2 | Ps 22 |
+| sustentatio | upholding | of the staff, Ps. xxii, 5 | Ps 22 |
+| fulcrum | a prop | | Ps 22 |
+| e regione / ex adverso | over against / on the opposite side | Ps. xxii, 6 | Ps 22 |
+| subaudiri / subintelligere | to be understood / to understand | of a word supplied | Ps 22 |
+| redundat | it is superfluous | of a word in a version | Ps 22 |
