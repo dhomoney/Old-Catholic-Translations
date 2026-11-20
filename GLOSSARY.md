@@ -412,3 +412,4 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | S. T. (Sanctitas Tua) | thy Holiness | written out | Liguori, Dedicatio |
 | praxis | practice | | Liguori, Dedicatio |
 | respublica litteraria | the commonwealth of letters | | Liguori, Dedicatio |
+| auctoritatem accommodare | to grant authority | not "lend" | Liguori, Dedicatio |
