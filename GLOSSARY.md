@@ -525,3 +525,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | reflorere | to flourish again | Ps. xxvii, 7 (Douay-Rheims) | Ps 27 |
 | salvationes | salvations | plural discussed; verse keeps the Douay-Rheims "salvation" | Ps 27 |
 | impassibilitas, agilitas, splendor | impassibility, agility, brightness | gifts of a glorious body | Ps 27 |
+| Symbolum Apostolicum | the Apostles' Creed | | Controversiae 005 |
+| humani generis hostis | the enemy of mankind | | Controversiae 005 |
+| delectus | levy | of troops | Controversiae 005 |
+| Sacramentarii | Sacramentarians | | Controversiae 005 |
+| Confessionistæ | Confessionists | of the Augsburg Confession | Controversiae 005 |
+| palinodia | recantation | | Controversiae 005 |
+| loca Purgatoria | the places of Purgatory | | Controversiae 005 |
+| proœmium | proem | | Controversiae 005 |
+| verbum Dei internum / externum | the inward / outward word of God | | Controversiae 005 |
+| voce traditum | delivered by voice | | Controversiae 005 |
+| Petrus Gnapheus | Peter Gnapheus | name kept as printed | Controversiae 005 |
