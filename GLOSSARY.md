@@ -337,3 +337,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Sanctitas tua / Beatitudo tua | thy Holiness / thy Beatitude | | Controversiae, Ep. ded. |
 | portæ inferorum | the gates of hell | Matt. xvi, 18 | Controversiae, Ep. ded. |
 | colluvies hæresum | the sink of heresies | | Controversiae, Ep. ded. |
+| sanctus (Ps. xi, 1; Heb. chasid) | saint; "merciful" where he gives the Hebrew sense | | Ps 11 |
+| dolosus | deceitful | as the Douay-Rheims | Ps 11 |
+| magniloquus | that speaketh proud things | as the Douay-Rheims | Ps 11 |
+| eloquia (Domini) | words | as the Douay-Rheims at Ps. xi, 7 | Ps 11 |
+| altitudo (Dei) | highness | as the Douay-Rheims at Ps. xi, 9 | Ps 11 |
+| ambire | to go about after | plays on "in circuitu ambulant" | Ps 11 |
+| prava desideria | depraved desires | | Ps 12 |
+| psallere | to play; "sing", "sing praises" in Douay-Rheims quotations | note at Ps. xii, 6 | Ps 12 |
+| retribuere | to render | | Ps 12 |
+| salutare (tuum) | salvation; "safety" at Ps. xi, 6 | as the Douay-Rheims in each place | Ps 11, 12 |
