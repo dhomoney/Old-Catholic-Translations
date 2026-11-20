@@ -1,6 +1,6 @@
 # THE AUTHOR'S NOTICE TO THE READER
 
-<!-- Translated from latin/liguori-theologia-moralis/monitum-001.md (Scribe commit b2c8282). Source: ligori-theologia-moralis-01.pdf (St. Alphonsus M. de Liguori, Theologia moralis, vol. I, Marietti, Turin, 1879), PDF pp. 21-22 (printed pp. XI-XII). Paragraphs and page markers follow the Latin file one for one. Translator's notes are footnotes; they are not the author's. -->
+<!-- Translated from latin/liguori-theologia-moralis/monitum-001.md (Scribe commit 4d9440c). Source: ligori-theologia-moralis-01.pdf (St. Alphonsus M. de Liguori, Theologia moralis, vol. I, Marietti, Turin, 1879), PDF pp. 21-22 (printed pp. XI-XII). Paragraphs and page markers follow the Latin file one for one. Translator's notes are footnotes; they are not the author's. -->
 
 <!-- p. XI (PDF 21) -->
 
@@ -20,4 +20,4 @@ Now in the choice of opinions it was my great care always to set reason before a
 
 For the rest, kind reader, I would have thee warned not to think that I approve those opinions because I do not reject them; for I shall sometimes faithfully set them forth with their reasons and patrons, that others according to their prudence may judge of what weight they are. Next, take notice that when I call any opinion *truer*, I then do not hold the contrary as probable, although I do not expressly condemn it as improbable. Moreover, when I call one of the opinions *more probable*, no judgment being given of the probability of the other, or when I use this phrase, *I dare not condemn*, I do not therefore mean to call it probable, but to remit it to the judgment of the more prudent. But if thou wouldst observe what system I myself judge should be held concerning the choice of moral opinions, see Book I, *On the Probable Conscience*, no. 55 and following. Farewell.
 
-(\*) The things which in the midst of the text of Hermann Busembaum are written within a parenthesis and begin with a capital letter are the words of St. Alphonsus.
+(\*) [Editor's note, Marietti 1879] The things which in the midst of the text of Hermann Busembaum are written within a parenthesis and begin with a capital letter are the words of St. Alphonsus.

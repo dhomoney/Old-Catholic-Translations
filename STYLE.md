@@ -67,5 +67,5 @@ Owner: the Translator. Critics check the English against these rules. Fixed word
 - Address in the second person singular is "thou", also to the Pope and to the reader (*Sanctitas tua*, thy Holiness; *benevole lector*, kind reader ... thou).
 - Quotations the Latin file gives without quotation marks or italics (the Liguori edition prints them so) take double quotation marks in English.
 - References to authors and law are put into English words with the numbers kept: Part III, quest. 9, art. 4; Book I, no. 55. Titles of works are translated and set in italics; a title better known in Latin (the *Medulla* of Busembaum) is kept.
-- The printed edition's own footnotes, where the Latin file gives them as a block, are translated in the same place with the same mark: (1), (\*).
+- The author's own notes, where the Latin file gives them as a block, are translated in the same place with the same mark: (1). A later editor's note is translated only when god has named it as a needed reading key, and always with the Latin file's label that it is the editor's: `(\*) [Editor's note, Marietti 1879]` in Liguori's *Monitum*. Everything else of an editor stays out.
 - A slip of the Scribe is not noted in the English: it is reported to the Scribe, and the English follows the scan. A misprint of the printed edition is translated by the sense and gets a note.
