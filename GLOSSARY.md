@@ -59,6 +59,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | benevolentia / beneplacitum / bona voluntas | benevolence / good pleasure / good will | | Ps 5 |
 | vocatio, justificatio, glorificatio | vocation, justification, glorification | | Ps 5 |
 | prophetia potius quam imprecatio | a prophecy rather than an imprecation | | Ps 5 |
+| gehenna | hell fire | kept apart from infernus, "hell" | Ps 6 |
+| infernus | hell | | Ps 6 |
+| culpa | fault | | Ps 6 |
+| reatus | guilt | | Ps 6 |
+| pœnitentiales (Psalmi) | the penitential Psalms | | Ps 6 |
+| contritus | contrite | | Ps 6 |
+| actus justificationis | the act of justification | | Ps 6 |
+| merita præcedentia | preceding merits | | Ps 6 |
+| oculus pietatis | the eye of his loving-kindness | pietas of God toward men; otherwise "piety" | Ps 6 |
+| habitus mali | evil habits | | Ps 6 |
 
 ## Terms of exposition
 
@@ -199,3 +209,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | lætari / exultare / gloriari | to be glad / to rejoice / to glory | | Ps 5 |
 | scutum | shield | | Ps 5 |
 | coronare | to crown | | Ps 5 |
+| pro octava | for the octave | title of Ps. vi | Ps 6 |
+| arguere, corripere | to rebuke, to chastise | Ps. vi, 1 | Ps 6 |
+| furor, ira (Ps. vi, 1) | indignation, wrath | the Douay-Rheims wording of this verse, kept in the commentary on it; in Bellarmine's own pair "furor et indignatio" furor is "rage" | Ps 6 |
+| infirmus | weak | | Ps 6 |
+| conturbari, turbari | to be troubled | | Ps 6 |
+| converti | to turn; to be turned back; to be converted | "Turn to me" (Ps. vi, 4), "be turned back" (Ps. vi, 10) | Ps 6 |
+| eripere / eruere | to deliver / to pluck out | | Ps 6 |
+| salvum facere, salvare | to save | | Ps 6 |
+| confiteri (Domino) | to confess to | | Ps 6 |
+| lacus | pit | | Ps 6 |
+| sepulcrum | sepulchre | | Ps 6 |
+| gemitus | groanings | Ps. vi, 6 | Ps 6 |
+| stratum | couch | | Ps 6 |
+| inveterare | to grow old | consenescere is "to wax old" | Ps 6 |
+| erubescere | to be ashamed | | Ps 6 |
+| deprecatio | supplication | | Ps 6 |
