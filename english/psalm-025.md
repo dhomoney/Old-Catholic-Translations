@@ -48,7 +48,7 @@ Rightly, in my judgment, Theodoret expoundeth these words of the meetings of the
 
 <!-- p. 147 (PDF 158) -->
 
-vanities, as *Deut.* xxxii: "They have provoked me with that which was no god, and have angered me with their vanities"; and I *Kings* xii: "Turn not aside after vain things which shall never profit you, nor deliver you, because they are vain"; see also III *Kings* xvi, IV *Kings* xvii; *Jer.* ii, and elsewhere. The same idolaters are rightly called doers of unjust things, because it is the highest injustice to give to created things the worship due to God alone. And what he had called *the council of vanity*, in the following verse he calleth *the assembly of the malignant*, and those whom he had called *doers of unjust things*, he calleth the wicked, which word properly agreeth to the worshippers of idols. In the Hebrew for *iniqua gerentibus* (the doers of unjust things), there is נעלמים *nahalamim*, which signifieth *the hidden*, or *those that play childishly*:[^2] for *hhalam* is to be hidden, and *hhelem* is *a child*. Now hypocrites, dissemblers, scoffers, and in general all doers of unjust things, as the Seventy rightly render, are called *the hidden*, because "every one that doth evil hateth the light," as is said, *John* iii. But idolaters may also most rightly be called those that play childishly, because as children fashion out of clay little houses and various living creatures, so idolaters fashion gods out of various matter. Therefore Moses called idolatry play: "The people sat down to eat, and drink, and they rose up to play," *Exod.* xxxii; which play the Apostle teacheth to have been idolatry, I *Cor.* x, verse 7.
+vanities, as *Deut.* xxxii: "They have provoked me with that which was no god, and have angered me with their vanities"; and I *Kings* xii: "Turn not aside after vain things which shall never profit you, nor deliver you, because they are vain"; see also III *Kings* xvi, IV *Kings* xvii; *Jer.* ii, and elsewhere. The same idolaters are rightly called doers of unjust things, because it is the highest injustice to give to created things the worship due to God alone. And what he had called *the council of vanity*, in the following verse he calleth *the assembly of the malignant*, and those whom he had called *doers of unjust things*, he calleth the wicked, which word properly agreeth to the worshippers of idols. In the Hebrew for *iniqua gerentibus* (the doers of unjust things), there is נעלמים *nahalamim*, which signifieth *the hidden*, or *those that play childishly*: for *hhalam* is to be hidden, and *hhelem* is *a child*. Now hypocrites, dissemblers, scoffers, and in general all doers of unjust things, as the Seventy rightly render, are called *the hidden*, because "every one that doth evil hateth the light," as is said, *John* iii. But idolaters may also most rightly be called those that play childishly, because as children fashion out of clay little houses and various living creatures, so idolaters fashion gods out of various matter. Therefore Moses called idolatry play: "The people sat down to eat, and drink, and they rose up to play," *Exod.* xxxii; which play the Apostle teacheth to have been idolatry, I *Cor.* x, verse 7.
 
 [Margin: Verse 6.]
 
@@ -68,7 +68,7 @@ He explaineth to what end he would compass the altar of the Lord, namely, saith 
 
 **8. I HAVE LOVED, O LORD, THE BEAUTY OF THY HOUSE; AND THE PLACE WHERE THY GLORY DWELLETH.**
 
-The Prophet showeth that for no other cause was exile more grievous to him, than because he could not see the tabernacle of the Lord; for a mind vehemently kindled toward the love of God judgeth nothing on earth more beautiful than that place, in which the presence of the Lord showeth itself more clearly. Now the tabernacle, in which was the ark of the covenant, is called *the house of God, the place where his glory dwelleth*,[^3] because there often came down upon that place a bright cloud, in sign of the presence of God, "who inhabiteth light inaccessible," as the Apostle saith, I *Tim.* vi; and because in the same place was the oracle, from which God was wont to give answers. In the Hebrew there is: *Dilexi habitaculum domus tuæ* (I have loved the habitation of thy house), for that which we have: *Dilexi decorem domus tuæ* (I have loved the beauty of thy house); perhaps the Seventy did not read מעון, *habitation*; but נעם, the letters being inverted, which signifieth *beauty*.
+The Prophet showeth that for no other cause was exile more grievous to him, than because he could not see the tabernacle of the Lord; for a mind vehemently kindled toward the love of God judgeth nothing on earth more beautiful than that place, in which the presence of the Lord showeth itself more clearly. Now the tabernacle, in which was the ark of the covenant, is called *the house of God, the place where his glory dwelleth*,[^2] because there often came down upon that place a bright cloud, in sign of the presence of God, "who inhabiteth light inaccessible," as the Apostle saith, I *Tim.* vi; and because in the same place was the oracle, from which God was wont to give answers. In the Hebrew there is: *Dilexi habitaculum domus tuæ* (I have loved the habitation of thy house), for that which we have: *Dilexi decorem domus tuæ* (I have loved the beauty of thy house); perhaps the Seventy did not read מעון, *habitation*; but נעם, the letters being inverted, which signifieth *beauty*.
 
 [Margin: Verse 9.]
 
@@ -94,7 +94,7 @@ He repeateth the cause, why he ought not to be condemned with the wicked, namely
 
 [Margin: Verse 12.]
 
-**12. MY FOOT HATH STOOD IN THE DIRECT WAY: IN THE CHURCHES I WILL BLESS THEE, O LORD.**
+**12. MY FOOT HATH STOOD IN THE DIRECT WAY: IN THE CHURCHES I WILL BLESS THEE, O LORD.**[^3]
 
 [Margin: A prophecy of the Psalms of David to be sung in the churches.]
 
@@ -102,8 +102,8 @@ These words look back to the last clause of the verse above, namely *and have me
 
 [^1]: Translator's note: the print has *infidens*, taken as *confidens* (trusting).
 
-[^2]: Translator's note: the print has *puerliter* here, a misprint for *pueriliter*.
+[^2]: Translator's note: the print has *locus habitationis gloria ejus*, taken as *gloriæ ejus*, after the verse.
 
-[^3]: Translator's note: the print has *locus habitationis gloria ejus*, taken as *gloriæ ejus*, after the verse.
+[^3]: Translator's note: the margin has *Vers. 11* against this verse, a misprint for 12.
 
 [^4]: Translator's note: the print has *impiorum conventibus* (the assemblies of the wicked), which the sense forbids; it is taken as *piorum conventibus*.
