@@ -52,7 +52,7 @@ He declareth the end of the prayer and of the sacrifice, as if he said: To this 
 
 **5. WE WILL REJOICE IN THY SALVATION; AND IN THE NAME OF OUR GOD WE SHALL BE EXALTED.**
 
-When that shall have been done which we ask, namely, that thou our king shalt have brought back the victory over the enemies, then "we will rejoice" not only with the heart, but also with the voice (for this the Hebrew word רנן *ranan* signifieth), "in thy salvation," that is, because of thy safety, that is, because thou shalt have returned unharmed from the war, which salvation and safety will overflow upon us; "and in the name of our God," from whom so great a victory hath proceeded, "we shall be exalted," namely we shall account and call ourselves great, not for any greatness which is in us, but for the great Lord whom we have. In the Hebrew there is נדגל *nidgal*, that is, *we will set up a banner*; but the Seventy read נגדל *nigdal*, one letter being transposed, that is, *magnificabitur* (shall be magnified). And so an error hath crept into the Hebrew by the fault of the scribes, although that reading also hath a very good sense.
+When that shall have been done which we ask, namely, that thou our king shalt have brought back the victory over the enemies, then "we will rejoice" not only with the heart, but also with the voice (for this the Hebrew word רנן *ranan* signifieth), "in thy salvation," that is, because of thy safety, that is, because thou shalt have returned unharmed from the war, which salvation and safety will overflow upon us; "and in the name of our God," from whom so great a victory hath proceeded, "we shall be exalted," namely we shall account and call ourselves great, not for any greatness which is in us, but for the great Lord whom we have. In the Hebrew there is נדגל *nidgal*, that is, *we will set up a banner*; but the Seventy read נגדל *nigdal*, one letter being transposed, that is, *magnificabitur* (shall be magnified).[^5] And so an error hath crept into the Hebrew by the fault of the scribes, although that reading also hath a very good sense.
 
 [Margin: Verse 6.]
 
@@ -95,3 +95,5 @@ He concludeth by joining the end with the beginning. At the beginning he had sai
 [^3]: Translator's note: Bellarmine's words (*Filius Dei venit, ut dissolvat opera diaboli*) differ from the Vulgate at I John iii, 8, which has *In hoc apparuit Filius Dei*, in the Douay-Rheims "For this purpose, the Son of God appeared, that he might destroy the works of the devil".
 
 [^4]: Translator's note: the words are at Luke xix, 10, not in chap. xii.
+
+[^5]: Translator's note: so the print, in the third person. The Hebrew form he cites is of the first person plural, "we shall be magnified", the *magnificabimur* of the verse.
