@@ -1,6 +1,6 @@
 # PSALM XIV.
 
-<!-- Translated from latin/psalm-014.md (Scribe commit 841d7b8). Source: bellermine-on-psalms-1.pdf, PDF pp. 83-84 (printed pp. 72-73). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-014.md (Scribe commit 7a89f88). Source: bellermine-on-psalms-1.pdf, PDF pp. 83-84 (printed pp. 72-73). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 72 (PDF 83) -->
 
