@@ -402,3 +402,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | intelligentia (mover of the heavens) | an Intelligence | | Ps 18 |
 | prædicatio (cœlorum) | preaching | | Ps 18 |
 | vitio scriptorum | by the fault of the scribes | | Ps 18 |
+| Gymnasium (nostrum) | (our) School | the Roman College | Controversiae, Ad lectorem |
+| alumni (Collegiorum) | students | | Controversiae, Ad lectorem |
+| typis mandare / ad prælum | to commit to the press, to print / for the press | | Controversiae, Ad lectorem |
+| ars Typographica | the art of Printing | | Controversiae, Ad lectorem |
+| controversiarum capita | heads of the controversies | | Controversiae, Ad lectorem |
