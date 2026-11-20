@@ -1,6 +1,6 @@
 # PSALM VII.
 
-<!-- Translated from latin/psalm-007.md (Scribe commit d5049c4). Source: bellermine-on-psalms-1.pdf, PDF pp. 49-52 (printed pp. 38-41). Paragraphs, page markers and marginal glosses follow the Latin file one for one. In the commentary on verse 13 the translation follows the page image (cædendo), where the Latin file at d5049c4 has "credendo". Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-007.md (Scribe commit c86e040). Source: bellermine-on-psalms-1.pdf, PDF pp. 49-52 (printed pp. 38-41). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 38 (PDF 49) -->
 
@@ -44,7 +44,7 @@ He giveth the cause why he asked to be delivered by God, namely, because God kno
 
 <!-- p. 39 (PDF 50) -->
 
-and have not rather always abstained from slaying them, when I could easily and without punishment have done it. "Let me deservedly fall empty before my enemies," that is, if their calumnies are not false, I refuse not to fall in battle wholly empty, that is, without any glory of war, no loss being inflicted on the enemy, and the greatest received. In the Hebrew it is read in this manner: *Si reddidi retribuenti mihi malum, et dimisi hostes meos vacuos* (If I have rendered evil to him that repaid me, and have let my enemies go empty); but the word *dimisi* (I have let go) can signify also *recedam* (I shall go back), or *discedam* (I shall depart), and then there is made the meaning which the Seventy rendered. For it is the same thing: I shall go back from my enemies empty. But if we read with St. Jerome: *Et dimisi hostes meos vacuos*, then the sense will be that he hath rendered good things for evil, as if he said: If I have let my enemies go without their having received from me some notable benefit, let this or that evil befall me.
+and have not rather always abstained from slaying them, when I could easily and without punishment have done it. "Let me deservedly fall empty before my enemies," that is, if their calumnies are not false, I refuse not to fall in battle wholly empty, that is, without any glory of war, no loss being inflicted on the enemy, and the greatest received. In the Hebrew it is read in this manner: *Si reddidi retribuentibus mihi malum, et dimisi hostes meos vacuos* (If I have rendered evil to them that repaid me, and have let my enemies go empty); but the word *dimisi* (I have let go) can signify also *recedam* (I shall go back), or *discedam* (I shall depart), and then there is made the meaning which the Seventy rendered. For it is the same thing: I shall go back from my enemies empty. But if we read with St. Jerome: *Et dimisi hostes meos vacuos*, then the sense will be that he hath rendered good things for evil, as if he said: If I have let my enemies go without their having received from me some notable benefit, let this or that evil befall me.
 
 [Margin: Verse 5.]
 
