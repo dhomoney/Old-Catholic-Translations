@@ -413,3 +413,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | praxis | practice | | Liguori, Dedicatio |
 | respublica litteraria | the commonwealth of letters | | Liguori, Dedicatio |
 | auctoritatem accommodare | to grant authority | not "lend" | Liguori, Dedicatio |
+| aereæ potestates | the powers of the air | | Ps 19 |
+| holocaustum (Ps. xix, 3) | whole burnt offering | Douay-Rheims of the verse, kept in the commentary on it | Ps 19 |
+| oratio verbalis / realis | a prayer of words / a prayer of deed | | Ps 19 |
+| prædefinitio / executio | predetermination / execution | | Ps 19 |
+| potentatus (Ps. xix, 7) | powers | Douay-Rheims; "principalities" in his second sense; Latin kept where he discusses the word | Ps 19 |
+| specula (Sion) | watch-tower | | Ps 19 |
+| interpunctio | pointing | of the Hebrew text | Ps 19 |
+| Noster (the Vulgate translator) | our Interpreter | as "noster Interpres" | Ps 19 |
+| fausta precatio | prayer of good omen | | Ps 19 |
