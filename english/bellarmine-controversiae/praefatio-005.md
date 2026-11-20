@@ -1,6 +1,6 @@
 # PREFACE (continued)
 
-<!-- Translated from latin/bellarmine-controversiae/praefatio-005.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 2aa1292). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 81-85 (printed pp. 58-62). Part 2 and end of the Preface, continuing praefatio-004. Paragraphs and page markers follow the Latin file one for one. The reference note (4) is the edition's and is kept where the Latin file has it. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/bellarmine-controversiae/praefatio-005.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 941f853). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 81-85 (printed pp. 58-62). Part 2 and end of the Preface, continuing praefatio-004. Paragraphs and page markers follow the Latin file one for one. The reference note (4) is the edition's and is kept where the Latin file has it. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 58 (PDF 81) -->
 
