@@ -1,6 +1,6 @@
 # PSALM XII.
 
-<!-- Translated from latin/psalm-012.md (Scribe commit 699d605). Source: bellermine-on-psalms-1.pdf, PDF pp. 77-78 (printed pp. 66-67). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-012.md (Scribe commit e8591ce). Source: bellermine-on-psalms-1.pdf, PDF pp. 77-78 (printed pp. 66-67). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 66 (PDF 77) -->
 
@@ -28,9 +28,7 @@ He that is tempted is wont to suffer two evils, depraved desires in the will, an
 
 **2. HOW LONG SHALL I TAKE COUNSELS IN MY SOUL, SORROW IN MY HEART ALL THE DAY?**
 
-The order being now inverted, he complaineth first of the darkness which he suffereth; secondly, of the depraved desires which he endureth against his will: "How long," saith he, on account of the obscuring of the understanding, "shall I take counsels in my soul?" that is, shall I devise various counsels, that I may be able to be delivered from the present evil? How long again, on account of the desires that infest my heart, "shall I take sorrow in my heart?" that is, shall I take up sorrow, and be sad, lest perchance I offend my God; and shall I do this all the day, that is, the whole day without any intermission. In the Greek there is added καὶ νυκτός, *et per noctem* (and by night). But this is not found in the
-
-Hebrew, nor is it read by St. Augustine; therefore it is rightly omitted in the Latin edition.
+The order being now inverted, he complaineth first of the darkness which he suffereth; secondly, of the depraved desires which he endureth against his will: "How long," saith he, on account of the obscuring of the understanding, "shall I take counsels in my soul?" that is, shall I devise various counsels, that I may be able to be delivered from the present evil? How long again, on account of the desires that infest my heart, "shall I take sorrow in my heart?" that is, shall I take up sorrow, and be sad, lest perchance I offend my God; and shall I do this all the day, that is, the whole day without any intermission. In the Greek there is added καὶ νυκτός, *et per noctem* (and by night). But this is not found in the Hebrew, nor is it read by St. Augustine; therefore it is rightly omitted in the Latin edition.
 
 [Margin: Verse 3.]
 
