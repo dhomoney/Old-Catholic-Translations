@@ -21,6 +21,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prævaricari legem | to transgress the law | | Ps 1 |
 | solvere (legem, mandatum) | to break | after Matt. v, 19 | Ps 1 |
 | præter (charitatem) / contra | beside / against | the scholastic pair for venial and mortal sin; keep both words fixed | Ps 1 |
+| præter omnes | above all | "more than all"; not the præter of the pair above | Ps 1 |
 | peccatum, non crimen | a sin, not a crime | | Ps 1 |
 | veniale / lethale | venial / mortal | | Ps 1 |
 | spe / re | in hope / in very deed | | Ps 1 |
@@ -47,6 +48,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | similitudo | likeness; similitude | "similitude" for the figure of speech | Ps 1 |
 | lectio | reading | | Ps 1 |
 | codices | copies | | Ps 1 |
+| emendatiores manuscripti | the more correct manuscripts | | Ps 1 |
+| passim | in many places | not "everywhere" | Ps 1 |
+| nomen (of a word discussed) | word | | Ps 1 |
 | editio Vulgata | the Vulgate edition | | Ps 1 |
 | Septuaginta (Interpretes) | the Seventy (Interpreters) | | Ps 1 |
 | Chaldæus | the Chaldee | the Targum | Ps 1 |

@@ -23,6 +23,7 @@ Owner: the Translator. Critics check the English against these rules. Fixed word
 - Quote Scripture in the Douay-Rheims (Challoner) wording.
 - Psalm numbers and verse numbers follow Bellarmine (Vulgate numbering). Where his verse division differs from the Douay-Rheims, keep his and say so in a note.
 - Where Bellarmine quotes a text in words that differ from the Vulgate, translate his words and give the Vulgate reading in a note.
+- A change of word order alone ("founded and rooted" for the Vulgate's "rooted and founded") is translated as he has it and gets no note.
 - Where he explains a verse by changing one word of it, change only that word in the Douay-Rheims wording.
 - Allusions he does not mark as quotations are worded after the Douay-Rheims but get no quotation marks and no reference.
 - References: book names in the Douay-Rheims forms, abbreviated and in italics (*Exod.*, *Deut.*, *Ps.*, *Matt.*, *Rom.*, *James*, *Wis.*, *Mal.*); chapter in lower-case Roman numerals; verse in Arabic numerals only where Bellarmine gives one. A wrong reference in the source is kept and corrected in a note.
@@ -31,6 +32,7 @@ Owner: the Translator. Critics check the English against these rules. Fixed word
 
 - When Bellarmine discusses a Latin word as a word (a reading, a spelling, a grammatical form), keep the Latin in italics and give the English in round brackets at its first mention in that passage: *non resurgent* (shall not rise again).
 - When he merely repeats words of the verse to explain their meaning, give them in English, in italics.
+- The test: if he says what a text, edition or language has or lacks, it is a reading, and the Latin is kept. If he says what the words mean, they go into English.
 - Hebrew and Greek are copied exactly as the Latin file gives them, with Bellarmine's own transliteration in italics. They are not corrected; a doubtful form gets a note.
 - Latin verse quoted from a classical author is kept in Latin, in italics, with the English in round brackets.
 
