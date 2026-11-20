@@ -536,3 +536,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | verbum Dei internum / externum | the inward / outward word of God | | Controversiae 005 |
 | voce traditum | delivered by voice | | Controversiae 005 |
 | Petrus Gnapheus | Peter Gnapheus | name kept as printed | Controversiae 005 |
+| consummatio tabernaculi | the finishing of the tabernacle | Ps. xxviii title (Douay-Rheims) | Ps 28 |
+| prior / posterior intelligentia | the former / latter understanding | the two expositions of Ps 28 | Ps 28 |
+| tabernaculum umbraticum | the shadowy tabernacle | | Ps 28 |
+| atrium / aula / vestibulum | court / hall / porch | atrium subdiale: a court open to the sky | Ps 28 |
+| decor | comeliness | | Ps 28 |
+| fabrica (Ecclesiæ) | fabric | | Ps 28 |
+| fulmen | thunderbolt | fulgur: lightning | Ps 28 |
+| intercidere | to cut asunder | verse keeps the Douay-Rheims "divideth" | Ps 28 |
+| parturire facere | to make to travail | | Ps 28 |
+| cervi / cervæ | stags / hinds | species cervina: the deer kind | Ps 28 |
+| condensa | the thick woods | Ps. xxviii, 9 (Douay-Rheims) | Ps 28 |
+| lorica | coat of mail | | Ps 28 |
+| Ordo (sacramentum) | Order | | Ps 28 |
