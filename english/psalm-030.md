@@ -1,6 +1,6 @@
 # PSALM XXX.
 
-<!-- Translated from latin/psalm-030.md (Scribe branch agent/mose-scribe--mwp7hse4, commit bf52968). Source: bellermine-on-psalms-1.pdf, PDF pp. 187-193 (printed pp. 176-182). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-030.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 59b3a9c). Source: bellermine-on-psalms-1.pdf, PDF pp. 187-193 (printed pp. 176-182). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 176 (PDF 187) -->
 
@@ -34,7 +34,7 @@ Because the persecution was pressing, and the friends of David, II *Kings* xvii,
 
 **3. BE THOU UNTO ME A GOD, A PROTECTOR, AND A HOUSE OF REFUGE, TO SAVE ME.**
 
-The words are clear, because the Seventy Interpreters have expounded the metaphorical words, which are in the Hebrew copy; for thus it is read word for word: *Be thou unto me a most strong rock, and a most fortified house, to save me.* Now in this place there is called a most strong rock either a stony cliff set on high, or a house or citadel built of the strongest stones; and then the words following will be an explanation of those going before, so that the sense is: Be thou unto me, O God, like a most hard rock, that is, like a most fortified house, or citadel, into which I may safely flee. Now all these things are said plainly most fitly to the matter in hand. For David was fleeing through the plains of the wilderness, where there was no citadel, into which he could flee.
+The words are clear, because the Seventy Interpreters have expounded the metaphorical words, which are in the Hebrew copy; for thus it is read word for word: *Be thou unto me a most strong rock, and a most fortified house, to save me.* Now in this place there is called a most strong rock either a stony cliff set on high, or a house or citadel built of the strongest stones; and then the words following will be an explanation of those going before, so that the sense is: Be thou unto me, O God, like a most hard rock, that is, like a most fortified house, or citadel, into which I may safely flee. Now all these things are plainly said most fitly to the matter in hand. For David was fleeing through the plains of the wilderness, where there was no citadel, into which he could flee.
 
 [Margin: Verse 4.]
 
@@ -80,7 +80,7 @@ He giveth another reason, why he hath commended his life into the hands of God, 
 
 **10. AND THOU HAST NOT SHUT ME UP IN THE HANDS OF THE ENEMY: THOU HAST SET MY FEET IN A SPACIOUS PLACE.**
 
-He allegeth past benefits, that, showing himself grateful, he may provoke God to grant the like. The sense is: "I will be glad and rejoice in thy mercy," because I have a pledge of mercy, the deliverance from the persecution of Saul; for then "thou hast regarded my humility," that is, my abjection and my affliction: for all these things the Hebrew word עני signifieth. Thou hast also then saved my soul "out of distresses" (*de necessitatibus*), that is, out of the straits, in which I stuck fast of necessity, nor could I free myself from them. In the Hebrew it is word for word, *thou hast known the straits of my soul,* but the sense is the same; for the Seventy wished not to render word for word, but to explain the meaning in some manner. The very same is found, or is explained, in the verse following: "And thou hast not shut me up in the hands of the enemy," that is, thou hast not suffered Saul, who sought me to slay me, to obtain his desire; but "thou hast set my feet in a spacious place," that is, thou hast brought it about that, being delivered out of the straits in which I stuck fast,
+He allegeth past benefits, that, showing himself grateful, he may provoke God to grant the like. The sense is: "I will be glad and rejoice in thy mercy," because I have a pledge of mercy, the deliverance from the persecution of Saul; for then "thou hast regarded my humility," that is, my abjection and my affliction: for all these things the Hebrew word עני signifieth. Thou hast also then saved my soul, that is, out of the straits, in which I stuck fast of necessity, nor could I free myself from them. In the Hebrew it is word for word, *thou hast known the straits of my soul,* but the sense is the same; for the Seventy wished not to render word for word, but to explain the meaning in some manner. The very same is found, or is explained, in the verse following: "And thou hast not shut me up in the hands of the enemy," that is, thou hast not suffered Saul, who sought me to slay me, to obtain his desire; but "thou hast set my feet in a spacious place," that is, thou hast brought it about that, being delivered out of the straits in which I stuck fast,
 
 <!-- p. 178 (PDF 189) -->
 
@@ -226,7 +226,7 @@ He exhorteth at the end of the Psalm godly men, who suffer the like, not to ceas
 
 <!-- p. 182 (PDF 193) -->
 
-manner St. Jerome rendereth from the Hebrew: *Retribuet,* saith he, *his qui satis operantur superbiam* (He will repay them that work pride enough); and St. Augustine, *retribuet his qui multum superbiunt* (he will repay them that are very proud): in the same manner Theodoret, and other ancients.
+manner St. Jerome rendereth from the Hebrew: *Retribuet,* saith he, *his qui satis operantur superbiam* (He will repay them that abundantly work pride); and St. Augustine, *retribuet his qui multum superbiunt* (he will repay them that are very proud): in the same manner Theodoret, and other ancients.
 
 [^1]: Translator's note: the print has *inter persecutionem angustias*, a misprint for *inter persecutionum angustias*.
 

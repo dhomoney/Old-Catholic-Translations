@@ -565,7 +565,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | arbitrii libertas (as a topic) | free will | the name of the controversy; as liberum arbitrium | Controversiae 004 |
 | deliciæ et voluptates | pleasures and delights | voluptas keeps "delight" | Ps 28 |
 | exstasis / excessus mentis | ecstasy / excess of mind | Ps. xxx title and verse 28 | Ps 30 |
-| necessitates (Ps. xxx, 9) | distresses (verse); explained as "the straits in which I stuck fast of necessity" | Latin given beside | Ps 30 |
+| necessitates (Ps. xxx, 9) | distresses (verse); explained as "the straits in which I stuck fast of necessity" | | Ps 30 |
 | super / apud / ab omnibus inimicis meis | above / among / by all my enemies | Ps. xxx, 14; the Douay-Rheims verse has "among"; Latin kept, with a note | Ps 30 |
 | vituperatio | blame | Ps. xxx, 16, Douay-Rheims | Ps 30 |
 | abusio (Ps. xxx, 22) | abuse | contemptus is "contempt" | Ps 30 |
