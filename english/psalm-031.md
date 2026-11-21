@@ -1,6 +1,6 @@
 # PSALM XXXI.
 
-<!-- Translated from latin/psalm-031.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 606c015). Source: bellermine-on-psalms-1.pdf, PDF pp. 195-201 (printed pp. 184-190). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-031.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 490f801). Source: bellermine-on-psalms-1.pdf, PDF pp. 195-201 (printed pp. 184-190). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 184 (PDF 195) -->
 
