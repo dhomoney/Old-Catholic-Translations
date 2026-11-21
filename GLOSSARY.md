@@ -562,3 +562,5 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | decor (Ps. xxix, 8) | beauty | Douay-Rheims; elsewhere "comeliness" | Ps 29 |
 | compungi | to be pricked | verse keeps the Douay-Rheims "regret" | Ps 29 |
 | passibilitas | passibility | | Ps 29 |
+| arbitrii libertas (as a topic) | free will | the name of the controversy; as liberum arbitrium | Controversiae 004 |
+| deliciæ et voluptates | pleasures and delights | voluptas keeps "delight" | Ps 28 |
