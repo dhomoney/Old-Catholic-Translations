@@ -590,3 +590,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | camus / frenum / lupatum / capistrum | bit / bridle / curb / halter | Ps. xxxi, 12 | Ps 31 |
 | gloriari / jubilare | to glory / to shout for joy | Ps. xxxi, 14 | Ps 31 |
 | via morum | the way of conduct | | Ps 31 |
+| Confessarius | Confessor | capital as in the Latin | Homo apostolicus, Introductio |
+| bonitas habitualis / positiva | habitual / positive goodness | | Homo apostolicus, Introductio |
+| morum probitas / integritas | uprightness / integrity of life | | Homo apostolicus, Introductio |
+| tomus | tome | | Homo apostolicus, Introductio |
+| Opusculum | little Work | | Homo apostolicus, Introductio |
+| condescendentia | condescension | of over-indulgent authors | Homo apostolicus, Introductio |
+| occasio proxima / habituati / recidivi | proximate occasion / habitual sinners / relapsing sinners | | Homo apostolicus, Introductio |
+| casus et censuræ reservatæ | reserved cases and censures | | Homo apostolicus, Introductio |
+| Ordinandi | those to be ordained | | Homo apostolicus, Introductio |
+| advertentiæ / monita | advertisements / admonitions | | Homo apostolicus, Introductio |
+| oratio supernaturalis / mentalis | supernatural / mental prayer | | Homo apostolicus, Introductio |
