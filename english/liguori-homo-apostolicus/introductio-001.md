@@ -1,6 +1,6 @@
 # INTRODUCTION. [with] THE AUTHOR'S END, BY ALL MEANS TO BE READ FOR THE UNDERSTANDING OF THE WORK
 
-<!-- Translated from latin/liguori-homo-apostolicus/introductio-001.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 716605d). Source: St. Alphonsus de Liguori, Homo apostolicus instructus ad audiendas confessiones, Paris, H. Godbert, 1837; archive.org OCR text only. TEXT-ONLY unit: no page image exists; the Scribe's emendations and doubts are listed in the header of the Latin file. Paragraphs and page markers follow the Latin file one for one. Translator's notes are footnotes; they are not the author's. -->
+<!-- Translated from latin/liguori-homo-apostolicus/introductio-001.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 441722d). Source: St. Alphonsus de Liguori, Homo apostolicus instructus ad audiendas confessiones, Paris, H. Godbert, 1837; archive.org OCR text only. TEXT-ONLY unit: no page image exists; the Scribe's emendations and doubts are listed in the header of the Latin file. Paragraphs and page markers follow the Latin file one for one. Translator's notes are footnotes; they are not the author's. -->
 
 <!-- p. [i] -->
 
