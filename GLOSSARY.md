@@ -631,3 +631,27 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | lætari / sperare (Ps. xxxii, 21) | to rejoice / to trust (verse) | Douay-Rheims; Latin beside both; "to hope" in the explanation and in v. 22 | Ps 32 |
 | vacat (of a word) | is without force | redundat is "it is superfluous" | Ps 32 |
 | summum scelus | the greatest crime | | Ps 32 |
+| immutare vultum / sensum | to change his countenance / his sense | Ps. xxxiii title | Ps 33 |
+| dimittere (Ps. xxxiii title) | to dismiss | expellere "to drive out", projicere "to cast forth", repudiare "to put away" | Ps 33 |
+| impressores | printers | librarii stay "copyists" | Ps 33 |
+| lætari (Ps. xxxiii, 2) | to rejoice | Douay-Rheims of the verse | Ps 33 |
+| in idipsum (Ps. xxxiii, 3) | together | Douay-Rheims; pariter, una, conjunctim "together, as one, jointly" | Ps 33 |
+| tribulationes (Ps. xxxiii) | troubles (v. 4, 6, 17); afflictions (v. 19) | Douay-Rheims; "tribulation" in the prose | Ps 33 |
+| illuminari, illuminatio (Ps. xxxiii, 5) | to be enlightened, enlightening | "illuminated" inside the Douay-Rheims quotation of Heb. vi, 4 | Ps 33 |
+| confundi (facies) | to be confounded | "put to confusion" in III Kings ii, 20, Latin beside it | Ps 33 |
+| immittet (Ps. xxxiii, 7) | shall encamp | Douay-Rheims, Latin beside it once; castrametari "to encamp" | Ps 33 |
+| suavis / dulcis (Dominus) | sweet | Ps. xxxiii, 8 and I Pet. ii, 3 | Ps 33 |
+| experimentum sumere / periculum facere | to make experiment / to make trial | | Ps 33 |
+| incipientes / proficientes / perfecti | them that begin / them that advance / the perfect | | Ps 33 |
+| inopia / defectus | want / lack | Ps. xxxiii, 9 | Ps 33 |
+| non minuentur omni bono (Ps. xxxiii, 10) | shall not be deprived of any good | Douay-Rheims; Latin kept where he explains the Hebrew phrase | Ps 33 |
+| vita beata | the blessed life | | Ps 33 |
+| peccata commissionis / omissionis | sins of commission / omission | | Ps 33 |
+| peccata linguæ, operis, cordis | sins of the tongue, of work, of the heart | | Ps 33 |
+| primum caput Decalogi | the first head of the Decalogue | | Ps 33 |
+| tribulato corde (Ps. xxxiii, 18) | of a contrite heart (verse); "of a troubled heart" beside it | Douay-Rheims | Ps 33 |
+| delinquere (Ps. xxxiii, 21-22) | to be guilty (v. 21), to offend (v. 22); Latin kept where the word is discussed | Douay-Rheims | Ps 33 |
+| scopus / cursus / bravium | mark / course / prize | | Ps 33 |
+| finis ultimus | the last end | | Ps 33 |
+| spes viva | a lively hope | I Pet. i, 3, Douay-Rheims | Ps 33 |
+| sperare (Ps. xxxiii, 22) | to trust | Douay-Rheims of the verse; "to hope" in v. 8 | Ps 33 |
