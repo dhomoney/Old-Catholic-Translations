@@ -407,21 +407,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | typis mandare / ad prælum | to commit to the press, to print / for the press | | Controversiae, Ad lectorem |
 | ars Typographica | the art of Printing | | Controversiae, Ad lectorem |
 | controversiarum capita | heads of the controversies | | Controversiae, Ad lectorem |
-| recognitio (operis) | revision (of the work) | title *Recognitio librorum* kept in Latin with the English in brackets | Controversiae, Admonitio |
-| errata / menda | errors / faults | | Controversiae, Admonitio |
-| Typographi | the Printers | | Controversiae, Admonitio |
-| recudere | to print again | | Controversiae, Admonitio |
-| legitima facultas | lawful licence | | Controversiae, Admonitio |
-| partus (proprii) | (his own) offspring | of an author's books | Controversiae, Admonitio |
-| stillicidia et fundi | eaves-droppings and farms | petty matters of civil law | Controversiae, Præfatio |
-| hæresis / hæreticus homo | heresy / the heretical man | | Controversiae, Præfatio |
-| pestis / lues | plague / pestilence | | Controversiae, Præfatio |
-| flagitia | enormities | with scelera, crimes | Controversiae, Præfatio |
-| Ethnici | Heathens | | Controversiae, Præfatio |
-| officinæ spiritualium pharmacorum | shops of spiritual medicines | | Controversiae, Præfatio |
-| Centuriatores | the Centuriators | | Controversiae, Præfatio |
-| Augustana Confessio | the Confession of Augsburg | | Controversiae, Præfatio |
-| amplificatio / extenuatio | amplification / extenuation | | Controversiae, Præfatio |
 | benignitas (of the Pope's goodness) / benignissime | kindness / most graciously | "indulgence" only of opinions and authors (row above) | Liguori, Dedicatio |
 | nostra sodalitas (Liguori) / sodales mei | our society / my companions | lower case; "congregation" is kept for congregatio | Liguori, Dedicatio |
 | S. T. (Sanctitas Tua) | thy Holiness | written out | Liguori, Dedicatio |
@@ -458,16 +443,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | librarii | copyists | scriptores "scribes" (Ps 18) | Ps 21 |
 | figura collectionis | the figure of collection | | Ps 21 |
 | paragogica (littera) | paragogic | | Ps 21 |
-| in via et in spe / in patria et in re | on the way and in hope / in their country and in possession | of the blessed | Ps 22 |
-| ovicula | little sheep | | Ps 22 |
-| rationabiles oves | reasonable sheep | | Ps 22 |
-| pascua / pabula | pastures / fodder | | Ps 22 |
-| refectio / requies | refreshment / rest | Ps. xxii, 2 | Ps 22 |
-| sustentatio | upholding | of the staff, Ps. xxii, 5 | Ps 22 |
-| fulcrum | a prop | | Ps 22 |
-| e regione / ex adverso | over against / on the opposite side | Ps. xxii, 6 | Ps 22 |
-| subaudiri / subintelligere | to be understood / to understand | of a word supplied | Ps 22 |
-| redundat | it is superfluous | of a word in a version | Ps 22 |
+| recognitio (operis) | revision (of the work) | title *Recognitio librorum* kept in Latin with the English in brackets | Controversiae, Admonitio |
+| errata / menda | errors / faults | | Controversiae, Admonitio |
+| Typographi | the Printers | | Controversiae, Admonitio |
+| recudere | to print again | | Controversiae, Admonitio |
+| legitima facultas | lawful licence | | Controversiae, Admonitio |
+| partus (proprii) | (his own) offspring | of an author's books | Controversiae, Admonitio |
+| stillicidia et fundi | eaves-droppings and farms | petty matters of civil law | Controversiae, Præfatio |
+| hæresis / hæreticus homo | heresy / the heretical man | | Controversiae, Præfatio |
+| pestis / lues | plague / pestilence | | Controversiae, Præfatio |
+| flagitia | enormities | with scelera, crimes | Controversiae, Præfatio |
+| Ethnici | Heathens | | Controversiae, Præfatio |
+| officinæ spiritualium pharmacorum | shops of spiritual medicines | | Controversiae, Præfatio |
+| Centuriatores | the Centuriators | | Controversiae, Præfatio |
+| Augustana Confessio | the Confession of Augsburg | | Controversiae, Præfatio |
+| amplificatio / extenuatio | amplification / extenuation | | Controversiae, Præfatio |
 | prima Sabbati | on the first day of the week | quinta: on the fifth | Ps 23 |
 | orbis terrarum / orbis terræ habitabilis | the world / the habitable world | Ps. xxiii, 1 | Ps 23 |
 | coloni | husbandmen | | Ps 23 |
@@ -502,19 +492,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in directo / in rectitudine | in the direct way / in uprightness | Ps. xxv, 12 | Ps 25 |
 | species pro genere | the species for the genus | | Ps 25 |
 | oraculum | the oracle | of the tabernacle | Ps 25 |
-| linire / ungere; unctio | to anoint; anointing | Ps. xxvi title | Ps 26 |
-| designare (regem) | to mark out | opp. consecrare | Ps 26 |
-| illuminatio | light (verse, Douay-Rheims) | Ps. xxvi, 1 | Ps 26 |
-| castra | armies in camp (verse); camps | Ps. xxvi, 5 | Ps 26 |
-| genus femininum / neutrum | the feminine / neuter gender | | Ps 26 |
-| propitiatorium | the propitiatory | | Ps 26 |
-| voluptas (Domini) | delight | actio delectationis: the act of delighting; voluptas objectiva: objective delight | Ps 26 |
-| solidior schola | the more solid school | on beatitude in the vision of God | Ps 26 |
-| interpunctio | pointing | of a verse | Ps 26 |
-| hostia vociferationis | a sacrifice of jubilation | Ps. xxvi, 11 (Douay-Rheims) | Ps 26 |
-| timor castus / servilis | chaste / servile fear | | Ps 26 |
-| Neoterici | the Moderns | recent translators | Ps 26 |
-| apostrophe | apostrophe | | Ps 26 |
 | compendium | abridgment | of a longer Psalm | Ps 27 |
 | petra mea / fortis meus | my rock / my strong one | צורי | Ps 27 |
 | obsurdescere | to be deaf | St. Jerome's reading | Ps 27 |
@@ -536,6 +513,29 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | verbum Dei internum / externum | the inward / outward word of God | | Controversiae 005 |
 | voce traditum | delivered by voice | | Controversiae 005 |
 | Petrus Gnapheus | Peter Gnapheus | name kept as printed | Controversiae 005 |
+| in via et in spe / in patria et in re | on the way and in hope / in their country and in possession | of the blessed | Ps 22 |
+| ovicula | little sheep | | Ps 22 |
+| rationabiles oves | reasonable sheep | | Ps 22 |
+| pascua / pabula | pastures / fodder | | Ps 22 |
+| refectio / requies | refreshment / rest | Ps. xxii, 2 | Ps 22 |
+| sustentatio | upholding | of the staff, Ps. xxii, 5 | Ps 22 |
+| fulcrum | a prop | | Ps 22 |
+| e regione / ex adverso | over against / on the opposite side | Ps. xxii, 6 | Ps 22 |
+| subaudiri / subintelligere | to be understood / to understand | of a word supplied | Ps 22 |
+| redundat | it is superfluous | of a word in a version | Ps 22 |
+| linire / ungere; unctio | to anoint; anointing | Ps. xxvi title | Ps 26 |
+| designare (regem) | to mark out | opp. consecrare | Ps 26 |
+| illuminatio | light (verse, Douay-Rheims) | Ps. xxvi, 1 | Ps 26 |
+| castra | armies in camp (verse); camps | Ps. xxvi, 5 | Ps 26 |
+| genus femininum / neutrum | the feminine / neuter gender | | Ps 26 |
+| propitiatorium | the propitiatory | | Ps 26 |
+| voluptas (Domini) | delight | actio delectationis: the act of delighting; voluptas objectiva: objective delight | Ps 26 |
+| solidior schola | the more solid school | on beatitude in the vision of God | Ps 26 |
+| interpunctio | pointing | of a verse | Ps 26 |
+| hostia vociferationis | a sacrifice of jubilation | Ps. xxvi, 11 (Douay-Rheims) | Ps 26 |
+| timor castus / servilis | chaste / servile fear | | Ps 26 |
+| Neoterici | the Moderns | recent translators | Ps 26 |
+| apostrophe | apostrophe | | Ps 26 |
 | consummatio tabernaculi | the finishing of the tabernacle | Ps. xxviii title (Douay-Rheims) | Ps 28 |
 | prior / posterior intelligentia | the former / latter understanding | the two expositions of Ps 28 | Ps 28 |
 | tabernaculum umbraticum | the shadowy tabernacle | | Ps 28 |
@@ -549,6 +549,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | condensa | the thick woods | Ps. xxviii, 9 (Douay-Rheims) | Ps 28 |
 | lorica | coat of mail | | Ps 28 |
 | Ordo (sacramentum) | Order | | Ps 28 |
+| arbitrii libertas (as a topic) | free will | the name of the controversy; as liberum arbitrium | Controversiae 004 |
+| deliciæ et voluptates | pleasures and delights | voluptas keeps "delight" | Ps 28 |
 | Psalmus Cantici | a psalm of a canticle | Ps. xxix title (Douay-Rheims) | Ps 29 |
 | sensus historicus / propheticus | the historical / prophetical sense | both literal | Ps 29 |
 | suscipere | to uphold (verse); to take up (commentary) | Ps. xxix, 2 (Douay-Rheims) | Ps 29 |
@@ -562,8 +564,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | decor (Ps. xxix, 8) | beauty | Douay-Rheims; elsewhere "comeliness" | Ps 29 |
 | compungi | to be pricked | verse keeps the Douay-Rheims "regret" | Ps 29 |
 | passibilitas | passibility | | Ps 29 |
-| arbitrii libertas (as a topic) | free will | the name of the controversy; as liberum arbitrium | Controversiae 004 |
-| deliciæ et voluptates | pleasures and delights | voluptas keeps "delight" | Ps 28 |
 | exstasis / excessus mentis | ecstasy / excess of mind | Ps. xxx title and verse 28 | Ps 30 |
 | necessitates (Ps. xxx, 9) | distresses (verse); explained as "the straits in which I stuck fast of necessity" | | Ps 30 |
 | super / apud / ab omnibus inimicis meis | above / among / by all my enemies | Ps. xxx, 14; the Douay-Rheims verse has "among"; Latin kept, with a note | Ps 30 |
@@ -574,6 +574,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | pythonissa | the woman that had a divining spirit | I Kings xxviii, 7, Douay-Rheims | Ps 30 |
 | Psalterium S. Petri / ecclesiæ S. Petri Romæ | the Psalter of St. Peter's / of the church of St. Peter at Rome | | Ps 30 |
 | consternatio | dismay | | Ps 30 |
+| Confessarius | Confessor | capital as in the Latin | Homo apostolicus, Introductio |
+| bonitas habitualis / positiva | habitual / positive goodness | | Homo apostolicus, Introductio |
+| morum probitas / integritas | uprightness / integrity of life | | Homo apostolicus, Introductio |
+| tomus | tome | | Homo apostolicus, Introductio |
+| Opusculum | little Work | | Homo apostolicus, Introductio |
+| condescendentia | condescension | of over-indulgent authors | Homo apostolicus, Introductio |
+| occasio proxima / habituati / recidivi | proximate occasion / habitual sinners / relapsing sinners | | Homo apostolicus, Introductio |
+| casus et censuræ reservatæ | reserved cases and censures | | Homo apostolicus, Introductio |
+| Ordinandi | those to be ordained | | Homo apostolicus, Introductio |
+| advertentiæ / monita | advertisements / admonitions | | Homo apostolicus, Introductio |
+| oratio supernaturalis / mentalis | supernatural / mental prayer | | Homo apostolicus, Introductio |
 | indulgentia (of sin) | pardon | remissio is "remission"; remittere "to forgive" (verse), "to remit" beside condonare "to forgive" | Ps 31 |
 | imputare / reputare | to impute / to repute | non-imputatio "non-imputation"; imputativa "imputative" | Ps 31 |
 | accepto ferre (Rom. iv, 6) | to repute | Douay-Rheims | Ps 31 |
@@ -590,17 +601,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | camus / frenum / lupatum / capistrum | bit / bridle / curb / halter | Ps. xxxi, 12 | Ps 31 |
 | gloriari / jubilare | to glory / to shout for joy | Ps. xxxi, 14 | Ps 31 |
 | via morum | the way of conduct | | Ps 31 |
-| Confessarius | Confessor | capital as in the Latin | Homo apostolicus, Introductio |
-| bonitas habitualis / positiva | habitual / positive goodness | | Homo apostolicus, Introductio |
-| morum probitas / integritas | uprightness / integrity of life | | Homo apostolicus, Introductio |
-| tomus | tome | | Homo apostolicus, Introductio |
-| Opusculum | little Work | | Homo apostolicus, Introductio |
-| condescendentia | condescension | of over-indulgent authors | Homo apostolicus, Introductio |
-| occasio proxima / habituati / recidivi | proximate occasion / habitual sinners / relapsing sinners | | Homo apostolicus, Introductio |
-| casus et censuræ reservatæ | reserved cases and censures | | Homo apostolicus, Introductio |
-| Ordinandi | those to be ordained | | Homo apostolicus, Introductio |
-| advertentiæ / monita | advertisements / admonitions | | Homo apostolicus, Introductio |
-| oratio supernaturalis / mentalis | supernatural / mental prayer | | Homo apostolicus, Introductio |
 | confiteri Domino (Ps. xxxii, 2) | to give praise to the Lord (verse); "to confess to the Lord with the confession of praise" in the explanation | Douay-Rheims | Ps 32 |
 | psallere (of the Divine Office) | to sing psalms | psalmodia "psalmody"; of instruments "to play" | Ps 32 |
 | in vociferatione (Ps. xxxii, 3) | with a loud noise | Douay-Rheims; jubilatio "jubilation", jubilus "a shout of joy" | Ps 32 |
