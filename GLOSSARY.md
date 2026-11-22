@@ -655,3 +655,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | finis ultimus | the last end | | Ps 33 |
 | spes viva | a lively hope | I Pet. i, 3, Douay-Rheims | Ps 33 |
 | sperare (Ps. xxxiii, 22) | to trust | Douay-Rheims of the verse; "to hope" in v. 8 | Ps 33 |
+| deliratio | dotage | of Swenckfeld and the Libertines | Controversiae, De verbo Dei I, 1 |
+| littera occidens / spiritus qui vivificat | the killing letter / the spirit that quickeneth | II Cor. iii, 6 | Controversiae, De verbo Dei I, 1 |
+| idiotæ | the unlearned | | Controversiae, De verbo Dei I, 1 |
+| scomma | scoff | | Controversiae, De verbo Dei I, 1 |
+| Scriptura Prophetica et Apostolica | the Prophetical and Apostolical Scripture | | Controversiae, De verbo Dei I, 1 |
+| regula Fidei | rule of Faith | capital as in the Latin | Controversiae, De verbo Dei I, 1 |
+| Gaspar Swenckfeldius, Fredericus Staphilus, Copinus, Quintinus | Gaspar Swenckfeld, Frederick Staphilus, Copin, Quintin | names kept as printed | Controversiae, De verbo Dei I, 1 |
