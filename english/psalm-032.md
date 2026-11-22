@@ -1,6 +1,6 @@
 # PSALM XXXII.
 
-<!-- Translated from latin/psalm-032.md (Scribe branch agent/mose-scribe--mwp7hse4, commit f055f25). Source: bellermine-on-psalms-1.pdf, PDF pp. 204-210 (printed pp. 193-199). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-032.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 066a6e1). Source: bellermine-on-psalms-1.pdf, PDF pp. 204-210 (printed pp. 193-199). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 193 (PDF 204) -->
 
@@ -22,7 +22,7 @@ This Psalm hath no title among the Hebrews. But the words, *A psalm for David,* 
 
 The word *exultatio* (rejoicing), which is set here, signifieth praise with gladness. St. Jerome translateth: *Laudate, justi, Dominum* (Praise the Lord, ye just); but the Hebrew word רננו *rannenu* signifieth both; therefore the plain sense is: Praise with rejoicing, that is, praise not unwillingly, not sadly, not negligently, but with great affection, shouting for joy, rejoicing in your hearts; praise the Lord not with the mind only, but also with the voice. He giveth the reason when he addeth: "Praise becometh the upright," as though he said: You, the just, I invite above all to praise God, because it belongeth to you above all to praise God. By *the upright* he understandeth the just, as we said also at the end of the foregoing Psalm. But it is fitting in this place that the just be called upright, because God, who is uprightness itself, pleaseth the upright, and that which pleaseth is gladly praised. God pleaseth not the crooked, for his works and judgments are most upright, and therefore square not with the wills of men of iniquity: hence men of iniquity and the crooked do not gladly praise God, but find fault with him and blaspheme. For the verb *decet* (becometh), the Hebrew hath the noun נאוה *navah,* seemly, and the sense is: in the mouth of the upright the praise of God is seemly; and to this Ecclesiasticus alluded, chap. xv, when he saith: "Praise is not seemly in the mouth of a sinner." For the word *collaudatio* (praise), the Hebrew hath תהלה *thehillah,* and the Greek, αἶνος, *laus* (praise); but the Latin Interpreter put *collaudatio* (praising together), to signify that the just ought to praise God not only one by one, but also jointly.
 
-[Margin: God pleaseth the upright, who is uprightness itself.]
+[Margin: God, who is uprightness itself, pleaseth the upright.]
 
 [Margin: Verse 2.]
 
