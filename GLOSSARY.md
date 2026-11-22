@@ -601,3 +601,33 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Ordinandi | those to be ordained | | Homo apostolicus, Introductio |
 | advertentiæ / monita | advertisements / admonitions | | Homo apostolicus, Introductio |
 | oratio supernaturalis / mentalis | supernatural / mental prayer | | Homo apostolicus, Introductio |
+| confiteri Domino (Ps. xxxii, 2) | to give praise to the Lord (verse); "to confess to the Lord with the confession of praise" in the explanation | Douay-Rheims | Ps 32 |
+| psallere (of the Divine Office) | to sing psalms | psalmodia "psalmody"; of instruments "to play" | Ps 32 |
+| in vociferatione (Ps. xxxii, 3) | with a loud noise | Douay-Rheims; jubilatio "jubilation", jubilus "a shout of joy" | Ps 32 |
+| homo vetus / novus | the old man / the new man | | Ps 32 |
+| in fide (Ps. xxxii, 4) | done with faithfulness (verse); *in fide* (in faith) kept where he explains it | Douay-Rheims | Ps 32 |
+| mandatum, prohibitio, promissio, comminatio | commandment, prohibition, promise, threatening | | Ps 32 |
+| (misericordia, gratia) præveniens, comitans, subsequens | preventing, accompanying, following | | Ps 32 |
+| actus purus | pure act | | Ps 32 |
+| virtus (Ps. xxxii, 6, 16, 17) | power (v. 6); army (v. 16, first member); strength (v. 16-17) | Douay-Rheims; Latin given beside where he explains it | Ps 32 |
+| exercitus / ornatus (cœli) | army / adornment | צבאם | Ps 32 |
+| uter (Ps. xxxii, 7) | vessel | Douay-Rheims; note at the first mention | Ps 32 |
+| thesauri / abyssi (Ps. xxxii, 7) | storehouses / the depths | Douay-Rheims; "treasure" in Matt. ii and xiii, "the deep" at Gen. i, 2 | Ps 32 |
+| commoveri ab eo (Ps. xxxii, 8) | to be in awe of him | Douay-Rheims; explained as "to tremble" | Ps 32 |
+| dissipat / reprobat ... reprobat (Ps. xxxii, 10) | bringeth to naught / rejecteth ... casteth away | Douay-Rheims | Ps 32 |
+| cogitationes (Ps. xxxii, 10) | devices | Douay-Rheims; "thoughts" in v. 11 and elsewhere | Ps 32 |
+| infatuare / dissolvere / irritum facere | to make foolish / to undo / to make void | of men's counsels | Ps 32 |
+| consultatio / electio | consultation / choice | | Ps 32 |
+| felix | happy | felicitas stays "felicity" | Ps 32 |
+| populus peculiaris | peculiar people | | Ps 32 |
+| singillatim (Ps. xxxii, 15) | of every one of them (verse); "one by one" where the word is discussed | Douay-Rheims | Ps 32 |
+| pariter (יחד) | alike | Ps. xxxii, 15 | Ps 32 |
+| dogma ecclesiasticum | dogma of the Church | | Ps 32 |
+| salus (Ps. xxxii, 16-19) | safety (of the body, as the Douay-Rheims at v. 17); salvation (of the soul) | | Ps 32 |
+| fallax (Ps. xxxii, 17) | vain (verse); "deceitful" in the explanation | Douay-Rheims, Latin beside it once | Ps 32 |
+| eruere (Ps. xxxii, 19) | to deliver | Douay-Rheims; "to pluck out" at Ps. vi | Ps 32 |
+| amor liberalis | free love | set against servile fear | Ps 32 |
+| sustinere Dominum (Ps. xxxii, 20) | to wait for the Lord | Douay-Rheims; "to wait on" at Ps. xxiv | Ps 32 |
+| lætari / sperare (Ps. xxxii, 21) | to rejoice / to trust (verse) | Douay-Rheims; Latin beside both; "to hope" in the explanation and in v. 22 | Ps 32 |
+| vacat (of a word) | is without force | redundat is "it is superfluous" | Ps 32 |
+| summum scelus | the greatest crime | | Ps 32 |
