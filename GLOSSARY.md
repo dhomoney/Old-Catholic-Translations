@@ -701,3 +701,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | notitia familiaritatis et amicitiæ | the knowledge of familiarity and friendship | | Ps 35 |
 | donum perseverantiæ / status gratiæ | the gift of perseverance / the state of grace | | Ps 35 |
 | concilium Arausicanum II | the second Council of Orange | | Ps 35 |
+| legatio (Christi, Joannis) | mission | | Controversiae, De verbo Dei I, 2 |
+| internus afflatus / spiritus interni judicium | inward inspiration / the judgment of the inward spirit | | Controversiae, De verbo Dei I, 2 |
+| conspiratio atque concordia | agreement and concord | consensio "consent" (of nations), "agreement" (of authors) | Controversiae, De verbo Dei I, 2 |
+| calami (Spiritus sancti) | pens | | Controversiae, De verbo Dei I, 2 |
+| vaticinia / prædictiones | prophecies / predictions | | Controversiae, De verbo Dei I, 2 |
+| Demetrius Phaleræus, Aristæus, Theopompus, Theodorus | Demetrius Phalereus, Aristæus, Theopompus, Theodorus | Aristæus kept as printed | Controversiae, De verbo Dei I, 2 |
