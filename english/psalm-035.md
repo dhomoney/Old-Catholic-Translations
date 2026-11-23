@@ -1,6 +1,6 @@
 # PSALM XXXV.
 
-<!-- Translated from latin/psalm-035.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 9d8c10b). Source: bellermine-on-psalms-1.pdf, PDF pp. 232-235 (printed pp. 221-224). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-035.md (Scribe branch agent/mose-scribe--mwp7hse4, commit d46ae69). Source: bellermine-on-psalms-1.pdf, PDF pp. 232-235 (printed pp. 221-224). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 221 (PDF 232) -->
 
@@ -10,7 +10,7 @@ PSALM XXXV.
 
 ## TITLE AND ARGUMENT.
 
-*Unto the end, for the servant of God, David himself.*
+*Unto the end, for the servant of God, David.*
 
 Of this title it hath been spoken in the explanation of Psalm IV, where *unto the end* is first read. The sense therefore is: A Psalm inspired to David the servant of the Lord, which is to be sung continually unto the end, and which pertaineth to Christ, who is the end of the law and of the Prophets. The argument is, that the malice of certain men is well-nigh immeasurable, but the mercy of God, and his justice, much greater.
 
