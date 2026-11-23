@@ -678,7 +678,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | compuncti (Ps. xxxiv, 19) | repented (verse) | Douay-Rheims, Latin beside it; resipiscere "to come to a better mind" | Ps 34 |
 | subsannare subsannatione (Ps. xxxiv, 19) | to scoff at with scorn | Douay-Rheims; "to deride" at Ps. ii | Ps 34 |
 | restituere (Ps. xxxiv, 20) | to rescue (verse); "to restore" in the explanation | Douay-Rheims, Latin beside it once | Ps 34 |
-| unice (dilecta) | alone (beloved) | as unicus | Ps 34 |
+| unice dilecta / unice amare | singularly beloved / to love above all things | Ps. xxxiv, 20 | Ps 34 |
 | populus gravis (Ps. xxxiv, 21) | a strong people (verse); gravis "weighty", robustus "mighty" where the words are discussed | Douay-Rheims | Ps 34 |
 | iracundia (Ps. xxxiv, 23) | anger | Douay-Rheims; scissuræ terræ "the rents of the earth", disrumpi "to be rent asunder" | Ps 34 |
 | euge (Ps. xxxiv, 24 and 28) | well done (v. 24); it is well (v. 28) | Douay-Rheims | Ps 34 |
