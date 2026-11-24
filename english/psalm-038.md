@@ -1,6 +1,6 @@
 # PSALM XXXVIII.
 
-<!-- Translated from latin/psalm-038.md (Scribe branch agent/mose-scribe--mwp7hse4, commit d058035). Source: bellermine-on-psalms-1.pdf, PDF pp. 260-265 (printed pp. 249-254). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-038.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 2b9db59). Source: bellermine-on-psalms-1.pdf, PDF pp. 260-265 (printed pp. 249-254). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 249 (PDF 260) -->
 
