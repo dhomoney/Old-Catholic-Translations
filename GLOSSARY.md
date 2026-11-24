@@ -741,3 +741,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | documentum | lesson | | Ps 37 |
 | sollicitus | solicitous | | Ps 37 |
 | corripere (of Nathan) | to correct | "to chastise" in the verse (Ps. vi, 1; xxxvii, 1) | Ps 37 |
+| regula remota / proxima (actuum humanorum) | remote / proximate rule (of human acts) | | Theologia moralis, Tr. I, cap. 1 |
+| dictamen (practicum) | (practical) dictate | dictare "to dictate" | Theologia moralis, Tr. I, cap. 1 |
+| synderesis | synderesis | | Theologia moralis, Tr. I, cap. 1 |
+| conscientia recta, erronea, perplexa, scrupulosa, dubia, probabilis | right, erroneous, perplexed, scrupulous, doubtful, probable conscience | | Theologia moralis, Tr. I, cap. 1 |
+| vincibilis / invincibilis; vincere (errorem) | vincible / invincible; to overcome | | Theologia moralis, Tr. I, cap. 1 |
+| advertere, advertentia | to advert, advertence | | Theologia moralis, Tr. I, cap. 1 |
+| materialiter / formaliter (peccare) | materially / formally | | Theologia moralis, Tr. I, cap. 1 |
+| reflexe / exercite | reflexly / in the act as exercised | | Theologia moralis, Tr. I, cap. 1 |
+| mereri / demereri | to merit / to demerit | | Theologia moralis, Tr. I, cap. 1 |
+| honestas (actionis) | moral goodness | | Theologia moralis, Tr. I, cap. 1 |
+| conscientia formata | a formed conscience | | Theologia moralis, Tr. I, cap. 1 |
+| timorata conscientia | a timorous conscience | | Theologia moralis, Tr. I, cap. 1 |
+| portio animæ superior / inferior | the superior / inferior portion of the soul | pars is "part" | Theologia moralis, Tr. I, cap. 1 |
+| Salmant., Castrop., Anacl., Ronc., Nav. | the Salmanticenses, Castropalao, Anacletus, Roncaglia, Navarrus | abbreviated names of authors are written out | Theologia moralis, Tr. I, cap. 1 |
+| tractatus, punctum, examen, animadversio (in references) | tract, point, exam., animadversion | cap. of canon law: chap. with the Latin incipit and title in italics | Theologia moralis, Tr. I, cap. 1 |
