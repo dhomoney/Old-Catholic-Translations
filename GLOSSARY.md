@@ -790,3 +790,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | euge, euge (Ps. xxxix, 21) | 'tis well, 'tis well | Douay-Rheims; "it is well" at Ps. xxxiv, 25 | Ps 39 |
 | mendicus et pauper / sollicitus est mei (Ps. xxxix, 23) | a beggar and poor / is careful for me | Douay-Rheims | Ps 39 |
 | doctor et magister | doctor and master | | Ps 39 |
+| coactio / coactum | coaction / the coerced | cogere "to coerce"; not "compulsion" | Suarez, De gratia, Proleg. I, cap. 1 |
+| violentum, violentia | the violent, violence | kept apart from coactum | Suarez, De gratia, Proleg. I, cap. 1 |
+| libertas a servitute, a coactione, a necessitate | liberty from servitude, from coaction, from necessity | libertas is "liberty"; liber "free" | Suarez, De gratia, Proleg. I, cap. 1 |
+| voluntarium | the voluntary | ratio voluntarii "the nature of the voluntary" | Suarez, De gratia, Proleg. I, cap. 1 |
+| appetitus elicitus / innatus; actus elicitus | elicited / innate appetite; elicited act | appetitus sentiens "sensitive appetite" | Suarez, De gratia, Proleg. I, cap. 1 |
+| simpliciter / secundum quid | simply / in a certain respect | | Suarez, De gratia, Proleg. I, cap. 1 |
+| indifferentia | indifference | of the free power | Suarez, De gratia, Proleg. I, cap. 1 |
+| suppositum | supposit | | Suarez, De gratia, Proleg. I, cap. 1 |
+| fomes | the *fomes* | kept in Latin, explained once in a note | Suarez, De gratia, Proleg. I, cap. 1 |
+| in patria | in the heavenly country | | Suarez, De gratia, Proleg. I, cap. 1 |
+| per antonomasiam | by antonomasia | | Suarez, De gratia, Proleg. I, cap. 1 |
+| prolegomenum | prolegomenon | | Suarez, De gratia, Proleg. I |
