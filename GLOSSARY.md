@@ -802,3 +802,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in patria | in the heavenly country | | Suarez, De gratia, Proleg. I, cap. 1 |
 | per antonomasiam | by antonomasia | | Suarez, De gratia, Proleg. I, cap. 1 |
 | prolegomenum | prolegomenon | | Suarez, De gratia, Proleg. I |
+| intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
+| in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
+| lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
+| in id ipsum (Ps. xl, 7) | to the same purpose | Douay-Rheims; "in the selfsame" Ps. iv, "together" Ps. xxxiii | Ps 40 |
+| verbum iniquum constituerunt (Ps. xl, 9) | they determined an unjust word | Douay-Rheims; decretum statuere "to establish a decree" | Ps 40 |
+| homo pacis meæ (Ps. xl, 10) | the man of peace | Douay-Rheims; "the man of my peace" where Bellarmine explains meæ | Ps 40 |
+| magnificavit super me supplantationem (Ps. xl, 10) | hath greatly supplanted me | Douay-Rheims; supplantare "to supplant" | Ps 40 |
+| suscepisti / confirmasti (Ps. xl, 13) | thou hast upheld / established | Douay-Rheims | Ps 40 |
+| proditio / proditor / prodere | betrayal / traitor / to betray | of Judas | Ps 40 |
+| marsupium / loculi | the bag / the purse | of Judas (John xii, 6) | Ps 40 |
+| buccella | the morsel | John xiii, 26-27 | Ps 40 |
+| deferre Patri | to defer to the Father | of Christ as man | Ps 40 |
+| bona imprecatio | a good imprecation | a wish of good in the form of a prayer | Ps 40 |
+| humicubatio | lying on the ground | | Ps 40 |
