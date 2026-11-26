@@ -837,3 +837,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | piæ expositiones | godly expositions | as pii "the godly" | Ps 41 |
 | patria | country | the heavenly country, set against exilium "exile", peregrinatio "pilgrimage" | Ps 41 |
 | increduli | unbelieving | infideles stay "unbelievers" | Ps 41 |
+| littera / spiritus (II Cor. iii, 6) | the letter / the spirit | Douay-Rheims; *non littera, sed spiritu* "not in the letter, but in the spirit" | Controversiae, De verbo Dei I, 3 |
+| ministratio / ministerium | ministration / ministry | ministration in II Cor. iii, 7-8 (Douay-Rheims) | Controversiae, De verbo Dei I, 3 |
+| per se ac proprie | of itself and properly |  | Controversiae, De verbo Dei I, 3 |
+| exploratus error / explodere | an undoubted error / to explode | of an opinion rejected by the Fathers | Controversiae, De verbo Dei I, 3 |
+| prudentia carnis | the wisdom of the flesh | Rom. viii, 6 (Douay-Rheims) | Controversiae, De verbo Dei I, 3 |
+| vitium (legis, peccati) | fault | vitiositas "viciousness"; vitiatus "vitiated" | Controversiae, De verbo Dei I, 3 |
+| lavacrum regenerationis / verbum reconciliationis | the laver of regeneration / the word of reconciliation | Tit. iii, 5; II Cor. v, 19 | Controversiae, De verbo Dei I, 3 |
+| dilectio | love | charitas stays "charity" | Controversiae, De verbo Dei I, 3 |
+| sceleratissimi (homines) | the most criminal (men) | as scelera "crimes" | Controversiae, De verbo Dei I, 3 |
+| cultores (legis) | them that keep it | set against transgressores "transgressors" | Controversiae, De verbo Dei I, 3 |
+| Swenckfeldiani / Libertini | Swenckfeldians / Libertines |  | Controversiae, De verbo Dei I, 3 |
+| juxta sensum / intellectum / sententiam (Origen) | according to the sense / the understanding / the meaning |  | Controversiae, De verbo Dei I, 3 |
+| utilitas (legis) | the profit (of the law) |  | Controversiae, De verbo Dei I, 3 |
+| operæ pretium | worth the labour |  | Controversiae, De verbo Dei I, 3 |
+| dissolvere (quæstionem, objectionem) | to solve | solvere legem stays "to break" | Controversiae, De verbo Dei I, 3 |
+| in servitutem generare | to engender unto bondage | Gal. iv, 24 (Douay-Rheims) | Controversiae, De verbo Dei I, 3 |
