@@ -808,6 +808,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ab intrinseco / ab extrinseco | from within / from without | intrinsecus, extrinsecus (adj.) "intrinsic", "extrinsic" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
 | determinatus ad unum | determined to one thing | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
 | ex professo | of set purpose | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| sustinere (actionem) | to hold back (an action) | set against exercere; not "sustain" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
 | de Auxiliis | *Of the Helps* | Suarez's own work; auxilium (of grace) "help" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
 | potentia activa / passiva | active / passive power | | Suarez, De gratia, Proleg. I, cap. 2 |
 | potestas | power | as potentia; the Latin is given beside it where the two are set against each other | Suarez, De gratia, Proleg. I, cap. 2 |
