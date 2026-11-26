@@ -898,3 +898,4 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tolerare | to endure |  | Ps 43 |
 | declarare (ambiguitatem) | to clear | declarare elsewhere "to declare" (row Ps 42) | Ps 43 |
 | gentiles (imperatores) | Gentiles; Gentile (emperors) | Ethnici stay "Heathens" | Ps 43 |
+| refugium habere ad | to have recourse to | Ps. xlii, 1, commentary | Ps 42 |
