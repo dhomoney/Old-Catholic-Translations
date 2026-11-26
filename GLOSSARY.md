@@ -853,3 +853,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | operæ pretium | worth the labour |  | Controversiae, De verbo Dei I, 3 |
 | dissolvere (quæstionem, objectionem) | to solve | solvere legem stays "to break" | Controversiae, De verbo Dei I, 3 |
 | in servitutem generare | to engender unto bondage | Gal. iv, 24 (Douay-Rheims) | Controversiae, De verbo Dei I, 3 |
+| discernere causam (Ps. xlii, 1) | to distinguish the cause (verse); dijudicare "to decide", cognoscere causam "to take cognizance of the cause" | Douay-Rheims | Ps 42 |
+| homo iniquus et dolosus (Ps. xlii, 1) | the unjust and deceitful man | Douay-Rheims of the verse, also where he repeats its words; homines iniqui in his own prose stay "men of iniquity" | Ps 42 |
+| litiga litem meam / judica judicium meum | sue my suit / judge my judgment | Latin kept beside; patronus "advocate" | Ps 42 |
+| allusio nominis ad verbum | an allusion of the noun to the verb |  | Ps 42 |
+| expostulatio | expostulation |  | Ps 42 |
+| repellere (Ps. xlii, 2) | to cast off | Douay-Rheims | Ps 42 |
+| tempus pro tempore | one tense put for another | in præterito / in futuro "in the past / in the future" | Ps 42 |
+| lætificare juventutem (Ps. xlii, 4) | to give joy to the youth | Douay-Rheims | Ps 42 |
+| similitudo ætatis / coævi | likeness of age / equals in age | Dan. i, 10 | Ps 42 |
+| confiteri in cithara (Ps. xlii, 5) | to give praise upon the harp | Douay-Rheims; confitendo "by confessing"; citharœdi "harpers" | Ps 42 |
+| tabernaculum non manufactum | the tabernacle not made with hands | after II Cor. v, 1 | Ps 42 |
+| declarare | to declare | explicare stays "to explain" | Ps 42 |
