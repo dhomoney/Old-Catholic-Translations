@@ -36,4 +36,4 @@ the power of the agent, because, the action being posited, the passion necessari
 
 [^4]: Translator's note: the Latin has *habet Nemesi*, kept by the Scribe as the OCR has it and marked doubtful; Nemesius is meant. The work cited just before under the name of Nyssen is this same book of Nemesius, which long passed under the name of Gregory of Nyssa.
 
-[^5]: Translator's note: the figure 40 is marked unverified by the Scribe and cannot be right, for Henry of Ghent left fifteen *Quodlibets*; perhaps 10 is meant. The Scribe also marks as doubtful in this paragraph "question 22 *Of Truth*, art. 9", the reference to Capreolus, and the numbers "quest. 2, num. 10, 19 and 34" of Durandus.
+[^5]: Translator's note: the figure 40 is marked unverified by the Scribe and cannot be right, for Henry of Ghent left fifteen *Quodlibets*; probably 10 is meant, since Quodlibet X, quest. 9 treats whether the will moves itself. The Scribe also marks as doubtful in this paragraph "question 22 *Of Truth*, art. 9", the reference to Capreolus, and the numbers "quest. 2, num. 10, 19 and 34" of Durandus.
