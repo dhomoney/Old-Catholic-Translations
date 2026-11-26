@@ -1,6 +1,6 @@
 # CHAPTER III. The objection from the words of Blessed Paul is refuted: The letter killeth, but the spirit quickeneth.
 
-<!-- Translated from latin/bellarmine-controversiae/de-verbo-dei-liber-1-caput-3-008.md (Scribe branch agent/mose-scribe--mwp7hse4, commit f197a8e). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 94-97 (printed pp. 71-74). Book I, Chapter III. Paragraphs, column marks and page markers follow the Latin file one for one. Scripture quotations which the Latin file gives in italics are in italics here; its guillemets are double quotation marks. The reference notes (1), (2) and so on are the edition's and are kept where the Latin file has them. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/bellarmine-controversiae/de-verbo-dei-liber-1-caput-3-008.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 6e8dab8). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 94-97 (printed pp. 71-74). Book I, Chapter III. Paragraphs, column marks and page markers follow the Latin file one for one. Scripture quotations which the Latin file gives in italics are in italics here; its guillemets are double quotation marks. The reference notes (1), (2) and so on are the edition's and are kept where the Latin file has them. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 71 (PDF 94) -->
 
