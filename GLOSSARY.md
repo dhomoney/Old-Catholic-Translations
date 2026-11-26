@@ -802,6 +802,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in patria | in the heavenly country | | Suarez, De gratia, Proleg. I, cap. 1 |
 | per antonomasiam | by antonomasia | | Suarez, De gratia, Proleg. I, cap. 1 |
 | prolegomenum | prolegomenon | | Suarez, De gratia, Proleg. I |
+| potentia (libera) / facultas | (free) power / faculty | kept apart | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| denominari, denominatio | to be denominated, denomination | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| quoad specificationem / quoad exercitium | as to specification / as to exercise | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| ab intrinseco / ab extrinseco | from within / from without | intrinsecus, extrinsecus (adj.) "intrinsic", "extrinsic" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| determinatus ad unum | determined to one thing | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| ex professo | of set purpose | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| de Auxiliis | *Of the Helps* | Suarez's own work; auxilium (of grace) "help" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
