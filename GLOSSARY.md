@@ -947,7 +947,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Regum / Paralipomenon / Cantica | Kings / Paralipomenon / Canticles | Douay-Rheims book names; Josue, Esdras and Nehemias, Tobias, Machabees, Apocalypse | Controversiae, De verbo Dei I, 4 |
 | recensere (libros) | to recount | enumerare "to number" | Controversiae, De verbo Dei I, 4 |
 | prologus Galeatus / Pastor (Hermetis) | the *Helmeted Prologue* / the *Shepherd* | titles of works, in italics | Controversiae, De verbo Dei I, 4 |
-| explicatio symboli | the explanation of the Creed | Rufinus | Controversiae, De verbo Dei I, 4 |
+| explicatio symboli | the *Explanation of the Creed* | Rufinus; a title, in italics | Controversiae, De verbo Dei I, 4 |
 | juxta fidem (summæ Conciliorum) | according to | | Controversiae, De verbo Dei I, 4 |
 | pro arcanis (Ps. xlv, 1) | for the hidden | Douay-Rheims; occultissima "most hidden" | Ps 45 |
 | virtus / fortitudo (Ps. xlv, 2, 4) | strength (verse, both); "strength (virtus), and fortitude" in the explanation; robur "might" | Douay-Rheims | Ps 45 |
