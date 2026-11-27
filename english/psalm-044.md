@@ -240,7 +240,7 @@ From this, that the Apostles, and their successors the bishops, shall always rem
 
 [^6]: Translator's note: Bellarmine's text has *Fidelis Deus*; the Vulgate, *Ps.* cxliv, 13, has *Fidelis Dominus* (The Lord is faithful).
 
-[^7]: Translator's note: the print has *cæteras,* which would agree with *virtutes* (the other virtues); but the sentence then has no subject, and the sense of St. Basil here, that other men acquire the virtues by exercise and labour, requires *cæteros* (the rest), which is translated.
+[^7]: Translator's note: the print has *cæteras,* which would agree with *virtutes* (the other virtues); this would leave Christ as the understood subject of acquiring the other virtues; the contrast here with his natural love of justice points instead to *cæteros* (the rest), which is translated.
 
 [^8]: Translator's note: the print has *a gravibus eburneis* here a second time; the sense requires *a gradibus eburneis,* the reading of St. Gregory named just before.
 
