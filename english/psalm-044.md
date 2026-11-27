@@ -1,6 +1,6 @@
 # PSALM XLIV.
 
-<!-- Translated from latin/psalm-044.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 31d9f65). Source: bellermine-on-psalms-1.pdf, PDF pp. 302-312 (printed pp. 291-301). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-044.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 0c1a3e2). Source: bellermine-on-psalms-1.pdf, PDF pp. 302-312 (printed pp. 291-301). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 291 (PDF 302) -->
 
@@ -240,7 +240,7 @@ From this, that the Apostles, and their successors the bishops, shall always rem
 
 [^6]: Translator's note: Bellarmine's text has *Fidelis Deus*; the Vulgate, *Ps.* cxliv, 13, has *Fidelis Dominus* (The Lord is faithful).
 
-[^7]: Translator's note: the print has *cæteras* (the other virtues), apparently for *cæteros* (the rest of men), which is translated.
+[^7]: Translator's note: the print has *cæteras,* which would agree with *virtutes* (the other virtues); but the sentence then has no subject, and the sense of St. Basil here, that other men acquire the virtues by exercise and labour, requires *cæteros* (the rest), which is translated.
 
 [^8]: Translator's note: the print has *hereticos* for *hæreticos.*
 
