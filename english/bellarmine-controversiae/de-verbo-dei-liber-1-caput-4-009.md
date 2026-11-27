@@ -20,13 +20,13 @@ Ruth, four of Kings,[^1] two of Paralipomenon, two of Esdras and Nehemias, Job, 
 
 The second order containeth these books: Esther, Baruch, part of Daniel, Tobias, Judith, Wisdom, Ecclesiasticus, the first and second of Machabees, certain parts of Mark, Luke, and John, the Epistle to the Hebrews, the Epistle of James, the latter of Peter, a small portion of the first of John, the second and third of John, the Epistle of Jude, the Apocalypse.
 
-The third order comprehendeth all those which are recounted by Innocent, Epistle III to Exuperius; Gelasius, dist. XV, can. *Sancta Romana*; Athanasius in the *Synopsis*; Eusebius, *History,* Book III, chap. 25; of which these few seem to be extant: the prayer of Manasses, the third and fourth books of Esdras, likewise the third and fourth of Machabees,[^2] Psalm CLI, the Appendix of the book of Job, the book of Hermes[^3] which is entitled the *Pastor*.
+The third order comprehendeth all those which are recounted by Innocent, Epistle III to Exuperius; Gelasius, dist. XV, can. *Sancta Romana*; Athanasius in the *Synopsis*; Eusebius, *History,* Book III, chap. 25; of which these few seem to be extant: the prayer of Manasses, the third and fourth books of Esdras, likewise the third and fourth of Machabees,[^2] Psalm CLI, the Appendix of the book of Job, the book of Hermes[^3] which is entitled the *Shepherd*.
 
 And that the books of the first order indeed have always had divine authority in the Catholic Church, all the supreme Pontiffs, all the Councils, all the Fathers are witnesses, who for whatsoever cause have endeavoured to number the books. See, of the Pontiffs, Innocent I in Epistle III to Exuperius, last chapter; Gelasius I in the decree on the sacred books, which is extant in Tome II of the Councils. Of the Councils, that of Laodicea, can. LIX; the third of Carthage, can. 47; that of Florence in the Instruction of the Armenians, according to the *Summa* of the Councils; that of Trent, sess. IV.
 
 Of the Greek Fathers, Origen in Eusebius, *History,* Book VI, chap. 18. Eusebius himself, *History,* Book III, chap. 25. Athanasius in the *Synopsis*; Gregory Nazianzen in the book *Of the Genuine Scriptures,* written in verse; Epiphanius in the book *Of Measures and Weights*; likewise the same against the heresy of the Anomœans; Cyril of Jerusalem, Catechesis IV; John Damascene, *Of the Faith,* Book IV, chap. 18.
 
-Of the Latin Fathers, Jerome, both in the Helmeted Prologue and in the Epistle to Paulinus on the study of the holy Scriptures; Rufinus
+Of the Latin Fathers, Jerome, both in the *Helmeted Prologue* and in the Epistle *to Paulinus on the study of the holy Scriptures*; Rufinus
 
 <!-- p. 75 (PDF 98) -->
 
@@ -40,4 +40,4 @@ Moreover the other Fathers, Justin, Irenæus, Basil, Tertullian, Cyprian, Ambros
 
 [^2]: Translator's note: the print points the words thus: *oratio Manassæ III et IV, lib. Esdræ III, item et IV Machabæorum.* They are translated by the sense, the numbers III and IV being taken with Esdras and with Machabees.
 
-[^3]: Translator's note: Bellarmine has *Hermetis*; the author of the *Pastor* is now commonly called Hermas.
+[^3]: Translator's note: Bellarmine has *Hermetis*; the author of the *Shepherd* is now commonly called Hermas.
