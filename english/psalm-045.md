@@ -1,6 +1,6 @@
 # PSALM XLV.
 
-<!-- Translated from latin/psalm-045.md (Scribe branch agent/mose-scribe--mwp7hse4, commit d832916). Source: bellermine-on-psalms-1.pdf, PDF pp. 313-317 (printed pp. 302-306). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-045.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 0408f15). Source: bellermine-on-psalms-1.pdf, PDF pp. 313-317 (printed pp. 302-306). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 302 (PDF 313) -->
 
