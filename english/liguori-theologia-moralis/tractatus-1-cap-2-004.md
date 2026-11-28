@@ -1,6 +1,6 @@
 # CHAP. II. Of a doubtful conscience.
 
-<!-- Translated from latin/liguori-theologia-moralis/tractatus-1-cap-2-004.md (Scribe branch agent/mose-scribe--mwp7hse4, commit d92fcfe). Source: ligori-theologia-moralis-01.pdf (St. Alphonsus M. de Liguori, Theologia moralis, vol. I, Marietti, Turin, 1879), PDF pp. 105-112 (printed pp. 7-14): Book I, Tract I, Chapter II, nos. 20-39. Paragraphs, page markers, column labels and the reference notes at the foot of each page follow the Latin file one for one. Left out with their marks, as in the Latin file: the Marietti editors' long note (19) of p. 11, and footnote (4) of p. 10, which is not marked as the editors' on the page but names the author as "St. Alphonsus"; the other footnotes keep their printed numbers. Translator's notes are footnotes; they are not the author's. -->
+<!-- Translated from latin/liguori-theologia-moralis/tractatus-1-cap-2-004.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 6a35a14). Source: ligori-theologia-moralis-01.pdf (St. Alphonsus M. de Liguori, Theologia moralis, vol. I, Marietti, Turin, 1879), PDF pp. 105-112 (printed pp. 7-14): Book I, Tract I, Chapter II, nos. 20-39. Paragraphs, page markers, column labels and the reference notes at the foot of each page follow the Latin file one for one. Left out with their marks, as in the Latin file: the Marietti editors' long note (19) of p. 11, and footnote (4) of p. 10, which is not marked as the editors' on the page but names the author as "St. Alphonsus"; the other footnotes keep their printed numbers. Translator's notes are footnotes; they are not the author's. -->
 
 <!-- p. 7 (PDF 105) -->
 
@@ -181,4 +181,4 @@ for the prohibition is of communicating for those who have taken anything after 
 
 [^2]: Translator's note: so the print. Rule 56 of the title *de regulis iuris* in the Sext reads *In re communi potior est conditio prohibentis* (in a common thing the condition of him who forbids is the stronger).
 
-[^3]: Translator's note: the print has *ipsa* (feminine), which has nothing to agree with; it is translated as *ipse* (he), the possessor.
+[^3]: Translator's note: the print has *ipsa*; the context points to *ipse* (he), the possessor, and it is so translated.
