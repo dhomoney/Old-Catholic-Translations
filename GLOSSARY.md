@@ -1016,7 +1016,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ossa humiliata | the bones that have been humbled | Douay-Rheims | Ps 50 |
 | mundities | cleanness | cor mundum "a clean heart" | Ps 50 |
 | in visceribus meis | within my bowels | Douay-Rheims | Ps 50 |
-| cupiditas (against charitas) | covetousness | distorta "crooked"; dirigitur "is made straight" | Ps 50 |
+| cupiditas (against charitas) | cupidity | distorta "crooked"; dirigitur "is made straight" | Ps 50 |
 | spiritu principali | with a perfect spirit (verse); "princely spirit" in the explanation, with a note | Douay-Rheims | Ps 50 |
 | de sanguinibus | from blood (verse); "from bloods" with the Latin where he treats the plural | Douay-Rheims | Ps 50 |
 | exultabit lingua mea | my tongue shall extol | Douay-Rheims | Ps 50 |
