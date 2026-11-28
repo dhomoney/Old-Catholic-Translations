@@ -979,7 +979,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prudentia (Ps. xlviii, 4) | understanding (verse); "prudence" in the explanation, with a note | Douay-Rheims | Ps 48 |
 | propositio / problema / ænigma | proposition / problem / enigma | ænigmaticus "enigmatical", parabolicus "parabolical" | Ps 48 |
 | iniquitas calcanei mei | the iniquity of my heel | Douay-Rheims | Ps 48 |
-| placatio (Ps. xlviii, 8) | ransom | Douay-Rheims; ad placandum Deum "to appease God", note at the verse | Ps 48 |
+| placatio (Ps. xlviii, 8) | ransom | Douay-Rheims; ad placandum Deum "to appease God", placatio Dei "the appeasing of God", note at the verse | Ps 48 |
 | insipiens / stultus (Ps. xlviii, 11) | the senseless / the fool | Douay-Rheims here; insipientia "senselessness"; elsewhere insipiens "fool" (Ps 13) | Ps 48 |
 | interitus (Ps. xlviii, 11) | destruction | Douay-Rheims | Ps 48 |
 | alieni / extranei | strangers / aliens | | Ps 48 |
