@@ -1139,3 +1139,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | enutriet, fluctuatio (Ps. liv, 25) | shall sustain, to waver | Douay-Rheims; ærumnarum fluctus "the waves of miseries" | Ps 54 |
 | puteus interitus (Ps. liv, 26) | the pit of destruction | Douay-Rheims | Ps 54 |
 | viri sanguinum et dolosi (Ps. liv, 27) | bloody and deceitful men | Douay-Rheims; ex insidiis occidere "to kill by lying in wait" | Ps 54 |
+| oppugnare (libros) | to assail | | Controversiae, De verbo Dei I, 5 |
+| in universum respuere / repudiare / rejicere | to reject altogether / to reject / to reject | refellere "to refute" | Controversiae, De verbo Dei I, 5 |
+| mundi Opifex / medium numen | the Maker of the world / a middle deity | of Ptolemy | Controversiae, De verbo Dei I, 5 |
+| divinitus inspirata (Scriptura) | divinely inspired | divinus afflatus "divine inspiration" | Controversiae, De verbo Dei I, 5 |
+| deliramentum | dotage | as deliratio | Controversiae, De verbo Dei I, 5 |
+| recens excogitatus | lately devised | | Controversiae, De verbo Dei I, 5 |
+| convivales sermones (Lutheri) | the *Table Talk* | title; its titles *Of the Patriarchs and Prophets*, *Of the books of the old and new Testament* | Controversiae, De verbo Dei I, 5 |
+| Bibliotheca (Sixti Senensis) / Panoplia / Catalogus hæreseon | the *Library* / the *Panoply* / the *Catalogue of Heresies* | titles, in italics; "in catalogo hæret." taken as the same title | Controversiae, De verbo Dei I, 5 |
+| voluptas / deliciæ / delectatio (Ecclesiastes) | pleasure / delights / enjoyment | "pleasure" as Eccles. xi, 10 (Douay-Rheims); the Psalms keep the Ps 26 and Ps 28 rows | Controversiae, De verbo Dei I, 5 |
+| depravatio cordis / depravatum est cor (III Kings xi, 4) | depravation of heart / "his heart was turned away", Latin beside it | Douay-Rheims | Controversiae, De verbo Dei I, 5 |
+| pœnitentiam peragere / reprobatus | to do penance / reprobated | of Solomon | Controversiae, De verbo Dei I, 5 |
+| carmen nuptiale / epithalamium | nuptial song / marriage song | sponsus "bridegroom", sponsa "spouse" (small letters, as the Latin) | Controversiae, De verbo Dei I, 5 |
+| mulier rusticana | a country woman | | Controversiae, De verbo Dei I, 5 |
+| Simoniani, Basilidiani, Marcionitæ, Manichæi, Bogomiles, Petrobrusiani, Nicolaitæ, Thalmudistæ | Simonians, Basilidians, Marcionites, Manichees, Bogomils, Petrobrusians, Nicolaites, Talmudists | | Controversiae, De verbo Dei I, 5 |
+| Sixtus Senensis, Petrus Cluniacensis, Ptolomæus, Theodorus Mopsuestiæ Episcopus, Paulus Samosatenus, Jacobus Christopolitanus, Castalio, R. Salomon | Sixtus of Siena, Peter of Cluny, Ptolemy, Theodore Bishop of Mopsuestia, Paul of Samosata, James of Christopolis, Castalio, R. Solomon | Colloquium Franckenthal "the Colloquy of Frankenthal" | Controversiae, De verbo Dei I, 5 |
