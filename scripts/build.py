@@ -142,6 +142,12 @@ def collect(src):
     return out
 
 
+def _unit_order(path):
+    """Sort key: the unit number ending the file name; unnumbered files go last, by name."""
+    m = re.search(r"-(\d+)$", path.stem)
+    return (int(m.group(1)) if m else float("inf"), path.name)
+
+
 def collect_works(src):
     """List of (work slug, units) in reading order: the Psalms first, then each latin/<work>/."""
     works = []
@@ -150,7 +156,7 @@ def collect_works(src):
         works.append((PSALMS, psalms))
     for d in sorted(p for p in (src / "latin").iterdir() if p.is_dir()):
         units = []
-        for lp in sorted(d.glob("*.md")):
+        for lp in sorted(d.glob("*.md"), key=_unit_order):  # trailing number = printed order
             u = load_unit(lp, src / "english" / d.name / lp.name, d.name, None, lp.stem)
             if u:
                 u["label"] = u["etitle"]
