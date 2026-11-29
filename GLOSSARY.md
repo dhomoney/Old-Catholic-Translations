@@ -1103,3 +1103,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | d. Thomas, s. doctor, doctor angelicus | St. Thomas, the holy doctor, the angelic doctor | 1. 2. / 2. 2. in references: I-II / II-II; ad 1 "reply to 1" | Theologia moralis, Dissertatio |
 | monitum (huius moniti, n. 65) | notice | as the title of the Monitum | Theologia moralis, Dissertatio |
 | Du-Vallius, Patutius, Lud. Habert, Franciscus Henno, Petrus de Lorca, Iodoch. Lorichius, Io. Nyder, card. Lambertinus | Du Val, Patuzzi, Louis Habert, Francis Henno, Peter de Lorca, Jodocus Lorichius, John Nyder, Cardinal Lambertini | first names in English | Theologia moralis, Dissertatio |
+| in carminibus, intellectus David (title of Ps. liii) | in verses, understanding for David | Douay-Rheims; Ziphæi "the men of Ziph" in the title, "the Ziphites" in the prose (I Kings xxiii, 19) | Ps 53 |
+| in nomine tuo / in virtute tua (Ps. liii, 1) | by thy name / in thy strength | Douay-Rheims; potestas and potentia "power", robur "might" | Ps 53 |
+| ratio status | reason of state | | Ps 53 |
+| de medio tollere | to take out of the way | | Ps 53 |
+| satellites | guards | | Ps 53 |
+| susceptor / suscipientem (Ps. liii, 4) | protector (verse) / "taking up", with the Latin beside it | as the Ps 47 row | Ps 53 |
+| averte mala (Ps. liii, 5) | turn back the evils | Douay-Rheims; impendere, imminere (of dangers) "to hang over" | Ps 53 |
+| disperdere (Ps. liii, 5) | to cut off | Douay-Rheims; dissipare "to scatter", omnino delere "utterly to destroy", exstinguere "to extinguish" | Ps 53 |
+| voluntarie (Ps. liii, 6) | freely | Douay-Rheims; promptissimo animo "with a most ready mind" | Ps 53 |
+| confitebor nomini tuo (Ps. liii, 6) | I will give praise to thy name | Douay-Rheims; confessio laudis "the confession of praise", as the Ps 32 row | Ps 53 |
+| prænotio | foreknowledge | | Ps 53 |
+| despexit / respexit (Ps. liii, 7) | hath looked down upon / hath looked upon | Douay-Rheims for the first; deorsum aspexit "looked downward on" | Ps 53 |
+| ad horam primam | at the hour of Prime | frequentatur "is used" | Ps 53 |
