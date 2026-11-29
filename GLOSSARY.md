@@ -1088,3 +1088,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in praxim deducere | to reduce to practice | | Theologia moralis, Tr. I, cap. 3 |
 | dubitatur | it is doubted | beside infertur / quaeritur | Theologia moralis, Tr. I, cap. 3 |
 | Arag., Montes., Valent., Reginald. / Regin., Holz., Coninch., Dicast., Salon., Sayr., Mag. Hozes | Aragon, Montesinos, Valentia, Reginaldus, Holzmann, Coninck, Dicastillo, Salon, Sayrus, Master Hozes | Sylv. (n. 46) stays "Sylv.": Sylvester or Sylvius is not established | Theologia moralis, Tr. I, cap. 3 |
+| stare pro lege / pro libertate (opinio) | to stand for the law / for liberty | | Theologia moralis, Dissertatio |
+| probabilistae / antiprobabilistae | probabilists / antiprobabilists | | Theologia moralis, Dissertatio |
+| aeque, aequaliter probabilis | equally probable | praeponderantia "preponderance"; excessus "excess" | Theologia moralis, Dissertatio |
+| promulgare, promulgatio | to promulgate, promulgation | | Theologia moralis, Dissertatio |
+| obligare / ligare / obstringere | to oblige / to bind / to bind | lex a ligando "law is so called from binding" (note at the first place) | Theologia moralis, Dissertatio |
+| vis, virtus obligandi | the force of obliging | vigor legis "vigour of law" | Theologia moralis, Dissertatio |
+| ratio legis; sub ratione boni; secundum rationem communem | the nature of law; under the aspect of good; according to its common aspect | | Theologia moralis, Dissertatio |
+| scientia / cognitio / notitia (praecepti) | knowledge / cognition / notice | kept apart: he opposes scientia to opinio | Theologia moralis, Dissertatio |
+| innotescere / manifestari | to become known / to be made manifest | | Theologia moralis, Dissertatio |
+| volitum (divinum, materiale) | the thing willed | | Theologia moralis, Dissertatio |
+| tradere (of an author) | to deliver | | Theologia moralis, Dissertatio |
+| signanter | expressly | | Theologia moralis, Dissertatio |
+| d. Thomas, s. doctor, doctor angelicus | St. Thomas, the holy doctor, the angelic doctor | 1. 2. / 2. 2. in references: I-II / II-II; ad 1 "reply to 1" | Theologia moralis, Dissertatio |
+| monitum (huius moniti, n. 65) | notice | as the title of the Monitum | Theologia moralis, Dissertatio |
+| Du-Vallius, Patutius, Lud. Habert, Franciscus Henno, Petrus de Lorca, Iodoch. Lorichius, Io. Nyder, card. Lambertinus | Du Val, Patuzzi, Louis Habert, Francis Henno, Peter de Lorca, Jodocus Lorichius, John Nyder, Cardinal Lambertini | first names in English | Theologia moralis, Dissertatio |
