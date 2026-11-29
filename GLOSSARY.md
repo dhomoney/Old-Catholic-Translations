@@ -1072,3 +1072,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | timor humanus sive mundanus | human, or worldly, fear | | Ps 52 |
 | machinationes | devices | | Ps 52 |
 | avertere / convertere captivitatem | to turn away / to bring back the captivity | Douay-Rheims, Ps. xiii, 7 and lii, 8 | Ps 52 |
+| tenuiter probabilis, probabilissima, moraliter certa, tuta, tutior (opinio) | slightly probable, most probable, morally certain, safe, safer (opinion) | tenuis probabilitas "slight probability" | Theologia moralis, Tr. I, cap. 3 |
+| opinio sive sententia | an opinion (*opinio sive sententia*) | both words are "opinion"; the Latin is kept where they stand together | Theologia moralis, Tr. I, cap. 3 |
+| probabilitas facti / iuris | probability of fact / of law | opinio probabilis probabilitate facti "an opinion probable with probability of fact" | Theologia moralis, Tr. I, cap. 3 |
+| fundamentum (grave, intrinsecum rationis, extrinsecum auctoritatis) | foundation | | Theologia moralis, Tr. I, cap. 3 |
+| proscripta / damnata (propositio) | proscribed / condemned | prop. stays "prop." | Theologia moralis, Tr. I, cap. 3 |
+| necessitate medii | by necessity of means | | Theologia moralis, Tr. I, cap. 3 |
+| medicus; medicamentum / remedium; infirmus | physician; medicine / remedy; the sick man | sanitas "health"; salus (infirmi) "recovery" | Theologia moralis, Tr. I, cap. 3 |
+| prodesse / obesse, nocere (remedium) | to profit / to hurt | | Theologia moralis, Tr. I, cap. 3 |
+| reus / actor | defendant / plaintiff | | Theologia moralis, Tr. I, cap. 3 |
+| collatio, administratio, ministratio / susceptio (sacramentorum) | conferring, administration, ministration / reception | suscipientes "the receivers" | Theologia moralis, Tr. I, cap. 3 |
+| valor (sacramenti) | validity | convalidare "to validate" | Theologia moralis, Tr. I, cap. 3 |
+| sub conditione, conditionate | under condition, conditionally | | Theologia moralis, Tr. I, cap. 3 |
+| ecclesia supplet (iurisdictionem) | the Church supplieth | stante errore communi "common error standing" | Theologia moralis, Tr. I, cap. 3 |
+| in praxim deducere | to reduce to practice | | Theologia moralis, Tr. I, cap. 3 |
+| dubitatur | it is doubted | beside infertur / quaeritur | Theologia moralis, Tr. I, cap. 3 |
+| Arag., Montes., Sylv., Valent., Reginald. / Regin., Holz., Coninch., Dicast., Salon., Sayr., Mag. Hozes | Aragon, Montesinos, Sylvester, Valentia, Reginaldus, Holzmann, Coninck, Dicastillo, Salon, Sayrus, Master Hozes | | Theologia moralis, Tr. I, cap. 3 |
