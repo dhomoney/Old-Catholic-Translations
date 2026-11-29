@@ -57,7 +57,7 @@ to another or to oneself; because a probability of this kind in no wise taketh a
 
 that the remedy will profit, then he can, nay is bound to, apply it, when he hath not a more certain one. See the Salmanticenses (1). It is certain, II, that it is not lawful to apply to a sick man, even one despaired of, a remedy of which it is not known whether it be wholesome or hurtful, in order to make an experiment upon the sick man. So commonly the Salmanticenses (2), with Navarrus, Azor, Castropalao, Salas, Perez, etc. The reason is, because it is unlawful to seek an experiment with danger of the death of the sick man or of the hastening of it. It is certain, III, with Sanchez (3) and the Salmanticenses (4), that if the remedy will doubtfully profit and will certainly not hurt, it is by all means to be applied to the sick man. But as to the question the opinion is twofold.
 
-The *first* denieth it, because (as was said above) it is never lawful to expose the sick man to danger of death, nor of hastening it; so the Salmanticenses (5), with Azor, Castropalao, Sylvester, Villalobos, etc.
+The *first* denieth it, because (as was said above) it is never lawful to expose the sick man to danger of death, nor of hastening it; so the Salmanticenses (5), with Azor, Castropalao, Sylv., Villalobos, etc.
 
 The *second opinion* however, which is probable enough, and perhaps more probable, and which Sanchez (6) holdeth, with Valentia, likewise Busembaum (7), and Bonacina, Filliucci, Reginaldus, Bardi, in the Salmanticenses (8), affirmeth that it is lawful, because, when the sick man is despaired of, it is more conformable to prudence and to the will of the sick man (especially if he himself expressly consent to this) to apply to him a doubtful remedy, than to omit it with certainty of death. And Antoine (9) holdeth this as certain. Sanchez (10) noteth moreover, with Navarrus, that although a physician cannot against his own opinion be the author of a remedy, yet if it is approved by other doctors and the sick man consenteth, he can lawfully use it.
 
@@ -85,7 +85,7 @@ contract only probably valid, if perchance that contract is null on account of a
 
 51. It is asked moreover whether what hath been said of the administration of the sacraments is to be said also of the reception, so that no man can receive a sacrament with a probable opinion.
 
-The *first opinion* affirmeth it, and this Cardenas (6), Viva (7) and La Croix (8) hold. Their reason is, because the special reverence due to the sacraments requireth that they be not exposed to the danger of frustration. Hence they say that from prop. 1, condemned by Innocent XI as to the ministration, it is virtually condemned also as to the reception, since the same danger underlieth both.
+The *first opinion* affirmeth it, and this Cardenas (6), Viva (7) and La Croix (8) hold. Their reason is, because the special reverence due to the sacraments requireth that they be not exposed to the danger of frustration. Hence they say that by prop. 1, condemned by Innocent XI as to the ministration, the same is virtually condemned also as to the reception, since the same danger underlieth both.
 
 But the *second opinion* denieth it, which Pontius (9), Sanchez (10), with Vasquez, Salon, Sayrus, Perez and others, in Cardenas (11), hold; likewise Sporer (12), and Viva in his *Moral theology* (13), where he seemeth to retract himself, at least as to the opinions which, on the part
 

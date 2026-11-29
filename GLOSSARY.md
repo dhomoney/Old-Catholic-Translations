@@ -1087,7 +1087,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ecclesia supplet (iurisdictionem) | the Church supplieth | stante errore communi "common error standing" | Theologia moralis, Tr. I, cap. 3 |
 | in praxim deducere | to reduce to practice | | Theologia moralis, Tr. I, cap. 3 |
 | dubitatur | it is doubted | beside infertur / quaeritur | Theologia moralis, Tr. I, cap. 3 |
-| Arag., Montes., Sylv., Valent., Reginald. / Regin., Holz., Coninch., Dicast., Salon., Sayr., Mag. Hozes | Aragon, Montesinos, Sylvester, Valentia, Reginaldus, Holzmann, Coninck, Dicastillo, Salon, Sayrus, Master Hozes | | Theologia moralis, Tr. I, cap. 3 |
+| Arag., Montes., Valent., Reginald. / Regin., Holz., Coninch., Dicast., Salon., Sayr., Mag. Hozes | Aragon, Montesinos, Valentia, Reginaldus, Holzmann, Coninck, Dicastillo, Salon, Sayrus, Master Hozes | Sylv. (n. 46) stays "Sylv.": Sylvester or Sylvius is not established | Theologia moralis, Tr. I, cap. 3 |
 | stare pro lege / pro libertate (opinio) | to stand for the law / for liberty | | Theologia moralis, Dissertatio |
 | probabilistae / antiprobabilistae | probabilists / antiprobabilists | | Theologia moralis, Dissertatio |
 | aeque, aequaliter probabilis | equally probable | praeponderantia "preponderance"; excessus "excess" | Theologia moralis, Dissertatio |
