@@ -222,6 +222,8 @@ def md_block(kind, text, latin):
         label, body = editor_split(text)
         t = f"**{label}.** {body}".replace("(*)", "(\\*)").replace("(\\\\*)", "(\\*)")
         return ("> " + t) if latin else t
+    if re.match(r"\(\d+\) ", text):  # footnote line "(7) 1. 2. q. ..." must not become nested lists
+        text = "\\" + text
     return ("> " + text) if latin else text
 
 
