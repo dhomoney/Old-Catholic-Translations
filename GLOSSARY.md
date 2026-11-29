@@ -1116,3 +1116,26 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prænotio | foreknowledge | | Ps 53 |
 | despexit / respexit (Ps. liii, 7) | hath looked down upon / hath looked upon | Douay-Rheims for the first; deorsum aspexit "looked downward on" | Ps 53 |
 | ad horam primam | at the hour of Prime | frequentatur "is used" | Ps 53 |
+| deprecatio (Ps. liv, 1) | supplication | Douay-Rheims; prex "entreaty"; intende mihi "be attentive to me" | Ps 54 |
+| contristatus / conturbatus (Ps. liv, 2, 4) | grieved / troubled | Douay-Rheims; turbatio "trouble" | Ps 54 |
+| in exercitatione mea (Ps. liv, 2) | in my exercise | Douay-Rheims; exerceri "to be exercised" | Ps 54 |
+| declinaverunt in me iniquitates (Ps. liv, 3) | they have cast iniquities upon me | Douay-Rheims; molesti "troublesome" | Ps 54 |
+| in casu accusandi / nominandi | in the accusative / nominative case | | Ps 54 |
+| formido mortis (Ps. liv, 4) | the fear of death | Douay-Rheims | Ps 54 |
+| mœror / mœstitia | sorrow / sadness | lætitia "gladness" | Ps 54 |
+| elongavi fugiens, in solitudine (Ps. liv, 7) | I have gone far off flying away, in the wilderness | Douay-Rheims; solitudo cordis "solitude of heart" | Ps 54 |
+| a pusillanimitate spiritus et tempestate (Ps. liv, 8) | from pusillanimity of spirit, and a storm | Douay-Rheims; pusillus, parvus animus "a little mind", parvitas animi "littleness of mind"; spiritus concitatus "a stirred spirit", concitatio "a stirring" | Ps 54 |
+| præcipita (Ps. liv, 9) | cast down | Douay-Rheims; præcipitare in profundum "to cast down headlong into the deep" | Ps 54 |
+| contradictio (Ps. liv, 9) | contradiction | Douay-Rheims; rebellio "rebellion" | Ps 54 |
+| usura et dolus (Ps. liv, 11) | usury and deceit | Douay-Rheims; insidiæ there "plottings" | Ps 54 |
+| homo unanimis, dux meus, notus meus (Ps. liv, 14) | a man of one mind, my guide, my familiar | Douay-Rheims; commensalis "of my table" | Ps 54 |
+| dulces cibi (Ps. liv, 15) | sweetmeats (verse); "sweet meats", "meats" in the explanation | Douay-Rheims; cum consensu "with consent" | Ps 54 |
+| nequitiæ in habitaculis (Ps. liv, 17) | wickedness in their dwellings | Douay-Rheims | Ps 54 |
+| narrabo et annuntiabo (Ps. liv, 19) | I will speak and declare | Douay-Rheims; primæ vesperæ "first vespers" | Ps 54 |
+| qui est ante sæcula (Ps. liv, 21) | the Eternal (verse); "he that is before the ages" beside the Latin | Douay-Rheims | Ps 54 |
+| commutatio (Ps. liv, 22) | change | Douay-Rheims; redditio vicissitudinis "the rendering of a return"; permutatio "exchange" | Ps 54 |
+| contaminare testamentum (Ps. liv, 23) | to defile the covenant | Douay-Rheims; pactum "pact" | Ps 54 |
+| molliti super oleum, jacula (Ps. liv, 24) | smoother than oil, darts | Douay-Rheims | Ps 54 |
+| enutriet, fluctuatio (Ps. liv, 25) | shall sustain, to waver | Douay-Rheims; ærumnarum fluctus "the waves of miseries" | Ps 54 |
+| puteus interitus (Ps. liv, 26) | the pit of destruction | Douay-Rheims | Ps 54 |
+| viri sanguinum et dolosi (Ps. liv, 27) | bloody and deceitful men | Douay-Rheims; ex insidiis occidere "to kill by lying in wait" | Ps 54 |
