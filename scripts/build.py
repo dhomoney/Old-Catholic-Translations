@@ -107,8 +107,9 @@ def page(title, body, work=PSALMS, depth=0):
     up = "../" * depth
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{html.escape(title)}</title><link rel="stylesheet" href="{up}style.css"></head>'
-            f'<body><main>{body}<footer>{credit_html(work)}</footer></main></body></html>')
+            f'<title>{html.escape(title)}</title><link rel="stylesheet" href="{up}site.css"></head>'
+            f'<body><a class="skip" href="#main">Skip to content</a>'
+            f'<main id="main">{body}<footer>{credit_html(work)}</footer></main></body></html>')
 
 
 def load_unit(lp, ep, work, label, fallback_title):
@@ -190,16 +191,22 @@ def unit_html(p, prev, nxt):
         rows = (f'<div class="row"><div lang="la">{col(p["lat"])}</div>'
                 f'<div lang="en">{col(p["eng"])}</div></div>')
     up = "../" * p["depth"]
-    nav = ('<nav>' + (f'<a href="{prev["slug"]}.html">&larr; {html.escape(prev["label"])}</a>' if prev else "")
-           + f'<a href="{up}index.html">Index</a>'
-           + (f'<a href="{nxt["slug"]}.html">{html.escape(nxt["label"])} &rarr;</a>' if nxt else "") + "</nav>")
-    head = f'<h1>{html.escape(p["etitle"])}</h1><p class="sub">{html.escape(p["ltitle"])}</p>'
+    def step(u, cls, hint):
+        if not u:
+            return ""
+        return (f'<a class="{cls}" href="{u["slug"]}.html"><span class="hint">{hint}</span> '
+                f'<span class="name">{html.escape(u["label"])}</span></a>')
+    nav = ('<nav class="pager" aria-label="Pages">' + step(prev, "prev", "&larr; Previous")
+           + f'<a class="home" href="{up}index.html#{p["work"]}">Contents</a>'
+           + step(nxt, "next", "Next &rarr;") + "</nav>")
+    cols = ('<div class="cols" aria-hidden="true"><span>Latin</span><span>English</span></div>')
+    head = f'<h1>{html.escape(p["etitle"])}</h1><p class="sub" lang="la">{html.escape(p["ltitle"])}</p>'
     notes = ""
     if p["notes"]:
         notes = ('<section class="notes"><h2>Translator\'s notes</h2><ol>' + "".join(
             f'<li id="fn-{html.escape(i)}">[{html.escape(i)}] {md_inline(t)} '
             f'<a href="#r-{html.escape(i)}">&uarr;</a></li>' for i, t in p["notes"]) + "</ol></section>")
-    return page(p["etitle"], nav + head + f'<section class="pair">{rows}</section>' + notes + nav,
+    return page(p["etitle"], nav + head + f'<section class="pair">{cols}{rows}</section>' + notes + nav,
                 p["work"], p["depth"])
 
 
@@ -279,10 +286,11 @@ def main():
     src, out = Path(a.src), Path(a.out)
     shutil.rmtree(out, ignore_errors=True)
     (out / "site").mkdir(parents=True)
-    shutil.copy(ROOT / "site-assets" / "style.css", out / "site" / "style.css")
+    for css in ("style.css", "site.css"):
+        shutil.copy(ROOT / "site-assets" / css, out / "site" / css)
 
     works = collect_works(src)
-    sections = ""
+    sections = toc = ""
     for work, units in works:
         meta = work_meta(work)
         for i, u in enumerate(units):
@@ -294,12 +302,21 @@ def main():
         links = "".join(
             f'<li><a href="{(work + "/") if u["depth"] else ""}{u["slug"]}.html">{html.escape(u["label"])}</a></li>'
             for u in units)
-        sections += (f'<section class="work"><h2>{html.escape(meta["title"])}</h2>'
-                     f'<ul class="idx">{links}</ul>'
-                     f'<p class="dl"><a href="{work}.pdf">PDF</a> &middot; '
-                     f'<a href="{work}.epub">EPUB</a></p></section>')
-    body = (f'<h1>{SITE}</h1><p class="sub">English translations of old Catholic texts, '
-            f'with the Latin beside them.</p>'
+        kind = "psalms" if work == PSALMS else "units"
+        title = html.escape(meta["title"])
+        toc += f'<li><a href="#{work}">{title}</a></li>'
+        downloads = "".join(
+            f'<a class="btn" href="{work}.{ext}" aria-label="Download {title} as {name}">'
+            f'{name} <span aria-hidden="true">&darr;</span></a>'
+            for ext, name in (("pdf", "PDF"), ("epub", "EPUB")))
+        sections += (f'<section class="work" id="{work}"><h2>{title}</h2>'
+                     f'<p class="dl"><span>Download the whole work:</span> {downloads}</p>'
+                     f'<ul class="idx {kind}">{links}</ul>'
+                     f'<p class="top"><a href="#main">Back to top</a></p></section>')
+    if toc:
+        toc = f'<nav class="toc" aria-label="Works"><p>Works</p><ul>{toc}</ul></nav>'
+    body = (f'<header class="masthead"><h1>{SITE}</h1><p class="sub">English translations of old Catholic texts, '
+            f'with the Latin beside them.</p></header>' + toc
             + (sections or "<p>The first texts are in preparation.</p>"))
     (out / "site" / "index.html").write_text(page(SITE, body), encoding="utf-8")
 
