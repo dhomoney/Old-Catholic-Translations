@@ -1177,3 +1177,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | oblatrantes | barking at (us) | | Ps 55 |
 | vota tua (Ps. lv, 12) | vows to thee | Douay-Rheims | Ps 55 |
 | in lumine viventium | in the light of the living | Douay-Rheims | Ps 55 |
+| dubium strictum / latum | strict doubt / wide doubt | | Theologia moralis, Dissertatio |
+| opinio benigna / strictior / rigida sententia | the benign opinion / the stricter opinion / the rigid opinion | | Theologia moralis, Dissertatio |
+| aequalis ponderis / momenti | of equal weight / of equal moment | | Theologia moralis, Dissertatio |
+| extensio legis; legem extendi ad casum | the extension of the law; that the law is extended to the case | comprehendi a lege "to be comprehended by the law" | Theologia moralis, Dissertatio |
+| In dubiis tutior via eligenda est | In doubts the safer way is to be chosen | dubia de facto "doubts of fact" | Theologia moralis, Dissertatio |
+| probat nimis | proveth too much | | Theologia moralis, Dissertatio |
+| libertas manet soluta / in sua possessione | liberty remaineth loose / in its possession | ligamen "bond" | Theologia moralis, Dissertatio |
+| iudicium suspendere, suspensio iudicii | to suspend judgment, suspension of judgment | | Theologia moralis, Dissertatio |
+| licite et honeste operari | to act lawfully and with moral goodness | honestas "moral goodness" | Theologia moralis, Dissertatio |
+| auctor ephemeridum gallicarum | the author of the French journal | | Theologia moralis, Dissertatio |
+| protoplasti | our first parents | | Theologia moralis, Dissertatio |
+| Canus, Ioseph Rocafull, Io. Idelphonsus, Eusebius Amort, Mastrius, Heineccius, Flavianus Ricci, Christian. Lupus, Angles, Isambertus, Corneius, Io. Laurentius Berti | Cano, Joseph Rocafull, John Ildephonsus, Eusebius Amort, Mastrius, Heineccius, Flavian Ricci, Christian Lupus, Angles, Isambert, Cornejo, John Laurence Berti | T. in references "tome" | Theologia moralis, Dissertatio |
