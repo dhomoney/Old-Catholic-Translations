@@ -918,6 +918,27 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | testimonia (Patrum) | testimonies |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
 | de Civit. (Augustine); Enchirid. | *Of the City of God*; the *Enchiridion* |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
 | peccare (argumentum) | to fault | of an argument; side title, n. 16 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| motio antecedens / comitans / subsequens | antecedent / accompanying / subsequent motion | concomitans stays "concomitant" | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| imprimere (voluntati); impressio | to impress (upon); impression |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| distinctus realiter | really distinct |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| imbibitus (in ipso velle) | imbibed |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| habere rationem (auxilii) | to have the nature of | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| verbum *necessitandi* | the word *necessitare* (to necessitate) | as verbum cogendi, 011 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| in re ipsa (admittere) | in the thing itself |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| obsequens (voluntas) | obedient |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| entitas effectrix | effective entity |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| pura motio | pure motion |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| qualitas permanens / transiens | permanent / transient quality |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| difficile mobilis | hard to move | of habit | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| enodare (difficultatem) | to untie |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| non cogit (difficultas) | doth not constrain | cogere of the will stays "to coerce" | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| charitas patriæ | the charity of the heavenly country | as in patria, 001 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| per locum intrinsecum | by an intrinsic place |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| impetus (lapidi impressus) | impetus | of a body thrown | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| instrumentum conjunctum | conjoined instrument |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| influere in (actum) | to flow into | as influxus | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| ejusdem rationis | of the same nature |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| transmutatio (voluntatis) | transmutation | as transmutare, 010 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
