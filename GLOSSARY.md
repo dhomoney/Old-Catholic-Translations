@@ -823,6 +823,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | gratia sanctificans | sanctifying grace | | Suarez, De gratia, Proleg. I, cap. 2 |
 | contritio (the act) | contrition | the Psalm rows keep the Douay-Rheims of each verse | Suarez, De gratia, Proleg. I, cap. 2 |
 | 1 p.; 1. 2; in corp.; ad 2 | Part I; Part I-II; in the body; ad 2 | St. Thomas's *Summa* | Suarez, De gratia, Proleg. I, cap. 2 |
+| vis (agendi, activa) / virtus | force (of acting, active) / virtue | kept apart | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| indifferentia dominativa; eminentia | dominative indifference; eminence |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| carentia (actionis) | lack (of action) | as carentia servitutis, 001 | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| impotentia; potens / impotens | impotence; able / unable |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| velle / nolle | to will / to nill | non velle "not to will" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| actus primus / actus secundus | first act / second act |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| in potentia (passiva, receptiva) esse; potentialitas | to be in (passive, receptive) potency; potentiality | potentia otherwise "power" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| complementum (virtutis) | complement (of virtue) |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| libertas inchoata; inchoatio libertatis | inchoate liberty; inchoation of liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| vis obedientialis | obediential force |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| species (of sight) | species | not "image" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| expeditus (potestas expedita) | ready |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| integer (vis, facultas integra) | entire | integratus "made entire" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| § with cue words (§ *Est autem*, § *Dico ergo*) | left in Latin, italic | the opening words of a cited section; a section named by its matter is translated (§ Against the conclusion, 003) | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| libertas remota / proxima | remote / proximate liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| operari; potentia operativa; operatio | to work; operative power; operation |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| sequela; consequentia | consequence |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| cardo concordiæ | the hinge of the concord | concordia gratiæ cum libero arbitrio "the concord of grace with free will" | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| prius natura quam | prior in nature to |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
