@@ -1250,3 +1250,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | potentia motiva | motive power |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
 | inceptio / perseverantia, continuatio (actus) | beginning / perseverance, continuation (of the act) | morula "little while" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
 | ratio convincit | reason convinceth |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| præmotio (Dei) | premotion | motio prævia "previous motion" | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| concursus simultaneus | simultaneous concurrence | set against concursus prævius | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| concomitans, concomitantia | concomitant, concomitance | voluntas præcedens / concomitans "preceding / concomitant will" | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| petitio principii | a begging of the question |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| subterfugia | subterfuges |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| evitabilis / inevitabilis | avoidable / unavoidable |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| in ordine ad | in order to | as 004 | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| a simili | from a like case |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| si velit | if it will | of the will; quoted words, italic | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| coefficere; coagere | to effect together; to act together with |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| fundamentum (sententiæ) | foundation |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| salvare libertatem | to save liberty |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| Vualden. | Waldensis | Thomas Netter; *Doctrine of the Faith* | Suarez, De gratia, Proleg. I, cap. 3 (008) |
