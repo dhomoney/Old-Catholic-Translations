@@ -1282,3 +1282,22 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | testimonia (Patrum) | testimonies |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
 | de Civit. (Augustine); Enchirid. | *Of the City of God*; the *Enchiridion* |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
 | peccare (argumentum) | to fault | of an argument; side title, n. 16 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| necessitare (voluntatem) | to necessitate | necessitatem inferre "to bring necessity upon" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| præmovere | to premove | as præmotio, 008 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| motus primo primi | first-first motions |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| necessitas absoluta / ex suppositione | absolute necessity / necessity from supposition | conditionata "conditioned" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| quoad individuationem | as to individuation | beside quoad specificationem, 002 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| judicium rationis (indifferens) | (indifferent) judgment of reason | stante judicio "the judgment standing" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| amare / aversari / odisse (objectum) | to love / to turn away from / to hate |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| coarctare (voluntatem) | to straiten |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| inditus, insitus (natura indita) | implanted, inborn |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| sub hac ratione; ratio (actus) spectata | under this aspect; aspect | ratio libertatis stays "the nature of liberty" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| in via (of the will) | on the way | as Ps 22 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| motio prædeterminans | predetermining motion |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| cohibere influxum | to restrain its influx | beside suspendere, 007 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| habitus infusi | infused habits |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| personalitas; deificare; dignificare | personality; to deify; to dignify | of the hypostatic union | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| physice / moraliter (operari) | physically / morally | modus physicus "physical manner" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| Bannez; Cumelius; P. Alvarez, P. Vasquez | Bannez; Cumel; Father Alvarez, Father Vasquez | names as printed; dub. "doubt", concl. "concl.", disput. "disput." | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| de Lib. arb. (Augustine); de Grat. et liber. arbitr. (Bernard) | *Of Free Will*; *Of Grace and Free Will* |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| illatio | inference | inferre "to infer" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
