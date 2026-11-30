@@ -880,6 +880,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | fundamentum (sententiæ) | foundation |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
 | salvare libertatem | to save liberty |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
 | Vualden. | Waldensis | Thomas Netter; *Doctrine of the Faith* | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| probatio (sententiæ) | proof | prima, secunda: "the first proof", "the second" | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| radix / origo (libertatis) | root / origin |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| habitudo (ad potentiam) | relation |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| sinere (potentiam operari) | to suffer | of God letting the power work | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| suavis providentia | sweet providence | as suavis, Ps 33 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| amor beatificus | beatific love |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| in actu exercito | in the act as exercised | as exercite, Liguori | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| ferri in (objectum) | to be borne to | tendere in "to tend to" | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| ad hominem; retorquere (argumentum) | *ad hominem*; to turn back | ad hominem left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| prædeterminare, prædeterminatio | to predetermine, predetermination | as motio prædeterminans, 009 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| eligere / respuere (objectum) | to choose / to refuse | electio "choice", Ps 32 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| præternaturalis; connaturalis | preternatural; connatural |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| potentia obedientialis | obediential power | vis obedientialis "obediential force", 004 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| verbum *cogendi* | the word *cogere* (to coerce) | the Latin word kept where he speaks of the word itself | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| emanatio (actus a potentia) | emanation |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| potentiæ inferiores; sensitivæ; mere naturales | the lower powers; the sensitive; the merely natural |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| testimonia (Patrum) | testimonies |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| de Civit. (Augustine); Enchirid. | *Of the City of God*; the *Enchiridion* |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| peccare (argumentum) | to fault | of an argument; side title, n. 16 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
