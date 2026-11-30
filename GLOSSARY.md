@@ -1347,3 +1347,22 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Nemo est qui possit resistere voluntati tuæ (Esth. xiii, 9) | There is none that can resist thy will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
 | Omnia quæcumque voluit Dominus, fecit (Ps. cxxxiv, 6) | Whatsoever the Lord hath pleased he hath done | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
 | Operatur omnia secundum consilium voluntatis suæ (Ephes. i, 11) | He worketh all things according to the counsel of his will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| immutare / transmutare (voluntatem) | to change / to transmute | mutare "to change" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| efficientia (Dei in voluntatem) | efficiency | efficacia stays "efficacy" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| redarguere (hæreticos) | to convict | refellere "to refute" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| de lege ordinaria | by the ordinary law |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| prædestinare / prædefinire; prædefinitio | to predestinate / to predefine; predefinition | in Suarez; kept apart from prædeterminatio "predetermination" (the Ps 19 row is Bellarmine) | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| prævenire (voluntatem); gratia præveniens | to prevent; preventing grace |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| imperium (Dei) | command | obsequium "obedience" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| libido | lust | Augustine, *Of Free Will* | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| implicatio contradictionis | implication of contradiction |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| infallibilitas; infallibilis effectus | infallibility; infallible effect |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| entitas (actus); modus intrinsecus | entity; intrinsic mode | modus elsewhere "manner" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| in ratione finis / medii | in the nature of an end / of a means | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| præjudicare (libero arbitrio) | to prejudice |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| constanter / consequenter (loqui) | constantly / consistently |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| Concilium Senonense | the Council of Sens | decret. 15 fidei "decree 15 of faith" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| ad Popul. (Chrysostom); ad Damasum, de Fil. prodig. (Jerome) | *To the People*; *to Damasus*, *of the Prodigal Son* |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| Conradus; Marsil.; Almain.; Sot.; Valent.; Cumel.; Alexand. Pesant. | Conradus; Marsilius; Almain; Soto; Valentia; Cumel; Alexander Pesantius | Palac. is left abbreviated | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| opuscula (Cumel) | the little Works | as Opusculum, Homo apostolicus | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| discurs.; punct.; conclus. | discourse; point; conclusion | in references | Suarez, De gratia, Proleg. I, cap. 4 (010) |
