@@ -1189,3 +1189,20 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | auctor ephemeridum gallicarum | the author of the French journal | | Theologia moralis, Dissertatio |
 | protoplasti | our first parents | | Theologia moralis, Dissertatio |
 | Canus, Ioseph Rocafull, Io. Idelphonsus, Eusebius Amort, Mastrius, Heineccius, Flavianus Ricci, Christian. Lupus, Angles, Isambertus, Corneius, Io. Laurentius Berti | Cano, Joseph Rocafull, John Ildephonsus, Eusebius Amort, Mastrius, Heineccius, Flavian Ricci, Christian Lupus, Angles, Isambert, Cornejo, John Laurence Berti | T. in references "tome" | Theologia moralis, Dissertatio |
+| ne disperdas / ne corrumpas / ne perdas (Ps. lvi, title) | destroy not / corrupt not / destroy not | Douay-Rheims for the first; Latin kept beside each | Ps 56 |
+| ut purgaret ventrem (I Kings xxiv) | to ease nature | Douay-Rheims | Ps 56 |
+| confidentia / fiducia | trust | confidit "trusteth" (Ps. lvi, 1) | Ps 56 |
+| donec transeat iniquitas | until iniquity pass away | Douay-Rheims | Ps 56 |
+| velamentum alarum | the covert of (thy) wings | Douay-Rheims, Ps. lxii, 8 | Ps 56 |
+| milvus | the kite | | Ps 56 |
+| benefecit mihi / ulcisci | hath done good to me / to avenge | Douay-Rheims; ultio "vengeance", ultor "avenger" | Ps 56 |
+| dedit in opprobrium conculcantes me | he hath made them a reproach that trod upon me | Douay-Rheims; probris exponere "to expose to reproaches" | Ps 56 |
+| catuli leonum / leunculi | young lions | Douay-Rheims | Ps 56 |
+| dormivi conturbatus | I slept troubled | Douay-Rheims; æstuans "in a heat", ferocientium "raging" | Ps 56 |
+| detractio / calumnia | detraction / calumny | detractores "detractors" | Ps 56 |
+| arma et sagittæ / lanceæ / jacula | weapons and arrows / lances / darts | Douay-Rheims for the first | Ps 56 |
+| incurvaverunt animam meam | they bowed down my soul | Douay-Rheims; incurvus "bowed down" | Ps 56 |
+| psalmum dicam (Ps. lvi, 10, 12) | (I will) rehearse a psalm; I will sing a psalm | Douay-Rheims | Ps 56 |
+| exurge, gloria mea ... exurgam diluculo | arise, O my glory ... I will arise early | Douay-Rheims; summo mane "at earliest morning" | Ps 56 |
+| psalterium et cithara | psaltery and harp | Douay-Rheims | Ps 56 |
+| in populis / in gentibus (Ps. lvi, 12) | among the people / among the nations | Douay-Rheims; ex gentibus "from the Gentiles" | Ps 56 |
