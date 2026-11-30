@@ -1225,3 +1225,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sequela; consequentia | consequence |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
 | cardo concordiæ | the hinge of the concord | concordia gratiæ cum libero arbitrio "the concord of grace with free will" | Suarez, De gratia, Proleg. I, cap. 2 (005) |
 | prius natura quam | prior in nature to |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| in sensu composito / in sensu diviso | in the composite sense / in the divided sense | divisim "dividedly", sigillatim "singly" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| prærequisita (ad agendum); requisita | prerequisites (for acting); requisites | positis omnibus prærequisitis "all the prerequisites being posited"; stantibus "standing" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| concursus prævius | previous concurrence | concurrere "to concur" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| descriptio / definitio | description / definition | kept apart; definitum "the thing defined" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| limitatio, limitare | limitation, to limit |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| Magister (Sententiarum) | the Master | Peter Lombard; "in 2, dist. 25" of his own work is "in Book II", of a commentator "on Book II" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| Nominales | Nominalists |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| particula | particle | a clause of a definition | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| facultas ad utrumlibet | faculty to either side | as "to either side", 003 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| dominus suorum actuum | master of his acts | of man; domina "mistress" of the will | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| causæ secundæ / prima causa | second causes / the first cause |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| inamissibilis | inamissible |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| internum (dominium) / intrinseca (vis) | inward / intrinsic | as 001 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| pronuntiata | things pronounced | side title, n. 5 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
