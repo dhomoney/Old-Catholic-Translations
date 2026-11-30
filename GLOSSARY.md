@@ -1206,3 +1206,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | exurge, gloria mea ... exurgam diluculo | arise, O my glory ... I will arise early | Douay-Rheims; summo mane "at earliest morning" | Ps 56 |
 | psalterium et cithara | psaltery and harp | Douay-Rheims | Ps 56 |
 | in populis / in gentibus (Ps. lvi, 12) | among the people / among the nations | Douay-Rheims; ex gentibus "from the Gentiles" | Ps 56 |
+| vis (agendi, activa) / virtus | force (of acting, active) / virtue | kept apart | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| indifferentia dominativa; eminentia | dominative indifference; eminence |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| carentia (actionis) | lack (of action) | as carentia servitutis, 001 | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| impotentia; potens / impotens | impotence; able / unable |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| velle / nolle | to will / to nill | non velle "not to will" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| actus primus / actus secundus | first act / second act |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| in potentia (passiva, receptiva) esse; potentialitas | to be in (passive, receptive) potency; potentiality | potentia otherwise "power" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| complementum (virtutis) | complement (of virtue) |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| libertas inchoata; inchoatio libertatis | inchoate liberty; inchoation of liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| vis obedientialis | obediential force |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| species (of sight) | species | not "image" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| expeditus (potestas expedita) | ready |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| integer (vis, facultas integra) | entire | integratus "made entire" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| § with cue words (§ *Est autem*, § *Dico ergo*) | left in Latin, italic | the opening words of a cited section; a section named by its matter is translated (§ Against the conclusion, 003) | Suarez, De gratia, Proleg. I, cap. 2 (004) |
