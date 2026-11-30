@@ -1,6 +1,6 @@
 # PSALM LV.
 
-<!-- Translated from latin/psalm-055.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 87266c5). Source: bellermine-on-psalms-1.pdf, PDF pp. 374-377 (printed pp. 363-366). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-055.md (Scribe branch agent/mose-scribe--mwp7hse4, commit e322835). Source: bellermine-on-psalms-1.pdf, PDF pp. 374-377 (printed pp. 363-366). Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 363 (PDF 374) -->
 
@@ -38,7 +38,7 @@ Not Saul alone, but all his servants persecuted David, and strove to crush him. 
 
 **3. FROM THE HEIGHT OF THE DAY I SHALL FEAR: BUT I WILL TRUST IN THEE.**
 
-Here the Hebrew and the Greek vary; for in the Hebrew the height is joined with the verse above, in this manner: *Multi bellantes adversum me altissime* (Many that make war against me most highly); and then followeth another verse: *Deum timebo, ego in Deo confidam* (I will fear God, I will trust in God). But about this division of the Jews we trouble ourselves little, since in the ancient text there was no division. In the Greek copies a negation is added, in this manner: "From the height of the day I shall *not* fear;" and so also readeth St. Hilary. But St. Jerome approveth our reading in his epistle *to Sunia and Fretella,* where he saith that the negation is superadded; and in his commentary on this Psalm he explaineth both readings. The sense therefore is: Although I have so many enemies, yet I will not fear from them, but "from the height of the day I shall fear," that is, I shall fear from the divine judgments, which proceed from the highest light, such as is at noonday, which light pierceth all things, even the inmost parts of hearts; but with fear I will join hope also: for I, who shall fear from the height of thy light, will at the same time also trust in thy mercy and goodness.
+Here the Hebrew and the Greek vary; for in the Hebrew the height is joined with the verse above, in this manner: *Multi bellantes adversum me altissime* (Many that make war against me, O most High); and then followeth another verse: *Deum timebo, ego in Deo confidam* (I will fear God, I will trust in God). But about this division of the Jews we trouble ourselves little, since in the ancient text there was no division. In the Greek copies a negation is added, in this manner: "From the height of the day I shall *not* fear;" and so also readeth St. Hilary. But St. Jerome approveth our reading in his epistle *to Sunia and Fretella,* where he saith that the negation is superadded; and in his commentary on this Psalm he explaineth both readings. The sense therefore is: Although I have so many enemies, yet I will not fear from them, but "from the height of the day I shall fear," that is, I shall fear from the divine judgments, which proceed from the highest light, such as is at noonday, which light pierceth all things, even the inmost parts of hearts; but with fear I will join hope also: for I, who shall fear from the height of thy light, will at the same time also trust in thy mercy and goodness.
 
 [Margin: Verse 4.]
 
@@ -98,7 +98,7 @@ We have expounded this verse: for it is altogether the same with the fourth vers
 
 **12. IN ME, O GOD, ARE VOWS TO THEE, WHICH I WILL PAY, PRAISES TO THEE.**
 
-For all these things he promiseth that he will pay the vows of praises conceived in tribulation. "In me," saith he, "are vows to thee," that is, they are in my memory, or are kept with me in my inmost heart, that they fall not out, "vows to thee," that is, promises made to thee by me. "Which I will pay, praises to thee," that is, *which vows I will pay,* namely vows of praises and of thanksgiving, or, which vows contain praises to be continually sung to thee by me.
+For all these benefits he promiseth that he will pay the vows of praises conceived in tribulation. "In me," saith he, "are vows to thee," that is, they are in my memory, or are kept with me in my inmost heart, that they fall not out, "vows to thee," that is, promises made to thee by me. "Which I will pay, praises to thee," that is, *which vows I will pay,* namely vows of praises and of thanksgiving, or, which vows contain praises to be continually sung to thee by me.
 
 [Margin: Verse 13.]
 
