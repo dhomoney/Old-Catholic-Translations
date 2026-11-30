@@ -1322,3 +1322,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | influere in (actum) | to flow into | as influxus | Suarez, De gratia, Proleg. I, cap. 5 (012) |
 | ejusdem rationis | of the same nature |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
 | transmutatio (voluntatis) | transmutation | as transmutare, 010 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| rapere secum (voluntatem) | to carry away with itself | secum ferre "to carry with it" | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| virtus (voluntatis) finita; vincere, superare | finite virtue; to overcome |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| gravitas (lapidis) | gravity | impetus "impetus", 012 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| incompossibilis | incompossible |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| quasi ligata (potestas) | as it were bound |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| effective / formaliter (immutari) | effectively / formally |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| dicere habitudinem ad | to bespeak a relation to | habitudo "relation", 011 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| obiter | by the way |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| extrahere (ab indifferentia) | to draw out of |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| qualitas inhærens | inhering quality |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| informare (voluntatem); informatio | to inform; informing |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| in genere causæ efficientis | in the genus of efficient cause |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| se solo (operari) | by himself alone |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| pondus (et efficacia) | weight |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| gratia habitualis | habitual grace |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| verisimilis | likely |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| instrumentum creationis | instrument of creation |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| supernaturalis (concursus) | supernatural |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| decretum (voluntatis Dei) | decree | as Ps 2 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| ad extra (effectus) | *ad extra* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Sapiens | the Wise Man | of Solomon, *Prov.* | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Cor Regis in manu Dei est, et quocumque voluerit, vertet illud (Prov. xxi, 1) | The heart of the king is in the hand of God, and whithersoever he will, he shall turn it | Douay-Rheims where the words agree; note gives the Vulgate (Domini, inclinabit) | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Nemo est qui possit resistere voluntati tuæ (Esth. xiii, 9) | There is none that can resist thy will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Omnia quæcumque voluit Dominus, fecit (Ps. cxxxiv, 6) | Whatsoever the Lord hath pleased he hath done | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Operatur omnia secundum consilium voluntatis suæ (Ephes. i, 11) | He worketh all things according to the counsel of his will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
