@@ -1239,3 +1239,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | inamissibilis | inamissible |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
 | internum (dominium) / intrinseca (vis) | inward / intrinsic | as 001 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
 | pronuntiata | things pronounced | side title, n. 5 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| influxus (suspendere influxum) | influx |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| motio (voluntatis) | motion | motus gratiæ excitantis "the motions of exciting grace" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| componere (cessationem cum prærequisitis) | to compound (with) | as sensus compositus | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| reducere ad actum / in actum | to reduce to act / into act |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| actus indeliberati | indeliberate acts | as 001 | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| continere actum | to contain the act | kept apart from sustinere "to hold back" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| sua sponte | of its own accord |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| bruta | brutes |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| potentia motiva | motive power |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| inceptio / perseverantia, continuatio (actus) | beginning / perseverance, continuation (of the act) | morula "little while" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| ratio convincit | reason convinceth |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
