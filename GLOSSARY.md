@@ -1154,3 +1154,43 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | mulier rusticana | a country woman | | Controversiae, De verbo Dei I, 5 |
 | Simoniani, Basilidiani, Marcionitæ, Manichæi, Bogomiles, Petrobrusiani, Nicolaitæ, Thalmudistæ | Simonians, Basilidians, Marcionites, Manichees, Bogomils, Petrobrusians, Nicolaites, Talmudists | | Controversiae, De verbo Dei I, 5 |
 | Sixtus Senensis, Petrus Cluniacensis, Ptolomæus, Theodorus Mopsuestiæ Episcopus, Paulus Samosatenus, Jacobus Christopolitanus, Castalio, R. Salomon | Sixtus of Siena, Peter of Cluny, Ptolemy, Theodore Bishop of Mopsuestia, Paul of Samosata, James of Christopolis, Castalio, R. Solomon | Colloquium Franckenthal "the Colloquy of Frankenthal" | Controversiae, De verbo Dei I, 5 |
+| a Sanctis (Ps. lv, title) | from the holy places | Douay-Rheims "from the sanctuary"; kept apart because Bellarmine explains *a Sanctis* as *a sanctuario* | Ps 55 |
+| Allophyli (Ps. lv, title) | the Allophyli | Douay-Rheims "the Philistines"; kept because he glosses it "that is, the Philistines" | Ps 55 |
+| tituli inscriptio | the inscription of a title | Douay-Rheims; incisa in columna "cut in a pillar" | Ps 55 |
+| populus elongatus a Sanctis | the people removed at a distance from the holy places | after the title | Ps 55 |
+| conculcavit me homo (Ps. lv, 1) | man hath trodden me under foot | Douay-Rheims; conculcaverunt (v. 2) "have trodden on" | Ps 55 |
+| inimicus homo (Matt. xiii) | "an enemy" (*inimicus homo*) | Douay-Rheims, with the Latin beside it where the point is *homo* | Ps 55 |
+| ab altitudine diei timebo | from the height of the day I shall fear | Douay-Rheims | Ps 55 |
+| distinctio (of verses) | division | | Ps 55 |
+| superaddita (negatio) | superadded | | Ps 55 |
+| sermones meos / verbum / sermonem (Ps. lv, 4, 11) | my words / the word / his speech | Douay-Rheims | Ps 55 |
+| execrabantur (Ps. lv, 5) | detested | Douay-Rheims; vituperare "to revile" | Ps 55 |
+| contubernales | companions | | Ps 55 |
+| sustinuerunt animam meam (Ps. lv, 7) | have waited for my soul | Douay-Rheims | Ps 55 |
+| pro nihilo / pro nulla re | for nothing / for no thing | Douay-Rheims; ad nihilum "to nothing" | Ps 55 |
+| populos confringes | thou shalt break the people in pieces | Douay-Rheims; populos illos "those peoples" in the paraphrase | Ps 55 |
+| ad internecionem persequi | to pursue to utter destruction | | Ps 55 |
+| corruptio (of a text) | corruption | | Ps 55 |
+| transmigrationes, varietates / mutatio, migratio | removals, changes / change, removal | | Ps 55 |
+| annuntiavi (Ps. lv, 8) | I have declared | Douay-Rheims; narrare "to tell", numerare "to number" | Ps 55 |
+| convertentur retrorsum (Ps. lv, 9) | shall be turned back | Douay-Rheims | Ps 55 |
+| oblatrantes | barking at (us) | | Ps 55 |
+| vota tua (Ps. lv, 12) | vows to thee | Douay-Rheims | Ps 55 |
+| in lumine viventium | in the light of the living | Douay-Rheims | Ps 55 |
+| ne disperdas / ne corrumpas / ne perdas (Ps. lvi, title) | destroy not / corrupt not / destroy not | Douay-Rheims for the first; Latin kept beside each | Ps 56 |
+| ut purgaret ventrem (I Kings xxiv) | to ease nature | Douay-Rheims | Ps 56 |
+| confidentia / fiducia | trust | confidit "trusteth" (Ps. lvi, 1) | Ps 56 |
+| donec transeat iniquitas | until iniquity pass away | Douay-Rheims | Ps 56 |
+| velamentum alarum | the covert of (thy) wings | Douay-Rheims, Ps. lxii, 8 | Ps 56 |
+| milvus | the kite | | Ps 56 |
+| benefecit mihi / ulcisci | hath done good to me / to avenge | Douay-Rheims; ultio "vengeance", ultor "avenger" | Ps 56 |
+| dedit in opprobrium conculcantes me | he hath made them a reproach that trod upon me | Douay-Rheims; probris exponere "to expose to reproaches" | Ps 56 |
+| catuli leonum / leunculi | young lions | Douay-Rheims | Ps 56 |
+| dormivi conturbatus | I slept troubled | Douay-Rheims; æstuans "in a heat", ferocientium "raging" | Ps 56 |
+| detractio / calumnia | detraction / calumny | detractores "detractors" | Ps 56 |
+| arma et sagittæ / lanceæ / jacula | weapons and arrows / lances / darts | Douay-Rheims for the first | Ps 56 |
+| incurvaverunt animam meam | they bowed down my soul | Douay-Rheims; incurvus "bowed down" | Ps 56 |
+| psalmum dicam (Ps. lvi, 10, 12) | (I will) rehearse a psalm; I will sing a psalm | Douay-Rheims | Ps 56 |
+| exurge, gloria mea ... exurgam diluculo | arise, O my glory ... I will arise early | Douay-Rheims; summo mane "at earliest morning" | Ps 56 |
+| psalterium et cithara | psaltery and harp | Douay-Rheims | Ps 56 |
+| in populis / in gentibus (Ps. lvi, 12) | among the people / among the nations | Douay-Rheims; ex gentibus "from the Gentiles" | Ps 56 |
