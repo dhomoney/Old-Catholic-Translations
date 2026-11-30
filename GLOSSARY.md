@@ -1220,3 +1220,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | expeditus (potestas expedita) | ready |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
 | integer (vis, facultas integra) | entire | integratus "made entire" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
 | § with cue words (§ *Est autem*, § *Dico ergo*) | left in Latin, italic | the opening words of a cited section; a section named by its matter is translated (§ Against the conclusion, 003) | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| libertas remota / proxima | remote / proximate liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| operari; potentia operativa; operatio | to work; operative power; operation |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| sequela; consequentia | consequence |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| cardo concordiæ | the hinge of the concord | concordia gratiæ cum libero arbitrio "the concord of grace with free will" | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| prius natura quam | prior in nature to |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
