@@ -1426,3 +1426,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | retractare (judicia) | to review |  | Ps 57 |
 | deliciæ (Apoc. xviii, 7) | delicacies | Douay-Rheims; lascivire "to wanton" | Ps 57 |
 | hæresiarchæ | heresiarchs |  | Ps 57 |
+| eripe me / libera me (Ps. lviii, 2) | deliver me / defend me | Douay-Rheims | Ps 58 |
+| ceperunt animam meam / venati sunt / insidiati sunt | they have caught my soul / they have hunted / they have lain in wait for | Douay-Rheims for the first; comprehendere "to seize" | Ps 58 |
+| cucurri et direxi (Ps. lviii, 5) | I have run, and directed my steps | Douay-Rheims; dirigere cursum "to direct one's course" | Ps 58 |
+| Deus virtutum (Ps. lviii, 6) | the God of hosts | Douay-Rheims; exercituum "of armies"; Latin beside it where the word is explained | Ps 58 |
+| intende ad visitandas omnes gentes | attend to visit all the nations | Douay-Rheims; visitatio "visitation" | Ps 58 |
+| convertentur ad vesperam; circuibunt civitatem (Ps. lviii, 7, 15) | they shall return at evening; shall go round about the city | Douay-Rheims; conversio (Judæorum) "conversion", reversio "return" | Ps 58 |
+| deridebis / ad nihilum deduces / subsannabis / pro nihilo duces | thou shalt laugh at / bring to nothing / scoff at / account as nothing | Douay-Rheims for the first two; pro nihilo reputari "to be accounted as nothing" | Ps 58 |
+| susceptor (Ps. lviii, 10, 17, 18) | protector / support / defence | Douay-Rheims of each verse; suscipere protegendum "to take up to be protected" | Ps 58 |
+| misericordia ejus præveniet me (Ps. lviii, 11) | his mercy shall prevent me | Douay-Rheims, Latin beside it and a note, as the Ps 17 row | Ps 58 |
+| ostendet mihi super inimicos meos; ne quando obliviscantur populi mei (Ps. lviii, 12) | shall let me see over my enemies; lest at any time my people forget | Douay-Rheims; Bellarmine takes populi mei as the thing forgotten (note) | Ps 58 |
+| disperge / depone (Ps. lviii, 12) | scatter / bring down | Douay-Rheims; dispersio "scattering", dissipatio "dispersion" | Ps 58 |
+| delictum oris; comprehendantur in superbia sua (Ps. lviii, 13) | the sin of their mouth; let them be taken in their pride | Douay-Rheims | Ps 58 |
+| execratio et mendacium; annuntiabuntur in consummatione (Ps. lviii, 13-14) | cursing and lying; they shall be talked of, when they are consumed | Douay-Rheims; consummatio in the commentary "consummation" (note); execratio there "curse" | Ps 58 |
+| exultabo / exaltabo (Ps. lviii, 17) | will extol (verse, Douay-Rheims) / I will rejoice / I will exalt | note at the verse | Ps 58 |
+| adjutor meus / fortitudo mea (Ps. lviii, 18) | my helper / my strength | Douay-Rheims | Ps 58 |
+| servire (nemini servivisse) | to be a slave to | of the Jews, John viii | Ps 58 |
+| æmuli | rivals |  | Ps 58 |
+| in universum / generatim (concionari, explicari) | in general | in universum respuere "to reject altogether" (Controversiae) | Ps 58 |
