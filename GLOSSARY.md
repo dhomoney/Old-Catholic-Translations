@@ -1314,6 +1314,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | mulier rusticana | a country woman | | Controversiae, De verbo Dei I, 5 |
 | Simoniani, Basilidiani, Marcionitæ, Manichæi, Bogomiles, Petrobrusiani, Nicolaitæ, Thalmudistæ | Simonians, Basilidians, Marcionites, Manichees, Bogomils, Petrobrusians, Nicolaites, Talmudists | | Controversiae, De verbo Dei I, 5 |
 | Sixtus Senensis, Petrus Cluniacensis, Ptolomæus, Theodorus Mopsuestiæ Episcopus, Paulus Samosatenus, Jacobus Christopolitanus, Castalio, R. Salomon | Sixtus of Siena, Peter of Cluny, Ptolemy, Theodore Bishop of Mopsuestia, Paul of Samosata, James of Christopolis, Castalio, R. Solomon | Colloquium Franckenthal "the Colloquy of Frankenthal" | Controversiae, De verbo Dei I, 5 |
+| De consensu Evangelistarum | *Of the Agreement of the Evangelists* | Augustine; consensio "agreement" (row De verbo Dei I, 2) | Controversiae, De verbo Dei I, 6 |
+| Contra Faustum; in Julianum; De centum hæresibus; De Scripturæ et Ecclesiæ auctoritate; Septiceps; de præscriptione adversus hæreticos; de utilitate credendi; De locis Theologicis | *Against Faustus*; *Against Julian*; *Of a Hundred Heresies*; *Of the Authority of Scripture and of the Church*; the *Seven-headed*; *Of Prescription against Heretics*; *Of the Profit of Believing*; *Of Theological Places* | titles, in italics | Controversiae, De verbo Dei I, 6 |
+| auctor est / teste (Augustino) | is our authority / as (Augustine) witnesseth | testes sunt "the witnesses are" | Controversiae, De verbo Dei I, 6 |
+| commenta / confictæ narrationes | fictions / feigned narrations |  | Controversiae, De verbo Dei I, 6 |
+| contestatio (sæculorum) | attestation |  | Controversiae, De verbo Dei I, 6 |
+| fides (librorum, litterarum) | credit | fidem habere "to give credit" | Controversiae, De verbo Dei I, 6 |
+| lapsus memoriæ; memoria labi | a slip of memory; to slip in memory | error "error"; dormitare "to nod" | Controversiae, De verbo Dei I, 6 |
+| officiosum mendacium | an officious lie | falsitas "falsehood" | Controversiae, De verbo Dei I, 6 |
+| dictitante Spiritu sancto | at the dictation of the Holy Ghost | sancto Spiritu also "Holy Ghost" | Controversiae, De verbo Dei I, 6 |
+| quatuor animantia (Homo, Leo, Vitulus, Aquila) | the four living creatures (the Man, the Lion, the Calf, the Eagle) | as animantia, Ps 8 | Controversiae, De verbo Dei I, 6 |
+| reditus ab inferis | the return from hell | inferi "hell" (Ps 1) | Controversiae, De verbo Dei I, 6 |
+| Alogiani sive Alogi, Ebionitæ, Helcheseitæ, Anomœi, Henriciani | Alogians or Alogi, Ebionites, Helcesaites, Anomœans, Henricians | Petrobusiani (misprint) "Petrobrusians" with a note | Controversiae, De verbo Dei I, 6 |
+| Faustus Manichæus, Mahumetes Pseudopropheta, Otho Brunfelsius, Joannes Cochlæus, Ebion, Cerinthus, Cerdo, Tatianus, Eucherius, Hieremias, Zacharias, Micheas | Faustus the Manichee, Mahomet the False Prophet, Otho Brunfels, John Cochlæus, Ebion, Cerinthus, Cerdo, Tatian, Eucherius, Jeremias, Zacharias, Micheas | Prophets in the Douay-Rheims forms | Controversiae, De verbo Dei I, 6 |
 | a Sanctis (Ps. lv, title) | from the holy places | Douay-Rheims "from the sanctuary"; kept apart because Bellarmine explains *a Sanctis* as *a sanctuario* | Ps 55 |
 | Allophyli (Ps. lv, title) | the Allophyli | Douay-Rheims "the Philistines"; kept because he glosses it "that is, the Philistines" | Ps 55 |
 | tituli inscriptio | the inscription of a title | Douay-Rheims; incisa in columna "cut in a pillar" | Ps 55 |
