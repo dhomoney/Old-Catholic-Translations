@@ -1366,3 +1366,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | auctor ephemeridum gallicarum | the author of the French journal | | Theologia moralis, Dissertatio |
 | protoplasti | our first parents | | Theologia moralis, Dissertatio |
 | Canus, Ioseph Rocafull, Io. Idelphonsus, Eusebius Amort, Mastrius, Heineccius, Flavianus Ricci, Christian. Lupus, Angles, Isambertus, Corneius, Io. Laurentius Berti | Cano, Joseph Rocafull, John Ildephonsus, Eusebius Amort, Mastrius, Heineccius, Flavian Ricci, Christian Lupus, Angles, Isambert, Cornejo, John Laurence Berti | T. in references "tome" | Theologia moralis, Dissertatio |
+| principium directum / reflexum | direct / reflex principle |  | Theologia moralis, Dissertatio (008) |
+| probabilioristae | probabiliorists | beside probabilistae | Theologia moralis, Dissertatio (008) |
+| libellus (Patutii) | pamphlet |  | Theologia moralis, Dissertatio (008) |
+| p. Lector | the Fr. Lector | Patuzzi; p. before a name is "Fr." | Theologia moralis, Dissertatio (008) |
+| statera, libra / lanx / onus, pondus | balance / scale / burden, weight | in aequilibrio "in equilibrium" | Theologia moralis, Dissertatio (008) |
+| domini Ballerini; episcopus Abelly; s. Greg. Nazianz.; Hugo s. Victoris | Messrs. Ballerini; Bishop Abelly; St. Gregory Nazianzen; Hugh of St. Victor |  | Theologia moralis, Dissertatio (008) |
+| in actu primo / secundo (lex obligat) | in the first / second act | actualiter "actually" | Theologia moralis, Dissertatio (008) |
+| Italian quotations | kept as printed, the English after them in brackets | as Lambertini in no. 65 (006) | Theologia moralis, Dissertatio (008) |
+| convincitur (Aug. Ep. 54) | is proved | convicti "convinced" | Theologia moralis, Dissertatio (008) |
