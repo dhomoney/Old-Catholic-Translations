@@ -1252,7 +1252,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | probabilistae / antiprobabilistae | probabilists / antiprobabilists | | Theologia moralis, Dissertatio |
 | aeque, aequaliter probabilis | equally probable | praeponderantia "preponderance"; excessus "excess" | Theologia moralis, Dissertatio |
 | promulgare, promulgatio | to promulgate, promulgation | | Theologia moralis, Dissertatio |
-| obligare / ligare / obstringere | to oblige / to bind / to bind | lex a ligando "law is so called from binding" (note at the first place) | Theologia moralis, Dissertatio |
+| obligare / ligare / obstringere | to oblige / to bind / to bind | lex a ligando: from 008 on "*lex* (law) is so called from *ligando* (binding)", the Latin words upright inside an italic quotation (Jo, 008); 006 and 007 have "law is so called from binding" with a note at the first place | Theologia moralis, Dissertatio |
 | vis, virtus obligandi | the force of obliging | vigor legis "vigour of law" | Theologia moralis, Dissertatio |
 | ratio legis; sub ratione boni; secundum rationem communem | the nature of law; under the aspect of good; according to its common aspect | | Theologia moralis, Dissertatio |
 | scientia / cognitio / notitia (praecepti) | knowledge / cognition / notice | kept apart: he opposes scientia to opinio | Theologia moralis, Dissertatio |
