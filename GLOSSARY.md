@@ -1092,7 +1092,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | probabilistae / antiprobabilistae | probabilists / antiprobabilists | | Theologia moralis, Dissertatio |
 | aeque, aequaliter probabilis | equally probable | praeponderantia "preponderance"; excessus "excess" | Theologia moralis, Dissertatio |
 | promulgare, promulgatio | to promulgate, promulgation | | Theologia moralis, Dissertatio |
-| obligare / ligare / obstringere | to oblige / to bind / to bind | lex a ligando "law is so called from binding" (note at the first place) | Theologia moralis, Dissertatio |
+| obligare / ligare / obstringere | to oblige / to bind / to bind | lex a ligando: from 008 on "*lex* (law) is so called from *ligando* (binding)", the Latin words upright inside an italic quotation (Jo, 008); 006 and 007 have "law is so called from binding" with a note at the first place | Theologia moralis, Dissertatio |
 | vis, virtus obligandi | the force of obliging | vigor legis "vigour of law" | Theologia moralis, Dissertatio |
 | ratio legis; sub ratione boni; secundum rationem communem | the nature of law; under the aspect of good; according to its common aspect | | Theologia moralis, Dissertatio |
 | scientia / cognitio / notitia (praecepti) | knowledge / cognition / notice | kept apart: he opposes scientia to opinio | Theologia moralis, Dissertatio |
@@ -1366,3 +1366,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Conradus; Marsil.; Almain.; Sot.; Valent.; Cumel.; Alexand. Pesant. | Conradus; Marsilius; Almain; Soto; Valentia; Cumel; Alexander Pesantius | Palac. is left abbreviated | Suarez, De gratia, Proleg. I, cap. 4 (010) |
 | opuscula (Cumel) | the little Works | as Opusculum, Homo apostolicus | Suarez, De gratia, Proleg. I, cap. 4 (010) |
 | discurs.; punct.; conclus. | discourse; point; conclusion | in references | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| principium directum / reflexum | direct / reflex principle |  | Theologia moralis, Dissertatio (008) |
+| probabilioristae | probabiliorists | beside probabilistae | Theologia moralis, Dissertatio (008) |
+| libellus (Patutii) | pamphlet |  | Theologia moralis, Dissertatio (008) |
+| p. Lector | the Fr. Lector | Patuzzi; p. before a name is "Fr." | Theologia moralis, Dissertatio (008) |
+| statera, libra / lanx / onus, pondus | balance / scale / burden, weight | in aequilibrio "in equilibrium" | Theologia moralis, Dissertatio (008) |
+| domini Ballerini; episcopus Abelly; s. Greg. Nazianz.; Hugo s. Victoris | Messrs. Ballerini; Bishop Abelly; St. Gregory Nazianzen; Hugh of St. Victor |  | Theologia moralis, Dissertatio (008) |
+| in actu primo / secundo (lex obligat) | in the first / second act | actualiter "actually" | Theologia moralis, Dissertatio (008) |
+| Italian quotations | kept as printed, the English after them in brackets | as Lambertini in no. 65 (006) | Theologia moralis, Dissertatio (008) |
+| convincitur (Aug. Ep. 54) | is proved | convicti "convinced" | Theologia moralis, Dissertatio (008) |
