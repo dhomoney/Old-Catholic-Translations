@@ -1375,3 +1375,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in actu primo / secundo (lex obligat) | in the first / second act | actualiter "actually" | Theologia moralis, Dissertatio (008) |
 | Italian quotations | kept as printed, the English after them in brackets | as Lambertini in no. 65 (006) | Theologia moralis, Dissertatio (008) |
 | convincitur (Aug. Ep. 54) | is proved | convicti "convinced" | Theologia moralis, Dissertatio (008) |
+| lex aeterna / naturalis; participatio legis aeternae | the eternal / natural law; a participation of the eternal law | participari "to be participated" | Theologia moralis, Dissertatio (009) |
+| propria lex | a proper law | vera et propria ratio legis "the true and proper nature of law" | Theologia moralis, Dissertatio (009) |
+| divulgatio (legis) | the divulging (of the law) | set against promulgatio | Theologia moralis, Dissertatio (009) |
+| regula propinqua / proxima | near / proximate rule | kept apart | Theologia moralis, Dissertatio (009) |
+| ex defectu termini | from defect of term | ex defectu virtutis "from defect of force" | Theologia moralis, Dissertatio (009) |
+| intimare (legem) | to intimate |  | Theologia moralis, Dissertatio (009) |
+| forum externum | the external forum |  | Theologia moralis, Dissertatio (009) |
+| instat | presseth | of an adversary renewing his objection | Theologia moralis, Dissertatio (009) |
+| Aravius, Fr. de Aravio; Thes. nov. utr. theol.; de mor. | Aravius, Fr. de Aravio; *Thes. nov. utr. theol.*; *de mor.* | left as printed: the expansion is not established | Theologia moralis, Dissertatio (009) |
+| Duvallius, Lud. Montesino, Greg. Martin., Tournely Continuator, Caietanus, Tapia, Cuniliati | Du Val, Louis Montesinos, Gregory Martinez, the Continuator of Tournely, Cajetan, Tapia, Cuniliati | Lud. Lorichius is kept as printed (note in 009) | Theologia moralis, Dissertatio (009) |
