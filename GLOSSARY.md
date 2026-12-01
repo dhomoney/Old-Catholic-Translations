@@ -1409,3 +1409,20 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | reditus ab inferis | the return from hell | inferi "hell" (Ps 1) | Controversiae, De verbo Dei I, 6 |
 | Alogiani sive Alogi, Ebionitæ, Helcheseitæ, Anomœi, Henriciani | Alogians or Alogi, Ebionites, Helcesaites, Anomœans, Henricians | Petrobusiani (misprint) "Petrobrusians" with a note | Controversiae, De verbo Dei I, 6 |
 | Faustus Manichæus, Mahumetes Pseudopropheta, Otho Brunfelsius, Joannes Cochlæus, Ebion, Cerinthus, Cerdo, Tatianus, Eucherius, Hieremias, Zacharias, Micheas | Faustus the Manichee, Mahomet the False Prophet, Otho Brunfels, John Cochlæus, Ebion, Cerinthus, Cerdo, Tatian, Eucherius, Jeremias, Zacharias, Micheas | Prophets in the Douay-Rheims forms | Controversiae, De verbo Dei I, 6 |
+| si vere utique justitiam loquimini (Ps. lvii, 2) | if in very deed you speak justice | Douay-Rheims; vere "truly" in the commentary | Ps 57 |
+| concinnant / appendunt / connectunt (Ps. lvii, 3) | forge / hang / knit together | Douay-Rheims for the first; concinnare dolum "to forge a deceit" | Ps 57 |
+| peccatores (Ps. lvii, 4) | the wicked | Douay-Rheims in the verse; "sinners" in the commentary | Ps 57 |
+| a vulva / ab utero (Ps. lvii, 4) | from the womb | Douay-Rheims, both | Ps 57 |
+| furor (Ps. lvii, 5) | madness | Douay-Rheims | Ps 57 |
+| incantantes / veneficus / maleficus | charmers / wizard / sorcerer | Douay-Rheims for the first two; incantationes "charms" | Ps 57 |
+| molæ (leonum); dentes molares | grinders; grinding teeth | Douay-Rheims | Ps 57 |
+| aqua decurrens; intendit arcum (Ps. lvii, 8) | water running down; hath bent his bow | Douay-Rheims; arcum remittere "to unbend the bow" | Ps 57 |
+| cera quæ fluit; supercecidit ignis (Ps. lvii, 9) | wax that melteth; fire hath fallen on them | Douay-Rheims; tabefactus "wasted", abortivum mulieris "the untimely birth of a woman" | Ps 57 |
+| spinæ / rhamnus; intelligere (Ps. lvii, 10) | thorns / brier; to know | Douay-Rheims; aculei "stings" | Ps 57 |
+| absorbet eos sicut viventes | he swalloweth them up, as alive | Douay-Rheims | Ps 57 |
+| vindicta (Ps. lvii, 11) | revenge | Douay-Rheims | Ps 57 |
+| exterminium (justorum) | destruction |  | Ps 57 |
+| tractatores | expositors |  | Ps 57 |
+| retractare (judicia) | to review |  | Ps 57 |
+| deliciæ (Apoc. xviii, 7) | delicacies | Douay-Rheims; lascivire "to wanton" | Ps 57 |
+| hæresiarchæ | heresiarchs |  | Ps 57 |
