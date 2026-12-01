@@ -1385,3 +1385,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | instat | presseth | of an adversary renewing his objection | Theologia moralis, Dissertatio (009) |
 | Aravius, Fr. de Aravio; Thes. nov. utr. theol.; de mor. | Aravius, Fr. de Aravio; *Thes. nov. utr. theol.*; *de mor.* | left as printed: the expansion is not established | Theologia moralis, Dissertatio (009) |
 | Duvallius, Lud. Montesino, Greg. Martin., Tournely Continuator, Caietanus, Tapia, Cuniliati | Du Val, Louis Montesinos, Gregory Martinez, the Continuator of Tournely, Cajetan, Tapia, Cuniliati | Lud. Lorichius is kept as printed (note in 009) | Theologia moralis, Dissertatio (009) |
+| denuntiare, denuntiatio (legis) | to announce, announcement | not "denounce"; intimatio "intimation", notificatio "notification" | Theologia moralis, Dissertatio (010) |
+| promulgari in habitu / actualiter | to be promulgated in habit / actually | quasi promulgatio "an as it were promulgation" | Theologia moralis, Dissertatio (010) |
+| inserere, insertio (legis, luminis) | to implant, implanting | imprimere "to imprint"; indere "to put into" | Theologia moralis, Dissertatio (010) |
+| enuntiare, enuntiatio | to enunciate, enunciation |  | Theologia moralis, Dissertatio (010) |
+| usus rationis; anni discretionis | the use of reason; the years of discretion |  | Theologia moralis, Dissertatio (010) |
+| se extendere ad casum (lex) | to extend itself to the case | extendi "to be extended" | Theologia moralis, Dissertatio (010) |
+| alterum corollarium | the other corollary |  | Theologia moralis, Dissertatio (010) |
+| libertas anterius ad legis obligationem possidet | liberty is in possession prior to the obligation of the law | as possidere, cap. 2 | Theologia moralis, Dissertatio (010) |
+| Angelicus; Magister angelicus | the Angelic Doctor; the angelic Master |  | Theologia moralis, Dissertatio (010) |
+| Panormitanus, p. Concina | Panormitanus, Fr. Concina |  | Theologia moralis, Dissertatio (010) |
+| Ego autem vivebam sine lege aliquando (Rom. vii, 9) | And I lived some time without the law. But when the commandment came, sin revived | Douay-Rheims | Theologia moralis, Dissertatio (010) |
