@@ -1898,3 +1898,30 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | pro nihilo forsitan humiliassem (Ps. lxxx, 13) | I should soon have humbled | Douay-Rheims; literally "for nothing perhaps", Latin kept where the words are discussed; per modum optantis "after the manner of one that wisheth" | Ps 80 |
 | mentiti sunt ei; erit tempus eorum in sæcula (Ps. lxxx, 14) | have lied to him; their time shall be for ever | Douay-Rheims; defectio "falling away" | Ps 80 |
 | ex adipe frumenti; de petra melle (Ps. lxxx, 15) | with the fat of wheat; with honey out of the rock | Douay-Rheims; medulla tritici "the marrow of wheat"; terra promissionis "the land of promise" | Ps 80 |
+| Intellectus Asaph (title of Ps. lxxvii) | Understanding for Asaph | Douay-Rheims | Ps 77 |
+| loquar propositiones ab initio (Ps. lxxvii, 2) | I will utter propositions from the beginning | Douay-Rheims; eructabo "I will utter", eructare as a word "to belch forth"; similitudines sive proverbia "similitudes, or proverbs" | Ps 77 |
+| cortex Psalmi | the rind of the Psalm | the outward, historical sense | Ps 77 |
+| adumbrare | to shadow forth | of the kingdom of Christ, the Church, the true bread; figurare "to figure" | Ps 77 |
+| suscitavit testimonium; legem posuit (Ps. lxxvii, 6) | he set up a testimony; made a law | Douay-Rheims | Ps 77 |
+| mandata moralia, cæremonialia et judicialia | the commandments, moral, ceremonial and judicial | | Ps 77 |
+| non est creditus cum Deo spiritus ejus (Ps. lxxvii, 11) | whose spirit was not faithful to God | Douay-Rheims; Latin kept where the form creditus is discussed | Ps 77 |
+| intendentes et mittentes arcum; conversi sunt (Ps. lxxvii, 12) | who bend and shoot with the bow; they have turned back | Douay-Rheims; terga vertere "to turn their backs" | Ps 77 |
+| in campo Taneos (Ps. lxxvii, 15 and 48) | in the field of Tanis | Douay-Rheims; regia "royal city" | Ps 77 |
+| quasi in utre (Ps. lxxvii, 16) | as in a vessel (verse); "a bottle of skin" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| in inaquoso (Ps. lxxvii, 20 and 45) | in the place without water | Douay-Rheims; desertum inaquosum "the desert without water"; aquæ penuria "want of water", inopia "lack" | Ps 77 |
+| murmuratio; incredulitas | murmuring; incredulity | infidelitas stays "unbelief"; populus incredulus, infidelis "the unbelieving people" | Ps 77 |
+| distulit (Ps. lxxvii, 25) | was angry (verse); "put off" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| Auster; Africus, Libycus; Eurus (Ps. lxxvii, 30) | the south wind; the southwest wind (Africus, Libycus kept in the explanation); Eurus | Douay-Rheims in the verse; Auster orientalis "the south-east wind"; coturnices "quails" | Ps 77 |
+| electos Israel impedivit (Ps. lxxvii, 35) | brought down the chosen men of Israel (verse); "hindered" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| sepulcra concupiscentiæ (Num. xi, 34) | the graves of lust | Douay-Rheims | Ps 77 |
+| abundavit ut averteret iram suam (Ps. lxxvii, 43) | many a time did he turn away his anger (verse); "he abounded, to turn away" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| spiritus vadens et non rediens (Ps. lxxvii, 44) | a wind that goeth and returneth not (verse); "a spirit" in the explanation | Douay-Rheims, with a note; spiritus vitalis "the vital spirit" | Ps 77 |
+| cœnomyia / cynomyia (Ps. lxxvii, 50) | divers sorts of flies (verse); Latin kept as readings: "the common fly" / "the dog-fly" | Douay-Rheims; Vulgata editio correcta "the corrected Vulgate edition" | Ps 77 |
+| ærugo (Ps. lxxvii, 51) | the blast (verse); properly "rust" (vitium aeris "the rust of brass") | Douay-Rheims, with a note; bruchi kept | Ps 77 |
+| immissiones per angelos malos (Ps. lxxvii, 54) | which he sent by evil angels | Douay-Rheims; immissio "sending in"; Angelus percutiens "the striking Angel"; percussor "the destroyer" | Ps 77 |
+| mons sanctificationis suæ; sanctificium (Ps. lxxvii, 59 and 75) | the mountain of his sanctuary; his sanctuary | Douay-Rheims; sicut unicornium "as of unicorns" | Ps 77 |
+| arcus pravus (Ps. lxxvii, 63) | a crooked bow | Douay-Rheims; arcus distortus "a warped bow" | Ps 77 |
+| non plorabantur (Ps. lxxvii, 70) | did not mourn (verse); "were not wept for" in the explanation | Douay-Rheims, with a note; defletæ "bewailed"; lamentatæ "lamented" | Ps 77 |
+| crapulatus a vino (Ps. lxxvii, 71) | surfeited with wine | Douay-Rheims; sopor gravis "a heavy slumber" | Ps 77 |
+| in intellectibus manuum suarum (Ps. lxxvii, 78) | by the skilfulness of his hands (verse); "by the understandings of his hands" where he quotes it | Douay-Rheims; sapientia operis "wisdom of work" | Ps 77 |
+| a sciolis | by smatterers | of those who changed the Hebrew text | Ps 77 |
