@@ -1758,3 +1758,23 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | calix vini meri plenus mixto (Ps. lxxiv, 7) | a cup of strong wine full of mixture | Douay-Rheims; vinum merum "strong wine"; mixtio "mixture"; fæculentum "full of dregs" | Ps 74 |
 | inclinavit ex hoc in hoc (Ps. lxxiv, 8) | he hath poured it out from this to that | Douay-Rheims; in the explanation "tilted", with the Latin beside it; propinare "to give to drink" | Ps 74 |
 | annuntiabo in sæculum (Ps. lxxiv, 9) | I will declare for ever | Douay-Rheims; in æternum "for eternity"; annuntiatio "declaring" | Ps 74 |
+| zelavi super iniquos, pacem peccatorum videns (Ps. lxxii, 3) | I had a zeal on occasion of the wicked, seeing the prosperity of sinners | Douay-Rheims, with a note on *pacem*; pax in the explanation "peace"; iniqui in his own prose stay "men of iniquity" | Ps 72 |
+| non est respectus morti eorum, et firmamentum in plaga eorum (Ps. lxxii, 4) | there is no regard to their death, nor is there strength in their stripes | Douay-Rheims; firmitas "firmness"; abnuitio "refusing", declinatio "shunning" | Ps 72 |
+| cum hominibus non flagellabuntur (Ps. lxxii, 5) | neither shall they be scourged like other men (verse) / scourged with men (explanation) | Douay-Rheims in the verse, with a note | Ps 72 |
+| tenuit eos superbia; operti sunt (Ps. lxxii, 6) | pride hath held them fast; they are covered | Douay-Rheims; cooperti "covered over"; torques "chain" | Ps 72 |
+| ex adipe; transierunt in affectum cordis (Ps. lxxii, 7) | from fatness; they have passed into the affection of the heart | Douay-Rheims; macies "leanness"; pictura "picture"; dispositio "disposition"; figmenta "figments" | Ps 72 |
+| totum carnalem et animalem | carnal and sensual | animalis "sensual" as I Cor. ii, 14 | Ps 72 |
+| passiones ignominiæ (Rom. i, 26) | shameful affections | Douay-Rheims, Latin beside it; carnales passiones "carnal passions" | Ps 72 |
+| amatores mundi | lovers of the world | | Ps 72 |
+| lingua eorum transivit in terra (Ps. lxxii, 9) | their tongue hath passed through the earth | Douay-Rheims; perambulavit "hath walked about" | Ps 72 |
+| convertetur populus meus hic; dies pleni (Ps. lxxii, 10) | will my people return here; full days | Douay-Rheims; convertet se "will turn itself"; dies plenitudinis "days of fulness" | Ps 72 |
+| abundantes in sæculo, obtinuerunt divitias (Ps. lxxii, 12) | abounding in the world they have obtained riches | Douay-Rheims; substantia "substance"; coacervare "to heap up" | Ps 72 |
+| sine causa justificavi cor meum (Ps. lxxii, 13) | in vain (have I) justified my heart | Douay-Rheims; frustra "in vain"; lotio manuum "the washing of hands" | Ps 72 |
+| reprobavi (Ps. lxxii, 15) | I should condemn (verse) / I have rejected (explanation) | Douay-Rheims in the verse, with a note; damnavi "condemned"; fidem fallere "to break faith" | Ps 72 |
+| existimabam ut cognoscerem hoc (Ps. lxxii, 16) | I studied that I might know this thing | Douay-Rheims; reputare "to reckon"; discutere "to sift" | Ps 72 |
+| in novissimis eorum (Ps. lxxii, 17) | concerning their last ends | Douay-Rheims; novissima "the last ends"; exitus "issue" | Ps 72 |
+| propter dolos posuisti eis; dum allevarentur (Ps. lxxii, 18) | for deceits thou hast put it to them; when they were lifted up | Douay-Rheims; in lubrico "in a slippery place"; blanditiæ "flatteries"; lenis "smooth" | Ps 72 |
+| imago; imaginaria felicitas; umbratilis felicitas (Ps. lxxii, 20) | image; imaginary felicity; shadowy felicity | momentaneus "momentary"; spectrum "phantom" | Ps 72 |
+| in deteriorem / in bonam partem (exponere) | in the worse / in the good part | | Ps 72 |
+| qui fornicantur abs te (Ps. lxxii, 26) | that are disloyal to thee (verse) / that go a whoring from (explanation) | Douay-Rheims in the verse, with a note; Deus zelotes "God is jealous" | Ps 72 |
+| adhærere Deo; adhæsio (Ps. lxxii, 27) | to adhere to God; adhesion | Douay-Rheims; prædicationes "praises" (verse), prædicare "to proclaim" | Ps 72 |
