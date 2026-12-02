@@ -1,6 +1,6 @@
 # PSALM LXXVII.
 
-<!-- Translated from latin/psalm-077.md (Scribe branch agent/mose-scribe--mwp7hse4, commit e384233). Source: bellermine-on-psalms-2.pdf, PDF pp. 28-37 (printed pp. 17-26). The Scribe proofed the Latin against the page images on 2 Dec 2026, every page image displayed. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-077.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 7345c8e). Source: bellermine-on-psalms-2.pdf, PDF pp. 28-37 (printed pp. 17-26). The Scribe proofed the Latin against the page images on 2 Dec 2026, every page image displayed. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 17 (PDF 28) -->
 
