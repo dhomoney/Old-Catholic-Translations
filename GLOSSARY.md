@@ -1726,3 +1726,113 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tribulationes multas et malas; de abyssis terræ (Ps. lxx, 22) | troubles, many and grievous; from the depths of the earth | Douay-Rheims; "tribulation" in the prose; ad inferos "to hell" | Ps 70 |
 | in vasis psalmi; Sanctus Israel (Ps. lxx, 24) | with the instruments of psaltery; thou holy one of Israel | Douay-Rheims; psallere in cithara (prose) "to play on the harp"; cognomen "surname" | Ps 70 |
 | celebritates (Ecclesiæ) | solemnities | | Ps 70 |
+| In laudibus, Psalmus Asaph, Canticum ad Assyrios (title of Ps. lxxv) | in praises, a psalm for Asaph, a canticle to the Assyrians | Douay-Rheims | Ps 75 |
+| altiore sensu | in a higher sense | in sensu spirituali "in the spiritual sense" | Ps 75 |
+| viri perfecti | perfect men | perfecti servi "perfect servants" | Ps 75 |
+| in pace locus ejus; habitatio (Ps. lxxv, 2) | his place is in peace; abode | Douay-Rheims; regia "palace"; arx "stronghold" (Ps 17) | Ps 75 |
+| potentias arcuum (Ps. lxxv, 3) | the powers of bows | Douay-Rheims; carbones arcuum "the coals of bows"; jacula ignita "fiery darts" | Ps 75 |
+| cominus / eminus (pugnare) | hand to hand / from afar | | Ps 75 |
+| prætextus | pretexts | | Ps 75 |
+| illuminans tu mirabiliter a montibus æternis (Ps. lxxv, 4) | thou enlightenest wonderfully from the everlasting hills | Douay-Rheims; illuminatio "enlightening"; fulgurare "to lighten"; fulmen "thunderbolt" | Ps 75 |
+| insipientes corde (Ps. lxxv, 4) | the foolish of heart | Douay-Rheims; turbati "troubled"; obstupescere, stupefacti "to be amazed"; stupor mentis "amazement of mind" | Ps 75 |
+| sensum vertere (Septuaginta) | to render the sense | ad verbum vertere "to translate to the word" | Ps 75 |
+| viri divitiarum (Ps. lxxv, 5) | the men of riches | Douay-Rheims; ludibria somniantium "the mockeries of dreamers"; vermis conscientiæ "the worm of conscience" | Ps 75 |
+| increpatio (Ps. lxxv, 6) | rebuke | Douay-Rheims; dormitaverunt "have slumbered"; sopor "slumber"; eques "horseman"; equitatus "horsemen" | Ps 75 |
+| distinctio et interpunctio (in textu latino) | the division and the pointing | as distinctio, Ps 9 | Ps 75 |
+| mansueti, mansuetudo (Ps. lxxv, 9) | the meek, meekness | Douay-Rheims | Ps 75 |
+| reliquiæ cogitationis diem festum agent (Ps. lxxv, 10) | the remainders of the thought shall keep holiday | Douay-Rheims; festum agere (of the Hebrew verb) "to keep a feast"; Biblia excusa "the printed Bibles"; dictionaria "dictionaries" | Ps 75 |
+| vovete et reddite; affertis munera (Ps. lxxv, 11) | vow ye, and pay; bring presents | Douay-Rheims; moderni hæretici "the heretics of this time"; spontanea paupertas "voluntary poverty" | Ps 75 |
+| In finem, Ne corrumpas, Psalmus Cantici Asaph (title of Ps. lxxiv) | Unto the end, corrupt not, a psalm of a canticle for Asaph | Douay-Rheims | Ps 74 |
+| per modum dialogismi; secundum formam dialogismi | after the manner of a dialogue; after the form of a dialogue | | Ps 74 |
+| superbiæ tumor | the swelling of pride | | Ps 74 |
+| divinator / explicator | diviner / explainer | of the Psalm titles | Ps 74 |
+| confiteri (Ps. lxxiv, 1) | to praise | Douay-Rheims; laudare beside it "to laud" where the two stand together | Ps 74 |
+| cum accepero tempus, ego justitias judicabo (Ps. lxxiv, 2) | when I shall take a time, I will judge justices | Douay-Rheims; recta "right things" | Ps 74 |
+| dies certo definita | the day certainly fixed | determinata "determined"; statuta dies "the appointed day" | Ps 74 |
+| liquefacta est terra; confirmavi columnas ejus (Ps. lxxiv, 3) | the earth is melted; I have established the pillars thereof | Douay-Rheims; defluxit "hath flowed away" | Ps 74 |
+| iniqui; inique agere; iniquitas (Ps. lxxiv, 4) | the wicked; to act wickedly; wickedness | Douay-Rheims verse 4, kept through its explanation; iniquitas in verse 5 "iniquity"; elsewhere iniqui "men of iniquity" | Ps 74 |
+| delinquentes (Ps. lxxiv, 4) | the sinners | Douay-Rheims | Ps 74 |
+| stultescere | to play the fool | Latin kept beside it as a rendering of the Hebrew | Ps 74 |
+| a desertis montibus (Ps. lxxiv, 6) | from the desert hills | Douay-Rheims; a desertis montium "from the deserts of the hills" | Ps 74 |
+| hunc humiliat, et hunc exaltat (Ps. lxxiv, 7) | one he putteth down, and another he lifteth up | Douay-Rheims | Ps 74 |
+| calix vini meri plenus mixto (Ps. lxxiv, 7) | a cup of strong wine full of mixture | Douay-Rheims; vinum merum "strong wine"; mixtio "mixture"; fæculentum "full of dregs" | Ps 74 |
+| inclinavit ex hoc in hoc (Ps. lxxiv, 8) | he hath poured it out from this to that | Douay-Rheims; in the explanation "tilted", with the Latin beside it; propinare "to give to drink" | Ps 74 |
+| annuntiabo in sæculum (Ps. lxxiv, 9) | I will declare for ever | Douay-Rheims; in æternum "for eternity"; annuntiatio "declaring" | Ps 74 |
+| pro Idithun Psalmus Asaph (title of Ps. lxxvi) | for Idithun, a psalm of Asaph | Douay-Rheims; super Idithun "upon Idithun"; vice "in the stead of"; Latin kept at the first mention | Ps 76 |
+| regio dissimilitudinis | the region of unlikeness | | Ps 76 |
+| intendit mihi (Ps. lxxvi, 1) | he gave ear to me | Douay-Rheims; aures mihi præbuit "he lent his ears to me" | Ps 76 |
+| manibus meis nocte contra eum (Ps. lxxvi, 2) | with my hands lifted up to him in the night | Douay-Rheims in the verse; "over against him" where contra eum is explained; e regione "opposite" | Ps 76 |
+| non sum deceptus (Ps. lxxvi, 2) | I was not deceived | Douay-Rheims; spe sua frustratus "disappointed of his hope" | Ps 76 |
+| exercitatus sum; defecit spiritus meus (Ps. lxxvi, 3) | I was exercised; my spirit swooned away | Douay-Rheims; deficere in his own prose "to fail"; garrivi "I prated" | Ps 76 |
+| illecebræ carnales | carnal allurements | voluptates "pleasures" | Ps 76 |
+| anticipaverunt vigilias (Ps. lxxvi, 4) | prevented the watches | Douay-Rheims; excubiæ "sentries"; custodiæ "guards" | Ps 76 |
+| scopebam spiritum meum (Ps. lxxvi, 6) | I swept my spirit | Douay-Rheims; scrutabar "I searched"; scopis "with a broom"; versabam "I turned over"; sarculo sarriebam "I hoed with a hoe" | Ps 76 |
+| ut complacitior sit adhuc (Ps. lxxvi, 7) | be more favourable again | Douay-Rheims in the verse; literal "that he may be yet more favourable" in the explanation; complacentia "complacence"; propitiatio "propitiation" | Ps 76 |
+| continebit in ira sua misericordias suas (Ps. lxxvi, 9) | will he in his anger shut up his mercies | Douay-Rheims; continere "to shut up", claudere "to close"; complere (Jerome) "to fulfil" | Ps 76 |
+| in bonam partem / in malam (accipere) | in a good sense / in a bad sense | of a word | Ps 76 |
+| verba additicia | added words | | Ps 76 |
+| mutatio dexteræ Excelsi (Ps. lxxvi, 10) | the change of the right hand of the most High | Douay-Rheims; respirare "to breathe again" | Ps 76 |
+| Septuaginta Seniores | the Seventy Elders | Septuaginta Interpretes stay "the Seventy Interpreters" | Ps 76 |
+| in adinventionibus tuis exercebor (Ps. lxxvi, 12) | (I) will be employed in thy inventions | Douay-Rheims; adinventiones "inventions" through this explanation (elsewhere "devices", Ps 9) | Ps 76 |
+| in sancto via tua (Ps. lxxvi, 13) | thy way is in the holy place | Douay-Rheims; in sanctitate "in holiness"; with kadosh "in the holy one" | Ps 76 |
+| vox tonitrui tui in rota (Ps. lxxvi, 17) | the voice of thy thunder in a wheel | Douay-Rheims; fulmina "thunderbolts"; coruscationes "lightnings"; orbis terrarum "the round of the earth" where rota is explained | Ps 76 |
+| investigabilis | unsearchable | of the works of God | Ps 76 |
+| magistratus ecclesiasticus et civilis | the ecclesiastical and the civil magistrate | princeps politicus / ecclesiasticus "political / ecclesiastical prince" | Ps 76 |
+| Psalmus Asaph (title of Ps. lxxviii) | A psalm for Asaph | Douay-Rheims; deploratio "bewailing" | Ps 78 |
+| gentes; hæreditas (Ps. lxxviii, 1) | the heathens; inheritance | Douay-Rheims; gentes "the Gentiles" in v. 10 and "nations" in v. 6, as the Douay-Rheims; possessio "possession" | Ps 78 |
+| in pomorum custodiam (Ps. lxxviii, 1) | as a place to keep fruit | Douay-Rheims; tugurium "hut"; in acervum lapidum (Jerome) "into a heap of stones"; vastatio "wasting" | Ps 78 |
+| morticina (Ps. lxxviii, 2) | dead bodies | Douay-Rheims; cadavera "carcasses" (row Ps 15); Latin kept where the word is discussed | Ps 78 |
+| volatilia cœli (Ps. lxxviii, 2) | the fowls of the air | Douay-Rheims; aves cæli "the birds of the air" | Ps 78 |
+| opprobrium; subsannatio et illusio (Ps. lxxviii, 4) | a reproach; a scorn and derision | Douay-Rheims | Ps 78 |
+| furor tuus (printed in Ps. lxxviii, 5) / zelus tuus | thy rage / thy zeal | the print has furor in the verse, zelus in the explanation; note | Ps 78 |
+| ira (Ps. lxxviii, 5-6) | anger (v. 5); wrath (v. 6) | v. 6 Douay-Rheims; indignatio "indignation"; perturbatio "perturbation" | Ps 78 |
+| comederunt Jacob, et locum ejus desolaverunt (Ps. lxxviii, 7) | they have devoured Jacob, and have laid waste his place | Douay-Rheims; desolare in v. 1 commentary "to make desolate" | Ps 78 |
+| iniquitates antiquæ (Ps. lxxviii, 8) | former iniquities | Douay-Rheims | Ps 78 |
+| anticipare (Ps. lxxviii, 8) | to prevent | Douay-Rheims; præoccupare "to forestall", prævenire "to come before", Latin kept where the three are set side by side | Ps 78 |
+| Deus salutaris noster; propitius esto peccatis nostris (Ps. lxxviii, 9) | O God, our saviour; forgive us our sins | Douay-Rheims; ignoscere "to pardon"; remittere "to remit" | Ps 78 |
+| ultio sanguinis; gemitus compeditorum (Ps. lxxviii, 11) | the revenging of the blood; the sighing of the prisoners | Douay-Rheims; ulcisci "to revenge"; in compedibus "in fetters" | Ps 78 |
+| posside filios mortificatorum (Ps. lxxviii, 12) | take possession of the children of them that have been put to death | Douay-Rheims; filii occisorum, interemptorum "the children of the slain"; morte punitorum "of them that were punished with death"; morti destinati "appointed to death" | Ps 78 |
+| septuplum in sinu eorum; improperium quod exprobraverunt (Ps. lxxviii, 13) | sevenfold in their bosom; the reproach wherewith they have reproached | Douay-Rheims; retribuere "to repay" | Ps 78 |
+| oves pascuæ tuæ; confitebimur tibi (Ps. lxxviii, 14) | the sheep of thy pasture; we will give thanks to thee | Douay-Rheims | Ps 78 |
+| hostes jurati | sworn enemies | Antiocheni "the Antiochians" | Ps 78 |
+| prædictio / imprecatio | prediction / imprecation | Augustine on the Psalm's curses | Ps 78 |
+| In finem pro his qui commutabuntur, testimonium Asaph, Psalmus (title of Ps. lxxix) | Unto the end, for them that shall be changed, a testimony for Asaph, a psalm | Douay-Rheims | Ps 79 |
+| qui regis Israel, intende (Ps. lxxix, 1) | give ear, O thou that rulest Israel | Douay-Rheims; rector "ruler"; pascere "to feed"; auribus percipe "perceive with the ears" | Ps 79 |
+| manifestare coram Ephraim, Benjamin et Manasse (Ps. lxxix, 2) | shine forth before Ephraim, Benjamin, and Manasses | Douay-Rheims; Manasses in the explanation too | Ps 79 |
+| frater uterinus | brother by the same mother | | Ps 79 |
+| excita potentiam tuam (Ps. lxxix, 3) | stir up thy might | Douay-Rheims; sopita "laid asleep" | Ps 79 |
+| Deus, converte nos (Ps. lxxix, 4, 8, 20) | convert us, O God | Douay-Rheims; converti ad Deum "to be converted to God"; of God's face "to turn" | Ps 79 |
+| Domine Deus virtutum (Ps. lxxix, 5, 8, 15, 20) | O Lord God of hosts | Douay-Rheims; exercituum "of armies"; militia cœlestis "the host of heaven" | Ps 79 |
+| panis lacrymarum; in mensura (Ps. lxxix, 6) | the bread of tears; in measure | Douay-Rheims; the verse keeps the Douay-Rheims "How long ...?" (quousque understood from v. 5), with a note | Ps 79 |
+| in contradictionem vicinis nostris (Ps. lxxix, 7) | to be a contradiction to our neighbours | Douay-Rheims; contentio "contention"; concertationes "strifes"; subsannaverunt "have scoffed at" | Ps 79 |
+| vineam de Ægypto transtulisti (Ps. lxxix, 9) | thou hast brought a vineyard out of Egypt | Douay-Rheims; vinea rationalis "a reasonable vineyard" | Ps 79 |
+| dux itineris (Ps. lxxix, 10) | the guide of its journey | Douay-Rheims | Ps 79 |
+| arbusta; palmites; propagines (Ps. lxxix, 11-12) | branches; branches; boughs | Douay-Rheims; propagatio "propagation" | Ps 79 |
+| maceria; vindemiare (Ps. lxxix, 13) | hedge; to pluck | Douay-Rheims; diripere "to spoil" | Ps 79 |
+| aper de sylva; singularis ferus (Ps. lxxix, 14) | the boar out of the wood; a singular wild beast | Douay-Rheims; exterminavit "hath laid waste"; porcus agrestis "the wild swine"; aper sylvestris "the wild boar" | Ps 79 |
+| convertere; visita vineam istam (Ps. lxxix, 15) | turn again; visit this vineyard | Douay-Rheims | Ps 79 |
+| perfice eam; quem confirmasti tibi (Ps. lxxix, 16) | perfect the same; whom thou hast confirmed for thyself | Douay-Rheims; stabilire "to establish" | Ps 79 |
+| incensa igni et suffossa (Ps. lxxix, 17) | things set on fire and dug down (verse); set on fire and dug down, of the vineyard (explanation) | Douay-Rheims, with a note; incensio "burning"; suffossio "digging down"; vastatio "wasting" | Ps 79 |
+| vir dexteræ tuæ (Ps. lxxix, 18) | the man of thy right hand | Douay-Rheims | Ps 79 |
+| In finem pro torcularibus, Psalmus ipsi Asaph (title of Ps. lxxx) | Unto the end, for the winepresses, a psalm for Asaph himself | Douay-Rheims; pro torcularibus "for the winepresses" through this explanation (Ps. viii title "for the presses") | Ps 80 |
+| collectio uvarum | the gathering of the grapes | | Ps 80 |
+| exultate; jubilate (Ps. lxxx, 1) | rejoice; sing aloud | Douay-Rheims; cum exultatione "with exultation" | Ps 80 |
+| hilaris laudator | a cheerful praiser | after "a cheerful giver" (II Cor. ix, 7); hilaritas "cheerfulness" | Ps 80 |
+| sumite psalmum, et date tympanum (Ps. lxxx, 2) | take a psalm, and bring hither the timbrel | Douay-Rheims; "give the timbrel" in St. Augustine's exposition; pulsare "to strike"; pulsatio "striking" | Ps 80 |
+| psalterium jucundum cum cithara (Ps. lxxx, 2) | the pleasant psaltery with the harp | Douay-Rheims; aspere et incondite "harshly and without art" | Ps 80 |
+| buccinate in neomenia tuba (Ps. lxxx, 3) | blow up the trumpet on the new moon | Douay-Rheims; neomenia "new moon"; clangere tubis "to sound the trumpets"; festum Tubarum "the feast of Trumpets" | Ps 80 |
+| in insigni die solemnitatis vestræ (Ps. lxxx, 3) | on the noted day of your solemnity | Douay-Rheims; festivitas "festivity"; dies festus "festival day"; tempus solemne "the solemn time" | Ps 80 |
+| præceptum; judicium; testimonium (Ps. lxxx, 4, 5) | commandment; judgment; testimony | Douay-Rheims; decretum "decree" | Ps 80 |
+| testimonium in Joseph posuit illud (Ps. lxxx, 5) | he ordained it for a testimony in Joseph | Douay-Rheims; ponere of the commandment "to ordain"; constituere "to appoint" | Ps 80 |
+| egressio de Ægypto; exitus de Ægypto | the going out from Egypt; the going out of Egypt | | Ps 80 |
+| divertit ab oneribus dorsum ejus; in cophino servierunt (Ps. lxxx, 6) | he removed his back from the burdens; had served in baskets | Douay-Rheims; a cophino recesserunt "departed from the basket"; lutum et lateres "clay and bricks" | Ps 80 |
+| in abscondito tempestatis; apud aquam contradictionis (Ps. lxxx, 7) | in the secret place of tempest; at the waters of contradiction | Douay-Rheims; aqua contradictionis in the explanation "the water of contradiction"; tribulatio in this verse "affliction" | Ps 80 |
+| contestabor te (Ps. lxxx, 8) | I will testify to thee | Douay-Rheims; testatum facere "to make attested" | Ps 80 |
+| Deus recens; Deus alienus (Ps. lxxx, 8) | a new god; a strange god | Douay-Rheims | Ps 80 |
+| æquæ conditiones; pacta conventa | equitable conditions; the covenants agreed upon | amplæ pollicitationes "ample promises" | Ps 80 |
+| dilata os tuum, et implebo illud (Ps. lxxx, 9) | open thy mouth wide, and I will fill it | Douay-Rheims; appetitus cordis humani "the appetite of the human heart"; satiare "to satisfy" | Ps 80 |
+| non intendit mihi (Ps. lxxx, 10) | hearkened not to me | Douay-Rheims; in eum intendere "to give heed to him"; non voluit me "would not have me" | Ps 80 |
+| dimisi eos; ibunt in adinventionibus suis (Ps. lxxx, 11) | I let them go; they shall walk in their own inventions | Douay-Rheims; obduratio cordis "hardening of the heart"; peccatum pœna peccati "sin the punishment of sin" | Ps 80 |
+| pro nihilo forsitan humiliassem (Ps. lxxx, 13) | I should soon have humbled | Douay-Rheims; literally "for nothing perhaps", Latin kept where the words are discussed; per modum optantis "after the manner of one that wisheth" | Ps 80 |
+| mentiti sunt ei; erit tempus eorum in sæcula (Ps. lxxx, 14) | have lied to him; their time shall be for ever | Douay-Rheims; defectio "falling away" | Ps 80 |
+| ex adipe frumenti; de petra melle (Ps. lxxx, 15) | with the fat of wheat; with honey out of the rock | Douay-Rheims; medulla tritici "the marrow of wheat"; terra promissionis "the land of promise" | Ps 80 |
