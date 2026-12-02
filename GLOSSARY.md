@@ -1876,3 +1876,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | perfice eam; quem confirmasti tibi (Ps. lxxix, 16) | perfect the same; whom thou hast confirmed for thyself | Douay-Rheims; stabilire "to establish" | Ps 79 |
 | incensa igni et suffossa (Ps. lxxix, 17) | things set on fire and dug down (verse); set on fire and dug down, of the vineyard (explanation) | Douay-Rheims, with a note; incensio "burning"; suffossio "digging down"; vastatio "wasting" | Ps 79 |
 | vir dexteræ tuæ (Ps. lxxix, 18) | the man of thy right hand | Douay-Rheims | Ps 79 |
+| In finem pro torcularibus, Psalmus ipsi Asaph (title of Ps. lxxx) | Unto the end, for the winepresses, a psalm for Asaph himself | Douay-Rheims; pro torcularibus "for the winepresses" through this explanation (Ps. viii title "for the presses") | Ps 80 |
+| collectio uvarum | the gathering of the grapes | | Ps 80 |
+| exultate; jubilate (Ps. lxxx, 1) | rejoice; sing aloud | Douay-Rheims; cum exultatione "with exultation" | Ps 80 |
+| hilaris laudator | a cheerful praiser | after "a cheerful giver" (II Cor. ix, 7); hilaritas "cheerfulness" | Ps 80 |
+| sumite psalmum, et date tympanum (Ps. lxxx, 2) | take a psalm, and bring hither the timbrel | Douay-Rheims; "give the timbrel" in St. Augustine's exposition; pulsare "to strike"; pulsatio "striking" | Ps 80 |
+| psalterium jucundum cum cithara (Ps. lxxx, 2) | the pleasant psaltery with the harp | Douay-Rheims; aspere et incondite "harshly and without art" | Ps 80 |
+| buccinate in neomenia tuba (Ps. lxxx, 3) | blow up the trumpet on the new moon | Douay-Rheims; neomenia "new moon"; clangere tubis "to sound the trumpets"; festum Tubarum "the feast of Trumpets" | Ps 80 |
+| in insigni die solemnitatis vestræ (Ps. lxxx, 3) | on the noted day of your solemnity | Douay-Rheims; festivitas "festivity"; dies festus "festival day"; tempus solemne "the solemn time" | Ps 80 |
+| præceptum; judicium; testimonium (Ps. lxxx, 4, 5) | commandment; judgment; testimony | Douay-Rheims; decretum "decree" | Ps 80 |
+| testimonium in Joseph posuit illud (Ps. lxxx, 5) | he ordained it for a testimony in Joseph | Douay-Rheims; ponere of the commandment "to ordain"; constituere "to appoint" | Ps 80 |
+| egressio de Ægypto; exitus de Ægypto | the going out from Egypt; the going out of Egypt | | Ps 80 |
+| divertit ab oneribus dorsum ejus; in cophino servierunt (Ps. lxxx, 6) | he removed his back from the burdens; had served in baskets | Douay-Rheims; a cophino recesserunt "departed from the basket"; lutum et lateres "clay and bricks" | Ps 80 |
+| in abscondito tempestatis; apud aquam contradictionis (Ps. lxxx, 7) | in the secret place of tempest; at the waters of contradiction | Douay-Rheims; aqua contradictionis in the explanation "the water of contradiction"; tribulatio in this verse "affliction" | Ps 80 |
+| contestabor te (Ps. lxxx, 8) | I will testify to thee | Douay-Rheims; testatum facere "to make attested" | Ps 80 |
+| Deus recens; Deus alienus (Ps. lxxx, 8) | a new god; a strange god | Douay-Rheims | Ps 80 |
+| æquæ conditiones; pacta conventa | equitable conditions; the covenants agreed upon | amplæ pollicitationes "ample promises" | Ps 80 |
+| dilata os tuum, et implebo illud (Ps. lxxx, 9) | open thy mouth wide, and I will fill it | Douay-Rheims; appetitus cordis humani "the appetite of the human heart"; satiare "to satisfy" | Ps 80 |
+| non intendit mihi (Ps. lxxx, 10) | hearkened not to me | Douay-Rheims; in eum intendere "to give heed to him"; non voluit me "would not have me" | Ps 80 |
+| dimisi eos; ibunt in adinventionibus suis (Ps. lxxx, 11) | I let them go; they shall walk in their own inventions | Douay-Rheims; obduratio cordis "hardening of the heart"; peccatum pœna peccati "sin the punishment of sin" | Ps 80 |
+| pro nihilo forsitan humiliassem (Ps. lxxx, 13) | I should soon have humbled | Douay-Rheims; literally "for nothing perhaps", Latin kept where the words are discussed; per modum optantis "after the manner of one that wisheth" | Ps 80 |
+| mentiti sunt ei; erit tempus eorum in sæcula (Ps. lxxx, 14) | have lied to him; their time shall be for ever | Douay-Rheims; defectio "falling away" | Ps 80 |
+| ex adipe frumenti; de petra melle (Ps. lxxx, 15) | with the fat of wheat; with honey out of the rock | Douay-Rheims; medulla tritici "the marrow of wheat"; terra promissionis "the land of promise" | Ps 80 |
