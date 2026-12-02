@@ -1023,6 +1023,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ratio vigilat | reason is awake |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
 | homo viator | a man on the way | as in via, 009 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
 | cognitio abstractiva / clara visio (Dei) | abstractive knowledge / clear vision |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| respondere in forma | to answer in form |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| nata est (libere operari) | is apt by nature | of the will | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| universaliter / indefinite (sumi) | universally / indefinitely | ex particularibus "from particulars" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| antecedens (negatur) | the antecedent | illatio "inference", 009 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| dependentia (actio seu dependentia) | dependence |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| eminentissima virtus | most eminent virtue | as eminentia, 004 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| plures et meliores theologi | the more and the better theologians |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| Gregorius | Gregory | of Rimini; name as printed | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| improbare | to disprove | refellere "to refute" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| efficacitas | efficaciousness | efficacia stays "efficacy" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| subjectio; potentia subjecta | subjection; subject power |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| potentia loco motiva | the power motive in place | potentia motiva "motive power", 007 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| exposita (ad usum facultatis) | laid open to |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| radicatio, radicari (in anima, essentia) | rooting, to be rooted | as radix, 011 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| consensio (potentiarum inter se) | accord | convenientia "agreement", 015 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| excitare (voluntatem) | to excite | as gratia excitans, 007 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| scientia increata | uncreated knowledge |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| per se (agere, activa, effectiva) | by itself |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| fundamentalis ratio dubitandi | the fundamental reason of doubting |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| gradus et modi (concursus) | degrees and manners |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| concursus extraordinarius; non debitus | extraordinary concurrence; not due |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| gratia adjuvans seu concomitans | helping or concomitant grace | auxilium "help", 002 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
