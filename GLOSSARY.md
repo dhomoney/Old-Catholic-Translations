@@ -1476,3 +1476,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | abyssus multa | a great deep | Douay-Rheims, Ps. xxxv, 7 | Ps 60 |
 | assistere (more ministrorum) | to stand by | against sedere of the king | Ps 60 |
 | psalmum dicam / psallam; reddam vota mea de die in diem (Ps. lx, 9) | I will sing a psalm / I will sing; that I may pay my vows from day to day | Douay-Rheims | Ps 60 |
+| scientia / notitia / cognitio (praecepti) | knowledge / notice / cognition | Latin beside the first use; as the Dissertatio (010) rows | Theologia moralis, Dissertatio (011) |
+| haesitatio legis | hesitation about the law |  | Theologia moralis, Dissertatio (011) |
+| ligatio; necessitatis impositio; potestas ad alia divertendi | binding; the imposition of necessity; the power of turning aside to other things | St. Thomas, On truth, quest. 17, art. 3 | Theologia moralis, Dissertatio (011) |
+| possessio legis / libertatis; possidere antecedenter | the possession of the law / of liberty; to be in possession antecedently | as the 'in possession' rows | Theologia moralis, Dissertatio (011) |
+| prioritate rationis sive naturae | by priority of reason, or of nature |  | Theologia moralis, Dissertatio (011) |
+| aeternus divinae legis conceptus; habet rationem legis aeternae | the eternal conception of the divine law; hath the nature of an eternal law | res praecognitae "the things foreknown" | Theologia moralis, Dissertatio (011) |
+| pars mitior / tutior | the milder side / the safer side |  | Theologia moralis, Dissertatio (011) |
+| non excusat a toto, licet forte a tanto | excuseth not from the whole, though perhaps from so much |  | Theologia moralis, Dissertatio (011) |
+| ultimum iudicium practicum; iudicium directum; ultimum dictamen | the last practical judgment; the direct judgment; the last dictate | principium reflexum "reflex principle" | Theologia moralis, Dissertatio (011) |
+| periculose determinatur; ignorantia crassa / quasi invincibilis | is determined with danger; crass ignorance / an ignorance as it were invincible | aedificat ad gehennam "buildeth unto hell"; ignorans ignorabitur "he that knoweth not shall not be known" (I Cor. xiv, 38) | Theologia moralis, Dissertatio (011) |
+| volitum formale / materiale; volitum boni communis | the formal / material thing willed; the thing willed of the common good | as the 'thing willed' rows | Theologia moralis, Dissertatio (011) |
+| uniformare voluntatem | to make (his) will uniform with | conformare "to conform" | Theologia moralis, Dissertatio (011) |
+| innotescere | to become known | Latin beside it where the word is weighed | Theologia moralis, Dissertatio (011) |
+| honestas actionis | the moral goodness of the action | as earlier units | Theologia moralis, Dissertatio (011) |
+| Guillelmus; Gabriel Biel; Io. Nyder; s. archiepiscopus | William; Gabriel Biel; John Nyder; the holy archbishop (St. Antoninus) | Angelicus "the Angelic Doctor" | Theologia moralis, Dissertatio (011) |
