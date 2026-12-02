@@ -1836,3 +1836,92 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | pro nihilo forsitan humiliassem (Ps. lxxx, 13) | I should soon have humbled | Douay-Rheims; literally "for nothing perhaps", Latin kept where the words are discussed; per modum optantis "after the manner of one that wisheth" | Ps 80 |
 | mentiti sunt ei; erit tempus eorum in sæcula (Ps. lxxx, 14) | have lied to him; their time shall be for ever | Douay-Rheims; defectio "falling away" | Ps 80 |
 | ex adipe frumenti; de petra melle (Ps. lxxx, 15) | with the fat of wheat; with honey out of the rock | Douay-Rheims; medulla tritici "the marrow of wheat"; terra promissionis "the land of promise" | Ps 80 |
+| zelavi super iniquos, pacem peccatorum videns (Ps. lxxii, 3) | I had a zeal on occasion of the wicked, seeing the prosperity of sinners | Douay-Rheims, with a note on *pacem*; pax in the explanation "peace"; iniqui in his own prose stay "men of iniquity" | Ps 72 |
+| non est respectus morti eorum, et firmamentum in plaga eorum (Ps. lxxii, 4) | there is no regard to their death, nor is there strength in their stripes | Douay-Rheims; firmitas "firmness"; abnuitio "refusing", declinatio "shunning" | Ps 72 |
+| cum hominibus non flagellabuntur (Ps. lxxii, 5) | neither shall they be scourged like other men (verse) / scourged with men (explanation) | Douay-Rheims in the verse, with a note | Ps 72 |
+| tenuit eos superbia; operti sunt (Ps. lxxii, 6) | pride hath held them fast; they are covered | Douay-Rheims; cooperti "covered over"; torques "chain" | Ps 72 |
+| ex adipe; transierunt in affectum cordis (Ps. lxxii, 7) | from fatness; they have passed into the affection of the heart | Douay-Rheims; macies "leanness"; pictura "picture"; dispositio "disposition"; figmenta "figments" | Ps 72 |
+| totum carnalem et animalem | carnal and sensual | animalis "sensual" as I Cor. ii, 14 | Ps 72 |
+| passiones ignominiæ (Rom. i, 26) | shameful affections | Douay-Rheims, Latin beside it; carnales passiones "carnal passions" | Ps 72 |
+| amatores mundi | lovers of the world | | Ps 72 |
+| lingua eorum transivit in terra (Ps. lxxii, 9) | their tongue hath passed through the earth | Douay-Rheims; perambulavit "hath walked about" | Ps 72 |
+| convertetur populus meus hic; dies pleni (Ps. lxxii, 10) | will my people return here; full days | Douay-Rheims; convertet se "will turn itself"; dies plenitudinis "days of fulness" | Ps 72 |
+| abundantes in sæculo, obtinuerunt divitias (Ps. lxxii, 12) | abounding in the world they have obtained riches | Douay-Rheims; substantia "substance"; coacervare "to heap up" | Ps 72 |
+| sine causa justificavi cor meum (Ps. lxxii, 13) | in vain (have I) justified my heart | Douay-Rheims; frustra "in vain"; lotio manuum "the washing of hands" | Ps 72 |
+| reprobavi (Ps. lxxii, 15) | I should condemn (verse) / I have rejected (explanation) | Douay-Rheims in the verse, with a note; damnavi "condemned"; fidem fallere "to break faith" | Ps 72 |
+| existimabam ut cognoscerem hoc (Ps. lxxii, 16) | I studied that I might know this thing | Douay-Rheims; reputare "to reckon"; discutere "to sift" | Ps 72 |
+| in novissimis eorum (Ps. lxxii, 17) | concerning their last ends | Douay-Rheims; novissima "the last ends"; exitus "issue" | Ps 72 |
+| propter dolos posuisti eis; dum allevarentur (Ps. lxxii, 18) | for deceits thou hast put it to them; when they were lifted up | Douay-Rheims; in lubrico "in a slippery place"; blanditiæ "flatteries"; lenis "smooth" | Ps 72 |
+| imago; imaginaria felicitas; umbratilis felicitas (Ps. lxxii, 20) | image; imaginary felicity; shadowy felicity | momentaneus "momentary"; spectrum "phantom" | Ps 72 |
+| in deteriorem / in bonam partem (exponere) | in the worse / in the good part | | Ps 72 |
+| qui fornicantur abs te (Ps. lxxii, 26) | that are disloyal to thee (verse) / that go a whoring from (explanation) | Douay-Rheims in the verse, with a note; Deus zelotes "God is jealous" | Ps 72 |
+| adhærere Deo; adhæsio (Ps. lxxii, 27) | to adhere to God; adhesion | Douay-Rheims; prædicationes "praises" (verse), prædicare "to proclaim" | Ps 72 |
+| In Salomonem (title of Ps. lxxi) | On Solomon | Douay-Rheims "A psalm on Solomon" (note); Salomo "peaceable", Ecclesiastes "preacher", Idida "beloved of the Lord" | Ps 71 |
+| bona precatio; bene precari (alicui) | a good prayer; to pray for good to | bona imprecatio (alicui) "prayer for good to", not "good imprecation", which reads as a curse | Ps 71 |
+| pauperes Dei | the poor of God | non tam donatum quam commodatum "not so much given as lent" | Ps 71 |
+| judiciaria potestas; auctoritas regia et judiciaria | the judicial power; the royal and judicial authority | | Ps 71 |
+| calumniator (Ps. lxxi, 4) | the oppressor | Douay-Rheims (note); calumniæ "calumnies"; calumniari (Ps. cxviii, 122) "to calumniate" | Ps 71 |
+| intra cancellos justitiæ | within the bounds of justice | | Ps 71 |
+| permanebit cum sole, et ante lunam (Ps. lxxi, 5) | he shall continue with the sun, and before the moon | Douay-Rheims; coram luna "in the presence of the moon"; in generatione et generationem here "throughout all generations" | Ps 71 |
+| vicissitudo generationum; temporum vicissitudines | the succession of generations; the changes of times | | Ps 71 |
+| stillicidia stillantia (Ps. lxxi, 6) | showers falling gently | Douay-Rheims (note); "dropping showers" in St. Bernard's comparison | Ps 71 |
+| vellus; area | the fleece; the floor | Judges vi (Douay-Rheims) | Ps 71 |
+| orietur justitia; donec auferatur luna (Ps. lxxi, 7) | justice shall spring up; till the moon be taken away | Douay-Rheims; extollatur "be lifted up" | Ps 71 |
+| mare Gaditanum; flumen Tanais; mare Oceanum | the sea of Gades; the river Tanais; the Ocean sea | | Ps 71 |
+| terram lingere, lambere (Ps. lxxi, 9) | to lick the ground | Douay-Rheims; procidere "to fall down" | Ps 71 |
+| reges Arabum et Saba; Arabia Felix (Ps. lxxi, 10) | the kings of the Arabians and of Saba; Arabia Felix | Douay-Rheims; sheba, Seba kept as transliterated; zona torrida "the torrid zone" | Ps 71 |
+| debitum capitale; sors principalis; exactor | the capital debt; the principal; exactor | usuræ "usuries" (Ps. lxxi, 14, Douay-Rheims); Isa. ix, 4 keeps "oppressor" with the Latin beside it | Ps 71 |
+| adorabunt de ipso (Ps. lxxi, 15) | for him they shall adore | Douay-Rheims (note); de ipso kept in Latin where its senses are discussed | Ps 71 |
+| firmamentum (Ps. lxxi, 16) | firmament | Douay-Rheims; firmamentum panis (Ps. civ, 16) "support of bread" with the Latin beside it; pugillus "a handful"; vola manus "the hollow of the hand"; placentula "a little cake" | Ps 71 |
+| vestis talaris | a garment reaching to the ankles | Gen. xxxvii | Ps 71 |
+| Paulus Burgensis; paraphrasis chaldaica | Paul of Burgos; the Chaldee paraphrase | | Ps 71 |
+| filiabitur (ינון) | *filiabitur* (shall be continued as by sons) | Latin kept; propagabitur "shall be propagated" | Ps 71 |
+| Deus Christus | Christ God | | Ps 71 |
+| Intellectus Asaph; Eruditio Asaph (title of Ps. lxxiii) | Understanding for Asaph; Instruction for Asaph | Douay-Rheims for the first | Ps 73 |
+| Antiochus Illustris | Antiochus the Illustrious | Epiphanes stays "Epiphanes" | Ps 73 |
+| Judæi perfidi | the faithless Jews | infideles Judæi "the unbelieving Jews" | Ps 73 |
+| repulisti in finem (Ps. lxxiii, 1) | thou hast cast (us) off unto the end | Douay-Rheims; "us" left out in the explanation, with a note; in æternum "for ever" | Ps 73 |
+| in finem (Ps. lxxiii, 1, 4, 11, 12, 20) | unto the end (vv. 1, 4); for ever (vv. 11, 12); to the end (v. 20) | Douay-Rheims verse by verse | Ps 73 |
+| virga hæreditatis (Ps. lxxiii, 3) | the sceptre of thy inheritance | Douay-Rheims; *virga* "rod" beside the Latin where discussed; virga dimensoria "measuring rod" | Ps 73 |
+| quanta malignatus est inimicus in sancto (Ps. lxxiii, 4) | what things the enemy hath done wickedly in the sanctuary | Douay-Rheims without its added "see" in the explanation; *in sancto* "in the holy place" where discussed; per admirationem "by way of wonder" | Ps 73 |
+| cum superbia; cum superbia magna (I Mach. i, 23, 25) | proudly; very proudly | Douay-Rheims, Latin beside it | Ps 73 |
+| gloriati sunt (Ps. lxxiii, 5) | have made their boasts | Douay-Rheims; rugitus et fremitus "a roaring and raging"; fremuerunt "raged" | Ps 73 |
+| signa (Ps. lxxiii, 6) | ensigns; signs | Douay-Rheims; vexilla "standards"; in exitu "in the going out"; introitus "entrance" | Ps 73 |
+| in idipsum (Ps. lxxiii, 7) | at once | Douay-Rheims; securis et ascia "axe and hatchet" | Ps 73 |
+| incenderunt igni sanctuarium; tabernaculum nominis tui (Ps. lxxiii, 8) | they have set fire to thy sanctuary; the dwelling place of thy name (verse) | Douay-Rheims in the lemma; literal "burnt with fire", "tabernacle" in the explanation, with a note; polluere "to defile", contaminare "to contaminate" | Ps 73 |
+| quiescere faciamus (Ps. lxxiii, 9) | let us abolish (verse) / let us make to rest (explanation) | Douay-Rheims in the lemma, with a note; incendamus "let us burn"; cognatio "kindred" | Ps 73 |
+| hexapla Origenis | the hexapla of Origen | lectio purissima "the purest reading" | Ps 73 |
+| pagani | pagans | tota natio gentilium "the whole nation of the Gentiles" | Ps 73 |
+| improperare (Ps. lxxiii, 11, 19) / irritare, incitare nomen | to reproach / to provoke the name | Douay-Rheims; improperare alicui infirmitatem "to reproach one with weakness" | Ps 73 |
+| ante sæcula / a sæculo (Ps. lxxiii, 13) | before ages / from of old | Douay-Rheims for the first; distinctio "division" (of the pointing) | Ps 73 |
+| confirmasti mare; contribulasti capita draconum (Ps. lxxiii, 14) | thou didst make the sea firm; thou didst crush the heads of the dragons | Douay-Rheims; contrivisti "thou didst bruise", confregisti "thou didst break" | Ps 73 |
+| aurora (Ps. lxxiii, 17) | the morning light | Douay-Rheims, also in the explanation | Ps 73 |
+| obscurati terræ / obscuri terræ (Ps. lxxiii, 21) | the obscure of the earth (verse); "the darkened" / "the obscure" where the two forms are set apart | Douay-Rheims; domibus iniquitatum "with dwellings of iniquity"; fœdus "league", pactum "pact" | Ps 73 |
+| litiga litem tuam (Hebrew of Ps. lxxiii, 23) | plead thy suit | judica causam tuam "judge thy own cause" (Douay-Rheims); patronus causæ "advocate of the cause" | Ps 73 |
+| Intellectus Asaph (title of Ps. lxxvii) | Understanding for Asaph | Douay-Rheims | Ps 77 |
+| loquar propositiones ab initio (Ps. lxxvii, 2) | I will utter propositions from the beginning | Douay-Rheims; eructabo "I will utter", eructare as a word "to belch forth"; similitudines sive proverbia "similitudes, or proverbs" | Ps 77 |
+| cortex Psalmi | the rind of the Psalm | the outward, historical sense | Ps 77 |
+| adumbrare | to shadow forth | of the kingdom of Christ, the Church, the true bread; figurare "to figure" | Ps 77 |
+| suscitavit testimonium; legem posuit (Ps. lxxvii, 6) | he set up a testimony; made a law | Douay-Rheims | Ps 77 |
+| mandata moralia, cæremonialia et judicialia | the commandments, moral, ceremonial and judicial | | Ps 77 |
+| non est creditus cum Deo spiritus ejus (Ps. lxxvii, 11) | whose spirit was not faithful to God | Douay-Rheims; Latin kept where the form creditus is discussed | Ps 77 |
+| intendentes et mittentes arcum; conversi sunt (Ps. lxxvii, 12) | who bend and shoot with the bow; they have turned back | Douay-Rheims; terga vertere "to turn their backs" | Ps 77 |
+| in campo Taneos (Ps. lxxvii, 15 and 48) | in the field of Tanis | Douay-Rheims; regia "royal city" | Ps 77 |
+| quasi in utre (Ps. lxxvii, 16) | as in a vessel (verse); "a bottle of skin" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| in inaquoso (Ps. lxxvii, 20 and 45) | in the place without water | Douay-Rheims; desertum inaquosum "the desert without water"; aquæ penuria "want of water", inopia "lack" | Ps 77 |
+| murmuratio; incredulitas | murmuring; incredulity | infidelitas stays "unbelief"; populus incredulus, infidelis "the unbelieving people" | Ps 77 |
+| distulit (Ps. lxxvii, 25) | was angry (verse); "put off" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| Auster; Africus, Libycus; Eurus (Ps. lxxvii, 30) | the south wind; the southwest wind (Africus, Libycus kept in the explanation); Eurus | Douay-Rheims in the verse; Auster orientalis "the south-east wind"; coturnices "quails" | Ps 77 |
+| electos Israel impedivit (Ps. lxxvii, 35) | brought down the chosen men of Israel (verse); "hindered" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| sepulcra concupiscentiæ (Num. xi, 34) | the graves of lust | Douay-Rheims | Ps 77 |
+| abundavit ut averteret iram suam (Ps. lxxvii, 43) | many a time did he turn away his anger (verse); "he abounded, to turn away" in the explanation | Douay-Rheims, with a note | Ps 77 |
+| spiritus vadens et non rediens (Ps. lxxvii, 44) | a wind that goeth and returneth not (verse); "a spirit" in the explanation | Douay-Rheims, with a note; spiritus vitalis "the vital spirit" | Ps 77 |
+| cœnomyia / cynomyia (Ps. lxxvii, 50) | divers sorts of flies (verse); Latin kept as readings: "the common fly" / "the dog-fly" | Douay-Rheims; Vulgata editio correcta "the corrected Vulgate edition" | Ps 77 |
+| ærugo (Ps. lxxvii, 51) | the blast (verse); properly "rust" (vitium aeris "the rust of brass") | Douay-Rheims, with a note; bruchi kept | Ps 77 |
+| immissiones per angelos malos (Ps. lxxvii, 54) | which he sent by evil angels | Douay-Rheims; immissio "sending in"; Angelus percutiens "the striking Angel"; percussor "the destroyer" | Ps 77 |
+| mons sanctificationis suæ; sanctificium (Ps. lxxvii, 59 and 75) | the mountain of his sanctuary; his sanctuary | Douay-Rheims; sicut unicornium "as of unicorns" | Ps 77 |
+| arcus pravus (Ps. lxxvii, 63) | a crooked bow | Douay-Rheims; arcus distortus "a warped bow" | Ps 77 |
+| non plorabantur (Ps. lxxvii, 70) | did not mourn (verse); "were not wept for" in the explanation | Douay-Rheims, with a note; defletæ "bewailed"; lamentatæ "lamented" | Ps 77 |
+| crapulatus a vino (Ps. lxxvii, 71) | surfeited with wine | Douay-Rheims; sopor gravis "a heavy slumber" | Ps 77 |
+| in intellectibus manuum suarum (Ps. lxxvii, 78) | by the skilfulness of his hands (verse); "by the understandings of his hands" where he quotes it | Douay-Rheims; sapientia operis "wisdom of work" | Ps 77 |
+| a sciolis | by smatterers | of those who changed the Hebrew text | Ps 77 |
