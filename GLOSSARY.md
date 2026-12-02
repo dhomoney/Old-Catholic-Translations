@@ -1680,3 +1680,31 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | feræ arundinis; in vaccis populorum; ut excludant (Ps. lxvii, 33) | the wild beasts of the reeds; with the kine of the people; who seek to exclude | Douay-Rheims; excludere of silver "to beat out"; arundineta "reed-beds" | Ps 67 |
 | qui ascendit super cœlum cœli ad orientem (Ps. lxvii, 35) | who mounteth above the heaven of heavens, to the east | Douay-Rheims; Oriens (of God) "the Orient" | Ps 67 |
 | Antidotum Concilii Tridentini (Calvini) | the *Antidote to the Council of Trent* | | Ps 67 |
+| pro iis qui commutabuntur (title of Ps. lxviii) | for them that shall be changed | Douay-Rheims; as the title of Ps 44 | Ps 68 |
+| infixus sum in limo profundi; non est substantia (Ps. lxviii, 2) | I stick fast in the mire of the deep; there is no sure standing | Douay-Rheims; fundamentum "foundation", fundus "bottom", subsistentia "subsistence" beside the Latin | Ps 68 |
+| demergere (Ps. lxviii, 3, 19) | to overwhelm (v. 3); to drown (v. 19) | Douay-Rheims, with a note; "to sink" in the prose | Ps 68 |
+| insipientia / stultitia (Ps. lxviii, 7) | foolishness / folly | Douay-Rheims verse; insipientia "folly" in Ps 52 | Ps 68 |
+| delicta (Ps. lxviii, 7) | offences | Douay-Rheims | Ps 68 |
+| erubescere in me; confundi super me; exspectare (Ps. lxviii, 8, 9) | to be ashamed for me; to be confounded on my account; to look for | Douay-Rheims; propter me "because of me", mei causa "for my sake" | Ps 68 |
+| opprobrium / improperium (Ps. lxviii, 10, 12, 23) | reproach | Douay-Rheims for both; confusio "shame" in v. 10, "confusion" in v. 23 | Ps 68 |
+| extraneus / peregrinus (Ps. lxviii, 11) | a stranger / an alien | Douay-Rheims; hospes "guest", alienigena "foreigner" | Ps 68 |
+| in parabolam (Ps. lxviii, 14) | a byword (verse), Latin beside it; parabola "parable" where discussed | Douay-Rheims; row Ps 43; in similitudinem improperii (Wis. v, 3) "for a parable of reproach" | Ps 68 |
+| in me psallebant (Ps. lxviii, 15) | made me their song | Douay-Rheims; garrire "to prate" | Ps 68 |
+| tempus beneplaciti (Ps. lxviii, 16) | the time of thy good pleasure | Douay-Rheims | Ps 68 |
+| oratio absoluta | absolute prayer | of Christ's prayer; absolute petere "to ask absolutely" | Ps 68 |
+| urgeat super me puteus os suum (Ps. lxviii, 19) | let not the pit shut her mouth upon me | Douay-Rheims, with a note; urgere "to press" beside the Latin | Ps 68 |
+| benigna / suavis (misericordia) (Ps. lxviii, 20) | kind / sweet | Douay-Rheims; row Ps 33 | Ps 68 |
+| puer (Ps. lxviii, 21) | servant (verse), with a note | Douay-Rheims; parvulus "a little one" | Ps 68 |
+| reverentia (Ps. lxviii, 23) | shame (verse), with a note; "reverence" where the word is discussed | Douay-Rheims; verecundia "shame", erubescentia "blushing" | Ps 68 |
+| contristari simul (Ps. lxviii, 25) | to grieve together with | Douay-Rheims; tristari "to be sorrowful"; condolere "to grieve with" | Ps 68 |
+| in laqueum, in retributiones, in scandalum (Ps. lxviii, 27) | a snare, a recompense, a stumblingblock | Douay-Rheims; lapis offensionis et petra scandali "a stone of stumbling, and a rock of offence" (Isa. viii, 14) | Ps 68 |
+| ira (Ps. lxviii, 29) | indignation (verse); "wrath" in the prose | Douay-Rheims; furor iræ "wrathful anger" | Ps 68 |
+| percutere, percussio (Ps. lxviii, 31) | to smite, smiting | Douay-Rheims verse; "to strike" elsewhere (Ps 3) | Ps 68 |
+| dolor vulnerum (Ps. lxviii, 31) | the grief of my wounds | Douay-Rheims; dolor of the passion "pain" | Ps 68 |
+| caro passibilis | passible flesh | incommoda "discomforts" | Ps 68 |
+| definito consilio | by his determinate counsel | Acts ii, 23 | Ps 68 |
+| ante merita prævisa | before foreseen merits | liber vitæ "book of life" | Ps 68 |
+| suscepit me (Ps. lxviii, 34) | hath set me up | Douay-Rheims | Ps 68 |
+| vinctos (Ps. lxviii, 38) | prisoners | Douay-Rheims; compediti "fettered"; claustra inferni "the barriers of hell" | Ps 68 |
+| hæreditate acquirere (Ps. lxviii, 41) | to acquire by inheritance | Douay-Rheims | Ps 68 |
+| Ecclesia primitiva / Ecclesiæ particulares | the primitive Church / the particular Churches | Ecclesia apostolica "the apostolic Church" | Ps 68 |
