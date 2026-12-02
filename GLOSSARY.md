@@ -1071,6 +1071,37 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | membrum (distinctionis); subdistinguere | member; to subdistinguish |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
 | negative et permissive | negatively and permissively | positive "positively" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
 | eo revolvitur (negotium) | cometh round to this |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| inducere necessitatem | to bring in necessity | inferre necessitatem "to bring necessity upon", 009; inferre (of an argument) "to infer" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas simpliciter | a necessity simply such | as 009 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| incompossibilitas | incompossibility | as incompossibilis, 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| medio judicio; media visione | by means of the judgment; by means of the vision |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| somnus, pueritia, amentia | sleep, childhood, madness |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| determinate (ferri, judicari); judicium determinatum | determinately; determinate judgment |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Alvar.; Ledesm.; dicta quæst. unic. | Alvarez; Ledesma; the said only quest. | abbreviations certain, written out | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| prophetia | prophecy |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| auxilium efficax prædeterminans, vel congruum | efficacious help, predetermining or congruous | as media congruentia, 014 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| expedire (difficultates) | to dispatch |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| de Verit. (St. Thomas) | *Of Truth* | as 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| amplecti (sententiam) | to embrace |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| pugnare cum (libertate) | to be at strife with | repugnare "to be repugnant" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| antevertere (usum libertatis) | to forestall | antecedere, præcedere "to go before"; prævenire "to prevent" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| a fortiori | *a fortiori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| inductione (evidens) | by induction |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas composita; compositive | composite necessity; compositively | as sensus compositus, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| in promptu est (ratio) | is at hand |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| allegare | to allege | referre "to cite" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Stapletonius; Bellarminus; Lorca | Stapleton; Bellarmine; Lorca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| primarius in Salmanticensi Academia | first professor in the University of Salamanca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Joannes Alfonsus Curiel; Francisc. Diotalevi. | Joannes Alfonsus Curiel; Francisc. Diotalevi. | names as printed; the second left abbreviated | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| controvers. 2, alias 4, in ordine | controversy 2, otherwise 4 in order |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| per modum principii | in the manner of a principle |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| evasio | evasion |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| exempla a longe petita | examples fetched from afar |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| rei positio | the positing of the thing | as positis prærequisitis, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| illatio identica formaliter aut virtualiter | an inference identical, formally or virtually | virtute definit "he virtually defineth" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| actus imperatus | commanded act | set against actus elicitus | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| bifariam | in two ways | Anselm | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas præcedens / sequens (Anselm, Cur Deus homo II, 18) | preceding / following necessity | subsequens "subsequent", 017 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
