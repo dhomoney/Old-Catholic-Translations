@@ -983,6 +983,27 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Nemo est qui possit resistere voluntati tuæ (Esth. xiii, 9) | There is none that can resist thy will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
 | Omnia quæcumque voluit Dominus, fecit (Ps. cxxxiv, 6) | Whatsoever the Lord hath pleased he hath done | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
 | Operatur omnia secundum consilium voluntatis suæ (Ephes. i, 11) | He worketh all things according to the counsel of his will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| placitum (aliorum) | tenet | sententia stays "opinion" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| decretum conditionatum / absolutum | conditioned / absolute decree | voluntas absoluta "absolute will" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| motus subitus (voluntatis) | sudden motion | advertentia "advertence", as Liguori | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| mutatio physica / moralis | physical / moral change |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| terminus intrinsecus (actionis) | intrinsic term |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| reniti | to strive against | resistere "to resist" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| subordinare, subordinatio; sympathia | to subordinate, subordination; sympathy | of the powers of the soul | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| prodire in actum | to come forth into act |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| per modum intentionis / usus seu executionis | in the manner of intention / of use or execution | internum propositum "inward purpose"; interna prædefinitio "inward predefinition" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| moderni | the moderns | lower case; Neoterici "the Moderns" (Ps 26) are translators | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| media congruentia | congruous means |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| species probabilitatis | show of probability |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| potestas Dei absoluta | the absolute power of God |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| a posteriori / a priori | *a posteriori* / *a priori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| major / minor (of a syllogism) | the major / the minor |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| respectus (ad voluntatem) | respect | habitudo "relation", 011 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| instantia; instare | instance; to urge | contra hoc insto "against this I urge" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| excogitata responsio | a devised answer | as recens excogitatus, Controversiae | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| firmari; firmius adhærere | to be made firm; to adhere more firmly | of the divine concurrence | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| quod perinde est; quod proinde est | which is all one |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| lib. 5 (of this work) | Book V | as Book III, 013 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
