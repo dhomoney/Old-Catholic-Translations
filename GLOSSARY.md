@@ -1663,3 +1663,20 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | egenus et pauper (Ps. lxix, 6); liberator; ne moreris | needy and poor; deliverer; make no delay | Douay-Rheims; Ps. xxxix, 23 "a beggar and poor" | Ps 69 |
 | Officia divina omnium horarum | the divine Offices of all the hours | frequentare versiculum "to use the verse often" | Ps 69 |
 | Collationes (Cassiani) | the *Conferences* of Cassian | | Ps 69 |
+| exsurgat Deus; dissipentur; a facie ejus (Ps. lxvii, 1, 2) | let God arise; be scattered; from before his face, at the presence of | Douay-Rheims; peccatores there "the wicked" (verse), "sinners" in the explanation | Ps 67 |
+| iter facite ei, qui ascendit super occasum (Ps. lxvii, 4) | make a way for him who ascendeth upon the west | Douay-Rheims; equitare "to ride", curru vehi "to be carried in a chariot" | Ps 67 |
+| unius moris (Ps. lxvii, 6) | men of one manner | Douay-Rheims; unanimes "of one accord"; unici, solitarii "only ones, solitary" | Ps 67 |
+| vincti; qui exasperant; sepulcra (Ps. lxvii, 7) | them that were bound; them that provoke; sepulchres | Douay-Rheims; sepulti "the buried" | Ps 67 |
+| pluvia voluntaria (Ps. lxvii, 10) | a free rain | Douay-Rheims, with a note; spontanea "spontaneous"; segregare "to set aside" | Ps 67 |
+| evangelizantes; virtute multa (Ps. lxvii, 12) | them that preach good tidings; with great power | Douay-Rheims; robur "might", fortitudo "strength", potentia beside virtus "potency" | Ps 67 |
+| rex virtutum dilecti dilecti; species domus (Ps. lxvii, 13) | the king of powers is of the beloved, of the beloved; the beauty of the house | Douay-Rheims, with a note on his construction; virtutes "armies" in his sense | Ps 67 |
+| inter medios cleros; deargentatæ; in pallore auri (Ps. lxvii, 14) | among the midst of lots; covered with silver; with the paleness of gold | Douay-Rheims; sortes "portions"; termini "borders" (Gen. xlix, 14); ollæ "pots" | Ps 67 |
+| discernit cœlestis reges; mons coagulatus, pinguis; suspicamini (Ps. lxvii, 15, 16) | he that is in heaven appointeth kings; a curdled, a fat mountain; suspect | Douay-Rheims, with notes | Ps 67 |
+| currus Dei decem millibus multiplex; cepisti captivitatem (Ps. lxvii, 18, 19) | the chariot of God is attended by ten thousands; thou hast led captivity captive | Douay-Rheims; Latin kept where he discusses the words | Ps 67 |
+| die quotidie; prosperum iter faciet; Deus salutarium nostrorum; exitus mortis (Ps. lxvii, 21, 22) | day by day; will make our journey prosperous; the God of our salvation; the issues from death | Douay-Rheims; salutes "salvations"; evasio mortis "the escaping of death" | Ps 67 |
+| vertex capilli; perambulantes in delictis (Ps. lxvii, 23) | the hairy crown; them that walk on in their sins | Douay-Rheims | Ps 67 |
+| ingressus; psallentes; juvenculæ tympanistriæ (Ps. lxvii, 26, 27) | goings; singers; young damsels playing on timbrels | Douay-Rheims; psallere et cantare "to play and to sing" | Ps 67 |
+| in mentis excessu; duces eorum (Ps. lxvii, 29, 30) | in ecstasy of mind; their leaders | Douay-Rheims; dominator eorum "their ruler" | Ps 67 |
+| feræ arundinis; in vaccis populorum; ut excludant (Ps. lxvii, 33) | the wild beasts of the reeds; with the kine of the people; who seek to exclude | Douay-Rheims; excludere of silver "to beat out"; arundineta "reed-beds" | Ps 67 |
+| qui ascendit super cœlum cœli ad orientem (Ps. lxvii, 35) | who mounteth above the heaven of heavens, to the east | Douay-Rheims; Oriens (of God) "the Orient" | Ps 67 |
+| Antidotum Concilii Tridentini (Calvini) | the *Antidote to the Council of Trent* | | Ps 67 |
