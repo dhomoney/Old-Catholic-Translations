@@ -1004,6 +1004,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | firmari; firmius adhærere | to be made firm; to adhere more firmly | of the divine concurrence | Suarez, De gratia, Proleg. I, cap. 5 (014) |
 | quod perinde est; quod proinde est | which is all one |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
 | lib. 5 (of this work) | Book V | as Book III, 013 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| expositio a simili | an exposition from a like case | as a simili, 008 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| virtus calefaciendi; passum dispositum | virtue of heating; a disposed patient | of fire | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| indigere, egere (concursu Dei) | to need |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| repugnantia (velle, involvere) | repugnant things; to involve a repugnance | implicatio "implication", 010 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| virtualiter transiens / actus immanens | virtually transient / immanent act | qualitas transiens "transient quality", 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| juxta exigentiam effectus | according to the exigency of the effect |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| innata facultas, libertas | innate faculty, liberty | as appetitus innatus, 001 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| suspensio actus voluntaria interpretative | a suspension of the act interpretatively voluntary |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ablatio (concursus) | taking away |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| vera resolutio | the true resolution |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| alterius rationis et naturæ | of another character and nature | the doublet only; alterius rationis alone "of another nature", as ejusdem rationis, 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ab extra (operari) | *ab extra* | left in Latin, italic, as ad extra, 013 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| discrimen | difference | differentia "difference"; diversitas "diversity" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| habitudo rationis | relation of reason | ratione distinctus "distinct by reason" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| convenientia / differentia (inter modos) | agreement / difference |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| dispositio / indispositio prævia | previous disposition / indisposition |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ratio vigilat | reason is awake |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| homo viator | a man on the way | as in via, 009 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| cognitio abstractiva / clara visio (Dei) | abstractive knowledge / clear vision |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
