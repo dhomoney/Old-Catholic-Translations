@@ -1045,6 +1045,32 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | gradus et modi (concursus) | degrees and manners |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
 | concursus extraordinarius; non debitus | extraordinary concurrence; not due |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
 | gratia adjuvans seu concomitans | helping or concomitant grace | auxilium "help", 002 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| necessitas antecedens / consequens | antecedent / consequent necessity | suppositio antecedens, consequens "antecedent, consequent supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| suppositio; suppositum (pars suppositi) | supposition; the thing supposed | suppositum "supposit" of a person, 001 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| expendere (punctum controversiæ) | to weigh |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| consistere cum (libertate); stare simul cum | to consist with; to stand together with |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| præscientia; præscitus | foreknowledge; foreknown |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| evenire | to come to pass |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| lib. de Concor., de Concordia (Anselm); Cur Deus homo | *Of the Concord*; *Why God Became Man* |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| 1 cont. Gent.; 1 Periher. | Book I *Against the Gentiles*; Book I *Of Interpretation* | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| res, quando est, necesse est esse | a thing, when it is, must needs be | Aristotle | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| intentio finis; electio medii | the intention of the end; the choice of a means | as eligere, 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| immissio efficax; subita apprehensio | efficacious sending in; sudden apprehension | as motus subitus, 014 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| verba formalia | formal words |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| irridere (distinctionem) | to laugh at | as Ps 2 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| reprobare (distinctionem, explicationem) | to reprobate | rejicere "to reject"; impugnator "impugner" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| schola D. Thomæ | the school of St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| Societas JESU | the Society of JESUS | capitals as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| Ledesma; Molina in Concord.; Suar. | Ledesma; Molina in the *Concord*; Suarez | names as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| particula *simul* | the particle *simul* (at once) | the Latin word kept where he speaks of the word itself, as 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| potentia radicalis et fundamentalis | radical and fundamental power |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| actuari (albedine) | to be actuated |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| servata proportione | the proportion being kept |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| necessitas præcedens / subsequens (Anselm) | preceding / subsequent necessity | suppositio præveniens "preventing supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| necessitas consequentis / consequentiæ | necessity of the consequent / of the consequence |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| membrum (distinctionis); subdistinguere | member; to subdistinguish |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| negative et permissive | negatively and permissively | positive "positively" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| eo revolvitur (negotium) | cometh round to this |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
