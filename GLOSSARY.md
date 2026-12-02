@@ -1799,3 +1799,24 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Paulus Burgensis; paraphrasis chaldaica | Paul of Burgos; the Chaldee paraphrase | | Ps 71 |
 | filiabitur (ינון) | *filiabitur* (shall be continued as by sons) | Latin kept; propagabitur "shall be propagated" | Ps 71 |
 | Deus Christus | Christ God | | Ps 71 |
+| Intellectus Asaph; Eruditio Asaph (title of Ps. lxxiii) | Understanding for Asaph; Instruction for Asaph | Douay-Rheims for the first | Ps 73 |
+| Antiochus Illustris | Antiochus the Illustrious | Epiphanes stays "Epiphanes" | Ps 73 |
+| Judæi perfidi | the faithless Jews | infideles Judæi "the unbelieving Jews" | Ps 73 |
+| repulisti in finem (Ps. lxxiii, 1) | thou hast cast (us) off unto the end | Douay-Rheims; "us" left out in the explanation, with a note; in æternum "for ever" | Ps 73 |
+| in finem (Ps. lxxiii, 1, 4, 11, 12, 20) | unto the end (vv. 1, 4); for ever (vv. 11, 12); to the end (v. 20) | Douay-Rheims verse by verse | Ps 73 |
+| virga hæreditatis (Ps. lxxiii, 3) | the sceptre of thy inheritance | Douay-Rheims; *virga* "rod" beside the Latin where discussed; virga dimensoria "measuring rod" | Ps 73 |
+| quanta malignatus est inimicus in sancto (Ps. lxxiii, 4) | what things the enemy hath done wickedly in the sanctuary | Douay-Rheims without its added "see" in the explanation; *in sancto* "in the holy place" where discussed; per admirationem "by way of wonder" | Ps 73 |
+| cum superbia; cum superbia magna (I Mach. i, 23, 25) | proudly; very proudly | Douay-Rheims, Latin beside it | Ps 73 |
+| gloriati sunt (Ps. lxxiii, 5) | have made their boasts | Douay-Rheims; rugitus et fremitus "a roaring and raging"; fremuerunt "raged" | Ps 73 |
+| signa (Ps. lxxiii, 6) | ensigns; signs | Douay-Rheims; vexilla "standards"; in exitu "in the going out"; introitus "entrance" | Ps 73 |
+| in idipsum (Ps. lxxiii, 7) | at once | Douay-Rheims; securis et ascia "axe and hatchet" | Ps 73 |
+| incenderunt igni sanctuarium; tabernaculum nominis tui (Ps. lxxiii, 8) | they have set fire to thy sanctuary; the dwelling place of thy name (verse) | Douay-Rheims in the lemma; literal "burnt with fire", "tabernacle" in the explanation, with a note; polluere "to defile", contaminare "to contaminate" | Ps 73 |
+| quiescere faciamus (Ps. lxxiii, 9) | let us abolish (verse) / let us make to rest (explanation) | Douay-Rheims in the lemma, with a note; incendamus "let us burn"; cognatio "kindred" | Ps 73 |
+| hexapla Origenis | the hexapla of Origen | lectio purissima "the purest reading" | Ps 73 |
+| pagani | pagans | tota natio gentilium "the whole nation of the Gentiles" | Ps 73 |
+| improperare (Ps. lxxiii, 11, 19) / irritare, incitare nomen | to reproach / to provoke the name | Douay-Rheims; improperare alicui infirmitatem "to reproach one with weakness" | Ps 73 |
+| ante sæcula / a sæculo (Ps. lxxiii, 13) | before ages / from of old | Douay-Rheims for the first; distinctio "division" (of the pointing) | Ps 73 |
+| confirmasti mare; contribulasti capita draconum (Ps. lxxiii, 14) | thou didst make the sea firm; thou didst crush the heads of the dragons | Douay-Rheims; contrivisti "thou didst bruise", confregisti "thou didst break" | Ps 73 |
+| aurora (Ps. lxxiii, 17) | the morning light | Douay-Rheims, also in the explanation | Ps 73 |
+| obscurati terræ / obscuri terræ (Ps. lxxiii, 21) | the obscure of the earth (verse); "the darkened" / "the obscure" where the two forms are set apart | Douay-Rheims; domibus iniquitatum "with dwellings of iniquity"; fœdus "league", pactum "pact" | Ps 73 |
+| litiga litem tuam (Hebrew of Ps. lxxiii, 23) | plead thy suit | judica causam tuam "judge thy own cause" (Douay-Rheims); patronus causæ "advocate of the cause" | Ps 73 |
