@@ -1742,3 +1742,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | mansueti, mansuetudo (Ps. lxxv, 9) | the meek, meekness | Douay-Rheims | Ps 75 |
 | reliquiæ cogitationis diem festum agent (Ps. lxxv, 10) | the remainders of the thought shall keep holiday | Douay-Rheims; festum agere (of the Hebrew verb) "to keep a feast"; Biblia excusa "the printed Bibles"; dictionaria "dictionaries" | Ps 75 |
 | vovete et reddite; affertis munera (Ps. lxxv, 11) | vow ye, and pay; bring presents | Douay-Rheims; moderni hæretici "the heretics of this time"; spontanea paupertas "voluntary poverty" | Ps 75 |
+| In finem, Ne corrumpas, Psalmus Cantici Asaph (title of Ps. lxxiv) | Unto the end, corrupt not, a psalm of a canticle for Asaph | Douay-Rheims | Ps 74 |
+| per modum dialogismi; secundum formam dialogismi | after the manner of a dialogue; after the form of a dialogue | | Ps 74 |
+| superbiæ tumor | the swelling of pride | | Ps 74 |
+| divinator / explicator | diviner / explainer | of the Psalm titles | Ps 74 |
+| confiteri (Ps. lxxiv, 1) | to praise | Douay-Rheims; laudare beside it "to laud" where the two stand together | Ps 74 |
+| cum accepero tempus, ego justitias judicabo (Ps. lxxiv, 2) | when I shall take a time, I will judge justices | Douay-Rheims; recta "right things" | Ps 74 |
+| dies certo definita | the day certainly fixed | determinata "determined"; statuta dies "the appointed day" | Ps 74 |
+| liquefacta est terra; confirmavi columnas ejus (Ps. lxxiv, 3) | the earth is melted; I have established the pillars thereof | Douay-Rheims; defluxit "hath flowed away" | Ps 74 |
+| iniqui; inique agere; iniquitas (Ps. lxxiv, 4) | the wicked; to act wickedly; wickedness | Douay-Rheims verse 4, kept through its explanation; iniquitas in verse 5 "iniquity"; elsewhere iniqui "men of iniquity" | Ps 74 |
+| delinquentes (Ps. lxxiv, 4) | the sinners | Douay-Rheims | Ps 74 |
+| stultescere | to play the fool | Latin kept beside it as a rendering of the Hebrew | Ps 74 |
+| a desertis montibus (Ps. lxxiv, 6) | from the desert hills | Douay-Rheims; a desertis montium "from the deserts of the hills" | Ps 74 |
+| hunc humiliat, et hunc exaltat (Ps. lxxiv, 7) | one he putteth down, and another he lifteth up | Douay-Rheims | Ps 74 |
+| calix vini meri plenus mixto (Ps. lxxiv, 7) | a cup of strong wine full of mixture | Douay-Rheims; vinum merum "strong wine"; mixtio "mixture"; fæculentum "full of dregs" | Ps 74 |
+| inclinavit ex hoc in hoc (Ps. lxxiv, 8) | he hath poured it out from this to that | Douay-Rheims; in the explanation "tilted", with the Latin beside it; propinare "to give to drink" | Ps 74 |
+| annuntiabo in sæculum (Ps. lxxiv, 9) | I will declare for ever | Douay-Rheims; in æternum "for eternity"; annuntiatio "declaring" | Ps 74 |
