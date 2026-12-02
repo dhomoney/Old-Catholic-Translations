@@ -1726,3 +1726,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | vinctos (Ps. lxviii, 38) | prisoners | Douay-Rheims; compediti "fettered"; claustra inferni "the barriers of hell" | Ps 68 |
 | hæreditate acquirere (Ps. lxviii, 41) | to acquire by inheritance | Douay-Rheims | Ps 68 |
 | Ecclesia primitiva / Ecclesiæ particulares | the primitive Church / the particular Churches | Ecclesia apostolica "the apostolic Church" | Ps 68 |
+| In laudibus, Psalmus Asaph, Canticum ad Assyrios (title of Ps. lxxv) | in praises, a psalm for Asaph, a canticle to the Assyrians | Douay-Rheims | Ps 75 |
+| altiore sensu | in a higher sense | in sensu spirituali "in the spiritual sense" | Ps 75 |
+| viri perfecti | perfect men | perfecti servi "perfect servants" | Ps 75 |
+| in pace locus ejus; habitatio (Ps. lxxv, 2) | his place is in peace; abode | Douay-Rheims; regia "palace"; arx "stronghold" (Ps 17) | Ps 75 |
+| potentias arcuum (Ps. lxxv, 3) | the powers of bows | Douay-Rheims; carbones arcuum "the coals of bows"; jacula ignita "fiery darts" | Ps 75 |
+| cominus / eminus (pugnare) | hand to hand / from afar | | Ps 75 |
+| prætextus | pretexts | | Ps 75 |
+| illuminans tu mirabiliter a montibus æternis (Ps. lxxv, 4) | thou enlightenest wonderfully from the everlasting hills | Douay-Rheims; illuminatio "enlightening"; fulgurare "to lighten"; fulmen "thunderbolt" | Ps 75 |
+| insipientes corde (Ps. lxxv, 4) | the foolish of heart | Douay-Rheims; turbati "troubled"; obstupescere, stupefacti "to be amazed"; stupor mentis "amazement of mind" | Ps 75 |
+| sensum vertere (Septuaginta) | to render the sense | ad verbum vertere "to translate to the word" | Ps 75 |
+| viri divitiarum (Ps. lxxv, 5) | the men of riches | Douay-Rheims; ludibria somniantium "the mockeries of dreamers"; vermis conscientiæ "the worm of conscience" | Ps 75 |
+| increpatio (Ps. lxxv, 6) | rebuke | Douay-Rheims; dormitaverunt "have slumbered"; sopor "slumber"; eques "horseman"; equitatus "horsemen" | Ps 75 |
+| distinctio et interpunctio (in textu latino) | the division and the pointing | as distinctio, Ps 9 | Ps 75 |
+| mansueti, mansuetudo (Ps. lxxv, 9) | the meek, meekness | Douay-Rheims | Ps 75 |
+| reliquiæ cogitationis diem festum agent (Ps. lxxv, 10) | the remainders of the thought shall keep holiday | Douay-Rheims; festum agere (of the Hebrew verb) "to keep a feast"; Biblia excusa "the printed Bibles"; dictionaria "dictionaries" | Ps 75 |
+| vovete et reddite; affertis munera (Ps. lxxv, 11) | vow ye, and pay; bring presents | Douay-Rheims; moderni hæretici "the heretics of this time"; spontanea paupertas "voluntary poverty" | Ps 75 |
