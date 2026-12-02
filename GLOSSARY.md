@@ -1444,3 +1444,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | servire (nemini servivisse) | to be a slave to | of the Jews, John viii | Ps 58 |
 | æmuli | rivals |  | Ps 58 |
 | in universum / generatim (concionari, explicari) | in general | in universum respuere "to reject altogether" (Controversiae) | Ps 58 |
+| pro his qui immutabuntur; in tituli inscriptionem; in doctrinam (title of Ps. lix) | for them that shall be changed; for the inscription of a title; for doctrine | Douay-Rheims | Ps 59 |
+| succendit; convertit Joab; percussit Idumæam in valle Salinarum | set fire to; Joab returned; slew of Edom, in the vale of the saltpits | Douay-Rheims | Ps 59 |
+| Idumæa, Idumæi | Edom, the Edomites | Douay-Rheims, as the Ps 51 row | Ps 59 |
+| repulisti / destruxisti (Ps. lix, 3) | thou hast cast us off / hast destroyed us | Douay-Rheims | Ps 59 |
+| commovisti / conturbasti / contritiones (Ps. lix, 4) | thou hast moved / hast troubled / the breaches | Douay-Rheims; scissiones "rents", dirumpere "to break asunder" | Ps 59 |
+| vinum compunctionis (Ps. lix, 5) | wine of sorrow (verse) / compunction (commentary) | Douay-Rheims in the verse, Latin beside it and a note; vinum soporis "wine of sleep", stimulatio "goading" | Ps 59 |
+| significatio (Ps. lix, 6) | a warning | Douay-Rheims; signum "a sign"; a facie arcus "from before the bow" | Ps 59 |
+| in sancto suo (Ps. lix, 8) | in his holy place (verse) / in his holy one (commentary) | note at the verse; in sanctitate sua "in his holiness" (Ps. cvii, 8), in sanctuario "in the sanctuary" | Ps 59 |
+| partibor Sichimam; convallem tabernaculorum metibor | I will divide Sichem; will mete out the vale of tabernacles | Douay-Rheims; Sichimitæ "the Sichemites"; Sochot "Socoth" (Gen. xxxiii, 17), the form Sochot kept where the word is explained | Ps 59 |
+| fortitudo capitis mei (Ps. lix, 9) | the strength of my head | Douay-Rheims; robur "might" | Ps 59 |
+| Juda rex meus; dux (Gen. xlix, 10); legislator | Juda is my king; a ruler; a lawgiver | Douay-Rheims; tribus regia "the royal tribe"; principatus "principality" | Ps 59 |
+| olla spei meæ / olla lotionis meæ | the pot of my hope / the pot of my washing | Douay-Rheims for the first | Ps 59 |
+| extendam calceamentum meum; alienigenæ (Ps. lix, 10) | will I stretch out my shoe; the foreigners | Douay-Rheims; "the aliens" in Ps. cvii, 10 | Ps 59 |
+| confœderati sunt / amici facti sunt | are confederate / are become friends | the second Douay-Rheims, Ps. cvii, 10 | Ps 59 |
+| civitas munita (Ps. lix, 11) | the strong city | Douay-Rheims; munitissimus "most strongly fortified"; munitio "stronghold" | Ps 59 |
+| in virtutibus nostris (Ps. lix, 12); faciemus virtutem (Ps. lix, 14) | with our armies; we shall do mightily | Douay-Rheims, Latin beside each; note at verse 11 on the question | Ps 59 |
+| debellare; tributarius | to subdue in war; tributary | profligare "to rout" | Ps 59 |
+| Victor Africanus, De persecutione Vandalica; S. Cyprianus, sermo De lapsis | Victor of Africa, *Of the Vandal Persecution*; St. Cyprian, the sermon *Of the Lapsed* |  | Ps 59 |
