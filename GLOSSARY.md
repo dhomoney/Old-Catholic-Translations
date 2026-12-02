@@ -1778,3 +1778,24 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in deteriorem / in bonam partem (exponere) | in the worse / in the good part | | Ps 72 |
 | qui fornicantur abs te (Ps. lxxii, 26) | that are disloyal to thee (verse) / that go a whoring from (explanation) | Douay-Rheims in the verse, with a note; Deus zelotes "God is jealous" | Ps 72 |
 | adhærere Deo; adhæsio (Ps. lxxii, 27) | to adhere to God; adhesion | Douay-Rheims; prædicationes "praises" (verse), prædicare "to proclaim" | Ps 72 |
+| In Salomonem (title of Ps. lxxi) | On Solomon | Douay-Rheims "A psalm on Solomon" (note); Salomo "peaceable", Ecclesiastes "preacher", Idida "beloved of the Lord" | Ps 71 |
+| bona precatio; bene precari (alicui) | a good prayer; to pray for good to | bona imprecatio stays "good imprecation" | Ps 71 |
+| pauperes Dei | the poor of God | non tam donatum quam commodatum "not so much given as lent" | Ps 71 |
+| judiciaria potestas; auctoritas regia et judiciaria | the judicial power; the royal and judicial authority | | Ps 71 |
+| calumniator (Ps. lxxi, 4) | the oppressor | Douay-Rheims (note); calumniæ "calumnies"; calumniari (Ps. cxviii, 122) "to calumniate" | Ps 71 |
+| intra cancellos justitiæ | within the bounds of justice | | Ps 71 |
+| permanebit cum sole, et ante lunam (Ps. lxxi, 5) | he shall continue with the sun, and before the moon | Douay-Rheims; coram luna "in the presence of the moon"; in generatione et generationem here "throughout all generations" | Ps 71 |
+| vicissitudo generationum; temporum vicissitudines | the succession of generations; the changes of times | | Ps 71 |
+| stillicidia stillantia (Ps. lxxi, 6) | showers falling gently | Douay-Rheims (note); "dropping showers" in St. Bernard's comparison | Ps 71 |
+| vellus; area | the fleece; the floor | Judges vi (Douay-Rheims) | Ps 71 |
+| orietur justitia; donec auferatur luna (Ps. lxxi, 7) | justice shall spring up; till the moon be taken away | Douay-Rheims; extollatur "be lifted up" | Ps 71 |
+| mare Gaditanum; flumen Tanais; mare Oceanum | the sea of Gades; the river Tanais; the Ocean sea | | Ps 71 |
+| terram lingere, lambere (Ps. lxxi, 9) | to lick the ground | Douay-Rheims; procidere "to fall down" | Ps 71 |
+| reges Arabum et Saba; Arabia Felix (Ps. lxxi, 10) | the kings of the Arabians and of Saba; Arabia Felix | Douay-Rheims; sheba, Seba kept as transliterated; zona torrida "the torrid zone" | Ps 71 |
+| debitum capitale; sors principalis; exactor | the capital debt; the principal; exactor | usuræ "usuries" (Ps. lxxi, 14, Douay-Rheims); Isa. ix, 4 keeps "oppressor" with the Latin beside it | Ps 71 |
+| adorabunt de ipso (Ps. lxxi, 15) | for him they shall adore | Douay-Rheims (note); de ipso kept in Latin where its senses are discussed | Ps 71 |
+| firmamentum (Ps. lxxi, 16) | firmament | Douay-Rheims; firmamentum panis (Ps. civ, 16) "support of bread" with the Latin beside it; pugillus "a handful"; vola manus "the hollow of the hand"; placentula "a little cake" | Ps 71 |
+| vestis talaris | a garment reaching to the ankles | Gen. xxxvii | Ps 71 |
+| Paulus Burgensis; paraphrasis chaldaica | Paul of Burgos; the Chaldee paraphrase | | Ps 71 |
+| filiabitur (ינון) | *filiabitur* (shall be continued as by sons) | Latin kept; propagabitur "shall be propagated" | Ps 71 |
+| Deus Christus | Christ God | | Ps 71 |
