@@ -1610,3 +1610,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | innotescere | to become known | Latin beside it where the word is weighed | Theologia moralis, Dissertatio (011) |
 | honestas actionis | the moral goodness of the action | as earlier units | Theologia moralis, Dissertatio (011) |
 | Guillelmus; Gabriel Biel; Io. Nyder; s. archiepiscopus | William; Gabriel Biel; John Nyder; the holy archbishop (St. Antoninus) | Angelicus "the Angelic Doctor" | Theologia moralis, Dissertatio (011) |
+| non emigrabo (Ps. lxi, 6) | I shall not be moved (verse); "I shall not remove" beside the Latin | Douay-Rheims; salutaris meus and salvator meus are both "my saviour"; note at the lemma | Ps 61 |
+| sperare (Ps. lxi, 8, 10) | to trust | Douay-Rheims; spes "hope" | Ps 61 |
+| ipsi de vanitate in idipsum (Ps. lxi, 9) | that by vanity they may together deceive (verse); "they out of vanity together" beside the Latin | the Douay-Rheims joins the two members; note at the lemma | Ps 61 |
+| affluere / fluere (Ps. lxi, 10) | to abound / to flow | Douay-Rheims; Latin beside the English | Ps 61 |
+| avaritia | avarice | luxuria "luxury" (Ps 36) | Ps 61 |
+| dæmones | the devils | spiritus maligni "wicked spirits" (Ps 37) | Ps 61 |
