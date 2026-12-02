@@ -1658,3 +1658,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | spinæ et tribuli | thorns and thistles | Gen. iii, 18, Douay-Rheims | Ps 66 |
 | grata vicissitudo | pleasing exchange | between God and men; vicissitudo of things "change" | Ps 66 |
 | regium jus | royal right | principes "princes" | Ps 66 |
+| in adjutorium meum intende; ad adjuvandum me festina (Ps. lxix, 1) | come to my assistance; make haste to help me | Douay-Rheims; incumbere in juvando "to apply oneself to helping" | Ps 69 |
+| avertantur retrorsum; avertantur statim erubescentes (Ps. lxix, 3, 4) | let them be turned backward; let them be presently turned away blushing for shame | Douay-Rheims; Latin kept where he sets Avertantur against convertantur | Ps 69 |
+| egenus et pauper (Ps. lxix, 6); liberator; ne moreris | needy and poor; deliverer; make no delay | Douay-Rheims; Ps. xxxix, 23 "a beggar and poor" | Ps 69 |
+| Officia divina omnium horarum | the divine Offices of all the hours | frequentare versiculum "to use the verse often" | Ps 69 |
+| Collationes (Cassiani) | the *Conferences* of Cassian | | Ps 69 |
