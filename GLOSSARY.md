@@ -1840,3 +1840,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | vox tonitrui tui in rota (Ps. lxxvi, 17) | the voice of thy thunder in a wheel | Douay-Rheims; fulmina "thunderbolts"; coruscationes "lightnings"; orbis terrarum "the round of the earth" where rota is explained | Ps 76 |
 | investigabilis | unsearchable | of the works of God | Ps 76 |
 | magistratus ecclesiasticus et civilis | the ecclesiastical and the civil magistrate | princeps politicus / ecclesiasticus "political / ecclesiastical prince" | Ps 76 |
+| Psalmus Asaph (title of Ps. lxxviii) | A psalm for Asaph | Douay-Rheims; deploratio "bewailing" | Ps 78 |
+| gentes; hæreditas (Ps. lxxviii, 1) | the heathens; inheritance | Douay-Rheims; gentes "the Gentiles" in v. 10 and "nations" in v. 6, as the Douay-Rheims; possessio "possession" | Ps 78 |
+| in pomorum custodiam (Ps. lxxviii, 1) | as a place to keep fruit | Douay-Rheims; tugurium "hut"; in acervum lapidum (Jerome) "into a heap of stones"; vastatio "wasting" | Ps 78 |
+| morticina (Ps. lxxviii, 2) | dead bodies | Douay-Rheims; cadavera "carcasses" (row Ps 15); Latin kept where the word is discussed | Ps 78 |
+| volatilia cœli (Ps. lxxviii, 2) | the fowls of the air | Douay-Rheims; aves cæli "the birds of the air" | Ps 78 |
+| opprobrium; subsannatio et illusio (Ps. lxxviii, 4) | a reproach; a scorn and derision | Douay-Rheims | Ps 78 |
+| furor tuus (printed in Ps. lxxviii, 5) / zelus tuus | thy rage / thy zeal | the print has furor in the verse, zelus in the explanation; note | Ps 78 |
+| ira (Ps. lxxviii, 5-6) | anger (v. 5); wrath (v. 6) | v. 6 Douay-Rheims; indignatio "indignation"; perturbatio "perturbation" | Ps 78 |
+| comederunt Jacob, et locum ejus desolaverunt (Ps. lxxviii, 7) | they have devoured Jacob, and have laid waste his place | Douay-Rheims; desolare in v. 1 commentary "to make desolate" | Ps 78 |
+| iniquitates antiquæ (Ps. lxxviii, 8) | former iniquities | Douay-Rheims | Ps 78 |
+| anticipare (Ps. lxxviii, 8) | to prevent | Douay-Rheims; præoccupare "to forestall", prævenire "to come before", Latin kept where the three are set side by side | Ps 78 |
+| Deus salutaris noster; propitius esto peccatis nostris (Ps. lxxviii, 9) | O God, our saviour; forgive us our sins | Douay-Rheims; ignoscere "to pardon"; remittere "to remit" | Ps 78 |
+| ultio sanguinis; gemitus compeditorum (Ps. lxxviii, 11) | the revenging of the blood; the sighing of the prisoners | Douay-Rheims; ulcisci "to revenge"; in compedibus "in fetters" | Ps 78 |
+| posside filios mortificatorum (Ps. lxxviii, 12) | take possession of the children of them that have been put to death | Douay-Rheims; filii occisorum, interemptorum "the children of the slain"; morte punitorum "of them that were punished with death"; morti destinati "appointed to death" | Ps 78 |
+| septuplum in sinu eorum; improperium quod exprobraverunt (Ps. lxxviii, 13) | sevenfold in their bosom; the reproach wherewith they have reproached | Douay-Rheims; retribuere "to repay" | Ps 78 |
+| oves pascuæ tuæ; confitebimur tibi (Ps. lxxviii, 14) | the sheep of thy pasture; we will give thanks to thee | Douay-Rheims | Ps 78 |
+| hostes jurati | sworn enemies | Antiocheni "the Antiochians" | Ps 78 |
+| prædictio / imprecatio | prediction / imprecation | Augustine on the Psalm's curses | Ps 78 |
