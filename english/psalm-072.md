@@ -1,6 +1,6 @@
 # PSALM LXXII.
 
-<!-- Translated from latin/psalm-072.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 9695a3f). Source: bellermine-on-psalms-1.pdf, PDF pp. 486-492 (printed pp. 475-481). The Scribe re-proofed the Latin against the page images on 2 Dec 2026, every page image displayed. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-072.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 9f1d8f7). Source: bellermine-on-psalms-1.pdf, PDF pp. 486-492 (printed pp. 475-481). The Scribe re-proofed the Latin against the page images on 2 Dec 2026, every page image displayed. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 475 (PDF 486) -->
 
