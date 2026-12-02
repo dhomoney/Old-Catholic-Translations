@@ -1708,3 +1708,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | vinctos (Ps. lxviii, 38) | prisoners | Douay-Rheims; compediti "fettered"; claustra inferni "the barriers of hell" | Ps 68 |
 | hæreditate acquirere (Ps. lxviii, 41) | to acquire by inheritance | Douay-Rheims | Ps 68 |
 | Ecclesia primitiva / Ecclesiæ particulares | the primitive Church / the particular Churches | Ecclesia apostolica "the apostolic Church" | Ps 68 |
+| filii Jonadab et priores captivi (title of Ps. lxx) | the sons of Jonadab and the former captives | Douay-Rheims; sponte "willingly", spontaneus "willing" | Ps 70 |
+| in Deum protectorem, et in locum munitum (Ps. lxx, 3) | a God, a protector, and a place of strength | Douay-Rheims; arx munitissima "a most strongly fortified stronghold"; munitio "stronghold" | Ps 70 |
+| peccator; contra legem agens; iniquus (Ps. lxx, 5) | the sinner; the transgressor of the law; the unjust | Douay-Rheims; iniquus stays "the unjust" through this explanation; prævaricator "transgressor"; raptor "robber" | Ps 70 |
+| patientia (Ps. lxx, 6) | patience | tolerantia "endurance"; exspectatio "expectation" | Ps 70 |
+| in te confirmatus sum (Ps. lxx, 7) | by thee have I been confirmed | Douay-Rheims; stabilitus "established" | Ps 70 |
+| cantatio; prodigium (Ps. lxx, 8) | of thee shall I continually sing; a wonder | Douay-Rheims; portentum "portent"; admirationi esse "to be a marvel" | Ps 70 |
+| dixerunt mihi; custodiebant animam meam; consilium fecerunt in unum (Ps. lxx, 11) | have spoken against me (verse), "to me" in the explanation, with a note; watched my soul; have consulted together | Douay-Rheims; custodes "keepers"; observare "to observe" | Ps 70 |
+| in auxilium meum respice (Ps. lxx, 13) | make haste to my help (verse); "look unto my help" in the explanation, with a note | Douay-Rheims; intende "be attentive"; attende "attend" | Ps 70 |
+| deficiant; detrahentes animæ meæ (Ps. lxx, 14) | come to nothing; that detract my soul | Douay-Rheims; adversantes "that are adversaries"; committere animam (cum Deo) "to set the soul at strife (with God)" | Ps 70 |
+| litteratura (Ps. lxx, 17) | learning | Douay-Rheims; Latin kept where he discusses the word; litteræ "letters"; numeratio "numbering"; negotiatio "trading" | Ps 70 |
+| potentiæ Domini (Ps. lxx, 17) | the powers of the Lord | Douay-Rheims; fortitudo "fortitude"; vires "forces" | Ps 70 |
+| similiter cadentia | words of like ending | the figure of speech | Ps 70 |
+| Septuaginta Seniores | the Seventy Elders | | Ps 70 |
+| senecta et senium (Ps. lxx, 19) | old age and grey hairs | Douay-Rheims; cani "hoary hairs" | Ps 70 |
+| altissima magnalia (Ps. lxx, 21) | the highest great things | Douay-Rheims; magnalia elsewhere "great works" | Ps 70 |
+| tribulationes multas et malas; de abyssis terræ (Ps. lxx, 22) | troubles, many and grievous; from the depths of the earth | Douay-Rheims; "tribulation" in the prose; ad inferos "to hell" | Ps 70 |
+| in vasis psalmi; Sanctus Israel (Ps. lxx, 24) | with the instruments of psaltery; thou holy one of Israel | Douay-Rheims; psallere in cithara (prose) "to play on the harp"; cognomen "surname" | Ps 70 |
+| celebritates (Ecclesiæ) | solemnities | | Ps 70 |
