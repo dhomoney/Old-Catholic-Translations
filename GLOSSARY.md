@@ -1820,3 +1820,23 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | aurora (Ps. lxxiii, 17) | the morning light | Douay-Rheims, also in the explanation | Ps 73 |
 | obscurati terræ / obscuri terræ (Ps. lxxiii, 21) | the obscure of the earth (verse); "the darkened" / "the obscure" where the two forms are set apart | Douay-Rheims; domibus iniquitatum "with dwellings of iniquity"; fœdus "league", pactum "pact" | Ps 73 |
 | litiga litem tuam (Hebrew of Ps. lxxiii, 23) | plead thy suit | judica causam tuam "judge thy own cause" (Douay-Rheims); patronus causæ "advocate of the cause" | Ps 73 |
+| pro Idithun Psalmus Asaph (title of Ps. lxxvi) | for Idithun, a psalm of Asaph | Douay-Rheims; super Idithun "upon Idithun"; vice "in the stead of"; Latin kept at the first mention | Ps 76 |
+| regio dissimilitudinis | the region of unlikeness | | Ps 76 |
+| intendit mihi (Ps. lxxvi, 1) | he gave ear to me | Douay-Rheims; aures mihi præbuit "he lent his ears to me" | Ps 76 |
+| manibus meis nocte contra eum (Ps. lxxvi, 2) | with my hands lifted up to him in the night | Douay-Rheims in the verse; "over against him" where contra eum is explained; e regione "opposite" | Ps 76 |
+| non sum deceptus (Ps. lxxvi, 2) | I was not deceived | Douay-Rheims; spe sua frustratus "disappointed of his hope" | Ps 76 |
+| exercitatus sum; defecit spiritus meus (Ps. lxxvi, 3) | I was exercised; my spirit swooned away | Douay-Rheims; deficere in his own prose "to fail"; garrivi "I prated" | Ps 76 |
+| illecebræ carnales | carnal allurements | voluptates "pleasures" | Ps 76 |
+| anticipaverunt vigilias (Ps. lxxvi, 4) | prevented the watches | Douay-Rheims; excubiæ "sentries"; custodiæ "guards" | Ps 76 |
+| scopebam spiritum meum (Ps. lxxvi, 6) | I swept my spirit | Douay-Rheims; scrutabar "I searched"; scopis "with a broom"; versabam "I turned over"; sarculo sarriebam "I hoed with a hoe" | Ps 76 |
+| ut complacitior sit adhuc (Ps. lxxvi, 7) | be more favourable again | Douay-Rheims in the verse; literal "that he may be yet more favourable" in the explanation; complacentia "complacence"; propitiatio "propitiation" | Ps 76 |
+| continebit in ira sua misericordias suas (Ps. lxxvi, 9) | will he in his anger shut up his mercies | Douay-Rheims; continere "to shut up", claudere "to close"; complere (Jerome) "to fulfil" | Ps 76 |
+| in bonam partem / in malam (accipere) | in a good sense / in a bad sense | of a word | Ps 76 |
+| verba additicia | added words | | Ps 76 |
+| mutatio dexteræ Excelsi (Ps. lxxvi, 10) | the change of the right hand of the most High | Douay-Rheims; respirare "to breathe again" | Ps 76 |
+| Septuaginta Seniores | the Seventy Elders | Septuaginta Interpretes stay "the Seventy Interpreters" | Ps 76 |
+| in adinventionibus tuis exercebor (Ps. lxxvi, 12) | (I) will be employed in thy inventions | Douay-Rheims; adinventiones "inventions" through this explanation (elsewhere "devices", Ps 9) | Ps 76 |
+| in sancto via tua (Ps. lxxvi, 13) | thy way is in the holy place | Douay-Rheims; in sanctitate "in holiness"; with kadosh "in the holy one" | Ps 76 |
+| vox tonitrui tui in rota (Ps. lxxvi, 17) | the voice of thy thunder in a wheel | Douay-Rheims; fulmina "thunderbolts"; coruscationes "lightnings"; orbis terrarum "the round of the earth" where rota is explained | Ps 76 |
+| investigabilis | unsearchable | of the works of God | Ps 76 |
+| magistratus ecclesiasticus et civilis | the ecclesiastical and the civil magistrate | princeps politicus / ecclesiasticus "political / ecclesiastical prince" | Ps 76 |
