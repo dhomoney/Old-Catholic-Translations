@@ -1651,3 +1651,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | exaltavi sub lingua mea (Ps. lxv, 16) | I extolled him with my tongue; "under my tongue" beside the Latin | Douay-Rheims | Ps 65 |
 | aspicere iniquitatem; amovere (Ps. lxv, 17, 19) | to look at iniquity; to turn away | Douay-Rheims | Ps 65 |
 | ad mores (exponere) | for morals | ad litteram "to the letter" | Ps 65 |
+| illuminare vultum suum super nos; illuminatio vultus (Ps. lxvi, 1) | to cause the light of his countenance to shine upon us; the light of his countenance | Douay-Rheims; as the Ps 43 row; illuminare of the sun "to enlighten" | Ps 66 |
+| confiteantur tibi populi (Ps. lxvi, 3, 5) | let people confess to thee ... give praise to thee | Douay-Rheims; confiteri confessionem laudis "to confess with the confession of praise" | Ps 66 |
+| in æquitate (Ps. lxvi, 4) | with justice (verse), with a note | Douay-Rheims; æquitas stays "equity" in the prose | Ps 66 |
+| fructus terræ sublimis (Isa. iv, 2) | the fruit of the earth shall be high; "the high fruit of the earth" | Douay-Rheims; germen "bud" | Ps 66 |
+| spinæ et tribuli | thorns and thistles | Gen. iii, 18, Douay-Rheims | Ps 66 |
+| grata vicissitudo | pleasing exchange | between God and men; vicissitudo of things "change" | Ps 66 |
+| regium jus | royal right | principes "princes" | Ps 66 |
