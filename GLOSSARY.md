@@ -1779,7 +1779,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | qui fornicantur abs te (Ps. lxxii, 26) | that are disloyal to thee (verse) / that go a whoring from (explanation) | Douay-Rheims in the verse, with a note; Deus zelotes "God is jealous" | Ps 72 |
 | adhærere Deo; adhæsio (Ps. lxxii, 27) | to adhere to God; adhesion | Douay-Rheims; prædicationes "praises" (verse), prædicare "to proclaim" | Ps 72 |
 | In Salomonem (title of Ps. lxxi) | On Solomon | Douay-Rheims "A psalm on Solomon" (note); Salomo "peaceable", Ecclesiastes "preacher", Idida "beloved of the Lord" | Ps 71 |
-| bona precatio; bene precari (alicui) | a good prayer; to pray for good to | bona imprecatio stays "good imprecation" | Ps 71 |
+| bona precatio; bene precari (alicui) | a good prayer; to pray for good to | bona imprecatio (alicui) "prayer for good to", not "good imprecation", which reads as a curse | Ps 71 |
 | pauperes Dei | the poor of God | non tam donatum quam commodatum "not so much given as lent" | Ps 71 |
 | judiciaria potestas; auctoritas regia et judiciaria | the judicial power; the royal and judicial authority | | Ps 71 |
 | calumniator (Ps. lxxi, 4) | the oppressor | Douay-Rheims (note); calumniæ "calumnies"; calumniari (Ps. cxviii, 122) "to calumniate" | Ps 71 |
