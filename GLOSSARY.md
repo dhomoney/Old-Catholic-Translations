@@ -1616,3 +1616,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | affluere / fluere (Ps. lxi, 10) | to abound / to flow | Douay-Rheims; Latin beside the English | Ps 61 |
 | avaritia | avarice | luxuria "luxury" (Ps 36) | Ps 61 |
 | dæmones | the devils | spiritus maligni "wicked spirits" (Ps 37) | Ps 61 |
+| desertum Judææ (title of Ps. lxii) | the desert of Judea | Idumæa "Edom" (Ps 59) | Ps 62 |
+| virtus / potentia (Ps. lxii, 3) | power (both), with the Latin beside where he explains one by the other | Douay-Rheims | Ps 62 |
+| adeps (Ps. lxii, 6) | marrow (verse and explanation); "the fat (adipe) of corn" at Ps. cxlvii, 14 | Douay-Rheims; pinguedo "fatness"; sagina "rich fare" | Ps 62 |
+| labia exultationis (Ps. lxii, 6) | joyful lips | Douay-Rheims; labiis exultationem resonantibus "lips resounding joy" | Ps 62 |
+| stratum (Ps. lxii, 7) | bed | Douay-Rheims; elsewhere "couch" (Ps 6) | Ps 62 |
+| adhæsit post te / suscepit (Ps. lxii, 8) | hath stuck close to thee / hath received | Douay-Rheims; post te "after thee" beside the Latin; inhærere "to cling" | Ps 62 |
+| interitus et exterminium ultimum | the destruction and last extermination | where both stand together; alone each is "destruction" | Ps 62 |
+| acedia | sloth | | Ps 62 |
