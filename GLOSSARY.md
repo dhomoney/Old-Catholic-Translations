@@ -1610,3 +1610,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | gradus et modi (concursus) | degrees and manners |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
 | concursus extraordinarius; non debitus | extraordinary concurrence; not due |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
 | gratia adjuvans seu concomitans | helping or concomitant grace | auxilium "help", 002 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| non emigrabo (Ps. lxi, 6) | I shall not be moved (verse); "I shall not remove" beside the Latin | Douay-Rheims; salutaris meus and salvator meus are both "my saviour"; note at the lemma | Ps 61 |
+| sperare (Ps. lxi, 8, 10) | to trust | Douay-Rheims; spes "hope" | Ps 61 |
+| ipsi de vanitate in idipsum (Ps. lxi, 9) | that by vanity they may together deceive (verse); "they out of vanity together" beside the Latin | the Douay-Rheims joins the two members; note at the lemma | Ps 61 |
+| affluere / fluere (Ps. lxi, 10) | to abound / to flow | Douay-Rheims; Latin beside the English | Ps 61 |
+| avaritia | avarice | luxuria "luxury" (Ps 36) | Ps 61 |
+| dæmones | the devils | spiritus maligni "wicked spirits" (Ps 37) | Ps 61 |
