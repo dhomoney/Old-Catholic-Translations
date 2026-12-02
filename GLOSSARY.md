@@ -1624,3 +1624,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | adhæsit post te / suscepit (Ps. lxii, 8) | hath stuck close to thee / hath received | Douay-Rheims; post te "after thee" beside the Latin; inhærere "to cling" | Ps 62 |
 | interitus et exterminium ultimum | the destruction and last extermination | where both stand together; alone each is "destruction" | Ps 62 |
 | acedia | sloth | | Ps 62 |
+| conventus malignantium (Ps. lxiii, 2) | the assembly of the malignant | Douay-Rheims; malignitas "malignity" | Ps 63 |
+| insidiæ (Ps. lxiii) | ambushes; ex insidiis "from ambush" | as the Ps 34 row; laquei "snares" | Ps 63 |
+| firmaverunt sibi sermonem nequam (Ps. lxiii, 4) | they are resolute in wickedness (verse); "they have made firm for themselves a wicked word" beside the Latin | Douay-Rheims; note at the lemma | Ps 63 |
+| cor altum (Ps. lxiii, 7) | a deep heart | Douay-Rheims; alto, profundo et pravo corde "with a deep, profound and depraved heart" | Ps 63 |
+| parvuli (Ps. lxiii, 8) | children | Douay-Rheims; infantes "infants"; elsewhere "little ones" (Ps 8) | Ps 63 |
+| interpretatio Septuaginta virorum | the interpretation of the Seventy | | Ps 63 |
