@@ -1491,3 +1491,100 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | innotescere | to become known | Latin beside it where the word is weighed | Theologia moralis, Dissertatio (011) |
 | honestas actionis | the moral goodness of the action | as earlier units | Theologia moralis, Dissertatio (011) |
 | Guillelmus; Gabriel Biel; Io. Nyder; s. archiepiscopus | William; Gabriel Biel; John Nyder; the holy archbishop (St. Antoninus) | Angelicus "the Angelic Doctor" | Theologia moralis, Dissertatio (011) |
+| placitum (aliorum) | tenet | sententia stays "opinion" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| decretum conditionatum / absolutum | conditioned / absolute decree | voluntas absoluta "absolute will" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| motus subitus (voluntatis) | sudden motion | advertentia "advertence", as Liguori | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| mutatio physica / moralis | physical / moral change |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| terminus intrinsecus (actionis) | intrinsic term |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| reniti | to strive against | resistere "to resist" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| subordinare, subordinatio; sympathia | to subordinate, subordination; sympathy | of the powers of the soul | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| prodire in actum | to come forth into act |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| per modum intentionis / usus seu executionis | in the manner of intention / of use or execution | internum propositum "inward purpose"; interna prædefinitio "inward predefinition" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| moderni | the moderns | lower case; Neoterici "the Moderns" (Ps 26) are translators | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| media congruentia | congruous means |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| species probabilitatis | show of probability |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| potestas Dei absoluta | the absolute power of God |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| a posteriori / a priori | *a posteriori* / *a priori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| major / minor (of a syllogism) | the major / the minor |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| respectus (ad voluntatem) | respect | habitudo "relation", 011 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| instantia; instare | instance; to urge | contra hoc insto "against this I urge" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| excogitata responsio | a devised answer | as recens excogitatus, Controversiae | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| firmari; firmius adhærere | to be made firm; to adhere more firmly | of the divine concurrence | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| quod perinde est; quod proinde est | which is all one |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| lib. 5 (of this work) | Book V | as Book III, 013 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| expositio a simili | an exposition from a like case | as a simili, 008 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| virtus calefaciendi; passum dispositum | virtue of heating; a disposed patient | of fire | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| indigere, egere (concursu Dei) | to need |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| repugnantia (velle, involvere) | repugnant things; to involve a repugnance | implicatio "implication", 010 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| virtualiter transiens / actus immanens | virtually transient / immanent act | qualitas transiens "transient quality", 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| juxta exigentiam effectus | according to the exigency of the effect |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| innata facultas, libertas | innate faculty, liberty | as appetitus innatus, 001 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| suspensio actus voluntaria interpretative | a suspension of the act interpretatively voluntary |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ablatio (concursus) | taking away |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| vera resolutio | the true resolution |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| alterius rationis et naturæ | of another character and nature | the doublet only; alterius rationis alone "of another nature", as ejusdem rationis, 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ab extra (operari) | *ab extra* | left in Latin, italic, as ad extra, 013 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| discrimen | difference | differentia "difference"; diversitas "diversity" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| habitudo rationis | relation of reason | ratione distinctus "distinct by reason" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| convenientia / differentia (inter modos) | agreement / difference |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| dispositio / indispositio prævia | previous disposition / indisposition |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ratio vigilat | reason is awake |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| homo viator | a man on the way | as in via, 009 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| cognitio abstractiva / clara visio (Dei) | abstractive knowledge / clear vision |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| necessitas antecedens / consequens | antecedent / consequent necessity | suppositio antecedens, consequens "antecedent, consequent supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| suppositio; suppositum (pars suppositi) | supposition; the thing supposed | suppositum "supposit" of a person, 001 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| expendere (punctum controversiæ) | to weigh |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| consistere cum (libertate); stare simul cum | to consist with; to stand together with |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| præscientia; præscitus | foreknowledge; foreknown |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| evenire | to come to pass |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| lib. de Concor., de Concordia (Anselm); Cur Deus homo | *Of the Concord*; *Why God Became Man* |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| 1 cont. Gent.; 1 Periher. | Book I *Against the Gentiles*; Book I *Of Interpretation* | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| res, quando est, necesse est esse | a thing, when it is, must needs be | Aristotle | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| intentio finis; electio medii | the intention of the end; the choice of a means | as eligere, 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| immissio efficax; subita apprehensio | efficacious sending in; sudden apprehension | as motus subitus, 014 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| verba formalia | formal words |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| irridere (distinctionem) | to laugh at | as Ps 2 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| reprobare (distinctionem, explicationem) | to reprobate | rejicere "to reject"; impugnator "impugner" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| schola D. Thomæ | the school of St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| Societas JESU | the Society of JESUS | capitals as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| Ledesma; Molina in Concord.; Suar. | Ledesma; Molina in the *Concord*; Suarez | names as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| particula *simul* | the particle *simul* (at once) | the Latin word kept where he speaks of the word itself, as 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| potentia radicalis et fundamentalis | radical and fundamental power |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| actuari (albedine) | to be actuated |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| servata proportione | the proportion being kept |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| necessitas præcedens / subsequens (Anselm) | preceding / subsequent necessity | suppositio præveniens "preventing supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| necessitas consequentis / consequentiæ | necessity of the consequent / of the consequence |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| membrum (distinctionis); subdistinguere | member; to subdistinguish |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| negative et permissive | negatively and permissively | positive "positively" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| eo revolvitur (negotium) | cometh round to this |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| inducere necessitatem | to bring in necessity | inferre necessitatem "to bring necessity upon", 009; inferre (of an argument) "to infer" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas simpliciter | a necessity simply such | as 009 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| incompossibilitas | incompossibility | as incompossibilis, 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| medio judicio; media visione | by means of the judgment; by means of the vision |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| somnus, pueritia, amentia | sleep, childhood, madness |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| determinate (ferri, judicari); judicium determinatum | determinately; determinate judgment |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Alvar.; Ledesm.; dicta quæst. unic. | Alvarez; Ledesma; the said only quest. | abbreviations certain, written out | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| prophetia | prophecy |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| auxilium efficax prædeterminans, vel congruum | efficacious help, predetermining or congruous | as media congruentia, 014 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| expedire (difficultates) | to dispatch |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| de Verit. (St. Thomas) | *Of Truth* | as 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| amplecti (sententiam) | to embrace |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| pugnare cum (libertate) | to be at strife with | repugnare "to be repugnant" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| antevertere (usum libertatis) | to forestall | antecedere, præcedere "to go before"; prævenire "to prevent" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| a fortiori | *a fortiori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| inductione (evidens) | by induction |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas composita; compositive | composite necessity; compositively | as sensus compositus, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| in promptu est (ratio) | is at hand |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| allegare | to allege | referre "to cite" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Stapletonius; Bellarminus; Lorca | Stapleton; Bellarmine; Lorca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| primarius in Salmanticensi Academia | first professor in the University of Salamanca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Joannes Alfonsus Curiel; Francisc. Diotalevi. | Joannes Alfonsus Curiel; Francisc. Diotalevi. | names as printed; the second left abbreviated | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| controvers. 2, alias 4, in ordine | controversy 2, otherwise 4 in order |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| per modum principii | in the manner of a principle |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| evasio | evasion |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| exempla a longe petita | examples fetched from afar |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| rei positio | the positing of the thing | as positis prærequisitis, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| illatio identica formaliter aut virtualiter | an inference identical, formally or virtually | virtute definit "he virtually defineth" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| actus imperatus | commanded act | set against actus elicitus | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| bifariam | in two ways | Anselm | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas præcedens / sequens (Anselm, Cur Deus homo II, 18) | preceding / following necessity | subsequens "subsequent", 017 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
