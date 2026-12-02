@@ -1865,7 +1865,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | excita potentiam tuam (Ps. lxxix, 3) | stir up thy might | Douay-Rheims; sopita "laid asleep" | Ps 79 |
 | Deus, converte nos (Ps. lxxix, 4, 8, 20) | convert us, O God | Douay-Rheims; converti ad Deum "to be converted to God"; of God's face "to turn" | Ps 79 |
 | Domine Deus virtutum (Ps. lxxix, 5, 8, 15, 20) | O Lord God of hosts | Douay-Rheims; exercituum "of armies"; militia cœlestis "the host of heaven" | Ps 79 |
-| panis lacrymarum; in mensura (Ps. lxxix, 6) | the bread of tears; in measure | Douay-Rheims; the verse without "How long", with a note | Ps 79 |
+| panis lacrymarum; in mensura (Ps. lxxix, 6) | the bread of tears; in measure | Douay-Rheims; the verse keeps the Douay-Rheims "How long ...?" (quousque understood from v. 5), with a note | Ps 79 |
 | in contradictionem vicinis nostris (Ps. lxxix, 7) | to be a contradiction to our neighbours | Douay-Rheims; contentio "contention"; concertationes "strifes"; subsannaverunt "have scoffed at" | Ps 79 |
 | vineam de Ægypto transtulisti (Ps. lxxix, 9) | thou hast brought a vineyard out of Egypt | Douay-Rheims; vinea rationalis "a reasonable vineyard" | Ps 79 |
 | dux itineris (Ps. lxxix, 10) | the guide of its journey | Douay-Rheims | Ps 79 |

@@ -52,7 +52,7 @@ The Prophet saw that the great wrath of God had been kindled against the sinning
 
 [Margin: Verse 6.]
 
-**6. THOU WILT FEED US WITH THE BREAD OF TEARS: AND GIVE US FOR OUR DRINK TEARS IN MEASURE.**[^5]
+**6. HOW LONG WILT THOU FEED US WITH THE BREAD OF TEARS: AND GIVE US FOR OUR DRINK TEARS IN MEASURE?**[^5]
 
 This verse is joined with the one above, and the words *how long* are understood, so that the sense is: "How long wilt thou be angry against the prayer of thy servant? how long wilt thou feed us with the bread of tears: and give us for our drink tears," that is: How long wilt thou suffer us to abide in so great affliction, that nothing pleaseth us more than to weep, and so we are sustained by tears as by meat and drink? But the words *in mensura* (in measure) do not signify, as some think, *with moderation,* but on the contrary, *in a measure most full and overflowing:* for the Hebrew word שליש signifieth something great and *threefold;* and when it is referred to a measure, it signifieth a great measure, or rather one thrice great, that is, the greatest.
 
@@ -156,7 +156,7 @@ This is the last conclusion of the Psalm, of which we have spoken above at the e
 
 [^4]: Translator's note: so the print. The text is *Lam.* iii, 44, where the Vulgate has *ne transeat oratio;* Bellarmine has *ut non transeat,* with the same sense.
 
-[^5]: Translator's note: the Latin verse has no *quousque;* the Douay-Rheims Bible supplies it and reads "How long wilt thou feed us with the bread of tears: and give us for our drink tears in measure?" Bellarmine says below that the words *how long* are understood from the verse before.
+[^5]: Translator's note: the Latin verse has no *quousque* (how long): it reads *Cibabis nos pane lacrymarum, et potum dabis nobis in lacrymis in mensura.* The Douay-Rheims Bible supplies "How long" and makes the verse a question, and that wording is kept; Bellarmine says below that the words *how long* are understood from the verse before.
 
 [^6]: Translator's note: these are not the words of the Vulgate; Bellarmine gives the sense of *Rom.* xi, 17-24.
 
