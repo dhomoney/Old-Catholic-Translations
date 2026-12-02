@@ -1616,3 +1616,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | affluere / fluere (Ps. lxi, 10) | to abound / to flow | Douay-Rheims; Latin beside the English | Ps 61 |
 | avaritia | avarice | luxuria "luxury" (Ps 36) | Ps 61 |
 | dæmones | the devils | spiritus maligni "wicked spirits" (Ps 37) | Ps 61 |
+| conventus malignantium (Ps. lxiii, 2) | the assembly of the malignant | Douay-Rheims; malignitas "malignity" | Ps 63 |
+| insidiæ (Ps. lxiii) | ambushes; ex insidiis "from ambush" | as the Ps 34 row; laquei "snares" | Ps 63 |
+| firmaverunt sibi sermonem nequam (Ps. lxiii, 4) | they are resolute in wickedness (verse); "they have made firm for themselves a wicked word" beside the Latin | Douay-Rheims; note at the lemma | Ps 63 |
+| cor altum (Ps. lxiii, 7) | a deep heart | Douay-Rheims; alto, profundo et pravo corde "with a deep, profound and depraved heart" | Ps 63 |
+| parvuli (Ps. lxiii, 8) | children | Douay-Rheims; infantes "infants"; elsewhere "little ones" (Ps 8) | Ps 63 |
+| interpretatio Septuaginta virorum | the interpretation of the Seventy | | Ps 63 |
