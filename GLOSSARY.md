@@ -1630,3 +1630,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | cor altum (Ps. lxiii, 7) | a deep heart | Douay-Rheims; alto, profundo et pravo corde "with a deep, profound and depraved heart" | Ps 63 |
 | parvuli (Ps. lxiii, 8) | children | Douay-Rheims; infantes "infants"; elsewhere "little ones" (Ps 8) | Ps 63 |
 | interpretatio Septuaginta virorum | the interpretation of the Seventy | | Ps 63 |
+| populus transmigrationis (title of Ps. lxiv) | the people of the captivity | Douay-Rheims; captivitas "captivity"; elsewhere transmigrationes "removals" (Ps 55) | Ps 64 |
+| decet / convenit; convenientia (Ps. lxiv, 1) | becometh (verse) / it is fitting; "fittingness" beside the Latin | Douay-Rheims; similitudo "likeness"; in Suarez convenientia is "agreement" (015) | Ps 64 |
+| figura intellectionis | the figure of intellection | the part for the whole (synecdoche), as figura collectionis, Ps 21 | Ps 64 |
+| verba iniquorum; impietatibus propitiaberis (Ps. lxiv, 3) | the words of the wicked; thou wilt pardon (our) transgressions | Douay-Rheims; iniqui in his own prose stay "men of iniquity" | Ps 64 |
+| mirabile in æquitate (Ps. lxiv, 5) | wonderful in justice, with the Latin beside | Douay-Rheims, as the Ps 36 row | Ps 64 |
+| virtus / potentia (Ps. lxiv, 7) | strength / power | Douay-Rheims; conturbare "to trouble"; compescere "to restrain"; fremitus "roaring" | Ps 64 |
+| gentes (Ps. lxiv, 8) | the Gentiles (verse); "the nations" in his prose | Douay-Rheims; exitus "outgoings"; delectabis "thou shalt make to be joyful" | Ps 64 |
+| efficienter / formaliter (intelligi) | effectively / formally | | Ps 64 |
+| inebriare; genimina; stillicidia (Ps. lxiv, 9, 11) | to water plentifully, to fill up plentifully; fruits; showers | Douay-Rheims; rivi "streams"; sulci "furrows" | Ps 64 |
