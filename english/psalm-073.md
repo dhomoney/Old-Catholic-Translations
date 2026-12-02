@@ -1,6 +1,6 @@
 # PSALM LXXIII.
 
-<!-- Translated from latin/psalm-073.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 9fe38fc). Source: bellermine-on-psalms-1.pdf, PDF pp. 495-501 (printed pp. 484-490). The Scribe re-proofed the Latin against the page images on 2 Dec 2026, every page image displayed. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-073.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 33103ef). Source: bellermine-on-psalms-1.pdf, PDF pp. 495-501 (printed pp. 484-490). The Scribe re-proofed the Latin against the page images on 2 Dec 2026, every page image displayed. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 484 (PDF 495) -->
 
@@ -144,11 +144,11 @@ Here now is described the power of God, who a little after in the desert raised 
 
 **17. THINE IS THE DAY, AND THINE IS THE NIGHT: THOU HAST MADE THE MORNING LIGHT AND THE SUN.**
 
-He passeth to the power which God shewed in the creation: and since the creation in sum embraceth two principal parts, heaven and earth, according to that of *Gen.:* "In the beginning God created heaven, and earth," he speaketh of these two parts only: "Thine, saith he, is the day, and thine is the night;" and rendering the reason he addeth, "thou hast made the morning light and the sun;" that is, thou didst make in the beginning light, like to the morning light, afterwards on the fourth day thou didst make the sun, that it might divide the days and the nights. In the Hebrew there is not the name of the morning light, but the name of a light, or of light, as also in the Greek text. And indeed many by this light understand the moon, so that the sense is: *Thou hast made the moon and the sun;* and since here the order seem-
+He passeth to the power which God shewed in the creation: and since the creation in sum embraceth two principal parts, heaven and earth, according to that of *Gen.:* "In the beginning God created heaven, and earth," he speaketh of these two parts only: "Thine, saith he, is the day, and thine is the night;" and rendering the reason he addeth, "thou hast made the morning light and the sun;" that is, thou didst make in the beginning light, like to the morning light, afterwards on the fourth day thou didst make the sun, that it might divide the days and the nights. In the Hebrew there is not the name of the morning light, but the name of a light, or of light, as also in the Greek text. And indeed many by this light understand the moon, so that the sense is: *Thou hast made the moon and the sun;* and since here the order seemed
 
 <!-- p. 489 (PDF 500) -->
 
-ed inverted, some corrected it, and read *solem et lunam* (the sun and the moon), and so St. Augustine readeth; but our Interpreter rightly translated, *auroram et solem* (the morning light and the sun), because he would explain that the light, which God created in the beginning, was not that of the sun nor of the moon, but a simple light, which went before the creation of the sun, as it were a certain morning light of the world.
+inverted, some corrected it, and read *solem et lunam* (the sun and the moon), and so St. Augustine readeth; but our Interpreter rightly translated, *auroram et solem* (the morning light and the sun), because he would explain that the light, which God created in the beginning, was not that of the sun nor of the moon, but a simple light, which went before the creation of the sun, as it were a certain morning light of the world.
 
 [Margin: Of what kind was the light going before the sun in the creation.]
 
