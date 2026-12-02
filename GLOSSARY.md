@@ -1639,3 +1639,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | gentes (Ps. lxiv, 8) | the Gentiles (verse); "the nations" in his prose | Douay-Rheims; exitus "outgoings"; delectabis "thou shalt make to be joyful" | Ps 64 |
 | efficienter / formaliter (intelligi) | effectively / formally | | Ps 64 |
 | inebriare; genimina; stillicidia (Ps. lxiv, 9, 11) | to water plentifully, to fill up plentifully; fruits; showers | Douay-Rheims; rivi "streams"; sulci "furrows" | Ps 64 |
+| jubilare / psalmum dicere (Ps. lxv, 1) | to shout with joy / to sing a psalm | Douay-Rheims; jubilum "jubilation" (Ps 44); psallere of the psaltery "to play" (Ps 12) | Ps 65 |
+| virtus (Ps. lxv, 2, 6) | strength (v. 2); power (v. 6) | Douay-Rheims; potentia "power" | Ps 65 |
+| exasperare (Ps. lxv, 6) | to provoke | Douay-Rheims; resipiscere "to repent" | Ps 65 |
+| posuit ad vitam; non dedit in commotionem (Ps. lxv, 8) | hath set to live; hath not suffered to be moved | Douay-Rheims; præordinare "to preordain", prædestinare "to predestinate" | Ps 65 |
+| laqueus (Ps. lxv, 10) | net | Douay-Rheims; tribulationes there "afflictions", "tribulation" in the prose | Ps 65 |
+| refrigerium, refrigerare (Ps. lxv, 11) | refreshment, to refresh | Douay-Rheims | Ps 65 |
+| holocausta (Ps. lxv, 12, 14) | burnt offerings (v. 12); holocausts (v. 14) | Douay-Rheims of each verse, kept in the commentary on it | Ps 65 |
+| distinxerunt (Ps. lxv, 12) | have uttered (verse); "have distinguished" beside the Latin, with a note | Douay-Rheims; distinctio there "distinction" | Ps 65 |
+| incensum arietum; boves (Ps. lxv, 14) | burnt offerings of rams; bullocks (verse); "the incense of rams" beside the Latin, "oxen" in the explanation | Douay-Rheims; note at the lemma; thus "frankincense" | Ps 65 |
+| exaltavi sub lingua mea (Ps. lxv, 16) | I extolled him with my tongue; "under my tongue" beside the Latin | Douay-Rheims | Ps 65 |
+| aspicere iniquitatem; amovere (Ps. lxv, 17, 19) | to look at iniquity; to turn away | Douay-Rheims | Ps 65 |
+| ad mores (exponere) | for morals | ad litteram "to the letter" | Ps 65 |
