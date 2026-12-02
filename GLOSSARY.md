@@ -1462,3 +1462,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in virtutibus nostris (Ps. lix, 12); faciemus virtutem (Ps. lix, 14) | with our armies; we shall do mightily | Douay-Rheims, Latin beside each; note at verse 11 on the question | Ps 59 |
 | debellare; tributarius | to subdue in war; tributary | profligare "to rout" | Ps 59 |
 | Victor Africanus, De persecutione Vandalica; S. Cyprianus, sermo De lapsis | Victor of Africa, *Of the Vandal Persecution*; St. Cyprian, the sermon *Of the Lapsed* |  | Ps 59 |
+| in hymnis David (title of Ps. lx) | in hymns, for David | Douay-Rheims | Ps 60 |
+| deprecatio / oratio (Ps. lx, 2) | supplication / prayer | Douay-Rheims; clamor "a cry"; audientia "a hearing" | Ps 60 |
+| a finibus terræ; dum anxiaretur cor meum (Ps. lx, 3) | from the ends of the earth; when my heart was in anguish | Douay-Rheims; termini terræ "the utmost parts of the earth" (Ps. ii, 8) | Ps 60 |
+| in petra exaltasti me | thou hast exalted me on a rock | Douay-Rheims; petra sublimis "the lofty rock" | Ps 60 |
+| deduxisti me; turris fortitudinis a facie inimici (Ps. lx, 3-4) | thou hast conducted me; a tower of strength against the face of the enemy | Douay-Rheims; dux "a leader"; turris munitissima "a most strongly fortified tower" | Ps 60 |
+| inhabitabo in tabernaculo tuo in sæcula (Ps. lx, 5) | in thy tabernacle I shall dwell for ever | Douay-Rheims; habitare more peregrinorum "to dwell after the manner of sojourners", as the Ps 38 row | Ps 60 |
+| proprietates vocabulorum; verbis propriis | the proper meanings of the words; in proper words | against metaphor | Ps 60 |
+| pullus, gallina, milvus | chicken, hen, kite |  | Ps 60 |
+| dies super dies regis adjicies; usque in diem generationis et generationis (Ps. lx, 7) | thou wilt add days to the days of the king; even to generation and generation | Douay-Rheims; "the day of" supplied in the commentary, with a note | Ps 60 |
+| in generatione et generationem (Ps. cxviii, 90; cxxxiv, 13) | unto all generations | Douay-Rheims, Latin beside it; "unto generation and generation" where the phrase is compared | Ps 60 |
+| permanet in æternum in conspectu Dei; quis requiret (Ps. lx, 8) | he abideth for ever in the sight of God; who shall search | Douay-Rheims; requirere "to search for", investigare "to search out", scrutari "to search", quærere "to seek" | Ps 60 |
+| abyssus multa | a great deep | Douay-Rheims, Ps. xxxv, 7 | Ps 60 |
+| assistere (more ministrorum) | to stand by | against sedere of the king | Ps 60 |
+| psalmum dicam / psallam; reddam vota mea de die in diem (Ps. lx, 9) | I will sing a psalm / I will sing; that I may pay my vows from day to day | Douay-Rheims | Ps 60 |
