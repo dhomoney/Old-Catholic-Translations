@@ -1858,3 +1858,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | oves pascuæ tuæ; confitebimur tibi (Ps. lxxviii, 14) | the sheep of thy pasture; we will give thanks to thee | Douay-Rheims | Ps 78 |
 | hostes jurati | sworn enemies | Antiocheni "the Antiochians" | Ps 78 |
 | prædictio / imprecatio | prediction / imprecation | Augustine on the Psalm's curses | Ps 78 |
+| In finem pro his qui commutabuntur, testimonium Asaph, Psalmus (title of Ps. lxxix) | Unto the end, for them that shall be changed, a testimony for Asaph, a psalm | Douay-Rheims | Ps 79 |
+| qui regis Israel, intende (Ps. lxxix, 1) | give ear, O thou that rulest Israel | Douay-Rheims; rector "ruler"; pascere "to feed"; auribus percipe "perceive with the ears" | Ps 79 |
+| manifestare coram Ephraim, Benjamin et Manasse (Ps. lxxix, 2) | shine forth before Ephraim, Benjamin, and Manasses | Douay-Rheims; Manasses in the explanation too | Ps 79 |
+| frater uterinus | brother by the same mother | | Ps 79 |
+| excita potentiam tuam (Ps. lxxix, 3) | stir up thy might | Douay-Rheims; sopita "laid asleep" | Ps 79 |
+| Deus, converte nos (Ps. lxxix, 4, 8, 20) | convert us, O God | Douay-Rheims; converti ad Deum "to be converted to God"; of God's face "to turn" | Ps 79 |
+| Domine Deus virtutum (Ps. lxxix, 5, 8, 15, 20) | O Lord God of hosts | Douay-Rheims; exercituum "of armies"; militia cœlestis "the host of heaven" | Ps 79 |
+| panis lacrymarum; in mensura (Ps. lxxix, 6) | the bread of tears; in measure | Douay-Rheims; the verse without "How long", with a note | Ps 79 |
+| in contradictionem vicinis nostris (Ps. lxxix, 7) | to be a contradiction to our neighbours | Douay-Rheims; contentio "contention"; concertationes "strifes"; subsannaverunt "have scoffed at" | Ps 79 |
+| vineam de Ægypto transtulisti (Ps. lxxix, 9) | thou hast brought a vineyard out of Egypt | Douay-Rheims; vinea rationalis "a reasonable vineyard" | Ps 79 |
+| dux itineris (Ps. lxxix, 10) | the guide of its journey | Douay-Rheims | Ps 79 |
+| arbusta; palmites; propagines (Ps. lxxix, 11-12) | branches; branches; boughs | Douay-Rheims; propagatio "propagation" | Ps 79 |
+| maceria; vindemiare (Ps. lxxix, 13) | hedge; to pluck | Douay-Rheims; diripere "to spoil" | Ps 79 |
+| aper de sylva; singularis ferus (Ps. lxxix, 14) | the boar out of the wood; a singular wild beast | Douay-Rheims; exterminavit "hath laid waste"; porcus agrestis "the wild swine"; aper sylvestris "the wild boar" | Ps 79 |
+| convertere; visita vineam istam (Ps. lxxix, 15) | turn again; visit this vineyard | Douay-Rheims | Ps 79 |
+| perfice eam; quem confirmasti tibi (Ps. lxxix, 16) | perfect the same; whom thou hast confirmed for thyself | Douay-Rheims; stabilire "to establish" | Ps 79 |
+| incensa igni et suffossa (Ps. lxxix, 17) | things set on fire and dug down (verse); set on fire and dug down, of the vineyard (explanation) | Douay-Rheims, with a note; incensio "burning"; suffossio "digging down"; vastatio "wasting" | Ps 79 |
+| vir dexteræ tuæ (Ps. lxxix, 18) | the man of thy right hand | Douay-Rheims | Ps 79 |
