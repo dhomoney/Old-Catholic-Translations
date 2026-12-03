@@ -1968,3 +1968,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in tempestate tua; in ira tua (Ps. lxxxii, 14) | with thy tempest; in thy wrath | Douay-Rheims; turbo "whirlwind" | Ps 82 |
 | ignominia (Ps. lxxxii, 15) | shame | Douay-Rheims; confusio "confusion"; verecundati "abashed"; pudefacti "put to shame" | Ps 82 |
 | per flagella erudiendi | to be taught by scourges | | Ps 82 |
+| editio vulgata (of the Greek, in St. Jerome) | the common edition | the Seventy; "the Latin vulgate edition" for the Latin | Controversiae, De verbo Dei I, 7 |
+| septuaginta duo Interpretes | the seventy-two Interpreters | | Controversiae, De verbo Dei I, 7 |
+| adulterina; supposititia; additamenta | spurious; supposititious; additions | of the last chapters of Esther | Controversiae, De verbo Dei I, 7 |
+| Melito Asianus; Nicolaus Lyranus; Dionysius Carthusianus; Hugo et Thomas de Vio Cardinales; Gerardus Mercator; Gilbertus Genebrardus; Joannes Carion; Joannes Benedictus; Nicephorus Constantinopolitanus | Melito of Asia; Nicholas of Lyra; Denis the Carthusian; the Cardinals Hugh and Thomas de Vio; Gerard Mercator; Gilbert Genebrard; John Carion; John Benedict; Nicephorus of Constantinople | | Controversiae, De verbo Dei I, 7 |
+| Bibliotheca sancta; Chronicon; Chronologia; de sex ætatibus; sacra historia; Contra Appionem; Antiq. | the *Holy Library*; the *Chronicle*; the *Chronology*; *Of the Six Ages*; the *Sacred History*; *Against Apion*; *Antiquities* | titles, in italics | Controversiae, De verbo Dei I, 7 |
+| Mardochæus, Assuerus, Aman, Vasthi, Jechonias, Josedech, Jaddus | Mardochai, Assuerus, Aman, Vasthi, Jechonias, Josedec, Jaddus | Douay-Rheims; Susa (the Douay-Rheims Bible has "Susan") | Controversiae, De verbo Dei I, 7 |
+| insidiæ (duorum Eunuchorum); delatio; datis pro delatione muneribus | the plot; the information; "gave him presents for the information" | Esther xii, 5 (Douay-Rheims) | Controversiae, De verbo Dei I, 7 |
+| per anticipationem | by anticipation | | Controversiae, De verbo Dei I, 7 |
+| Artaxerxes Longimanus; Mnemon; Ochus; Darius Hystaspis; Darius Medus | Artaxerxes Longimanus; Mnemon; Ochus; Darius the son of Hystaspes; Darius the Mede | | Controversiae, De verbo Dei I, 7 |
+| neptis / patruelis | niece / cousin | of Esther to Mardochai | Controversiae, De verbo Dei I, 7 |
+| Regia; Monarchia Persarum; gazæ | the Royal seat; the Monarchy of the Persians; treasures | | Controversiae, De verbo Dei I, 7 |
+| ordo sæculi (Seder olam) | the order of the world | | Controversiae, De verbo Dei I, 7 |
+| pincerna; Præfectus palatii | cupbearer; Prefect of the palace | | Controversiae, De verbo Dei I, 7 |
+| solutio captivitatis | the release from the captivity | | Controversiae, De verbo Dei I, 7 |
+| argumenta diluere | to dissolve the arguments | tergiversatio "evasion" | Controversiae, De verbo Dei I, 7 |
+| auctoritas maxima atque antiquissima | authority very great and of the highest account | | Controversiae, De verbo Dei I, 7 |
