@@ -2314,3 +2314,23 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | senecta uberi; bene patientes (Ps. xci, 14) | a fruitful old age; well treated | Douay-Rheims; *pingues* (fat), *frondentes* (leafy), *bene affectos* (in good condition) | Ps 91 |
 | proprietas sermonis | the proper use of speech | | Ps 91 |
 | rectus (Ps. xci, 15) | righteous | Douay-Rheims | Ps 91 |
+| Laus Cantici ipsi David, in die ante Sabbatum, quando fundata est terra (title, Ps. xcii) | Praise in the way of a canticle, for David himself, on the day before the sabbath, when the earth was founded | Douay-Rheims | Ps 92 |
+| firmatam; inhabitatam (title, copies) | *firmatam* (established); *inhabitatam* (inhabited) | readings of the copies, Latin kept | Ps 92 |
+| firmavit orbem terræ (Ps. xcii, 1) | hath established the world | Douay-Rheims; firmare ac stabilire "to establish and make stable" | Ps 92 |
+| decorem indutus est; præcinxit se (Ps. xcii, 1) | is clothed with beauty; hath girded himself | Douay-Rheims; decor elsewhere "comeliness" | Ps 92 |
+| reparatio (mundi); reparare | restoration; to restore | of the redemption; renovare "to renew" | Ps 92 |
+| ex tunc; a sæculo (Ps. xcii, 2) | from of old; from everlasting | Douay-Rheims; ab æternitate sine principio "from eternity without beginning" | Ps 92 |
+| plenitudo essendi | the fulness of being | simplex existentia "simple existence" | Ps 92 |
+| bona sua communicare | to communicate his good things | | Ps 92 |
+| flumina; a vocibus aquarum multarum (Ps. xcii, 3-4) | the floods; with the noise of many waters | Douay-Rheims | Ps 92 |
+| elationes maris (Ps. xcii, 4) | the surges of the sea | Douay-Rheims; elatio elsewhere "lifting up" | Ps 92 |
+| in altis (Ps. xcii, 4) | on high | Douay-Rheims | Ps 92 |
+| compescere (aquas) | to restrain | increpare stays "to rebuke" | Ps 92 |
+| cavernæ terræ | the caverns of the earth | | Ps 92 |
+| aquæ salsæ; aquæ dulces | salt waters; sweet waters | | Ps 92 |
+| credibilia facta sunt nimis (Ps. xcii, 5) | are become exceedingly credible | Douay-Rheims; omnino credibilis "altogether credible" | Ps 92 |
+| sanctitudo (Ps. xcii, 5) | holiness | Douay-Rheims; sanctitas also "holiness" | Ps 92 |
+| tacita objectio | a silent objection | | Ps 92 |
+| temeritas | rashness | | Ps 92 |
+| mundi consummatio | the consummation of the world | Douay-Rheims, Matt. xxviii, 20 | Ps 92 |
+| ad Laudes | at Lauds | in aurora diei Dominicæ "at the dawn of the Lord's day" | Ps 92 |
