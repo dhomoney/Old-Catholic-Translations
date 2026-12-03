@@ -2149,12 +2149,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sexta editio / communis editio | the sixth edition / the common edition | of the Greek versions, from St. Jerome to Sunia and Fretela | Ps 88 |
 | nihil proficiet inimicus in eo; non apponet nocere ei (Ps. lxxxviii, 22) | the enemy shall have no advantage over him; nor have power to hurt him | Douay-Rheims; circumvenire "to overreach" | Ps 88 |
 | concidam a facie ipsius (Ps. lxxxviii, 23) | I will cut down before his face | Douay-Rheims | Ps 88 |
-| unio hypostatica; hypostatice unitus | the hypostatical union; hypostatically united | | Ps 88 |
+| unio hypostatica; hypostatice unitus | the hypostatic union; hypostaticly united | | Ps 88 |
 | ponam in mari manum ejus (Ps. lxxxviii, 25) | I will set his hand in the sea | Douay-Rheims; meditullium "the midmost part"; gentilitas "the Gentile world" | Ps 88 |
 | invocabit me; susceptor salutis meæ (Ps. lxxxviii, 26) | He shall cry out to me; the support of my salvation | Douay-Rheims, with a note; invocare in the comment "to call upon"; suscepisti custodiendam "thou hast taken up to keep" | Ps 88 |
 | unigenitus / primogenitus | the only-begotten / the firstborn | primogenitus mortuorum "the first begotten of the dead" (Apoc. i, 5, Douay-Rheims) | Ps 88 |
 | excelsus / altissimus | high / most High | of the Hebrew name עליון | Ps 88 |
-| unio hypostatica | the hypostatic union | | Ps 88 |
 | in sæculum sæculi (Ps. lxxxviii, 29) | for evermore | Douay-Rheims of the verse; Ps. cxlviii, 6 "for ever, and for ages of ages" | Ps 88 |
 | lex judicialis, cæremonialis, moralis | the judicial, the ceremonial, the moral law | | Ps 88 |
 | neque nocebo in veritate mea (Ps. lxxxviii, 33) | nor will I suffer my truth to fail | Douay-Rheims, with a note; nocere "to hurt" in the comment | Ps 88 |
