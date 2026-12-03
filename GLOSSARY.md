@@ -724,11 +724,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | volet (Ps. xxxvi, 24) | he shall like well (verse); "shall will" beside it | Douay-Rheims | Ps 36 |
 | æquitas (Ps. xxxvi, 39) | justice (verse); "equity" beside it | Douay-Rheims; æquitas stays "equity" in the prose | Ps 36 |
 | robustus / fortissimus | strong / most mighty | Ps. xxxvi, 37, of the Hebrew | Ps 36 |
-| luxuria | luxury | the Douay-Rheims word (Gal. v, 19); peccatum luxuriæ "the sin of luxury" | Ps 36, 37 |
 | rememoratio (title of Ps. xxxvii) | remembrance | Douay-Rheims | Ps 37 |
 | furor, ira (Ps. xxxvii, 1) | indignation, wrath | Douay-Rheims, as at Ps. vi, 1; kept in the commentary | Ps 37 |
 | venia / indulgentia | pardon / pardon | | Ps 37 |
 | cicatrices (Ps. xxxvii, 5) | sores (verse); "scars" beside it and in the prose | Douay-Rheims; plaga "stripe", livor "bruise", vulnus "wound" | Ps 37 |
+| luxuria | luxury | the Douay-Rheims word (Gal. v, 19); peccatum luxuriæ "the sin of luxury" | Ps 36, 37 |
 | delectatio / voluptates | delectation / delights | | Ps 37 |
 | illusiones (Ps. xxxvii, 7) | illusions | Douay-Rheims | Ps 37 |
 | spiritus maligni | wicked spirits | | Ps 37 |
@@ -741,36 +741,36 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | documentum | lesson | | Ps 37 |
 | sollicitus | solicitous | | Ps 37 |
 | corripere (of Nathan) | to correct | "to chastise" in the verse (Ps. vi, 1; xxxvii, 1) | Ps 37 |
-| advena / peregrinus (Ps. xxxviii, 17) | stranger / sojourner | Douay-Rheims; peregrinatio "pilgrimage" | Ps 38 |
-| advertere, advertentia | to advert, advertence | | Theologia moralis, Tr. I, cap. 1 |
-| aranea / tinea | spider / moth | | Ps 38 |
-| conscientia formata | a formed conscience | | Theologia moralis, Tr. I, cap. 1 |
-| conscientia recta, erronea, perplexa, scrupulosa, dubia, probabilis | right, erroneous, perplexed, scrupulous, doubtful, probable conscience | | Theologia moralis, Tr. I, cap. 1 |
-| conturbatur (Ps. xxxviii, 9, 15) | is disquieted | Douay-Rheims | Ps 38 |
-| corripere (Ps. xxxviii, 14) | to correct | Douay-Rheims; correptio "correction" | Ps 38 |
-| custodiam vias meas (Ps. xxxviii, 1) | I will take heed to my ways | Douay-Rheims; custodia (v. 2) "guard" | Ps 38 |
-| dictamen (practicum) | (practical) dictate | dictare "to dictate" | Theologia moralis, Tr. I, cap. 1 |
-| distinctiones (Rabbinorum) | stops | as the Ps 9 row | Ps 38 |
-| exspectatio (Ps. xxxviii, 11) | hope (verse); "expectation" beside it and in the prose | Douay-Rheims | Ps 38 |
-| honestas (actionis) | moral goodness | | Theologia moralis, Tr. I, cap. 1 |
-| Idithum | Idithun | Douay-Rheims | Ps 38 |
-| in finem / pro victoria (title of Ps. xxxviii) | unto the end / for victory | Latin kept at the first mention | Ps 38 |
-| in imagine (Ps. xxxviii, 9) | as an image (verse); "in an image" beside it and in the prose | Douay-Rheims | Ps 38 |
-| materialiter / formaliter (peccare) | materially / formally | | Theologia moralis, Tr. I, cap. 1 |
-| mensurabiles / palmares / palæstra | measurable / of a palm's breadth / wrestling-place | Ps. xxxviii, 7 | Ps 38 |
-| mereri / demereri | to merit / to demerit | | Theologia moralis, Tr. I, cap. 1 |
-| plagæ (Ps. xxxviii, 13) | scourges (verse); "stripes" beside it and in the prose | Douay-Rheims; flagella stay "scourges" | Ps 38 |
-| portio animæ superior / inferior | the superior / inferior portion of the soul | pars is "part" | Theologia moralis, Tr. I, cap. 1 |
-| reflexe / exercite | reflexly / in the act as exercised | | Theologia moralis, Tr. I, cap. 1 |
 | regula remota / proxima (actuum humanorum) | remote / proximate rule (of human acts) | | Theologia moralis, Tr. I, cap. 1 |
-| Salmant., Castrop., Anacl., Ronc., Nav. | the Salmanticenses, Castropalao, Anacletus, Roncaglia, Navarrus | abbreviated names of authors are written out | Theologia moralis, Tr. I, cap. 1 |
-| Septuaginta Seniores | the Seventy Elders | | Ps 38 |
-| substantia / subsistentia (Ps. xxxviii, 7) | substance / subsistence | | Ps 38 |
+| dictamen (practicum) | (practical) dictate | dictare "to dictate" | Theologia moralis, Tr. I, cap. 1 |
 | synderesis | synderesis | | Theologia moralis, Tr. I, cap. 1 |
-| timorata conscientia | a timorous conscience | | Theologia moralis, Tr. I, cap. 1 |
-| tractatus, punctum, examen, animadversio (in references) | tract, point, exam., animadversion | cap. of canon law: chap. with the Latin incipit and title in italics | Theologia moralis, Tr. I, cap. 1 |
-| universa vanitas, universitas vanitatis | all vanity, the whole sum of vanity | verse: "all things are vanity"; universitas iniquitatis (James iii, 6) "a world of iniquity" | Ps 38 |
+| conscientia recta, erronea, perplexa, scrupulosa, dubia, probabilis | right, erroneous, perplexed, scrupulous, doubtful, probable conscience | | Theologia moralis, Tr. I, cap. 1 |
 | vincibilis / invincibilis; vincere (errorem) | vincible / invincible; to overcome | | Theologia moralis, Tr. I, cap. 1 |
+| advertere, advertentia | to advert, advertence | | Theologia moralis, Tr. I, cap. 1 |
+| materialiter / formaliter (peccare) | materially / formally | | Theologia moralis, Tr. I, cap. 1 |
+| reflexe / exercite | reflexly / in the act as exercised | | Theologia moralis, Tr. I, cap. 1 |
+| mereri / demereri | to merit / to demerit | | Theologia moralis, Tr. I, cap. 1 |
+| honestas (actionis) | moral goodness | | Theologia moralis, Tr. I, cap. 1 |
+| conscientia formata | a formed conscience | | Theologia moralis, Tr. I, cap. 1 |
+| timorata conscientia | a timorous conscience | | Theologia moralis, Tr. I, cap. 1 |
+| portio animæ superior / inferior | the superior / inferior portion of the soul | pars is "part" | Theologia moralis, Tr. I, cap. 1 |
+| Salmant., Castrop., Anacl., Ronc., Nav. | the Salmanticenses, Castropalao, Anacletus, Roncaglia, Navarrus | abbreviated names of authors are written out | Theologia moralis, Tr. I, cap. 1 |
+| tractatus, punctum, examen, animadversio (in references) | tract, point, exam., animadversion | cap. of canon law: chap. with the Latin incipit and title in italics | Theologia moralis, Tr. I, cap. 1 |
+| in finem / pro victoria (title of Ps. xxxviii) | unto the end / for victory | Latin kept at the first mention | Ps 38 |
+| Idithum | Idithun | Douay-Rheims | Ps 38 |
+| custodiam vias meas (Ps. xxxviii, 1) | I will take heed to my ways | Douay-Rheims; custodia (v. 2) "guard" | Ps 38 |
+| mensurabiles / palmares / palæstra | measurable / of a palm's breadth / wrestling-place | Ps. xxxviii, 7 | Ps 38 |
+| substantia / subsistentia (Ps. xxxviii, 7) | substance / subsistence | | Ps 38 |
+| universa vanitas, universitas vanitatis | all vanity, the whole sum of vanity | verse: "all things are vanity"; universitas iniquitatis (James iii, 6) "a world of iniquity" | Ps 38 |
+| in imagine (Ps. xxxviii, 9) | as an image (verse); "in an image" beside it and in the prose | Douay-Rheims | Ps 38 |
+| conturbatur (Ps. xxxviii, 9, 15) | is disquieted | Douay-Rheims | Ps 38 |
+| exspectatio (Ps. xxxviii, 11) | hope (verse); "expectation" beside it and in the prose | Douay-Rheims | Ps 38 |
+| plagæ (Ps. xxxviii, 13) | scourges (verse); "stripes" beside it and in the prose | Douay-Rheims; flagella stay "scourges" | Ps 38 |
+| corripere (Ps. xxxviii, 14) | to correct | Douay-Rheims; correptio "correction" | Ps 38 |
+| aranea / tinea | spider / moth | | Ps 38 |
+| advena / peregrinus (Ps. xxxviii, 17) | stranger / sojourner | Douay-Rheims; peregrinatio "pilgrimage" | Ps 38 |
+| Septuaginta Seniores | the Seventy Elders | | Ps 38 |
+| distinctiones (Rabbinorum) | stops | as the Ps 9 row | Ps 38 |
 | exspectans exspectavi / intendit mihi (Ps. xxxix, 1) | with expectation I have waited / he was attentive to me | Douay-Rheims | Ps 39 |
 | lacus (Ps. xxxix, 2) | pit | Douay-Rheims; fovea stays "hole", profundum "the deep" | Ps 39 |
 | gratia præveniens | preventing grace | | Ps 39 |
@@ -790,32 +790,332 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | euge, euge (Ps. xxxix, 21) | 'tis well, 'tis well | Douay-Rheims; "it is well" at Ps. xxxiv, 25 | Ps 39 |
 | mendicus et pauper / sollicitus est mei (Ps. xxxix, 23) | a beggar and poor / is careful for me | Douay-Rheims | Ps 39 |
 | doctor et magister | doctor and master | | Ps 39 |
-| appetitus elicitus / innatus; actus elicitus | elicited / innate appetite; elicited act | appetitus sentiens "sensitive appetite" | Suarez, De gratia, Proleg. I, cap. 1 |
-| bona imprecatio | a good imprecation | a wish of good in the form of a prayer | Ps 40 |
-| buccella | the morsel | John xiii, 26-27 | Ps 40 |
 | coactio / coactum | coaction / the coerced | cogere "to coerce"; not "compulsion" | Suarez, De gratia, Proleg. I, cap. 1 |
-| deferre Patri | to defer to the Father | of Christ as man | Ps 40 |
-| fomes | the *fomes* | kept in Latin, explained once in a note | Suarez, De gratia, Proleg. I, cap. 1 |
-| homo pacis meæ (Ps. xl, 10) | the man of peace | Douay-Rheims; "the man of my peace" where Bellarmine explains meæ | Ps 40 |
-| humicubatio | lying on the ground | | Ps 40 |
-| in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
-| indifferentia | indifference | of the free power | Suarez, De gratia, Proleg. I, cap. 1 |
-| in id ipsum (Ps. xl, 7) | to the same purpose | Douay-Rheims; "in the selfsame" Ps. iv, "together" Ps. xxxiii | Ps 40 |
-| in patria | in the heavenly country | | Suarez, De gratia, Proleg. I, cap. 1 |
-| intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
-| lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
-| libertas a servitute, a coactione, a necessitate | liberty from servitude, from coaction, from necessity | libertas is "liberty"; liber "free" | Suarez, De gratia, Proleg. I, cap. 1 |
-| magnificavit super me supplantationem (Ps. xl, 10) | hath greatly supplanted me | Douay-Rheims; supplantare "to supplant" | Ps 40 |
-| marsupium / loculi | the bag / the purse | of Judas (John xii, 6) | Ps 40 |
-| per antonomasiam | by antonomasia | | Suarez, De gratia, Proleg. I, cap. 1 |
-| proditio / proditor / prodere | betrayal / traitor / to betray | of Judas | Ps 40 |
-| prolegomenum | prolegomenon | | Suarez, De gratia, Proleg. I |
-| simpliciter / secundum quid | simply / in a certain respect | | Suarez, De gratia, Proleg. I, cap. 1 |
-| suppositum | supposit | | Suarez, De gratia, Proleg. I, cap. 1 |
-| suscepisti / confirmasti (Ps. xl, 13) | thou hast upheld / established | Douay-Rheims | Ps 40 |
-| verbum iniquum constituerunt (Ps. xl, 9) | they determined an unjust word | Douay-Rheims; decretum statuere "to establish a decree" | Ps 40 |
 | violentum, violentia | the violent, violence | kept apart from coactum | Suarez, De gratia, Proleg. I, cap. 1 |
+| libertas a servitute, a coactione, a necessitate | liberty from servitude, from coaction, from necessity | libertas is "liberty"; liber "free" | Suarez, De gratia, Proleg. I, cap. 1 |
 | voluntarium | the voluntary | ratio voluntarii "the nature of the voluntary" | Suarez, De gratia, Proleg. I, cap. 1 |
+| appetitus elicitus / innatus; actus elicitus | elicited / innate appetite; elicited act | appetitus sentiens "sensitive appetite" | Suarez, De gratia, Proleg. I, cap. 1 |
+| simpliciter / secundum quid | simply / in a certain respect | | Suarez, De gratia, Proleg. I, cap. 1 |
+| indifferentia | indifference | of the free power | Suarez, De gratia, Proleg. I, cap. 1 |
+| suppositum | supposit | | Suarez, De gratia, Proleg. I, cap. 1 |
+| fomes | the *fomes* | kept in Latin, explained once in a note | Suarez, De gratia, Proleg. I, cap. 1 |
+| in patria | in the heavenly country | | Suarez, De gratia, Proleg. I, cap. 1 |
+| per antonomasiam | by antonomasia | | Suarez, De gratia, Proleg. I, cap. 1 |
+| prolegomenum | prolegomenon | | Suarez, De gratia, Proleg. I |
+| potentia (libera) / facultas | (free) power / faculty | kept apart | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| denominari, denominatio | to be denominated, denomination | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| quoad specificationem / quoad exercitium | as to specification / as to exercise | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| ab intrinseco / ab extrinseco | from within / from without | intrinsecus, extrinsecus (adj.) "intrinsic", "extrinsic" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| determinatus ad unum | determined to one thing | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| ex professo | of set purpose | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| sustinere (actionem) | to hold back (an action) | set against exercere; not "sustain" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| de Auxiliis | *Of the Helps* | Suarez's own work; auxilium (of grace) "help" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
+| potentia activa / passiva | active / passive power | | Suarez, De gratia, Proleg. I, cap. 2 |
+| potestas | power | as potentia; the Latin is given beside it where the two are set against each other | Suarez, De gratia, Proleg. I, cap. 2 |
+| agens / patiens, passum | the agent / the patient | actio / passio "action / passion"; pati "to suffer" | Suarez, De gratia, Proleg. I, cap. 2 |
+| recipiens, receptio | the recipient, reception | receptivus "receptive" | Suarez, De gratia, Proleg. I, cap. 2 |
+| dominium; domina (sui actus) | dominion; mistress (of its act) | | Suarez, De gratia, Proleg. I, cap. 2 |
+| assertio | assertion | | Suarez, De gratia, Proleg. I, cap. 2 |
+| de ratione (potentiæ liberæ) esse | to be of the nature of | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 2 |
+| cooperari, cooperatio | to co-operate, co-operation | | Suarez, De gratia, Proleg. I, cap. 2 |
+| mere passive se habere | to behave itself merely passively | Trent, sess. 6, can. 4 | Suarez, De gratia, Proleg. I, cap. 2 |
+| proxime / remote | proximately / remotely | proximum principium "proximate principle" | Suarez, De gratia, Proleg. I, cap. 2 |
+| gratia sanctificans | sanctifying grace | | Suarez, De gratia, Proleg. I, cap. 2 |
+| contritio (the act) | contrition | the Psalm rows keep the Douay-Rheims of each verse | Suarez, De gratia, Proleg. I, cap. 2 |
+| 1 p.; 1. 2; in corp.; ad 2 | Part I; Part I-II; in the body; ad 2 | St. Thomas's *Summa* | Suarez, De gratia, Proleg. I, cap. 2 |
+| vis (agendi, activa) / virtus | force (of acting, active) / virtue | kept apart | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| indifferentia dominativa; eminentia | dominative indifference; eminence |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| carentia (actionis) | lack (of action) | as carentia servitutis, 001 | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| impotentia; potens / impotens | impotence; able / unable |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| velle / nolle | to will / to nill | non velle "not to will" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| actus primus / actus secundus | first act / second act |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| in potentia (passiva, receptiva) esse; potentialitas | to be in (passive, receptive) potency; potentiality | potentia otherwise "power" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| complementum (virtutis) | complement (of virtue) |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| libertas inchoata; inchoatio libertatis | inchoate liberty; inchoation of liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| vis obedientialis | obediential force |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| species (of sight) | species | not "image" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| expeditus (potestas expedita) | ready |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| integer (vis, facultas integra) | entire | integratus "made entire" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| § with cue words (§ *Est autem*, § *Dico ergo*) | left in Latin, italic | the opening words of a cited section; a section named by its matter is translated (§ Against the conclusion, 003) | Suarez, De gratia, Proleg. I, cap. 2 (004) |
+| libertas remota / proxima | remote / proximate liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| operari; potentia operativa; operatio | to work; operative power; operation |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| sequela; consequentia | consequence |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| cardo concordiæ | the hinge of the concord | concordia gratiæ cum libero arbitrio "the concord of grace with free will" | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| prius natura quam | prior in nature to |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
+| in sensu composito / in sensu diviso | in the composite sense / in the divided sense | divisim "dividedly", sigillatim "singly" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| prærequisita (ad agendum); requisita | prerequisites (for acting); requisites | positis omnibus prærequisitis "all the prerequisites being posited"; stantibus "standing" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| concursus prævius | previous concurrence | concurrere "to concur" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| descriptio / definitio | description / definition | kept apart; definitum "the thing defined" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| limitatio, limitare | limitation, to limit |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| Magister (Sententiarum) | the Master | Peter Lombard; "in 2, dist. 25" of his own work is "in Book II", of a commentator "on Book II" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| Nominales | Nominalists |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| particula | particle | a clause of a definition | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| facultas ad utrumlibet | faculty to either side | as "to either side", 003 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| dominus suorum actuum | master of his acts | of man; domina "mistress" of the will | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| causæ secundæ / prima causa | second causes / the first cause |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| inamissibilis | inamissible |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| internum (dominium) / intrinseca (vis) | inward / intrinsic | as 001 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| pronuntiata | things pronounced | side title, n. 5 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
+| influxus (suspendere influxum) | influx |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| motio (voluntatis) | motion | motus gratiæ excitantis "the motions of exciting grace" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| componere (cessationem cum prærequisitis) | to compound (with) | as sensus compositus | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| reducere ad actum / in actum | to reduce to act / into act |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| actus indeliberati | indeliberate acts | as 001 | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| continere actum | to contain the act | kept apart from sustinere "to hold back" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| sua sponte | of its own accord |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| bruta | brutes |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| potentia motiva | motive power |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| inceptio / perseverantia, continuatio (actus) | beginning / perseverance, continuation (of the act) | morula "little while" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| ratio convincit | reason convinceth |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
+| præmotio (Dei) | premotion | motio prævia "previous motion" | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| concursus simultaneus | simultaneous concurrence | set against concursus prævius | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| concomitans, concomitantia | concomitant, concomitance | voluntas præcedens / concomitans "preceding / concomitant will" | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| petitio principii | a begging of the question |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| subterfugia | subterfuges |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| evitabilis / inevitabilis | avoidable / unavoidable |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| in ordine ad | in order to | as 004 | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| a simili | from a like case |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| si velit | if it will | of the will; quoted words, italic | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| coefficere; coagere | to effect together; to act together with |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| fundamentum (sententiæ) | foundation |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| salvare libertatem | to save liberty |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| Vualden. | Waldensis | Thomas Netter; *Doctrine of the Faith* | Suarez, De gratia, Proleg. I, cap. 3 (008) |
+| necessitare (voluntatem) | to necessitate | necessitatem inferre "to bring necessity upon" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| præmovere | to premove | as præmotio, 008 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| motus primo primi | first-first motions |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| necessitas absoluta / ex suppositione | absolute necessity / necessity from supposition | conditionata "conditioned" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| quoad individuationem | as to individuation | beside quoad specificationem, 002 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| judicium rationis (indifferens) | (indifferent) judgment of reason | stante judicio "the judgment standing" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| amare / aversari / odisse (objectum) | to love / to turn away from / to hate |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| coarctare (voluntatem) | to straiten |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| inditus, insitus (natura indita) | implanted, inborn |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| sub hac ratione; ratio (actus) spectata | under this aspect; aspect | ratio libertatis stays "the nature of liberty" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| in via (of the will) | on the way | as Ps 22 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| motio prædeterminans | predetermining motion |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| cohibere influxum | to restrain its influx | beside suspendere, 007 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| habitus infusi | infused habits |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| personalitas; deificare; dignificare | personality; to deify; to dignify | of the hypostatic union | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| physice / moraliter (operari) | physically / morally | modus physicus "physical manner" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| Bannez; Cumelius; P. Alvarez, P. Vasquez | Bannez; Cumel; Father Alvarez, Father Vasquez | names as printed; dub. "doubt", concl. "concl.", disput. "disput." | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| de Lib. arb. (Augustine); de Grat. et liber. arbitr. (Bernard) | *Of Free Will*; *Of Grace and Free Will* |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| illatio | inference | inferre "to infer" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
+| immutare / transmutare (voluntatem) | to change / to transmute | mutare "to change" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| efficientia (Dei in voluntatem) | efficiency | efficacia stays "efficacy" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| redarguere (hæreticos) | to convict | refellere "to refute" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| de lege ordinaria | by the ordinary law |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| prædestinare / prædefinire; prædefinitio | to predestinate / to predefine; predefinition | in Suarez; kept apart from prædeterminatio "predetermination" (the Ps 19 row is Bellarmine) | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| prævenire (voluntatem); gratia præveniens | to prevent; preventing grace |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| imperium (Dei) | command | obsequium "obedience" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| libido | lust | Augustine, *Of Free Will* | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| implicatio contradictionis | implication of contradiction |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| infallibilitas; infallibilis effectus | infallibility; infallible effect |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| entitas (actus); modus intrinsecus | entity; intrinsic mode | modus elsewhere "manner" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| in ratione finis / medii | in the nature of an end / of a means | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| præjudicare (libero arbitrio) | to prejudice |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| constanter / consequenter (loqui) | constantly / consistently |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| Concilium Senonense | the Council of Sens | decret. 15 fidei "decree 15 of faith" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| ad Popul. (Chrysostom); ad Damasum, de Fil. prodig. (Jerome) | *To the People*; *to Damasus*, *of the Prodigal Son* |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| Conradus; Marsil.; Almain.; Sot.; Valent.; Cumel.; Alexand. Pesant. | Conradus; Marsilius; Almain; Soto; Valentia; Cumel; Alexander Pesantius | Palac. is left abbreviated | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| opuscula (Cumel) | the little Works | as Opusculum, Homo apostolicus | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| discurs.; punct.; conclus. | discourse; point; conclusion | in references | Suarez, De gratia, Proleg. I, cap. 4 (010) |
+| probatio (sententiæ) | proof | prima, secunda: "the first proof", "the second" | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| radix / origo (libertatis) | root / origin |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| habitudo (ad potentiam) | relation |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| sinere (potentiam operari) | to suffer | of God letting the power work | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| suavis providentia | sweet providence | as suavis, Ps 33 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| amor beatificus | beatific love |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| in actu exercito | in the act as exercised | as exercite, Liguori | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| ferri in (objectum) | to be borne to | tendere in "to tend to" | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| ad hominem; retorquere (argumentum) | *ad hominem*; to turn back | ad hominem left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| prædeterminare, prædeterminatio | to predetermine, predetermination | as motio prædeterminans, 009 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| eligere / respuere (objectum) | to choose / to refuse | electio "choice", Ps 32 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| præternaturalis; connaturalis | preternatural; connatural |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| potentia obedientialis | obediential power | vis obedientialis "obediential force", 004 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| verbum *cogendi* | the word *cogere* (to coerce) | the Latin word kept where he speaks of the word itself | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| emanatio (actus a potentia) | emanation |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| potentiæ inferiores; sensitivæ; mere naturales | the lower powers; the sensitive; the merely natural |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| testimonia (Patrum) | testimonies |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| de Civit. (Augustine); Enchirid. | *Of the City of God*; the *Enchiridion* |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| peccare (argumentum) | to fault | of an argument; side title, n. 16 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
+| motio antecedens / comitans / subsequens | antecedent / accompanying / subsequent motion | concomitans stays "concomitant" | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| imprimere (voluntati); impressio | to impress (upon); impression |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| distinctus realiter | really distinct |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| imbibitus (in ipso velle) | imbibed |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| habere rationem (auxilii) | to have the nature of | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| verbum *necessitandi* | the word *necessitare* (to necessitate) | as verbum cogendi, 011 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| in re ipsa (admittere) | in the thing itself |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| obsequens (voluntas) | obedient |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| entitas effectrix | effective entity |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| pura motio | pure motion |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| qualitas permanens / transiens | permanent / transient quality |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| difficile mobilis | hard to move | of habit | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| enodare (difficultatem) | to untie |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| non cogit (difficultas) | doth not constrain | cogere of the will stays "to coerce" | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| charitas patriæ | the charity of the heavenly country | as in patria, 001 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| per locum intrinsecum | on an intrinsic ground | locus = a logical ground of argument | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| impetus (lapidi impressus) | impetus | of a body thrown | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| instrumentum conjunctum | conjoined instrument |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| influere in (actum) | to flow into | as influxus | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| ejusdem rationis | of the same nature |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| transmutatio (voluntatis) | transmutation | as transmutare, 010 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
+| rapere secum (voluntatem) | to carry away with itself | secum ferre "to carry with it" | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| virtus (voluntatis) finita; vincere, superare | finite virtue; to overcome |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| gravitas (lapidis) | gravity | impetus "impetus", 012 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| incompossibilis | incompossible |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| quasi ligata (potestas) | as it were bound |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| effective / formaliter (immutari) | effectively / formally |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| dicere habitudinem ad | to bespeak a relation to | habitudo "relation", 011 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| obiter | by the way |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| extrahere (ab indifferentia) | to draw out of |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| qualitas inhærens | inhering quality |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| informare (voluntatem); informatio | to inform; informing |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| in genere causæ efficientis | in the genus of efficient cause |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| se solo (operari) | by himself alone |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| pondus (et efficacia) | weight |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| gratia habitualis | habitual grace |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| verisimilis | likely |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| instrumentum creationis | instrument of creation |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| supernaturalis (concursus) | supernatural |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| decretum (voluntatis Dei) | decree | as Ps 2 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| ad extra (effectus) | *ad extra* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Sapiens | the Wise Man | of Solomon, *Prov.* | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Cor Regis in manu Dei est, et quocumque voluerit, vertet illud (Prov. xxi, 1) | The heart of the king is in the hand of God, and whithersoever he will, he shall turn it | Douay-Rheims where the words agree; note gives the Vulgate (Domini, inclinabit) | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Nemo est qui possit resistere voluntati tuæ (Esth. xiii, 9) | There is none that can resist thy will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Omnia quæcumque voluit Dominus, fecit (Ps. cxxxiv, 6) | Whatsoever the Lord hath pleased he hath done | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| Operatur omnia secundum consilium voluntatis suæ (Ephes. i, 11) | He worketh all things according to the counsel of his will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
+| placitum (aliorum) | tenet | sententia stays "opinion" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| decretum conditionatum / absolutum | conditioned / absolute decree | voluntas absoluta "absolute will" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| motus subitus (voluntatis) | sudden motion | advertentia "advertence", as Liguori | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| mutatio physica / moralis | physical / moral change |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| terminus intrinsecus (actionis) | intrinsic term |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| reniti | to strive against | resistere "to resist" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| subordinare, subordinatio; sympathia | to subordinate, subordination; sympathy | of the powers of the soul | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| prodire in actum | to come forth into act |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| per modum intentionis / usus seu executionis | in the manner of intention / of use or execution | internum propositum "inward purpose"; interna prædefinitio "inward predefinition" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| moderni | the moderns | lower case; Neoterici "the Moderns" (Ps 26) are translators | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| media congruentia | congruous means |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| species probabilitatis | show of probability |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| potestas Dei absoluta | the absolute power of God |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| a posteriori / a priori | *a posteriori* / *a priori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| major / minor (of a syllogism) | the major / the minor |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| respectus (ad voluntatem) | respect | habitudo "relation", 011 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| instantia; instare | instance; to urge | contra hoc insto "against this I urge" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| excogitata responsio | a devised answer | as recens excogitatus, Controversiae | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| firmari; firmius adhærere | to be made firm; to adhere more firmly | of the divine concurrence | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| quod perinde est; quod proinde est | which is all one |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| lib. 5 (of this work) | Book V | as Book III, 013 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
+| expositio a simili | an exposition from a like case | as a simili, 008 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| virtus calefaciendi; passum dispositum | virtue of heating; a disposed patient | of fire | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| indigere, egere (concursu Dei) | to need |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| repugnantia (velle, involvere) | repugnant things; to involve a repugnance | implicatio "implication", 010 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| virtualiter transiens / actus immanens | virtually transient / immanent act | qualitas transiens "transient quality", 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| juxta exigentiam effectus | according to the exigency of the effect |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| innata facultas, libertas | innate faculty, liberty | as appetitus innatus, 001 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| suspensio actus voluntaria interpretative | a suspension of the act interpretatively voluntary |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ablatio (concursus) | taking away |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| vera resolutio | the true resolution |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| alterius rationis et naturæ | of another character and nature | the doublet only; alterius rationis alone "of another nature", as ejusdem rationis, 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ab extra (operari) | *ab extra* | left in Latin, italic, as ad extra, 013 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| discrimen | difference | differentia "difference"; diversitas "diversity" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| habitudo rationis | relation of reason | ratione distinctus "distinct by reason" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| convenientia / differentia (inter modos) | agreement / difference |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| dispositio / indispositio prævia | previous disposition / indisposition |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| ratio vigilat | reason is awake |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| homo viator | a man on the way | as in via, 009 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| cognitio abstractiva / clara visio (Dei) | abstractive knowledge / clear vision |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
+| respondere in forma | to answer in form |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| nata est (libere operari) | is apt by nature | of the will | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| universaliter / indefinite (sumi) | universally / indefinitely | ex particularibus "from particulars" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| antecedens (negatur) | the antecedent | illatio "inference", 009 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| dependentia (actio seu dependentia) | dependence |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| eminentissima virtus | most eminent virtue | as eminentia, 004 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| plures et meliores theologi | the more and the better theologians |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| Gregorius | Gregory | of Rimini; name as printed | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| improbare | to disprove | refellere "to refute" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| efficacitas | efficaciousness | efficacia stays "efficacy" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| subjectio; potentia subjecta | subjection; subject power |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| potentia loco motiva | the power motive in place | potentia motiva "motive power", 007 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| exposita (ad usum facultatis) | laid open to |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| radicatio, radicari (in anima, essentia) | rooting, to be rooted | as radix, 011 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| consensio (potentiarum inter se) | accord | convenientia "agreement", 015 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| excitare (voluntatem) | to excite | as gratia excitans, 007 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| scientia increata | uncreated knowledge |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| per se (agere, activa, effectiva) | by itself |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| fundamentalis ratio dubitandi | the fundamental reason of doubting |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| gradus et modi (concursus) | degrees and manners |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| concursus extraordinarius; non debitus | extraordinary concurrence; not due |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| gratia adjuvans seu concomitans | helping or concomitant grace | auxilium "help", 002 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
+| necessitas antecedens / consequens | antecedent / consequent necessity | suppositio antecedens, consequens "antecedent, consequent supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| suppositio; suppositum (pars suppositi) | supposition; the thing supposed | suppositum "supposit" of a person, 001 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| expendere (punctum controversiæ) | to weigh |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| consistere cum (libertate); stare simul cum | to consist with; to stand together with |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| præscientia; præscitus | foreknowledge; foreknown |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| evenire | to come to pass |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| lib. de Concor., de Concordia (Anselm); Cur Deus homo | *Of the Concord*; *Why God Became Man* |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| 1 cont. Gent.; 1 Periher. | Book I *Against the Gentiles*; Book I *Of Interpretation* | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| res, quando est, necesse est esse | a thing, when it is, must needs be | Aristotle | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| intentio finis; electio medii | the intention of the end; the choice of a means | as eligere, 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| immissio efficax; subita apprehensio | efficacious sending in; sudden apprehension | as motus subitus, 014 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| verba formalia | formal words |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| irridere (distinctionem) | to laugh at | as Ps 2 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| reprobare (distinctionem, explicationem) | to reprobate | rejicere "to reject"; impugnator "impugner" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| schola D. Thomæ | the school of St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| Societas JESU | the Society of JESUS | capitals as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| Ledesma; Molina in Concord.; Suar. | Ledesma; Molina in the *Concord*; Suarez | names as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| particula *simul* | the particle *simul* (at once) | the Latin word kept where he speaks of the word itself, as 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| potentia radicalis et fundamentalis | radical and fundamental power |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| actuari (albedine) | to be actuated |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| servata proportione | the proportion being kept |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| necessitas præcedens / subsequens (Anselm) | preceding / subsequent necessity | suppositio præveniens "preventing supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| necessitas consequentis / consequentiæ | necessity of the consequent / of the consequence |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| membrum (distinctionis); subdistinguere | member; to subdistinguish |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| negative et permissive | negatively and permissively | positive "positively" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| eo revolvitur (negotium) | cometh round to this |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
+| inducere necessitatem | to bring in necessity | inferre necessitatem "to bring necessity upon", 009; inferre (of an argument) "to infer" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas simpliciter | a necessity simply such | as 009 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| incompossibilitas | incompossibility | as incompossibilis, 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| medio judicio; media visione | by means of the judgment; by means of the vision |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| somnus, pueritia, amentia | sleep, childhood, madness |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| determinate (ferri, judicari); judicium determinatum | determinately; determinate judgment |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Alvar.; Ledesm.; dicta quæst. unic. | Alvarez; Ledesma; the said only quest. | abbreviations certain, written out | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| prophetia | prophecy |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| auxilium efficax prædeterminans, vel congruum | efficacious help, predetermining or congruous | as media congruentia, 014 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| expedire (difficultates) | to dispatch |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| de Verit. (St. Thomas) | *Of Truth* | as 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| amplecti (sententiam) | to embrace |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| pugnare cum (libertate) | to be at strife with | repugnare "to be repugnant" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| antevertere (usum libertatis) | to forestall | antecedere, præcedere "to go before"; prævenire "to prevent" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| a fortiori | *a fortiori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| inductione (evidens) | by induction |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas composita; compositive | composite necessity; compositively | as sensus compositus, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| in promptu est (ratio) | is at hand |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| allegare | to allege | referre "to cite" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Stapletonius; Bellarminus; Lorca | Stapleton; Bellarmine; Lorca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| primarius in Salmanticensi Academia | first professor in the University of Salamanca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| Joannes Alfonsus Curiel; Francisc. Diotalevi. | Joannes Alfonsus Curiel; Francisc. Diotalevi. | names as printed; the second left abbreviated | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| controvers. 2, alias 4, in ordine | controversy 2, otherwise 4 in order |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| per modum principii | in the manner of a principle |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| evasio | evasion |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| exempla a longe petita | examples fetched from afar |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| rei positio | the positing of the thing | as positis prærequisitis, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| illatio identica formaliter aut virtualiter | an inference identical, formally or virtually | virtute definit "he virtually defineth" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| actus imperatus | commanded act | set against actus elicitus | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| bifariam | in two ways | Anselm | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| necessitas præcedens / sequens (Anselm, Cur Deus homo II, 18) | preceding / following necessity | subsequens "subsequent", 017 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
+| in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
+| lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
+| in id ipsum (Ps. xl, 7) | to the same purpose | Douay-Rheims; "in the selfsame" Ps. iv, "together" Ps. xxxiii | Ps 40 |
+| verbum iniquum constituerunt (Ps. xl, 9) | they determined an unjust word | Douay-Rheims; decretum statuere "to establish a decree" | Ps 40 |
+| homo pacis meæ (Ps. xl, 10) | the man of peace | Douay-Rheims; "the man of my peace" where Bellarmine explains meæ | Ps 40 |
+| magnificavit super me supplantationem (Ps. xl, 10) | hath greatly supplanted me | Douay-Rheims; supplantare "to supplant" | Ps 40 |
+| suscepisti / confirmasti (Ps. xl, 13) | thou hast upheld / established | Douay-Rheims | Ps 40 |
+| proditio / proditor / prodere | betrayal / traitor / to betray | of Judas | Ps 40 |
+| marsupium / loculi | the bag / the purse | of Judas (John xii, 6) | Ps 40 |
+| buccella | the morsel | John xiii, 26-27 | Ps 40 |
+| deferre Patri | to defer to the Father | of Christ as man | Ps 40 |
+| bona imprecatio | a good imprecation | a wish of good in the form of a prayer | Ps 40 |
+| humicubatio | lying on the ground | | Ps 40 |
 | desiderat ad (Ps. xli, 1) | panteth after | Douay-Rheims; anhelare "to pant after" in the prose; desiderium "desire" | Ps 41 |
 | cervus (Ps. xli, 1) | the hart | Douay-Rheims; "stags" at Ps. xxviii | Ps 41 |
 | sitivit ad Deum fortem vivum (Ps. xli, 2) | hath thirsted after the strong living God | Douay-Rheims | Ps 41 |
@@ -865,7 +1165,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | confiteri in cithara (Ps. xlii, 5) | to give praise upon the harp | Douay-Rheims; confitendo "by confessing"; citharœdi "harpers" | Ps 42 |
 | tabernaculum non manufactum | the tabernacle not made with hands | after II Cor. v, 1 | Ps 42 |
 | declarare | to declare | explicare stays "to explain" | Ps 42 |
-| refugium habere ad | to have recourse to | Ps. xlii, 1, commentary | Ps 42 |
 | magnalia | great works | mirabile opus "wonderful work" | Ps 43 |
 | annuntiare (Ps. xliii, 1) | to declare | Douay-Rheims | Ps 43 |
 | disperdere gentes (Ps. xliii, 3) | to destroy the Gentiles | Douay-Rheims; "nations" in the explanation | Ps 43 |
@@ -899,37 +1198,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tolerare | to endure |  | Ps 43 |
 | declarare (ambiguitatem) | to clear | declarare elsewhere "to declare" (row Ps 42) | Ps 43 |
 | gentiles (imperatores) | Gentiles; Gentile (emperors) | Ethnici stay "Heathens" | Ps 43 |
-| potentia (libera) / facultas | (free) power / faculty | kept apart | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| denominari, denominatio | to be denominated, denomination | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| quoad specificationem / quoad exercitium | as to specification / as to exercise | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| ab intrinseco / ab extrinseco | from within / from without | intrinsecus, extrinsecus (adj.) "intrinsic", "extrinsic" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| determinatus ad unum | determined to one thing | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| ex professo | of set purpose | | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| sustinere (actionem) | to hold back (an action) | set against exercere; not "sustain" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| de Auxiliis | *Of the Helps* | Suarez's own work; auxilium (of grace) "help" | Suarez, De gratia, Proleg. I, cap. 1 (002) |
-| potentia activa / passiva | active / passive power | | Suarez, De gratia, Proleg. I, cap. 2 |
-| potestas | power | as potentia; the Latin is given beside it where the two are set against each other | Suarez, De gratia, Proleg. I, cap. 2 |
-| agens / patiens, passum | the agent / the patient | actio / passio "action / passion"; pati "to suffer" | Suarez, De gratia, Proleg. I, cap. 2 |
-| recipiens, receptio | the recipient, reception | receptivus "receptive" | Suarez, De gratia, Proleg. I, cap. 2 |
-| dominium; domina (sui actus) | dominion; mistress (of its act) | | Suarez, De gratia, Proleg. I, cap. 2 |
-| assertio | assertion | | Suarez, De gratia, Proleg. I, cap. 2 |
-| de ratione (potentiæ liberæ) esse | to be of the nature of | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 2 |
-| cooperari, cooperatio | to co-operate, co-operation | | Suarez, De gratia, Proleg. I, cap. 2 |
-| mere passive se habere | to behave itself merely passively | Trent, sess. 6, can. 4 | Suarez, De gratia, Proleg. I, cap. 2 |
-| proxime / remote | proximately / remotely | proximum principium "proximate principle" | Suarez, De gratia, Proleg. I, cap. 2 |
-| gratia sanctificans | sanctifying grace | | Suarez, De gratia, Proleg. I, cap. 2 |
-| contritio (the act) | contrition | the Psalm rows keep the Douay-Rheims of each verse | Suarez, De gratia, Proleg. I, cap. 2 |
-| 1 p.; 1. 2; in corp.; ad 2 | Part I; Part I-II; in the body; ad 2 | St. Thomas's *Summa* | Suarez, De gratia, Proleg. I, cap. 2 |
-| pro arcanis (Ps. xlv, 1) | for the hidden | Douay-Rheims; occultissima "most hidden" | Ps 45 |
-| virtus / fortitudo (Ps. xlv, 2, 4) | strength (verse, both); "strength (virtus), and fortitude" in the explanation; robur "might" | Douay-Rheims | Ps 45 |
-| fluminis impetus (Ps. xlv, 5) | the stream of the river (verse); "the rush of the river" beside the Latin; rivi "streams" | Douay-Rheims | Ps 45 |
-| Dominus virtutum (Ps. xlv, 8, 12) | the Lord of armies (verse); "the Lord of powers" beside the Latin; exercituum "of armies" | Douay-Rheims; row Ps 23 | Ps 45 |
-| prodigia (Ps. xlv, 9) | wonders (verse); "prodigies" where the word is discussed; admirationes "things to be wondered at" | Douay-Rheims | Ps 45 |
-| auferens bella (Ps. xlv, 10) | making wars to cease | Douay-Rheims | Ps 45 |
-| vacare, vacatio (Ps. xlv, 11) | to be still (verse); "to be at leisure", "leisure" in the explanation; otium sanctum "a holy leisure" | Douay-Rheims | Ps 45 |
-| perturbationes (sæculares) | perturbations | cupiditas there "covetousness", Latin beside it | Ps 45 |
-| Ecclesia militans / triumphans | the Church militant / triumphant | | Ps 45 |
-| infidelitas | unbelief | with infideles "unbelievers" | Ps 45 |
+| refugium habere ad | to have recourse to | Ps. xlii, 1, commentary | Ps 42 |
 | Sponsus / Sponsa | Bridegroom / Spouse | of Christ and the Church; "Veni, sponsa Christi": "Come, Spouse of Christ" | Ps 44 |
 | epithalamium | marriage song | | Ps 44 |
 | eructavit (Ps. xliv, 2) | hath uttered (verse); "hath belched forth" beside the Latin; ructus "a belch" | Douay-Rheims | Ps 44 |
@@ -959,6 +1228,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prologus Galeatus / Pastor (Hermetis) | the *Helmeted Prologue* / the *Shepherd* | titles of works, in italics | Controversiae, De verbo Dei I, 4 |
 | explicatio symboli | the *Explanation of the Creed* | Rufinus; a title, in italics | Controversiae, De verbo Dei I, 4 |
 | juxta fidem (summæ Conciliorum) | according to | | Controversiae, De verbo Dei I, 4 |
+| pro arcanis (Ps. xlv, 1) | for the hidden | Douay-Rheims; occultissima "most hidden" | Ps 45 |
+| virtus / fortitudo (Ps. xlv, 2, 4) | strength (verse, both); "strength (virtus), and fortitude" in the explanation; robur "might" | Douay-Rheims | Ps 45 |
+| fluminis impetus (Ps. xlv, 5) | the stream of the river (verse); "the rush of the river" beside the Latin; rivi "streams" | Douay-Rheims | Ps 45 |
+| Dominus virtutum (Ps. xlv, 8, 12) | the Lord of armies (verse); "the Lord of powers" beside the Latin; exercituum "of armies" | Douay-Rheims; row Ps 23 | Ps 45 |
+| prodigia (Ps. xlv, 9) | wonders (verse); "prodigies" where the word is discussed; admirationes "things to be wondered at" | Douay-Rheims | Ps 45 |
+| auferens bella (Ps. xlv, 10) | making wars to cease | Douay-Rheims | Ps 45 |
+| vacare, vacatio (Ps. xlv, 11) | to be still (verse); "to be at leisure", "leisure" in the explanation; otium sanctum "a holy leisure" | Douay-Rheims | Ps 45 |
+| perturbationes (sæculares) | perturbations | cupiditas there "covetousness", Latin beside it | Ps 45 |
+| Ecclesia militans / triumphans | the Church militant / triumphant | | Ps 45 |
+| infidelitas | unbelief | with infideles "unbelievers" | Ps 45 |
 | plaudite manibus / jubilate (Ps. xlvi, 2) | clap your hands / shout | Douay-Rheims; plausus "clapping", exultatio "exultation" in the explanation | Ps 46 |
 | in jubilo (Ps. xlvi, 6) | with jubilee | Douay-Rheims; II Kings vi, 15 "with joyful shouting", note there | Ps 46 |
 | species Jacob | the beauty of Jacob | Douay-Rheims | Ps 46 |
@@ -1025,34 +1304,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | holocausta (Ps. l, 21) | whole burnt offerings | Douay-Rheims; "burnt offerings" at verse 18 | Ps 50 |
 | justitia imputativa | imputative justice | of the heretics | Ps 50 |
 | reparatio (of David) | restoration | | Ps 50 |
-| pro Macheleth (title of Ps. lii) | for Macheleth | Bellarmine's spelling kept; the Douay-Rheims has "Maeleth" (note) | Ps 52 |
-| intelligentia David (title of Ps. lii) | understanding to David | the Douay-Rheims has "understandings" after the Vulgate's intelligentiæ (note) | Ps 52 |
-| vox non interpretata | a word not interpreted | | Ps 52 |
-| chorus | choir | Douay-Rheims, Ps. cl, 4 | Ps 52 |
-| insipientia (generis humani) | folly | insipiens "fool" (Ps 13) | Ps 52 |
-| dissipare ossa (Ps. lii, 7) | to scatter the bones | Douay-Rheims | Ps 52 |
-| qui hominibus placent (Ps. lii, 7) | them that please men | Douay-Rheims | Ps 52 |
-| simulator / adulator | dissembler / flatterer | | Ps 52 |
-| timor humanus sive mundanus | human, or worldly, fear | | Ps 52 |
-| machinationes | devices | | Ps 52 |
-| avertere / convertere captivitatem | to turn away / to bring back the captivity | Douay-Rheims, Ps. xiii, 7 and lii, 8 | Ps 52 |
-| Doeg Idumæus | Doeg the Edomite | Douay-Rheims | Ps 51 |
-| delatio / deferre / delator | denunciation / to denounce / informer | accusatio stays "accusation" | Ps 51 |
-| cogitavit (Ps. li, 2) | hath devised | Douay-Rheims; Latin beside it once; cogitatio "thinking" in the explanation | Ps 51 |
-| præcipitatio (Ps. li, 4) | ruin (verse); "a casting headlong" in the explanation | Douay-Rheims; Latin kept where he discusses the word | Ps 51 |
-| æquitas (Ps. li, 3) | righteousness (verse), Latin beside it | Douay-Rheims; æquitas as a Latin word "equity" | Ps 51 |
-| benignitas (Ps. li, 3) | goodness | Douay-Rheims | Ps 51 |
-| emigrabit te (Ps. li, 5) | he will remove thee | Douay-Rheims; migrare faciet "he will make thee remove" | Ps 51 |
-| in finem (Ps. li, 5) | for ever | Douay-Rheims; in æternum beside it "for eternity" | Ps 51 |
-| sperare (Ps. li, 7, 8) | to trust (verse 7), to hope (verse 8) | Douay-Rheims | Ps 51 |
-| confitebor tibi (Ps. li, 9) | I will praise thee | Douay-Rheims; laudabo "I will laud" beside it | Ps 51 |
-| exspectare (nomen, Deum) | to wait on | Douay-Rheims | Ps 51 |
-| mendacium otiosum / officiosum / perniciosum | an idle / officious / pernicious lie | | Ps 51 |
-| viri cordati | prudent men | | Ps 51 |
-| radicitus | by the roots | | Ps 51 |
-| orbitas | childlessness | | Ps 51 |
-| punctum (in a verse) | point | constituitur punctum "a point is set"; interpunctiones "pointings" | Ps 51 |
-| Levit. | *Lev.* | citation label | Ps 51 |
 | dubium negativum / positivum; speculativum / practicum | negative / positive doubt; speculative / practical doubt | practice dubius "practically doubtful" | Theologia moralis, Tr. I, cap. 2 |
 | possidere (lex, libertas, votum possidet) | to be in possession | of a person holding a thing: "to possess" | Theologia moralis, Tr. I, cap. 2 |
 | Melior est conditio possidentis | The condition of the possessor is the better | | Theologia moralis, Tr. I, cap. 2 |
@@ -1072,6 +1323,34 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | rudis | rude | | Theologia moralis, Tr. I, cap. 2 |
 | Contin. Tournely, Palaus, Croix / La-Croix, Laym., Tamb., Fill., Burg., Reb., Villal., Boss. | the Continuator of Tournely, Palaus, La Croix, Laymann, Tamburini, Filliucci, Burghaber, Rebello, Villalobos, Bossius | Castropal. stays "Castropalao" | Theologia moralis, Tr. I, cap. 2 |
 | r. (in references) | resol. (Diana); resp. (Roncaglia, Continuator of Tournely) | d. after c. in Busembaum is "doubt" | Theologia moralis, Tr. I, cap. 2 |
+| Doeg Idumæus | Doeg the Edomite | Douay-Rheims | Ps 51 |
+| delatio / deferre / delator | denunciation / to denounce / informer | accusatio stays "accusation" | Ps 51 |
+| cogitavit (Ps. li, 2) | hath devised | Douay-Rheims; Latin beside it once; cogitatio "thinking" in the explanation | Ps 51 |
+| præcipitatio (Ps. li, 4) | ruin (verse); "a casting headlong" in the explanation | Douay-Rheims; Latin kept where he discusses the word | Ps 51 |
+| æquitas (Ps. li, 3) | righteousness (verse), Latin beside it | Douay-Rheims; æquitas as a Latin word "equity" | Ps 51 |
+| benignitas (Ps. li, 3) | goodness | Douay-Rheims | Ps 51 |
+| emigrabit te (Ps. li, 5) | he will remove thee | Douay-Rheims; migrare faciet "he will make thee remove" | Ps 51 |
+| in finem (Ps. li, 5) | for ever | Douay-Rheims; in æternum beside it "for eternity" | Ps 51 |
+| sperare (Ps. li, 7, 8) | to trust (verse 7), to hope (verse 8) | Douay-Rheims | Ps 51 |
+| confitebor tibi (Ps. li, 9) | I will praise thee | Douay-Rheims; laudabo "I will laud" beside it | Ps 51 |
+| exspectare (nomen, Deum) | to wait on | Douay-Rheims | Ps 51 |
+| mendacium otiosum / officiosum / perniciosum | an idle / officious / pernicious lie | | Ps 51 |
+| viri cordati | prudent men | | Ps 51 |
+| radicitus | by the roots | | Ps 51 |
+| orbitas | childlessness | | Ps 51 |
+| punctum (in a verse) | point | constituitur punctum "a point is set"; interpunctiones "pointings" | Ps 51 |
+| Levit. | *Lev.* | citation label | Ps 51 |
+| pro Macheleth (title of Ps. lii) | for Macheleth | Bellarmine's spelling kept; the Douay-Rheims has "Maeleth" (note) | Ps 52 |
+| intelligentia David (title of Ps. lii) | understanding to David | the Douay-Rheims has "understandings" after the Vulgate's intelligentiæ (note) | Ps 52 |
+| vox non interpretata | a word not interpreted | | Ps 52 |
+| chorus | choir | Douay-Rheims, Ps. cl, 4 | Ps 52 |
+| insipientia (generis humani) | folly | insipiens "fool" (Ps 13) | Ps 52 |
+| dissipare ossa (Ps. lii, 7) | to scatter the bones | Douay-Rheims | Ps 52 |
+| qui hominibus placent (Ps. lii, 7) | them that please men | Douay-Rheims | Ps 52 |
+| simulator / adulator | dissembler / flatterer | | Ps 52 |
+| timor humanus sive mundanus | human, or worldly, fear | | Ps 52 |
+| machinationes | devices | | Ps 52 |
+| avertere / convertere captivitatem | to turn away / to bring back the captivity | Douay-Rheims, Ps. xiii, 7 and lii, 8 | Ps 52 |
 | tenuiter probabilis, probabilissima, moraliter certa, tuta, tutior (opinio) | slightly probable, most probable, morally certain, safe, safer (opinion) | tenuis probabilitas "slight probability" | Theologia moralis, Tr. I, cap. 3 |
 | opinio sive sententia | an opinion (*opinio sive sententia*) | both words are "opinion"; the Latin is kept where they stand together | Theologia moralis, Tr. I, cap. 3 |
 | probabilitas facti / iuris | probability of fact / of law | opinio probabilis probabilitate facti "an opinion probable with probability of fact" | Theologia moralis, Tr. I, cap. 3 |
@@ -1154,6 +1433,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | mulier rusticana | a country woman | | Controversiae, De verbo Dei I, 5 |
 | Simoniani, Basilidiani, Marcionitæ, Manichæi, Bogomiles, Petrobrusiani, Nicolaitæ, Thalmudistæ | Simonians, Basilidians, Marcionites, Manichees, Bogomils, Petrobrusians, Nicolaites, Talmudists | | Controversiae, De verbo Dei I, 5 |
 | Sixtus Senensis, Petrus Cluniacensis, Ptolomæus, Theodorus Mopsuestiæ Episcopus, Paulus Samosatenus, Jacobus Christopolitanus, Castalio, R. Salomon | Sixtus of Siena, Peter of Cluny, Ptolemy, Theodore Bishop of Mopsuestia, Paul of Samosata, James of Christopolis, Castalio, R. Solomon | Colloquium Franckenthal "the Colloquy of Frankenthal" | Controversiae, De verbo Dei I, 5 |
+| De consensu Evangelistarum | *Of the Agreement of the Evangelists* | Augustine; consensio "agreement" (row De verbo Dei I, 2) | Controversiae, De verbo Dei I, 6 |
+| Contra Faustum; in Julianum; De centum hæresibus; De Scripturæ et Ecclesiæ auctoritate; Septiceps; de præscriptione adversus hæreticos; de utilitate credendi; De locis Theologicis | *Against Faustus*; *Against Julian*; *Of a Hundred Heresies*; *Of the Authority of Scripture and of the Church*; the *Seven-headed*; *Of Prescription against Heretics*; *Of the Profit of Believing*; *Of Theological Places* | titles, in italics | Controversiae, De verbo Dei I, 6 |
+| auctor est / teste (Augustino) | is our authority / as (Augustine) witnesseth | testes sunt "the witnesses are" | Controversiae, De verbo Dei I, 6 |
+| commenta / confictæ narrationes | fictions / feigned narrations |  | Controversiae, De verbo Dei I, 6 |
+| contestatio (sæculorum) | attestation |  | Controversiae, De verbo Dei I, 6 |
+| fides (librorum, litterarum) | credit | fidem habere "to give credit" | Controversiae, De verbo Dei I, 6 |
+| lapsus memoriæ; memoria labi | a slip of memory; to slip in memory | error "error"; dormitare "to nod" | Controversiae, De verbo Dei I, 6 |
+| officiosum mendacium | an officious lie | falsitas "falsehood" | Controversiae, De verbo Dei I, 6 |
+| dictitante Spiritu sancto | at the dictation of the Holy Ghost | sancto Spiritu also "Holy Ghost" | Controversiae, De verbo Dei I, 6 |
+| quatuor animantia (Homo, Leo, Vitulus, Aquila) | the four living creatures (the Man, the Lion, the Calf, the Eagle) | as animantia, Ps 8 | Controversiae, De verbo Dei I, 6 |
+| reditus ab inferis | the return from hell | inferi "hell" (Ps 1) | Controversiae, De verbo Dei I, 6 |
+| Alogiani sive Alogi, Ebionitæ, Helcheseitæ, Anomœi, Henriciani | Alogians or Alogi, Ebionites, Helcesaites, Anomœans, Henricians | Petrobusiani (misprint) "Petrobrusians" with a note | Controversiae, De verbo Dei I, 6 |
+| Faustus Manichæus, Mahumetes Pseudopropheta, Otho Brunfelsius, Joannes Cochlæus, Ebion, Cerinthus, Cerdo, Tatianus, Eucherius, Hieremias, Zacharias, Micheas | Faustus the Manichee, Mahomet the False Prophet, Otho Brunfels, John Cochlæus, Ebion, Cerinthus, Cerdo, Tatian, Eucherius, Jeremias, Zacharias, Micheas | Prophets in the Douay-Rheims forms | Controversiae, De verbo Dei I, 6 |
 | a Sanctis (Ps. lv, title) | from the holy places | Douay-Rheims "from the sanctuary"; kept apart because Bellarmine explains *a Sanctis* as *a sanctuario* | Ps 55 |
 | Allophyli (Ps. lv, title) | the Allophyli | Douay-Rheims "the Philistines"; kept because he glosses it "that is, the Philistines" | Ps 55 |
 | tituli inscriptio | the inscription of a title | Douay-Rheims; incisa in columna "cut in a pillar" | Ps 55 |
@@ -1177,18 +1469,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | oblatrantes | barking at (us) | | Ps 55 |
 | vota tua (Ps. lv, 12) | vows to thee | Douay-Rheims | Ps 55 |
 | in lumine viventium | in the light of the living | Douay-Rheims | Ps 55 |
-| dubium strictum / latum | strict doubt / wide doubt | | Theologia moralis, Dissertatio |
-| opinio benigna / strictior / rigida sententia | the benign opinion / the stricter opinion / the rigid opinion | | Theologia moralis, Dissertatio |
-| aequalis ponderis / momenti | of equal weight / of equal moment | | Theologia moralis, Dissertatio |
-| extensio legis; legem extendi ad casum | the extension of the law; that the law is extended to the case | comprehendi a lege "to be comprehended by the law" | Theologia moralis, Dissertatio |
-| In dubiis tutior via eligenda est | In doubts the safer way is to be chosen | dubia de facto "doubts of fact" | Theologia moralis, Dissertatio |
-| probat nimis | proveth too much | | Theologia moralis, Dissertatio |
-| libertas manet soluta / in sua possessione | liberty remaineth loose / in its possession | ligamen "bond" | Theologia moralis, Dissertatio |
-| iudicium suspendere, suspensio iudicii | to suspend judgment, suspension of judgment | | Theologia moralis, Dissertatio |
-| licite et honeste operari | to act lawfully and with moral goodness | honestas "moral goodness" | Theologia moralis, Dissertatio |
-| auctor ephemeridum gallicarum | the author of the French journal | | Theologia moralis, Dissertatio |
-| protoplasti | our first parents | | Theologia moralis, Dissertatio |
-| Canus, Ioseph Rocafull, Io. Idelphonsus, Eusebius Amort, Mastrius, Heineccius, Flavianus Ricci, Christian. Lupus, Angles, Isambertus, Corneius, Io. Laurentius Berti | Cano, Joseph Rocafull, John Ildephonsus, Eusebius Amort, Mastrius, Heineccius, Flavian Ricci, Christian Lupus, Angles, Isambert, Cornejo, John Laurence Berti | T. in references "tome" | Theologia moralis, Dissertatio |
 | ne disperdas / ne corrumpas / ne perdas (Ps. lvi, title) | destroy not / corrupt not / destroy not | Douay-Rheims for the first; Latin kept beside each | Ps 56 |
 | ut purgaret ventrem (I Kings xxiv) | to ease nature | Douay-Rheims | Ps 56 |
 | confidentia / fiducia | trust | confidit "trusteth" (Ps. lvi, 1) | Ps 56 |
@@ -1206,209 +1486,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | exurge, gloria mea ... exurgam diluculo | arise, O my glory ... I will arise early | Douay-Rheims; summo mane "at earliest morning" | Ps 56 |
 | psalterium et cithara | psaltery and harp | Douay-Rheims | Ps 56 |
 | in populis / in gentibus (Ps. lvi, 12) | among the people / among the nations | Douay-Rheims; ex gentibus "from the Gentiles" | Ps 56 |
-| vis (agendi, activa) / virtus | force (of acting, active) / virtue | kept apart | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| indifferentia dominativa; eminentia | dominative indifference; eminence |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| carentia (actionis) | lack (of action) | as carentia servitutis, 001 | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| impotentia; potens / impotens | impotence; able / unable |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| velle / nolle | to will / to nill | non velle "not to will" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| actus primus / actus secundus | first act / second act |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| in potentia (passiva, receptiva) esse; potentialitas | to be in (passive, receptive) potency; potentiality | potentia otherwise "power" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| complementum (virtutis) | complement (of virtue) |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| libertas inchoata; inchoatio libertatis | inchoate liberty; inchoation of liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| vis obedientialis | obediential force |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| species (of sight) | species | not "image" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| expeditus (potestas expedita) | ready |  | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| integer (vis, facultas integra) | entire | integratus "made entire" | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| § with cue words (§ *Est autem*, § *Dico ergo*) | left in Latin, italic | the opening words of a cited section; a section named by its matter is translated (§ Against the conclusion, 003) | Suarez, De gratia, Proleg. I, cap. 2 (004) |
-| libertas remota / proxima | remote / proximate liberty |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
-| operari; potentia operativa; operatio | to work; operative power; operation |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
-| sequela; consequentia | consequence |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
-| cardo concordiæ | the hinge of the concord | concordia gratiæ cum libero arbitrio "the concord of grace with free will" | Suarez, De gratia, Proleg. I, cap. 2 (005) |
-| prius natura quam | prior in nature to |  | Suarez, De gratia, Proleg. I, cap. 2 (005) |
-| in sensu composito / in sensu diviso | in the composite sense / in the divided sense | divisim "dividedly", sigillatim "singly" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| prærequisita (ad agendum); requisita | prerequisites (for acting); requisites | positis omnibus prærequisitis "all the prerequisites being posited"; stantibus "standing" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| concursus prævius | previous concurrence | concurrere "to concur" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| descriptio / definitio | description / definition | kept apart; definitum "the thing defined" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| limitatio, limitare | limitation, to limit |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| Magister (Sententiarum) | the Master | Peter Lombard; "in 2, dist. 25" of his own work is "in Book II", of a commentator "on Book II" | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| Nominales | Nominalists |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| particula | particle | a clause of a definition | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| facultas ad utrumlibet | faculty to either side | as "to either side", 003 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| dominus suorum actuum | master of his acts | of man; domina "mistress" of the will | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| causæ secundæ / prima causa | second causes / the first cause |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| inamissibilis | inamissible |  | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| internum (dominium) / intrinseca (vis) | inward / intrinsic | as 001 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| pronuntiata | things pronounced | side title, n. 5 | Suarez, De gratia, Proleg. I, cap. 3 (006) |
-| influxus (suspendere influxum) | influx |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| motio (voluntatis) | motion | motus gratiæ excitantis "the motions of exciting grace" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| componere (cessationem cum prærequisitis) | to compound (with) | as sensus compositus | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| reducere ad actum / in actum | to reduce to act / into act |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| actus indeliberati | indeliberate acts | as 001 | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| continere actum | to contain the act | kept apart from sustinere "to hold back" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| sua sponte | of its own accord |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| bruta | brutes |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| potentia motiva | motive power |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| inceptio / perseverantia, continuatio (actus) | beginning / perseverance, continuation (of the act) | morula "little while" | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| ratio convincit | reason convinceth |  | Suarez, De gratia, Proleg. I, cap. 3 (007) |
-| præmotio (Dei) | premotion | motio prævia "previous motion" | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| concursus simultaneus | simultaneous concurrence | set against concursus prævius | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| concomitans, concomitantia | concomitant, concomitance | voluntas præcedens / concomitans "preceding / concomitant will" | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| petitio principii | a begging of the question |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| subterfugia | subterfuges |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| evitabilis / inevitabilis | avoidable / unavoidable |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| in ordine ad | in order to | as 004 | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| a simili | from a like case |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| si velit | if it will | of the will; quoted words, italic | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| coefficere; coagere | to effect together; to act together with |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| fundamentum (sententiæ) | foundation |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| salvare libertatem | to save liberty |  | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| Vualden. | Waldensis | Thomas Netter; *Doctrine of the Faith* | Suarez, De gratia, Proleg. I, cap. 3 (008) |
-| probatio (sententiæ) | proof | prima, secunda: "the first proof", "the second" | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| radix / origo (libertatis) | root / origin |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| habitudo (ad potentiam) | relation |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| sinere (potentiam operari) | to suffer | of God letting the power work | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| suavis providentia | sweet providence | as suavis, Ps 33 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| amor beatificus | beatific love |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| in actu exercito | in the act as exercised | as exercite, Liguori | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| ferri in (objectum) | to be borne to | tendere in "to tend to" | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| ad hominem; retorquere (argumentum) | *ad hominem*; to turn back | ad hominem left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| prædeterminare, prædeterminatio | to predetermine, predetermination | as motio prædeterminans, 009 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| eligere / respuere (objectum) | to choose / to refuse | electio "choice", Ps 32 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| præternaturalis; connaturalis | preternatural; connatural |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| potentia obedientialis | obediential power | vis obedientialis "obediential force", 004 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| verbum *cogendi* | the word *cogere* (to coerce) | the Latin word kept where he speaks of the word itself | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| emanatio (actus a potentia) | emanation |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| potentiæ inferiores; sensitivæ; mere naturales | the lower powers; the sensitive; the merely natural |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| testimonia (Patrum) | testimonies |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| de Civit. (Augustine); Enchirid. | *Of the City of God*; the *Enchiridion* |  | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| peccare (argumentum) | to fault | of an argument; side title, n. 16 | Suarez, De gratia, Proleg. I, cap. 4 (011) |
-| necessitare (voluntatem) | to necessitate | necessitatem inferre "to bring necessity upon" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| præmovere | to premove | as præmotio, 008 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| motus primo primi | first-first motions |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| necessitas absoluta / ex suppositione | absolute necessity / necessity from supposition | conditionata "conditioned" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| quoad individuationem | as to individuation | beside quoad specificationem, 002 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| judicium rationis (indifferens) | (indifferent) judgment of reason | stante judicio "the judgment standing" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| amare / aversari / odisse (objectum) | to love / to turn away from / to hate |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| coarctare (voluntatem) | to straiten |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| inditus, insitus (natura indita) | implanted, inborn |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| sub hac ratione; ratio (actus) spectata | under this aspect; aspect | ratio libertatis stays "the nature of liberty" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| in via (of the will) | on the way | as Ps 22 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| motio prædeterminans | predetermining motion |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| cohibere influxum | to restrain its influx | beside suspendere, 007 | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| habitus infusi | infused habits |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| personalitas; deificare; dignificare | personality; to deify; to dignify | of the hypostatic union | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| physice / moraliter (operari) | physically / morally | modus physicus "physical manner" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| Bannez; Cumelius; P. Alvarez, P. Vasquez | Bannez; Cumel; Father Alvarez, Father Vasquez | names as printed; dub. "doubt", concl. "concl.", disput. "disput." | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| de Lib. arb. (Augustine); de Grat. et liber. arbitr. (Bernard) | *Of Free Will*; *Of Grace and Free Will* |  | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| illatio | inference | inferre "to infer" | Suarez, De gratia, Proleg. I, cap. 4 (009) |
-| motio antecedens / comitans / subsequens | antecedent / accompanying / subsequent motion | concomitans stays "concomitant" | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| imprimere (voluntati); impressio | to impress (upon); impression |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| distinctus realiter | really distinct |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| imbibitus (in ipso velle) | imbibed |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| habere rationem (auxilii) | to have the nature of | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| verbum *necessitandi* | the word *necessitare* (to necessitate) | as verbum cogendi, 011 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| in re ipsa (admittere) | in the thing itself |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| obsequens (voluntas) | obedient |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| entitas effectrix | effective entity |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| pura motio | pure motion |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| qualitas permanens / transiens | permanent / transient quality |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| difficile mobilis | hard to move | of habit | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| enodare (difficultatem) | to untie |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| non cogit (difficultas) | doth not constrain | cogere of the will stays "to coerce" | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| charitas patriæ | the charity of the heavenly country | as in patria, 001 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| per locum intrinsecum | on an intrinsic ground | locus = a logical ground of argument | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| impetus (lapidi impressus) | impetus | of a body thrown | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| instrumentum conjunctum | conjoined instrument |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| influere in (actum) | to flow into | as influxus | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| ejusdem rationis | of the same nature |  | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| transmutatio (voluntatis) | transmutation | as transmutare, 010 | Suarez, De gratia, Proleg. I, cap. 5 (012) |
-| rapere secum (voluntatem) | to carry away with itself | secum ferre "to carry with it" | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| virtus (voluntatis) finita; vincere, superare | finite virtue; to overcome |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| gravitas (lapidis) | gravity | impetus "impetus", 012 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| incompossibilis | incompossible |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| quasi ligata (potestas) | as it were bound |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| effective / formaliter (immutari) | effectively / formally |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| dicere habitudinem ad | to bespeak a relation to | habitudo "relation", 011 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| obiter | by the way |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| extrahere (ab indifferentia) | to draw out of |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| qualitas inhærens | inhering quality |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| informare (voluntatem); informatio | to inform; informing |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| in genere causæ efficientis | in the genus of efficient cause |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| se solo (operari) | by himself alone |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| pondus (et efficacia) | weight |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| gratia habitualis | habitual grace |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| verisimilis | likely |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| instrumentum creationis | instrument of creation |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| supernaturalis (concursus) | supernatural |  | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| decretum (voluntatis Dei) | decree | as Ps 2 | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| ad extra (effectus) | *ad extra* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| Sapiens | the Wise Man | of Solomon, *Prov.* | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| Cor Regis in manu Dei est, et quocumque voluerit, vertet illud (Prov. xxi, 1) | The heart of the king is in the hand of God, and whithersoever he will, he shall turn it | Douay-Rheims where the words agree; note gives the Vulgate (Domini, inclinabit) | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| Nemo est qui possit resistere voluntati tuæ (Esth. xiii, 9) | There is none that can resist thy will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| Omnia quæcumque voluit Dominus, fecit (Ps. cxxxiv, 6) | Whatsoever the Lord hath pleased he hath done | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| Operatur omnia secundum consilium voluntatis suæ (Ephes. i, 11) | He worketh all things according to the counsel of his will | Douay-Rheims | Suarez, De gratia, Proleg. I, cap. 5 (013) |
-| immutare / transmutare (voluntatem) | to change / to transmute | mutare "to change" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| efficientia (Dei in voluntatem) | efficiency | efficacia stays "efficacy" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| redarguere (hæreticos) | to convict | refellere "to refute" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| de lege ordinaria | by the ordinary law |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| prædestinare / prædefinire; prædefinitio | to predestinate / to predefine; predefinition | in Suarez; kept apart from prædeterminatio "predetermination" (the Ps 19 row is Bellarmine) | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| prævenire (voluntatem); gratia præveniens | to prevent; preventing grace |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| imperium (Dei) | command | obsequium "obedience" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| libido | lust | Augustine, *Of Free Will* | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| implicatio contradictionis | implication of contradiction |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| infallibilitas; infallibilis effectus | infallibility; infallible effect |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| entitas (actus); modus intrinsecus | entity; intrinsic mode | modus elsewhere "manner" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| in ratione finis / medii | in the nature of an end / of a means | as ratio voluntarii | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| præjudicare (libero arbitrio) | to prejudice |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| constanter / consequenter (loqui) | constantly / consistently |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| Concilium Senonense | the Council of Sens | decret. 15 fidei "decree 15 of faith" | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| ad Popul. (Chrysostom); ad Damasum, de Fil. prodig. (Jerome) | *To the People*; *to Damasus*, *of the Prodigal Son* |  | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| Conradus; Marsil.; Almain.; Sot.; Valent.; Cumel.; Alexand. Pesant. | Conradus; Marsilius; Almain; Soto; Valentia; Cumel; Alexander Pesantius | Palac. is left abbreviated | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| opuscula (Cumel) | the little Works | as Opusculum, Homo apostolicus | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| discurs.; punct.; conclus. | discourse; point; conclusion | in references | Suarez, De gratia, Proleg. I, cap. 4 (010) |
-| principium directum / reflexum | direct / reflex principle |  | Theologia moralis, Dissertatio (008) |
-| probabilioristae | probabiliorists | beside probabilistae | Theologia moralis, Dissertatio (008) |
-| libellus (Patutii) | pamphlet |  | Theologia moralis, Dissertatio (008) |
-| p. Lector | the Fr. Lector | Patuzzi; p. before a name is "Fr." | Theologia moralis, Dissertatio (008) |
-| statera, libra / lanx / onus, pondus | balance / scale / burden, weight | in aequilibrio "in equilibrium" | Theologia moralis, Dissertatio (008) |
-| domini Ballerini; episcopus Abelly; s. Greg. Nazianz.; Hugo s. Victoris | Messrs. Ballerini; Bishop Abelly; St. Gregory Nazianzen; Hugh of St. Victor |  | Theologia moralis, Dissertatio (008) |
-| in actu primo / secundo (lex obligat) | in the first / second act | actualiter "actually" | Theologia moralis, Dissertatio (008) |
-| Italian quotations | kept as printed, the English after them in brackets | as Lambertini in no. 65 (006) | Theologia moralis, Dissertatio (008) |
-| convincitur (Aug. Ep. 54) | is proved | convicti "convinced" | Theologia moralis, Dissertatio (008) |
-| lex aeterna / naturalis; participatio legis aeternae | the eternal / natural law; a participation of the eternal law | participari "to be participated" | Theologia moralis, Dissertatio (009) |
-| propria lex | a proper law | vera et propria ratio legis "the true and proper nature of law" | Theologia moralis, Dissertatio (009) |
-| divulgatio (legis) | the divulging (of the law) | set against promulgatio | Theologia moralis, Dissertatio (009) |
-| regula propinqua / proxima | near / proximate rule | kept apart | Theologia moralis, Dissertatio (009) |
-| ex defectu termini | from defect of term | ex defectu virtutis "from defect of force" | Theologia moralis, Dissertatio (009) |
-| intimare (legem) | to intimate |  | Theologia moralis, Dissertatio (009) |
-| forum externum | the external forum |  | Theologia moralis, Dissertatio (009) |
-| instat | presseth | of an adversary renewing his objection | Theologia moralis, Dissertatio (009) |
-| Aravius, Fr. de Aravio; Thes. nov. utr. theol.; de mor. | Aravius, Fr. de Aravio; *Thes. nov. utr. theol.*; *de mor.* | left as printed: the expansion is not established | Theologia moralis, Dissertatio (009) |
-| Duvallius, Lud. Montesino, Greg. Martin., Tournely Continuator, Caietanus, Tapia, Cuniliati | Du Val, Louis Montesinos, Gregory Martinez, the Continuator of Tournely, Cajetan, Tapia, Cuniliati | Lud. Lorichius is kept as printed (note in 009) | Theologia moralis, Dissertatio (009) |
-| denuntiare, denuntiatio (legis) | to announce, announcement | not "denounce"; intimatio "intimation", notificatio "notification" | Theologia moralis, Dissertatio (010) |
-| promulgari in habitu / actualiter | to be promulgated in habit / actually | quasi promulgatio "an as it were promulgation" | Theologia moralis, Dissertatio (010) |
-| inserere, insertio (legis, luminis) | to implant, implanting | imprimere "to imprint"; indere "to put into" | Theologia moralis, Dissertatio (010) |
-| enuntiare, enuntiatio | to enunciate, enunciation |  | Theologia moralis, Dissertatio (010) |
-| usus rationis; anni discretionis | the use of reason; the years of discretion |  | Theologia moralis, Dissertatio (010) |
-| se extendere ad casum (lex) | to extend itself to the case | extendi "to be extended" | Theologia moralis, Dissertatio (010) |
-| alterum corollarium | the other corollary |  | Theologia moralis, Dissertatio (010) |
-| libertas anterius ad legis obligationem possidet | liberty is in possession prior to the obligation of the law | as possidere, cap. 2 | Theologia moralis, Dissertatio (010) |
-| Angelicus; Magister angelicus | the Angelic Doctor; the angelic Master |  | Theologia moralis, Dissertatio (010) |
-| Panormitanus, p. Concina | Panormitanus, Fr. Concina |  | Theologia moralis, Dissertatio (010) |
-| Ego autem vivebam sine lege aliquando (Rom. vii, 9) | And I lived some time without the law. But when the commandment came, sin revived | Douay-Rheims | Theologia moralis, Dissertatio (010) |
-| De consensu Evangelistarum | *Of the Agreement of the Evangelists* | Augustine; consensio "agreement" (row De verbo Dei I, 2) | Controversiae, De verbo Dei I, 6 |
-| Contra Faustum; in Julianum; De centum hæresibus; De Scripturæ et Ecclesiæ auctoritate; Septiceps; de præscriptione adversus hæreticos; de utilitate credendi; De locis Theologicis | *Against Faustus*; *Against Julian*; *Of a Hundred Heresies*; *Of the Authority of Scripture and of the Church*; the *Seven-headed*; *Of Prescription against Heretics*; *Of the Profit of Believing*; *Of Theological Places* | titles, in italics | Controversiae, De verbo Dei I, 6 |
-| auctor est / teste (Augustino) | is our authority / as (Augustine) witnesseth | testes sunt "the witnesses are" | Controversiae, De verbo Dei I, 6 |
-| commenta / confictæ narrationes | fictions / feigned narrations |  | Controversiae, De verbo Dei I, 6 |
-| contestatio (sæculorum) | attestation |  | Controversiae, De verbo Dei I, 6 |
-| fides (librorum, litterarum) | credit | fidem habere "to give credit" | Controversiae, De verbo Dei I, 6 |
-| lapsus memoriæ; memoria labi | a slip of memory; to slip in memory | error "error"; dormitare "to nod" | Controversiae, De verbo Dei I, 6 |
-| officiosum mendacium | an officious lie | falsitas "falsehood" | Controversiae, De verbo Dei I, 6 |
-| dictitante Spiritu sancto | at the dictation of the Holy Ghost | sancto Spiritu also "Holy Ghost" | Controversiae, De verbo Dei I, 6 |
-| quatuor animantia (Homo, Leo, Vitulus, Aquila) | the four living creatures (the Man, the Lion, the Calf, the Eagle) | as animantia, Ps 8 | Controversiae, De verbo Dei I, 6 |
-| reditus ab inferis | the return from hell | inferi "hell" (Ps 1) | Controversiae, De verbo Dei I, 6 |
-| Alogiani sive Alogi, Ebionitæ, Helcheseitæ, Anomœi, Henriciani | Alogians or Alogi, Ebionites, Helcesaites, Anomœans, Henricians | Petrobusiani (misprint) "Petrobrusians" with a note | Controversiae, De verbo Dei I, 6 |
-| Faustus Manichæus, Mahumetes Pseudopropheta, Otho Brunfelsius, Joannes Cochlæus, Ebion, Cerinthus, Cerdo, Tatianus, Eucherius, Hieremias, Zacharias, Micheas | Faustus the Manichee, Mahomet the False Prophet, Otho Brunfels, John Cochlæus, Ebion, Cerinthus, Cerdo, Tatian, Eucherius, Jeremias, Zacharias, Micheas | Prophets in the Douay-Rheims forms | Controversiae, De verbo Dei I, 6 |
 | si vere utique justitiam loquimini (Ps. lvii, 2) | if in very deed you speak justice | Douay-Rheims; vere "truly" in the commentary | Ps 57 |
 | concinnant / appendunt / connectunt (Ps. lvii, 3) | forge / hang / knit together | Douay-Rheims for the first; concinnare dolum "to forge a deceit" | Ps 57 |
 | peccatores (Ps. lvii, 4) | the wicked | Douay-Rheims in the verse; "sinners" in the commentary | Ps 57 |
@@ -1444,6 +1521,48 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | servire (nemini servivisse) | to be a slave to | of the Jews, John viii | Ps 58 |
 | æmuli | rivals |  | Ps 58 |
 | in universum / generatim (concionari, explicari) | in general | in universum respuere "to reject altogether" (Controversiae) | Ps 58 |
+| dubium strictum / latum | strict doubt / wide doubt | | Theologia moralis, Dissertatio |
+| opinio benigna / strictior / rigida sententia | the benign opinion / the stricter opinion / the rigid opinion | | Theologia moralis, Dissertatio |
+| aequalis ponderis / momenti | of equal weight / of equal moment | | Theologia moralis, Dissertatio |
+| extensio legis; legem extendi ad casum | the extension of the law; that the law is extended to the case | comprehendi a lege "to be comprehended by the law" | Theologia moralis, Dissertatio |
+| In dubiis tutior via eligenda est | In doubts the safer way is to be chosen | dubia de facto "doubts of fact" | Theologia moralis, Dissertatio |
+| probat nimis | proveth too much | | Theologia moralis, Dissertatio |
+| libertas manet soluta / in sua possessione | liberty remaineth loose / in its possession | ligamen "bond" | Theologia moralis, Dissertatio |
+| iudicium suspendere, suspensio iudicii | to suspend judgment, suspension of judgment | | Theologia moralis, Dissertatio |
+| licite et honeste operari | to act lawfully and with moral goodness | honestas "moral goodness" | Theologia moralis, Dissertatio |
+| auctor ephemeridum gallicarum | the author of the French journal | | Theologia moralis, Dissertatio |
+| protoplasti | our first parents | | Theologia moralis, Dissertatio |
+| Canus, Ioseph Rocafull, Io. Idelphonsus, Eusebius Amort, Mastrius, Heineccius, Flavianus Ricci, Christian. Lupus, Angles, Isambertus, Corneius, Io. Laurentius Berti | Cano, Joseph Rocafull, John Ildephonsus, Eusebius Amort, Mastrius, Heineccius, Flavian Ricci, Christian Lupus, Angles, Isambert, Cornejo, John Laurence Berti | T. in references "tome" | Theologia moralis, Dissertatio |
+| principium directum / reflexum | direct / reflex principle |  | Theologia moralis, Dissertatio (008) |
+| probabilioristae | probabiliorists | beside probabilistae | Theologia moralis, Dissertatio (008) |
+| libellus (Patutii) | pamphlet |  | Theologia moralis, Dissertatio (008) |
+| p. Lector | the Fr. Lector | Patuzzi; p. before a name is "Fr." | Theologia moralis, Dissertatio (008) |
+| statera, libra / lanx / onus, pondus | balance / scale / burden, weight | in aequilibrio "in equilibrium" | Theologia moralis, Dissertatio (008) |
+| domini Ballerini; episcopus Abelly; s. Greg. Nazianz.; Hugo s. Victoris | Messrs. Ballerini; Bishop Abelly; St. Gregory Nazianzen; Hugh of St. Victor |  | Theologia moralis, Dissertatio (008) |
+| in actu primo / secundo (lex obligat) | in the first / second act | actualiter "actually" | Theologia moralis, Dissertatio (008) |
+| Italian quotations | kept as printed, the English after them in brackets | as Lambertini in no. 65 (006) | Theologia moralis, Dissertatio (008) |
+| convincitur (Aug. Ep. 54) | is proved | convicti "convinced" | Theologia moralis, Dissertatio (008) |
+| lex aeterna / naturalis; participatio legis aeternae | the eternal / natural law; a participation of the eternal law | participari "to be participated" | Theologia moralis, Dissertatio (009) |
+| propria lex | a proper law | vera et propria ratio legis "the true and proper nature of law" | Theologia moralis, Dissertatio (009) |
+| divulgatio (legis) | the divulging (of the law) | set against promulgatio | Theologia moralis, Dissertatio (009) |
+| regula propinqua / proxima | near / proximate rule | kept apart | Theologia moralis, Dissertatio (009) |
+| ex defectu termini | from defect of term | ex defectu virtutis "from defect of force" | Theologia moralis, Dissertatio (009) |
+| intimare (legem) | to intimate |  | Theologia moralis, Dissertatio (009) |
+| forum externum | the external forum |  | Theologia moralis, Dissertatio (009) |
+| instat | presseth | of an adversary renewing his objection | Theologia moralis, Dissertatio (009) |
+| Aravius, Fr. de Aravio; Thes. nov. utr. theol.; de mor. | Aravius, Fr. de Aravio; *Thes. nov. utr. theol.*; *de mor.* | left as printed: the expansion is not established | Theologia moralis, Dissertatio (009) |
+| Duvallius, Lud. Montesino, Greg. Martin., Tournely Continuator, Caietanus, Tapia, Cuniliati | Du Val, Louis Montesinos, Gregory Martinez, the Continuator of Tournely, Cajetan, Tapia, Cuniliati | Lud. Lorichius is kept as printed (note in 009) | Theologia moralis, Dissertatio (009) |
+| denuntiare, denuntiatio (legis) | to announce, announcement | not "denounce"; intimatio "intimation", notificatio "notification" | Theologia moralis, Dissertatio (010) |
+| promulgari in habitu / actualiter | to be promulgated in habit / actually | quasi promulgatio "an as it were promulgation" | Theologia moralis, Dissertatio (010) |
+| inserere, insertio (legis, luminis) | to implant, implanting | imprimere "to imprint"; indere "to put into" | Theologia moralis, Dissertatio (010) |
+| enuntiare, enuntiatio | to enunciate, enunciation |  | Theologia moralis, Dissertatio (010) |
+| usus rationis; anni discretionis | the use of reason; the years of discretion |  | Theologia moralis, Dissertatio (010) |
+| se extendere ad casum (lex) | to extend itself to the case | extendi "to be extended" | Theologia moralis, Dissertatio (010) |
+| alterum corollarium | the other corollary |  | Theologia moralis, Dissertatio (010) |
+| libertas anterius ad legis obligationem possidet | liberty is in possession prior to the obligation of the law | as possidere, cap. 2 | Theologia moralis, Dissertatio (010) |
+| Angelicus; Magister angelicus | the Angelic Doctor; the angelic Master |  | Theologia moralis, Dissertatio (010) |
+| Panormitanus, p. Concina | Panormitanus, Fr. Concina |  | Theologia moralis, Dissertatio (010) |
+| Ego autem vivebam sine lege aliquando (Rom. vii, 9) | And I lived some time without the law. But when the commandment came, sin revived | Douay-Rheims | Theologia moralis, Dissertatio (010) |
 | pro his qui immutabuntur; in tituli inscriptionem; in doctrinam (title of Ps. lix) | for them that shall be changed; for the inscription of a title; for doctrine | Douay-Rheims | Ps 59 |
 | succendit; convertit Joab; percussit Idumæam in valle Salinarum | set fire to; Joab returned; slew of Edom, in the vale of the saltpits | Douay-Rheims | Ps 59 |
 | Idumæa, Idumæi | Edom, the Edomites | Douay-Rheims, as the Ps 51 row | Ps 59 |
@@ -1491,131 +1610,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | innotescere | to become known | Latin beside it where the word is weighed | Theologia moralis, Dissertatio (011) |
 | honestas actionis | the moral goodness of the action | as earlier units | Theologia moralis, Dissertatio (011) |
 | Guillelmus; Gabriel Biel; Io. Nyder; s. archiepiscopus | William; Gabriel Biel; John Nyder; the holy archbishop (St. Antoninus) | Angelicus "the Angelic Doctor" | Theologia moralis, Dissertatio (011) |
-| placitum (aliorum) | tenet | sententia stays "opinion" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| decretum conditionatum / absolutum | conditioned / absolute decree | voluntas absoluta "absolute will" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| motus subitus (voluntatis) | sudden motion | advertentia "advertence", as Liguori | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| mutatio physica / moralis | physical / moral change |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| terminus intrinsecus (actionis) | intrinsic term |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| reniti | to strive against | resistere "to resist" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| subordinare, subordinatio; sympathia | to subordinate, subordination; sympathy | of the powers of the soul | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| prodire in actum | to come forth into act |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| per modum intentionis / usus seu executionis | in the manner of intention / of use or execution | internum propositum "inward purpose"; interna prædefinitio "inward predefinition" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| moderni | the moderns | lower case; Neoterici "the Moderns" (Ps 26) are translators | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| media congruentia | congruous means |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| species probabilitatis | show of probability |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| potestas Dei absoluta | the absolute power of God |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| a posteriori / a priori | *a posteriori* / *a priori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| major / minor (of a syllogism) | the major / the minor |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| respectus (ad voluntatem) | respect | habitudo "relation", 011 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| instantia; instare | instance; to urge | contra hoc insto "against this I urge" | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| excogitata responsio | a devised answer | as recens excogitatus, Controversiae | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| firmari; firmius adhærere | to be made firm; to adhere more firmly | of the divine concurrence | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| quod perinde est; quod proinde est | which is all one |  | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| lib. 5 (of this work) | Book V | as Book III, 013 | Suarez, De gratia, Proleg. I, cap. 5 (014) |
-| expositio a simili | an exposition from a like case | as a simili, 008 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| virtus calefaciendi; passum dispositum | virtue of heating; a disposed patient | of fire | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| indigere, egere (concursu Dei) | to need |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| repugnantia (velle, involvere) | repugnant things; to involve a repugnance | implicatio "implication", 010 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| virtualiter transiens / actus immanens | virtually transient / immanent act | qualitas transiens "transient quality", 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| juxta exigentiam effectus | according to the exigency of the effect |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| innata facultas, libertas | innate faculty, liberty | as appetitus innatus, 001 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| suspensio actus voluntaria interpretative | a suspension of the act interpretatively voluntary |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| ablatio (concursus) | taking away |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| vera resolutio | the true resolution |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| alterius rationis et naturæ | of another character and nature | the doublet only; alterius rationis alone "of another nature", as ejusdem rationis, 012 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| ab extra (operari) | *ab extra* | left in Latin, italic, as ad extra, 013 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| discrimen | difference | differentia "difference"; diversitas "diversity" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| habitudo rationis | relation of reason | ratione distinctus "distinct by reason" | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| convenientia / differentia (inter modos) | agreement / difference |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| dispositio / indispositio prævia | previous disposition / indisposition |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| ratio vigilat | reason is awake |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| homo viator | a man on the way | as in via, 009 | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| cognitio abstractiva / clara visio (Dei) | abstractive knowledge / clear vision |  | Suarez, De gratia, Proleg. I, cap. 5 (015) |
-| necessitas antecedens / consequens | antecedent / consequent necessity | suppositio antecedens, consequens "antecedent, consequent supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| suppositio; suppositum (pars suppositi) | supposition; the thing supposed | suppositum "supposit" of a person, 001 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| expendere (punctum controversiæ) | to weigh |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| consistere cum (libertate); stare simul cum | to consist with; to stand together with |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| præscientia; præscitus | foreknowledge; foreknown |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| evenire | to come to pass |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| lib. de Concor., de Concordia (Anselm); Cur Deus homo | *Of the Concord*; *Why God Became Man* |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| 1 cont. Gent.; 1 Periher. | Book I *Against the Gentiles*; Book I *Of Interpretation* | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| res, quando est, necesse est esse | a thing, when it is, must needs be | Aristotle | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| intentio finis; electio medii | the intention of the end; the choice of a means | as eligere, 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| immissio efficax; subita apprehensio | efficacious sending in; sudden apprehension | as motus subitus, 014 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| verba formalia | formal words |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| irridere (distinctionem) | to laugh at | as Ps 2 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| reprobare (distinctionem, explicationem) | to reprobate | rejicere "to reject"; impugnator "impugner" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| schola D. Thomæ | the school of St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| Societas JESU | the Society of JESUS | capitals as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| Ledesma; Molina in Concord.; Suar. | Ledesma; Molina in the *Concord*; Suarez | names as printed | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| particula *simul* | the particle *simul* (at once) | the Latin word kept where he speaks of the word itself, as 011 | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| potentia radicalis et fundamentalis | radical and fundamental power |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| actuari (albedine) | to be actuated |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| servata proportione | the proportion being kept |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| necessitas præcedens / subsequens (Anselm) | preceding / subsequent necessity | suppositio præveniens "preventing supposition" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| necessitas consequentis / consequentiæ | necessity of the consequent / of the consequence |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| membrum (distinctionis); subdistinguere | member; to subdistinguish |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| negative et permissive | negatively and permissively | positive "positively" | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| eo revolvitur (negotium) | cometh round to this |  | Suarez, De gratia, Proleg. I, cap. 6 (017) |
-| inducere necessitatem | to bring in necessity | inferre necessitatem "to bring necessity upon", 009; inferre (of an argument) "to infer" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| necessitas simpliciter | a necessity simply such | as 009 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| incompossibilitas | incompossibility | as incompossibilis, 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| medio judicio; media visione | by means of the judgment; by means of the vision |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| somnus, pueritia, amentia | sleep, childhood, madness |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| determinate (ferri, judicari); judicium determinatum | determinately; determinate judgment |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| Alvar.; Ledesm.; dicta quæst. unic. | Alvarez; Ledesma; the said only quest. | abbreviations certain, written out | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| prophetia | prophecy |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| auxilium efficax prædeterminans, vel congruum | efficacious help, predetermining or congruous | as media congruentia, 014 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| expedire (difficultates) | to dispatch |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| de Verit. (St. Thomas) | *Of Truth* | as 013 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| amplecti (sententiam) | to embrace |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| pugnare cum (libertate) | to be at strife with | repugnare "to be repugnant" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| antevertere (usum libertatis) | to forestall | antecedere, præcedere "to go before"; prævenire "to prevent" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| a fortiori | *a fortiori* | left in Latin, italic | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| inductione (evidens) | by induction |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| necessitas composita; compositive | composite necessity; compositively | as sensus compositus, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| in promptu est (ratio) | is at hand |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| allegare | to allege | referre "to cite" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| Stapletonius; Bellarminus; Lorca | Stapleton; Bellarmine; Lorca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| primarius in Salmanticensi Academia | first professor in the University of Salamanca |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| Joannes Alfonsus Curiel; Francisc. Diotalevi. | Joannes Alfonsus Curiel; Francisc. Diotalevi. | names as printed; the second left abbreviated | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| controvers. 2, alias 4, in ordine | controversy 2, otherwise 4 in order |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| per modum principii | in the manner of a principle |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| evasio | evasion |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| exempla a longe petita | examples fetched from afar |  | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| rei positio | the positing of the thing | as positis prærequisitis, 006 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| illatio identica formaliter aut virtualiter | an inference identical, formally or virtually | virtute definit "he virtually defineth" | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| actus imperatus | commanded act | set against actus elicitus | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| bifariam | in two ways | Anselm | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| necessitas præcedens / sequens (Anselm, Cur Deus homo II, 18) | preceding / following necessity | subsequens "subsequent", 017 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
-| respondere in forma | to answer in form |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| nata est (libere operari) | is apt by nature | of the will | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| universaliter / indefinite (sumi) | universally / indefinitely | ex particularibus "from particulars" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| antecedens (negatur) | the antecedent | illatio "inference", 009 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| dependentia (actio seu dependentia) | dependence |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| eminentissima virtus | most eminent virtue | as eminentia, 004 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| plures et meliores theologi | the more and the better theologians |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| Gregorius | Gregory | of Rimini; name as printed | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| improbare | to disprove | refellere "to refute" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| efficacitas | efficaciousness | efficacia stays "efficacy" | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| subjectio; potentia subjecta | subjection; subject power |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| potentia loco motiva | the power motive in place | potentia motiva "motive power", 007 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| exposita (ad usum facultatis) | laid open to |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| radicatio, radicari (in anima, essentia) | rooting, to be rooted | as radix, 011 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| consensio (potentiarum inter se) | accord | convenientia "agreement", 015 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| excitare (voluntatem) | to excite | as gratia excitans, 007 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| scientia increata | uncreated knowledge |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| per se (agere, activa, effectiva) | by itself |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| fundamentalis ratio dubitandi | the fundamental reason of doubting |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| gradus et modi (concursus) | degrees and manners |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| concursus extraordinarius; non debitus | extraordinary concurrence; not due |  | Suarez, De gratia, Proleg. I, cap. 5 (016) |
-| gratia adjuvans seu concomitans | helping or concomitant grace | auxilium "help", 002 | Suarez, De gratia, Proleg. I, cap. 5 (016) |
 | non emigrabo (Ps. lxi, 6) | I shall not be moved (verse); "I shall not remove" beside the Latin | Douay-Rheims; salutaris meus and salvator meus are both "my saviour"; note at the lemma | Ps 61 |
 | sperare (Ps. lxi, 8, 10) | to trust | Douay-Rheims; spes "hope" | Ps 61 |
 | ipsi de vanitate in idipsum (Ps. lxi, 9) | that by vanity they may together deceive (verse); "they out of vanity together" beside the Latin | the Douay-Rheims joins the two members; note at the lemma | Ps 61 |
 | affluere / fluere (Ps. lxi, 10) | to abound / to flow | Douay-Rheims; Latin beside the English | Ps 61 |
 | avaritia | avarice | luxuria "luxury" (Ps 36) | Ps 61 |
 | dæmones | the devils | spiritus maligni "wicked spirits" (Ps 37) | Ps 61 |
+| conventus malignantium (Ps. lxiii, 2) | the assembly of the malignant | Douay-Rheims; malignitas "malignity" | Ps 63 |
+| insidiæ (Ps. lxiii) | ambushes; ex insidiis "from ambush" | as the Ps 34 row; laquei "snares" | Ps 63 |
+| firmaverunt sibi sermonem nequam (Ps. lxiii, 4) | they are resolute in wickedness (verse); "they have made firm for themselves a wicked word" beside the Latin | Douay-Rheims; note at the lemma | Ps 63 |
+| cor altum (Ps. lxiii, 7) | a deep heart | Douay-Rheims; alto, profundo et pravo corde "with a deep, profound and depraved heart" | Ps 63 |
+| parvuli (Ps. lxiii, 8) | children | Douay-Rheims; infantes "infants"; elsewhere "little ones" (Ps 8) | Ps 63 |
+| interpretatio Septuaginta virorum | the interpretation of the Seventy | | Ps 63 |
 | desertum Judææ (title of Ps. lxii) | the desert of Judea | Idumæa "Edom" (Ps 59) | Ps 62 |
 | virtus / potentia (Ps. lxii, 3) | power (both), with the Latin beside where he explains one by the other | Douay-Rheims | Ps 62 |
 | adeps (Ps. lxii, 6) | marrow (verse and explanation); "the fat (adipe) of corn" at Ps. cxlvii, 14 | Douay-Rheims; pinguedo "fatness"; sagina "rich fare" | Ps 62 |
@@ -1624,12 +1630,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | adhæsit post te / suscepit (Ps. lxii, 8) | hath stuck close to thee / hath received | Douay-Rheims; post te "after thee" beside the Latin; inhærere "to cling" | Ps 62 |
 | interitus et exterminium ultimum | the destruction and last extermination | where both stand together; alone each is "destruction" | Ps 62 |
 | acedia | sloth | | Ps 62 |
-| conventus malignantium (Ps. lxiii, 2) | the assembly of the malignant | Douay-Rheims; malignitas "malignity" | Ps 63 |
-| insidiæ (Ps. lxiii) | ambushes; ex insidiis "from ambush" | as the Ps 34 row; laquei "snares" | Ps 63 |
-| firmaverunt sibi sermonem nequam (Ps. lxiii, 4) | they are resolute in wickedness (verse); "they have made firm for themselves a wicked word" beside the Latin | Douay-Rheims; note at the lemma | Ps 63 |
-| cor altum (Ps. lxiii, 7) | a deep heart | Douay-Rheims; alto, profundo et pravo corde "with a deep, profound and depraved heart" | Ps 63 |
-| parvuli (Ps. lxiii, 8) | children | Douay-Rheims; infantes "infants"; elsewhere "little ones" (Ps 8) | Ps 63 |
-| interpretatio Septuaginta virorum | the interpretation of the Seventy | | Ps 63 |
 | populus transmigrationis (title of Ps. lxiv) | the people of the captivity | Douay-Rheims; captivitas "captivity"; elsewhere transmigrationes "removals" (Ps 55) | Ps 64 |
 | decet / convenit; convenientia (Ps. lxiv, 1) | becometh (verse) / it is fitting; "fittingness" beside the Latin | Douay-Rheims; similitudo "likeness"; in Suarez convenientia is "agreement" (015) | Ps 64 |
 | figura intellectionis | the figure of intellection | the part for the whole (synecdoche), as figura collectionis, Ps 21 | Ps 64 |
@@ -1663,6 +1663,24 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | egenus et pauper (Ps. lxix, 6); liberator; ne moreris | needy and poor; deliverer; make no delay | Douay-Rheims; Ps. xxxix, 23 "a beggar and poor" | Ps 69 |
 | Officia divina omnium horarum | the divine Offices of all the hours | frequentare versiculum "to use the verse often" | Ps 69 |
 | Collationes (Cassiani) | the *Conferences* of Cassian | | Ps 69 |
+| filii Jonadab et priores captivi (title of Ps. lxx) | the sons of Jonadab and the former captives | Douay-Rheims; sponte "willingly", spontaneus "willing" | Ps 70 |
+| in Deum protectorem, et in locum munitum (Ps. lxx, 3) | a God, a protector, and a place of strength | Douay-Rheims; arx munitissima "a most strongly fortified stronghold"; munitio "stronghold" | Ps 70 |
+| peccator; contra legem agens; iniquus (Ps. lxx, 5) | the sinner; the transgressor of the law; the unjust | Douay-Rheims; iniquus stays "the unjust" through this explanation; prævaricator "transgressor"; raptor "robber" | Ps 70 |
+| patientia (Ps. lxx, 6) | patience | tolerantia "endurance"; exspectatio "expectation" | Ps 70 |
+| in te confirmatus sum (Ps. lxx, 7) | by thee have I been confirmed | Douay-Rheims; stabilitus "established" | Ps 70 |
+| cantatio; prodigium (Ps. lxx, 8) | of thee shall I continually sing; a wonder | Douay-Rheims; portentum "portent"; admirationi esse "to be a marvel" | Ps 70 |
+| dixerunt mihi; custodiebant animam meam; consilium fecerunt in unum (Ps. lxx, 11) | have spoken against me (verse), "to me" in the explanation, with a note; watched my soul; have consulted together | Douay-Rheims; custodes "keepers"; observare "to observe" | Ps 70 |
+| in auxilium meum respice (Ps. lxx, 13) | make haste to my help (verse); "look unto my help" in the explanation, with a note | Douay-Rheims; intende "be attentive"; attende "attend" | Ps 70 |
+| deficiant; detrahentes animæ meæ (Ps. lxx, 14) | come to nothing; that detract my soul | Douay-Rheims; adversantes "that are adversaries"; committere animam (cum Deo) "to set the soul at strife (with God)" | Ps 70 |
+| litteratura (Ps. lxx, 17) | learning | Douay-Rheims; Latin kept where he discusses the word; litteræ "letters"; numeratio "numbering"; negotiatio "trading" | Ps 70 |
+| potentiæ Domini (Ps. lxx, 17) | the powers of the Lord | Douay-Rheims; fortitudo "fortitude"; vires "forces" | Ps 70 |
+| similiter cadentia | words of like ending | the figure of speech | Ps 70 |
+| Septuaginta Seniores | the Seventy Elders | | Ps 70 |
+| senecta et senium (Ps. lxx, 19) | old age and grey hairs | Douay-Rheims; cani "hoary hairs" | Ps 70 |
+| altissima magnalia (Ps. lxx, 21) | the highest great things | Douay-Rheims; magnalia elsewhere "great works" | Ps 70 |
+| tribulationes multas et malas; de abyssis terræ (Ps. lxx, 22) | troubles, many and grievous; from the depths of the earth | Douay-Rheims; "tribulation" in the prose; ad inferos "to hell" | Ps 70 |
+| in vasis psalmi; Sanctus Israel (Ps. lxx, 24) | with the instruments of psaltery; thou holy one of Israel | Douay-Rheims; psallere in cithara (prose) "to play on the harp"; cognomen "surname" | Ps 70 |
+| celebritates (Ecclesiæ) | solemnities | | Ps 70 |
 | exsurgat Deus; dissipentur; a facie ejus (Ps. lxvii, 1, 2) | let God arise; be scattered; from before his face, at the presence of | Douay-Rheims; peccatores there "the wicked" (verse), "sinners" in the explanation | Ps 67 |
 | iter facite ei, qui ascendit super occasum (Ps. lxvii, 4) | make a way for him who ascendeth upon the west | Douay-Rheims; equitare "to ride", curru vehi "to be carried in a chariot" | Ps 67 |
 | unius moris (Ps. lxvii, 6) | men of one manner | Douay-Rheims; unanimes "of one accord"; unici, solitarii "only ones, solitary" | Ps 67 |
@@ -1708,24 +1726,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | vinctos (Ps. lxviii, 38) | prisoners | Douay-Rheims; compediti "fettered"; claustra inferni "the barriers of hell" | Ps 68 |
 | hæreditate acquirere (Ps. lxviii, 41) | to acquire by inheritance | Douay-Rheims | Ps 68 |
 | Ecclesia primitiva / Ecclesiæ particulares | the primitive Church / the particular Churches | Ecclesia apostolica "the apostolic Church" | Ps 68 |
-| filii Jonadab et priores captivi (title of Ps. lxx) | the sons of Jonadab and the former captives | Douay-Rheims; sponte "willingly", spontaneus "willing" | Ps 70 |
-| in Deum protectorem, et in locum munitum (Ps. lxx, 3) | a God, a protector, and a place of strength | Douay-Rheims; arx munitissima "a most strongly fortified stronghold"; munitio "stronghold" | Ps 70 |
-| peccator; contra legem agens; iniquus (Ps. lxx, 5) | the sinner; the transgressor of the law; the unjust | Douay-Rheims; iniquus stays "the unjust" through this explanation; prævaricator "transgressor"; raptor "robber" | Ps 70 |
-| patientia (Ps. lxx, 6) | patience | tolerantia "endurance"; exspectatio "expectation" | Ps 70 |
-| in te confirmatus sum (Ps. lxx, 7) | by thee have I been confirmed | Douay-Rheims; stabilitus "established" | Ps 70 |
-| cantatio; prodigium (Ps. lxx, 8) | of thee shall I continually sing; a wonder | Douay-Rheims; portentum "portent"; admirationi esse "to be a marvel" | Ps 70 |
-| dixerunt mihi; custodiebant animam meam; consilium fecerunt in unum (Ps. lxx, 11) | have spoken against me (verse), "to me" in the explanation, with a note; watched my soul; have consulted together | Douay-Rheims; custodes "keepers"; observare "to observe" | Ps 70 |
-| in auxilium meum respice (Ps. lxx, 13) | make haste to my help (verse); "look unto my help" in the explanation, with a note | Douay-Rheims; intende "be attentive"; attende "attend" | Ps 70 |
-| deficiant; detrahentes animæ meæ (Ps. lxx, 14) | come to nothing; that detract my soul | Douay-Rheims; adversantes "that are adversaries"; committere animam (cum Deo) "to set the soul at strife (with God)" | Ps 70 |
-| litteratura (Ps. lxx, 17) | learning | Douay-Rheims; Latin kept where he discusses the word; litteræ "letters"; numeratio "numbering"; negotiatio "trading" | Ps 70 |
-| potentiæ Domini (Ps. lxx, 17) | the powers of the Lord | Douay-Rheims; fortitudo "fortitude"; vires "forces" | Ps 70 |
-| similiter cadentia | words of like ending | the figure of speech | Ps 70 |
-| Septuaginta Seniores | the Seventy Elders | | Ps 70 |
-| senecta et senium (Ps. lxx, 19) | old age and grey hairs | Douay-Rheims; cani "hoary hairs" | Ps 70 |
-| altissima magnalia (Ps. lxx, 21) | the highest great things | Douay-Rheims; magnalia elsewhere "great works" | Ps 70 |
-| tribulationes multas et malas; de abyssis terræ (Ps. lxx, 22) | troubles, many and grievous; from the depths of the earth | Douay-Rheims; "tribulation" in the prose; ad inferos "to hell" | Ps 70 |
-| in vasis psalmi; Sanctus Israel (Ps. lxx, 24) | with the instruments of psaltery; thou holy one of Israel | Douay-Rheims; psallere in cithara (prose) "to play on the harp"; cognomen "surname" | Ps 70 |
-| celebritates (Ecclesiæ) | solemnities | | Ps 70 |
 | In laudibus, Psalmus Asaph, Canticum ad Assyrios (title of Ps. lxxv) | in praises, a psalm for Asaph, a canticle to the Assyrians | Douay-Rheims | Ps 75 |
 | altiore sensu | in a higher sense | in sensu spirituali "in the spiritual sense" | Ps 75 |
 | viri perfecti | perfect men | perfecti servi "perfect servants" | Ps 75 |
@@ -1758,6 +1758,68 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | calix vini meri plenus mixto (Ps. lxxiv, 7) | a cup of strong wine full of mixture | Douay-Rheims; vinum merum "strong wine"; mixtio "mixture"; fæculentum "full of dregs" | Ps 74 |
 | inclinavit ex hoc in hoc (Ps. lxxiv, 8) | he hath poured it out from this to that | Douay-Rheims; in the explanation "tilted", with the Latin beside it; propinare "to give to drink" | Ps 74 |
 | annuntiabo in sæculum (Ps. lxxiv, 9) | I will declare for ever | Douay-Rheims; in æternum "for eternity"; annuntiatio "declaring" | Ps 74 |
+| zelavi super iniquos, pacem peccatorum videns (Ps. lxxii, 3) | I had a zeal on occasion of the wicked, seeing the prosperity of sinners | Douay-Rheims, with a note on *pacem*; pax in the explanation "peace"; iniqui in his own prose stay "men of iniquity" | Ps 72 |
+| non est respectus morti eorum, et firmamentum in plaga eorum (Ps. lxxii, 4) | there is no regard to their death, nor is there strength in their stripes | Douay-Rheims; firmitas "firmness"; abnuitio "refusing", declinatio "shunning" | Ps 72 |
+| cum hominibus non flagellabuntur (Ps. lxxii, 5) | neither shall they be scourged like other men (verse) / scourged with men (explanation) | Douay-Rheims in the verse, with a note | Ps 72 |
+| tenuit eos superbia; operti sunt (Ps. lxxii, 6) | pride hath held them fast; they are covered | Douay-Rheims; cooperti "covered over"; torques "chain" | Ps 72 |
+| ex adipe; transierunt in affectum cordis (Ps. lxxii, 7) | from fatness; they have passed into the affection of the heart | Douay-Rheims; macies "leanness"; pictura "picture"; dispositio "disposition"; figmenta "figments" | Ps 72 |
+| totum carnalem et animalem | carnal and sensual | animalis "sensual" as I Cor. ii, 14 | Ps 72 |
+| passiones ignominiæ (Rom. i, 26) | shameful affections | Douay-Rheims, Latin beside it; carnales passiones "carnal passions" | Ps 72 |
+| amatores mundi | lovers of the world | | Ps 72 |
+| lingua eorum transivit in terra (Ps. lxxii, 9) | their tongue hath passed through the earth | Douay-Rheims; perambulavit "hath walked about" | Ps 72 |
+| convertetur populus meus hic; dies pleni (Ps. lxxii, 10) | will my people return here; full days | Douay-Rheims; convertet se "will turn itself"; dies plenitudinis "days of fulness" | Ps 72 |
+| abundantes in sæculo, obtinuerunt divitias (Ps. lxxii, 12) | abounding in the world they have obtained riches | Douay-Rheims; substantia "substance"; coacervare "to heap up" | Ps 72 |
+| sine causa justificavi cor meum (Ps. lxxii, 13) | in vain (have I) justified my heart | Douay-Rheims; frustra "in vain"; lotio manuum "the washing of hands" | Ps 72 |
+| reprobavi (Ps. lxxii, 15) | I should condemn (verse) / I have rejected (explanation) | Douay-Rheims in the verse, with a note; damnavi "condemned"; fidem fallere "to break faith" | Ps 72 |
+| existimabam ut cognoscerem hoc (Ps. lxxii, 16) | I studied that I might know this thing | Douay-Rheims; reputare "to reckon"; discutere "to sift" | Ps 72 |
+| in novissimis eorum (Ps. lxxii, 17) | concerning their last ends | Douay-Rheims; novissima "the last ends"; exitus "issue" | Ps 72 |
+| propter dolos posuisti eis; dum allevarentur (Ps. lxxii, 18) | for deceits thou hast put it to them; when they were lifted up | Douay-Rheims; in lubrico "in a slippery place"; blanditiæ "flatteries"; lenis "smooth" | Ps 72 |
+| imago; imaginaria felicitas; umbratilis felicitas (Ps. lxxii, 20) | image; imaginary felicity; shadowy felicity | momentaneus "momentary"; spectrum "phantom" | Ps 72 |
+| in deteriorem / in bonam partem (exponere) | in the worse / in the good part | | Ps 72 |
+| qui fornicantur abs te (Ps. lxxii, 26) | that are disloyal to thee (verse) / that go a whoring from (explanation) | Douay-Rheims in the verse, with a note; Deus zelotes "God is jealous" | Ps 72 |
+| adhærere Deo; adhæsio (Ps. lxxii, 27) | to adhere to God; adhesion | Douay-Rheims; prædicationes "praises" (verse), prædicare "to proclaim" | Ps 72 |
+| In Salomonem (title of Ps. lxxi) | On Solomon | Douay-Rheims "A psalm on Solomon" (note); Salomo "peaceable", Ecclesiastes "preacher", Idida "beloved of the Lord" | Ps 71 |
+| bona precatio; bene precari (alicui) | a good prayer; to pray for good to | bona imprecatio (alicui) "prayer for good to", not "good imprecation", which reads as a curse | Ps 71 |
+| pauperes Dei | the poor of God | non tam donatum quam commodatum "not so much given as lent" | Ps 71 |
+| judiciaria potestas; auctoritas regia et judiciaria | the judicial power; the royal and judicial authority | | Ps 71 |
+| calumniator (Ps. lxxi, 4) | the oppressor | Douay-Rheims (note); calumniæ "calumnies"; calumniari (Ps. cxviii, 122) "to calumniate" | Ps 71 |
+| intra cancellos justitiæ | within the bounds of justice | | Ps 71 |
+| permanebit cum sole, et ante lunam (Ps. lxxi, 5) | he shall continue with the sun, and before the moon | Douay-Rheims; coram luna "in the presence of the moon"; in generatione et generationem here "throughout all generations" | Ps 71 |
+| vicissitudo generationum; temporum vicissitudines | the succession of generations; the changes of times | | Ps 71 |
+| stillicidia stillantia (Ps. lxxi, 6) | showers falling gently | Douay-Rheims (note); "dropping showers" in St. Bernard's comparison | Ps 71 |
+| vellus; area | the fleece; the floor | Judges vi (Douay-Rheims) | Ps 71 |
+| orietur justitia; donec auferatur luna (Ps. lxxi, 7) | justice shall spring up; till the moon be taken away | Douay-Rheims; extollatur "be lifted up" | Ps 71 |
+| mare Gaditanum; flumen Tanais; mare Oceanum | the sea of Gades; the river Tanais; the Ocean sea | | Ps 71 |
+| terram lingere, lambere (Ps. lxxi, 9) | to lick the ground | Douay-Rheims; procidere "to fall down" | Ps 71 |
+| reges Arabum et Saba; Arabia Felix (Ps. lxxi, 10) | the kings of the Arabians and of Saba; Arabia Felix | Douay-Rheims; sheba, Seba kept as transliterated; zona torrida "the torrid zone" | Ps 71 |
+| debitum capitale; sors principalis; exactor | the capital debt; the principal; exactor | usuræ "usuries" (Ps. lxxi, 14, Douay-Rheims); Isa. ix, 4 keeps "oppressor" with the Latin beside it | Ps 71 |
+| adorabunt de ipso (Ps. lxxi, 15) | for him they shall adore | Douay-Rheims (note); de ipso kept in Latin where its senses are discussed | Ps 71 |
+| firmamentum (Ps. lxxi, 16) | firmament | Douay-Rheims; firmamentum panis (Ps. civ, 16) "support of bread" with the Latin beside it; pugillus "a handful"; vola manus "the hollow of the hand"; placentula "a little cake" | Ps 71 |
+| vestis talaris | a garment reaching to the ankles | Gen. xxxvii | Ps 71 |
+| Paulus Burgensis; paraphrasis chaldaica | Paul of Burgos; the Chaldee paraphrase | | Ps 71 |
+| filiabitur (ינון) | *filiabitur* (shall be continued as by sons) | Latin kept; propagabitur "shall be propagated" | Ps 71 |
+| Deus Christus | Christ God | | Ps 71 |
+| Intellectus Asaph; Eruditio Asaph (title of Ps. lxxiii) | Understanding for Asaph; Instruction for Asaph | Douay-Rheims for the first | Ps 73 |
+| Antiochus Illustris | Antiochus the Illustrious | Epiphanes stays "Epiphanes" | Ps 73 |
+| Judæi perfidi | the faithless Jews | infideles Judæi "the unbelieving Jews" | Ps 73 |
+| repulisti in finem (Ps. lxxiii, 1) | thou hast cast (us) off unto the end | Douay-Rheims; "us" left out in the explanation, with a note; in æternum "for ever" | Ps 73 |
+| in finem (Ps. lxxiii, 1, 4, 11, 12, 20) | unto the end (vv. 1, 4); for ever (vv. 11, 12); to the end (v. 20) | Douay-Rheims verse by verse | Ps 73 |
+| virga hæreditatis (Ps. lxxiii, 3) | the sceptre of thy inheritance | Douay-Rheims; *virga* "rod" beside the Latin where discussed; virga dimensoria "measuring rod" | Ps 73 |
+| quanta malignatus est inimicus in sancto (Ps. lxxiii, 4) | what things the enemy hath done wickedly in the sanctuary | Douay-Rheims without its added "see" in the explanation; *in sancto* "in the holy place" where discussed; per admirationem "by way of wonder" | Ps 73 |
+| cum superbia; cum superbia magna (I Mach. i, 23, 25) | proudly; very proudly | Douay-Rheims, Latin beside it | Ps 73 |
+| gloriati sunt (Ps. lxxiii, 5) | have made their boasts | Douay-Rheims; rugitus et fremitus "a roaring and raging"; fremuerunt "raged" | Ps 73 |
+| signa (Ps. lxxiii, 6) | ensigns; signs | Douay-Rheims; vexilla "standards"; in exitu "in the going out"; introitus "entrance" | Ps 73 |
+| in idipsum (Ps. lxxiii, 7) | at once | Douay-Rheims; securis et ascia "axe and hatchet" | Ps 73 |
+| incenderunt igni sanctuarium; tabernaculum nominis tui (Ps. lxxiii, 8) | they have set fire to thy sanctuary; the dwelling place of thy name (verse) | Douay-Rheims in the lemma; literal "burnt with fire", "tabernacle" in the explanation, with a note; polluere "to defile", contaminare "to contaminate" | Ps 73 |
+| quiescere faciamus (Ps. lxxiii, 9) | let us abolish (verse) / let us make to rest (explanation) | Douay-Rheims in the lemma, with a note; incendamus "let us burn"; cognatio "kindred" | Ps 73 |
+| hexapla Origenis | the hexapla of Origen | lectio purissima "the purest reading" | Ps 73 |
+| pagani | pagans | tota natio gentilium "the whole nation of the Gentiles" | Ps 73 |
+| improperare (Ps. lxxiii, 11, 19) / irritare, incitare nomen | to reproach / to provoke the name | Douay-Rheims; improperare alicui infirmitatem "to reproach one with weakness" | Ps 73 |
+| ante sæcula / a sæculo (Ps. lxxiii, 13) | before ages / from of old | Douay-Rheims for the first; distinctio "division" (of the pointing) | Ps 73 |
+| confirmasti mare; contribulasti capita draconum (Ps. lxxiii, 14) | thou didst make the sea firm; thou didst crush the heads of the dragons | Douay-Rheims; contrivisti "thou didst bruise", confregisti "thou didst break" | Ps 73 |
+| aurora (Ps. lxxiii, 17) | the morning light | Douay-Rheims, also in the explanation | Ps 73 |
+| obscurati terræ / obscuri terræ (Ps. lxxiii, 21) | the obscure of the earth (verse); "the darkened" / "the obscure" where the two forms are set apart | Douay-Rheims; domibus iniquitatum "with dwellings of iniquity"; fœdus "league", pactum "pact" | Ps 73 |
+| litiga litem tuam (Hebrew of Ps. lxxiii, 23) | plead thy suit | judica causam tuam "judge thy own cause" (Douay-Rheims); patronus causæ "advocate of the cause" | Ps 73 |
 | pro Idithun Psalmus Asaph (title of Ps. lxxvi) | for Idithun, a psalm of Asaph | Douay-Rheims; super Idithun "upon Idithun"; vice "in the stead of"; Latin kept at the first mention | Ps 76 |
 | regio dissimilitudinis | the region of unlikeness | | Ps 76 |
 | intendit mihi (Ps. lxxvi, 1) | he gave ear to me | Douay-Rheims; aures mihi præbuit "he lent his ears to me" | Ps 76 |
@@ -1836,68 +1898,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | pro nihilo forsitan humiliassem (Ps. lxxx, 13) | I should soon have humbled | Douay-Rheims; literally "for nothing perhaps", Latin kept where the words are discussed; per modum optantis "after the manner of one that wisheth" | Ps 80 |
 | mentiti sunt ei; erit tempus eorum in sæcula (Ps. lxxx, 14) | have lied to him; their time shall be for ever | Douay-Rheims; defectio "falling away" | Ps 80 |
 | ex adipe frumenti; de petra melle (Ps. lxxx, 15) | with the fat of wheat; with honey out of the rock | Douay-Rheims; medulla tritici "the marrow of wheat"; terra promissionis "the land of promise" | Ps 80 |
-| zelavi super iniquos, pacem peccatorum videns (Ps. lxxii, 3) | I had a zeal on occasion of the wicked, seeing the prosperity of sinners | Douay-Rheims, with a note on *pacem*; pax in the explanation "peace"; iniqui in his own prose stay "men of iniquity" | Ps 72 |
-| non est respectus morti eorum, et firmamentum in plaga eorum (Ps. lxxii, 4) | there is no regard to their death, nor is there strength in their stripes | Douay-Rheims; firmitas "firmness"; abnuitio "refusing", declinatio "shunning" | Ps 72 |
-| cum hominibus non flagellabuntur (Ps. lxxii, 5) | neither shall they be scourged like other men (verse) / scourged with men (explanation) | Douay-Rheims in the verse, with a note | Ps 72 |
-| tenuit eos superbia; operti sunt (Ps. lxxii, 6) | pride hath held them fast; they are covered | Douay-Rheims; cooperti "covered over"; torques "chain" | Ps 72 |
-| ex adipe; transierunt in affectum cordis (Ps. lxxii, 7) | from fatness; they have passed into the affection of the heart | Douay-Rheims; macies "leanness"; pictura "picture"; dispositio "disposition"; figmenta "figments" | Ps 72 |
-| totum carnalem et animalem | carnal and sensual | animalis "sensual" as I Cor. ii, 14 | Ps 72 |
-| passiones ignominiæ (Rom. i, 26) | shameful affections | Douay-Rheims, Latin beside it; carnales passiones "carnal passions" | Ps 72 |
-| amatores mundi | lovers of the world | | Ps 72 |
-| lingua eorum transivit in terra (Ps. lxxii, 9) | their tongue hath passed through the earth | Douay-Rheims; perambulavit "hath walked about" | Ps 72 |
-| convertetur populus meus hic; dies pleni (Ps. lxxii, 10) | will my people return here; full days | Douay-Rheims; convertet se "will turn itself"; dies plenitudinis "days of fulness" | Ps 72 |
-| abundantes in sæculo, obtinuerunt divitias (Ps. lxxii, 12) | abounding in the world they have obtained riches | Douay-Rheims; substantia "substance"; coacervare "to heap up" | Ps 72 |
-| sine causa justificavi cor meum (Ps. lxxii, 13) | in vain (have I) justified my heart | Douay-Rheims; frustra "in vain"; lotio manuum "the washing of hands" | Ps 72 |
-| reprobavi (Ps. lxxii, 15) | I should condemn (verse) / I have rejected (explanation) | Douay-Rheims in the verse, with a note; damnavi "condemned"; fidem fallere "to break faith" | Ps 72 |
-| existimabam ut cognoscerem hoc (Ps. lxxii, 16) | I studied that I might know this thing | Douay-Rheims; reputare "to reckon"; discutere "to sift" | Ps 72 |
-| in novissimis eorum (Ps. lxxii, 17) | concerning their last ends | Douay-Rheims; novissima "the last ends"; exitus "issue" | Ps 72 |
-| propter dolos posuisti eis; dum allevarentur (Ps. lxxii, 18) | for deceits thou hast put it to them; when they were lifted up | Douay-Rheims; in lubrico "in a slippery place"; blanditiæ "flatteries"; lenis "smooth" | Ps 72 |
-| imago; imaginaria felicitas; umbratilis felicitas (Ps. lxxii, 20) | image; imaginary felicity; shadowy felicity | momentaneus "momentary"; spectrum "phantom" | Ps 72 |
-| in deteriorem / in bonam partem (exponere) | in the worse / in the good part | | Ps 72 |
-| qui fornicantur abs te (Ps. lxxii, 26) | that are disloyal to thee (verse) / that go a whoring from (explanation) | Douay-Rheims in the verse, with a note; Deus zelotes "God is jealous" | Ps 72 |
-| adhærere Deo; adhæsio (Ps. lxxii, 27) | to adhere to God; adhesion | Douay-Rheims; prædicationes "praises" (verse), prædicare "to proclaim" | Ps 72 |
-| In Salomonem (title of Ps. lxxi) | On Solomon | Douay-Rheims "A psalm on Solomon" (note); Salomo "peaceable", Ecclesiastes "preacher", Idida "beloved of the Lord" | Ps 71 |
-| bona precatio; bene precari (alicui) | a good prayer; to pray for good to | bona imprecatio (alicui) "prayer for good to", not "good imprecation", which reads as a curse | Ps 71 |
-| pauperes Dei | the poor of God | non tam donatum quam commodatum "not so much given as lent" | Ps 71 |
-| judiciaria potestas; auctoritas regia et judiciaria | the judicial power; the royal and judicial authority | | Ps 71 |
-| calumniator (Ps. lxxi, 4) | the oppressor | Douay-Rheims (note); calumniæ "calumnies"; calumniari (Ps. cxviii, 122) "to calumniate" | Ps 71 |
-| intra cancellos justitiæ | within the bounds of justice | | Ps 71 |
-| permanebit cum sole, et ante lunam (Ps. lxxi, 5) | he shall continue with the sun, and before the moon | Douay-Rheims; coram luna "in the presence of the moon"; in generatione et generationem here "throughout all generations" | Ps 71 |
-| vicissitudo generationum; temporum vicissitudines | the succession of generations; the changes of times | | Ps 71 |
-| stillicidia stillantia (Ps. lxxi, 6) | showers falling gently | Douay-Rheims (note); "dropping showers" in St. Bernard's comparison | Ps 71 |
-| vellus; area | the fleece; the floor | Judges vi (Douay-Rheims) | Ps 71 |
-| orietur justitia; donec auferatur luna (Ps. lxxi, 7) | justice shall spring up; till the moon be taken away | Douay-Rheims; extollatur "be lifted up" | Ps 71 |
-| mare Gaditanum; flumen Tanais; mare Oceanum | the sea of Gades; the river Tanais; the Ocean sea | | Ps 71 |
-| terram lingere, lambere (Ps. lxxi, 9) | to lick the ground | Douay-Rheims; procidere "to fall down" | Ps 71 |
-| reges Arabum et Saba; Arabia Felix (Ps. lxxi, 10) | the kings of the Arabians and of Saba; Arabia Felix | Douay-Rheims; sheba, Seba kept as transliterated; zona torrida "the torrid zone" | Ps 71 |
-| debitum capitale; sors principalis; exactor | the capital debt; the principal; exactor | usuræ "usuries" (Ps. lxxi, 14, Douay-Rheims); Isa. ix, 4 keeps "oppressor" with the Latin beside it | Ps 71 |
-| adorabunt de ipso (Ps. lxxi, 15) | for him they shall adore | Douay-Rheims (note); de ipso kept in Latin where its senses are discussed | Ps 71 |
-| firmamentum (Ps. lxxi, 16) | firmament | Douay-Rheims; firmamentum panis (Ps. civ, 16) "support of bread" with the Latin beside it; pugillus "a handful"; vola manus "the hollow of the hand"; placentula "a little cake" | Ps 71 |
-| vestis talaris | a garment reaching to the ankles | Gen. xxxvii | Ps 71 |
-| Paulus Burgensis; paraphrasis chaldaica | Paul of Burgos; the Chaldee paraphrase | | Ps 71 |
-| filiabitur (ינון) | *filiabitur* (shall be continued as by sons) | Latin kept; propagabitur "shall be propagated" | Ps 71 |
-| Deus Christus | Christ God | | Ps 71 |
-| Intellectus Asaph; Eruditio Asaph (title of Ps. lxxiii) | Understanding for Asaph; Instruction for Asaph | Douay-Rheims for the first | Ps 73 |
-| Antiochus Illustris | Antiochus the Illustrious | Epiphanes stays "Epiphanes" | Ps 73 |
-| Judæi perfidi | the faithless Jews | infideles Judæi "the unbelieving Jews" | Ps 73 |
-| repulisti in finem (Ps. lxxiii, 1) | thou hast cast (us) off unto the end | Douay-Rheims; "us" left out in the explanation, with a note; in æternum "for ever" | Ps 73 |
-| in finem (Ps. lxxiii, 1, 4, 11, 12, 20) | unto the end (vv. 1, 4); for ever (vv. 11, 12); to the end (v. 20) | Douay-Rheims verse by verse | Ps 73 |
-| virga hæreditatis (Ps. lxxiii, 3) | the sceptre of thy inheritance | Douay-Rheims; *virga* "rod" beside the Latin where discussed; virga dimensoria "measuring rod" | Ps 73 |
-| quanta malignatus est inimicus in sancto (Ps. lxxiii, 4) | what things the enemy hath done wickedly in the sanctuary | Douay-Rheims without its added "see" in the explanation; *in sancto* "in the holy place" where discussed; per admirationem "by way of wonder" | Ps 73 |
-| cum superbia; cum superbia magna (I Mach. i, 23, 25) | proudly; very proudly | Douay-Rheims, Latin beside it | Ps 73 |
-| gloriati sunt (Ps. lxxiii, 5) | have made their boasts | Douay-Rheims; rugitus et fremitus "a roaring and raging"; fremuerunt "raged" | Ps 73 |
-| signa (Ps. lxxiii, 6) | ensigns; signs | Douay-Rheims; vexilla "standards"; in exitu "in the going out"; introitus "entrance" | Ps 73 |
-| in idipsum (Ps. lxxiii, 7) | at once | Douay-Rheims; securis et ascia "axe and hatchet" | Ps 73 |
-| incenderunt igni sanctuarium; tabernaculum nominis tui (Ps. lxxiii, 8) | they have set fire to thy sanctuary; the dwelling place of thy name (verse) | Douay-Rheims in the lemma; literal "burnt with fire", "tabernacle" in the explanation, with a note; polluere "to defile", contaminare "to contaminate" | Ps 73 |
-| quiescere faciamus (Ps. lxxiii, 9) | let us abolish (verse) / let us make to rest (explanation) | Douay-Rheims in the lemma, with a note; incendamus "let us burn"; cognatio "kindred" | Ps 73 |
-| hexapla Origenis | the hexapla of Origen | lectio purissima "the purest reading" | Ps 73 |
-| pagani | pagans | tota natio gentilium "the whole nation of the Gentiles" | Ps 73 |
-| improperare (Ps. lxxiii, 11, 19) / irritare, incitare nomen | to reproach / to provoke the name | Douay-Rheims; improperare alicui infirmitatem "to reproach one with weakness" | Ps 73 |
-| ante sæcula / a sæculo (Ps. lxxiii, 13) | before ages / from of old | Douay-Rheims for the first; distinctio "division" (of the pointing) | Ps 73 |
-| confirmasti mare; contribulasti capita draconum (Ps. lxxiii, 14) | thou didst make the sea firm; thou didst crush the heads of the dragons | Douay-Rheims; contrivisti "thou didst bruise", confregisti "thou didst break" | Ps 73 |
-| aurora (Ps. lxxiii, 17) | the morning light | Douay-Rheims, also in the explanation | Ps 73 |
-| obscurati terræ / obscuri terræ (Ps. lxxiii, 21) | the obscure of the earth (verse); "the darkened" / "the obscure" where the two forms are set apart | Douay-Rheims; domibus iniquitatum "with dwellings of iniquity"; fœdus "league", pactum "pact" | Ps 73 |
-| litiga litem tuam (Hebrew of Ps. lxxiii, 23) | plead thy suit | judica causam tuam "judge thy own cause" (Douay-Rheims); patronus causæ "advocate of the cause" | Ps 73 |
 | Intellectus Asaph (title of Ps. lxxvii) | Understanding for Asaph | Douay-Rheims | Ps 77 |
 | loquar propositiones ab initio (Ps. lxxvii, 2) | I will utter propositions from the beginning | Douay-Rheims; eructabo "I will utter", eructare as a word "to belch forth"; similitudines sive proverbia "similitudes, or proverbs" | Ps 77 |
 | cortex Psalmi | the rind of the Psalm | the outward, historical sense | Ps 77 |
@@ -1946,3 +1946,41 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | mediante consensu populi | by means of the consent of the people | immediate "immediately"; jure naturæ "by the law of nature" | Ps 81 |
 | angeli apostatici | the apostate angels | | Ps 81 |
 | hæreditabis in omnibus gentibus (Ps. lxxxi, 8) | thou shalt inherit among all the nations | Douay-Rheims; hæres universorum "heir of all things" | Ps 81 |
+| Recentiores | the more recent writers | | Ps 82 |
+| Mahumetani | the Mahometans | Agareni "Agarens", Ismaelitæ "Ismahelites" (Douay-Rheims) | Ps 82 |
+| ne taceas, neque compescaris (Ps. lxxxii, 1) | hold not thy peace, neither be thou still | Douay-Rheims, with a note; se compescere "to restrain oneself"; dissimulare "to forbear"; quiescere "to be at rest"; silere "to be silent" | Ps 82 |
+| sonuerunt (Ps. lxxxii, 2) | have made a noise | Douay-Rheims; tumultuati sunt "have made a tumult"; sonitus inconditus "disordered noise" | Ps 82 |
+| malignaverunt consilium (Ps. lxxxii, 3) | have taken a malicious counsel | Douay-Rheims; malignum "malignant"; malitiosum et astutum "malicious and crafty" | Ps 82 |
+| cogitaverunt (Ps. lxxxii, 3, 5) | have consulted (v. 3); have contrived (v. 5) | Douay-Rheims; excogitaverunt "have devised"; consultaverunt "have consulted" | Ps 82 |
+| absconditi Dei | the hidden ones of God | abscondita "hidden things"; arcana "secrets" | Ps 82 |
+| in typo et figura | in type and figure | utcumque "in some sort" | Ps 82 |
+| castra Sanctorum | the camp of the Saints | Apoc. xx, 8 (Douay-Rheims) | Ps 82 |
+| disperdamus eos de gente (Ps. lxxxii, 4) | let us destroy them, so that they be not a nation (verse); "destroy them from the nation" in the explanation | Douay-Rheims, with a note | Ps 82 |
+| testamentum disposuerunt (Ps. lxxxii, 5) | they have made a covenant | Douay-Rheims, with a note; pactum "pact"; fœdus "league" | Ps 82 |
+| unanimiter simul (Ps. lxxxii, 5) | with one consent ... together | Douay-Rheims; uno animo "with one mind" | Ps 82 |
+| alienigenæ (Ps. lxxxii, 6) | the Philistines (verse); "the foreigners" in the explanation | Douay-Rheims, with a note; as the Ps 59 row | Ps 82 |
+| Assur (Ps. lxxxii, 7) | the Assyrian (verse); Assur in the explanation | Douay-Rheims | Ps 82 |
+| emporium nobilissimum | a most noble mart | of Tyre | Ps 82 |
+| per modum imprecationis | by way of imprecation | exterminium "extermination" | Ps 82 |
+| torrens Cisson | the brook of Cisson | Douay-Rheims; princeps militiæ "general of the army" (Judges iv, 2) | Ps 82 |
+| hæreditate possideamus sanctuarium Dei (Ps. lxxxii, 11) | let us possess the sanctuary of God for an inheritance | Douay-Rheims; habitacula "dwellings" | Ps 82 |
+| rota; stipula (Ps. lxxxii, 12) | a wheel; stubble | Douay-Rheims; instabilitas "instability" | Ps 82 |
+| in tempestate tua; in ira tua (Ps. lxxxii, 14) | with thy tempest; in thy wrath | Douay-Rheims; turbo "whirlwind" | Ps 82 |
+| ignominia (Ps. lxxxii, 15) | shame | Douay-Rheims; confusio "confusion"; verecundati "abashed"; pudefacti "put to shame" | Ps 82 |
+| per flagella erudiendi | to be taught by scourges | | Ps 82 |
+| editio vulgata (of the Greek, in St. Jerome) | the common edition | the Seventy; "the Latin vulgate edition" for the Latin | Controversiae, De verbo Dei I, 7 |
+| septuaginta duo Interpretes | the seventy-two Interpreters | | Controversiae, De verbo Dei I, 7 |
+| adulterina; supposititia; additamenta | spurious; supposititious; additions | of the last chapters of Esther | Controversiae, De verbo Dei I, 7 |
+| Melito Asianus; Nicolaus Lyranus; Dionysius Carthusianus; Hugo et Thomas de Vio Cardinales; Gerardus Mercator; Gilbertus Genebrardus; Joannes Carion; Joannes Benedictus; Nicephorus Constantinopolitanus | Melito of Asia; Nicholas of Lyra; Denis the Carthusian; the Cardinals Hugh and Thomas de Vio; Gerard Mercator; Gilbert Genebrard; John Carion; John Benedict; Nicephorus of Constantinople | | Controversiae, De verbo Dei I, 7 |
+| Bibliotheca sancta; Chronicon; Chronologia; de sex ætatibus; sacra historia; Contra Appionem; Antiq. | the *Holy Library*; the *Chronicle*; the *Chronology*; *Of the Six Ages*; the *Sacred History*; *Against Apion*; *Antiquities* | titles, in italics | Controversiae, De verbo Dei I, 7 |
+| Mardochæus, Assuerus, Aman, Vasthi, Jechonias, Josedech, Jaddus | Mardochai, Assuerus, Aman, Vasthi, Jechonias, Josedec, Jaddus | Douay-Rheims; Susa (the Douay-Rheims Bible has "Susan") | Controversiae, De verbo Dei I, 7 |
+| insidiæ (duorum Eunuchorum); delatio; datis pro delatione muneribus | the plot; the information; "gave him presents for the information" | Esther xii, 5 (Douay-Rheims) | Controversiae, De verbo Dei I, 7 |
+| per anticipationem | by anticipation | | Controversiae, De verbo Dei I, 7 |
+| Artaxerxes Longimanus; Mnemon; Ochus; Darius Hystaspis; Darius Medus | Artaxerxes Longimanus; Mnemon; Ochus; Darius the son of Hystaspes; Darius the Mede | | Controversiae, De verbo Dei I, 7 |
+| neptis / patruelis | niece / cousin | of Esther to Mardochai | Controversiae, De verbo Dei I, 7 |
+| Regia; Monarchia Persarum; gazæ | the Royal seat; the Monarchy of the Persians; treasures | | Controversiae, De verbo Dei I, 7 |
+| ordo sæculi (Seder olam) | the order of the world | | Controversiae, De verbo Dei I, 7 |
+| pincerna; Præfectus palatii | cupbearer; Prefect of the palace | | Controversiae, De verbo Dei I, 7 |
+| solutio captivitatis | the release from the captivity | | Controversiae, De verbo Dei I, 7 |
+| argumenta diluere | to dissolve the arguments | tergiversatio "evasion" | Controversiae, De verbo Dei I, 7 |
+| auctoritas maxima atque antiquissima | authority very great and of the highest account | | Controversiae, De verbo Dei I, 7 |
