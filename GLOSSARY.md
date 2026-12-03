@@ -2221,3 +2221,65 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | numerus multitudinis | the plural number | | Ps 89 |
 | splendor; decor; dulcedo | brightness; comeliness; sweetness | of נעם, Ps. lxxxix, 19 | Ps 89 |
 | stabilire | to establish | of כוננה | Ps 89 |
+| Laus Cantici David (title, Ps. xc) | The praise of a canticle for David | Douay-Rheims | Ps 90 |
+| forma dramatica | the form … is dramatic | of the Psalm: Prophet, just man, God speak in turn | Ps 90 |
+| adjutorium (Ps. xc, 1) | aid | Douay-Rheims of the verse; "help" elsewhere (Ps 7 row) | Ps 90 |
+| in abscondito; in loco secreto (בסתר) | *in abscondito* (in the hidden place); *in loco secreto* (in a secret place) | | Ps 90 |
+| arx (invisibilis; munita) | stronghold | | Ps 90 |
+| Dei cœli (Ps. xc, 1) | "of the God of Jacob" (heading); "of the God of heaven" in the comment | Douay-Rheims heading with a note | Ps 90 |
+| commorabitur; pernoctabit | shall abide; *pernoctabit* (he shall pass the night) | of יתלונן | Ps 90 |
+| in umbra; in umbraculo (בצל) | *in umbra* (in the shadow); *in umbraculo* (in the shade) | | Ps 90 |
+| protegere, procul tegere | *protegere* (to protect) is *procul tegere* (to cover from afar) | Latin kept, the point is the Latin word | Ps 90 |
+| sibi sufficiens (שדי) | sufficient to himself | | Ps 90 |
+| insipientia hominum | the folly of men | | Ps 90 |
+| susceptor (Ps. xc, 2) | protector (verse) / *susceptor meus* (he that taketh me up); suscipere "to take up" | Douay-Rheims of the verse with a note; as the Ps 53 row | Ps 90 |
+| recipere se | *recipere se* (to betake oneself) | of חסה | Ps 90 |
+| munitio; arx munita (מצודה) | *munitionem* (a fortification); *arcem munitam* (a fortified stronghold) | | Ps 90 |
+| laqueus venantium (Ps. xc, 3) | the snare of the hunters | Douay-Rheims | Ps 90 |
+| verbum asperum (Ps. xc, 3) | the sharp word | Douay-Rheims | Ps 90 |
+| versutia dæmonum | the craftiness of the devils | dæmones "devils" throughout | Ps 90 |
+| bestiolæ | little beasts | | Ps 90 |
+| aer caliginosus | this darksome air | | Ps 90 |
+| de morte insidiarum | from the death of ambushes | St. Jerome's rendering | Ps 90 |
+| scapulis suis obumbrabit (Ps. xc, 4) | He will overshadow thee with his shoulders | Douay-Rheims | Ps 90 |
+| impar hostibus | no match for thy enemies | | Ps 90 |
+| invulnerabilis | beyond wounding | | Ps 90 |
+| scutum; clypeus | shield; buckler | lorica "breastplate", galea "helmet" | Ps 90 |
+| veracitas | truthfulness | of the truth of the Lord, first sense | Ps 90 |
+| timor nocturnus (Ps. xc, 5) | the terror of the night | Douay-Rheims; note on *timor* (fear) | Ps 90 |
+| negotium perambulans in tenebris (Ps. xc, 6) | the business that walketh about in the dark | Douay-Rheims | Ps 90 |
+| incursus (Ps. xc, 6) | invasion | Douay-Rheims; occursus malus "evil encounter" | Ps 90 |
+| dæmonium meridianum (Ps. xc, 6) | the noonday devil | Douay-Rheims | Ps 90 |
+| pusillanimitas | faintheartedness | St. Bernard's first temptation | Ps 90 |
+| aggressor | assailant | | Ps 90 |
+| commilitones | fellow soldiers | | Ps 90 |
+| a latere (Ps. xc, 7) | at thy side | Douay-Rheims; taken by Bellarmine as the left hand | Ps 90 |
+| retributio peccatorum (Ps. xc, 8) | the reward of the wicked | Douay-Rheims; merces "wages" in the comment | Ps 90 |
+| species rerum | order of things | pulcherrima species rerum "a most beautiful order of things" | Ps 90 |
+| insolubili nexu | by a bond that cannot be loosed | | Ps 90 |
+| malum culpæ / malum pœnæ | the evil of fault / the evil of punishment | | Ps 90 |
+| tabernaculum (Ps. xc, 10) | "dwelling" in the verse (Douay-Rheims); tabernacle in the comment | with a note | Ps 90 |
+| flagellum | scourge | Ps. xc, 10 | Ps 90 |
+| Psalmus dramaticus; ad formam dialogi | a dramatic Psalm; after the form of a dialogue | | Ps 90 |
+| interloqui | to speak in between | | Ps 90 |
+| arx munitissima | a most strongly fortified citadel | | Ps 90 |
+| custodia angelorum; angelus custos | the keeping of angels; angel guardian | custos (of Christ) "keeper" | Ps 90 |
+| mandavit de te (Ps. xc, 11) | hath given … charge over thee | Douay-Rheims | Ps 90 |
+| pædagogi | tutors | of the angels | Ps 90 |
+| intentator malorum (Jac. i, 13) | not a tempter of evils | Douay-Rheims | Ps 90 |
+| affectus (pedes) | affections | the two feet, love and fear | Ps 90 |
+| aspis, basiliscus, leo, draco | asp, basilisk, lion, dragon | Douay-Rheims | Ps 90 |
+| iracundia; invidentia | wrathfulness; envy | of the dragon; of the basilisk | Ps 90 |
+| liberabo (v. 14) / eripiam (v. 15) | I will deliver him (both, Douay-Rheims); "I will rescue" for eripiam where the Latin verbs are listed | with a note | Ps 90 |
+| eripi, erutus | to be rescued, rescued | in the comment on v. 15 | Ps 90 |
+| libertas; liberatio | liberty; deliverance | | Ps 90 |
+| tyrannis vitiorum | the tyranny of vices | | Ps 90 |
+| adhærere; adhæsio | to cleave to; cleaving | of חשק | Ps 90 |
+| exauditio generalis | a general hearing | | Ps 90 |
+| Feria sexta; Sabbatum; dies Dominicus | the Friday; the Sabbath; the Lord's day | | Ps 90 |
+| momenta impartibilia | indivisible moments | | Ps 90 |
+| guttatim instillari | to be dropped … drop by drop | | Ps 90 |
+| patibulum | gibbet | | Ps 90 |
+| salutare meum (Ps. xc, 16) | my salvation | Douay-Rheims; Latin kept where he sets salus against Salvator | Ps 90 |
+| sanitas (totius hominis) | health (of the whole man) | | Ps 90 |
+| vicissitudo (temporum) | alternation (of seasons) | | Ps 90 |
