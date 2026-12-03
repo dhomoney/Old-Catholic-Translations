@@ -2149,7 +2149,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sexta editio / communis editio | the sixth edition / the common edition | of the Greek versions, from St. Jerome to Sunia and Fretela | Ps 88 |
 | nihil proficiet inimicus in eo; non apponet nocere ei (Ps. lxxxviii, 22) | the enemy shall have no advantage over him; nor have power to hurt him | Douay-Rheims; circumvenire "to overreach" | Ps 88 |
 | concidam a facie ipsius (Ps. lxxxviii, 23) | I will cut down before his face | Douay-Rheims | Ps 88 |
-| unio hypostatica; hypostatice unitus | the hypostatic union; hypostaticly united | | Ps 88 |
+| unio hypostatica; hypostatice unitus | the hypostatic union; hypostatically united | | Ps 88 |
 | ponam in mari manum ejus (Ps. lxxxviii, 25) | I will set his hand in the sea | Douay-Rheims; meditullium "the midmost part"; gentilitas "the Gentile world" | Ps 88 |
 | invocabit me; susceptor salutis meæ (Ps. lxxxviii, 26) | He shall cry out to me; the support of my salvation | Douay-Rheims, with a note; invocare in the comment "to call upon"; suscepisti custodiendam "thou hast taken up to keep" | Ps 88 |
 | unigenitus / primogenitus | the only-begotten / the firstborn | primogenitus mortuorum "the first begotten of the dead" (Apoc. i, 5, Douay-Rheims) | Ps 88 |
