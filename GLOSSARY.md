@@ -2035,3 +2035,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | orta est; prospexit (Ps. lxxxiv, 12) | is sprung; hath looked down | Douay-Rheims | Ps 84 |
 | dabit benignitatem (Ps. lxxxiv, 13) | will give goodness | Douay-Rheims; dabit fructum suum "shall yield her fruit" | Ps 84 |
 | ponet in via gressus suos (Ps. lxxxiv, 14) | shall set his steps in the way | Douay-Rheims; peregrinatio "pilgrimage"; patria "country" (Ps 41 row) | Ps 84 |
+| Oratio ipsi David (title of Ps. lxxxv) | A prayer for David himself | Douay-Rheims | Ps 85 |
+| inops et pauper (Ps. lxxxv, 1) | needy and poor | Douay-Rheims; inopia "want"; mendicus "beggar" | Ps 85 |
+| locus refrigerii | the place of refreshment | as the Ps 65 row; sinus Abrahæ "Abraham's bosom" | Ps 85 |
+| custodi animam meam (Ps. lxxxv, 2) | preserve my soul | Douay-Rheims; custodia "preservation"; custodimini (I Pet. i, 5) "are kept" | Ps 85 |
+| sanctus sum (Ps. lxxxv, 2) | I am holy | Douay-Rheims; fidelis "one of the faithful" | Ps 85 |
+| lætifica animam servi tui (Ps. lxxxv, 3) | give joy to the soul of thy servant | Douay-Rheims; lætitia spiritualis "spiritual joy" | Ps 85 |
+| Anima magis est ubi amat, quam ubi animat | The soul is more where it loveth, than where it giveth life | | Ps 85 |
+| pennæ / alæ (amoris) | wings | cogitatio et desiderium "thought and desire" | Ps 85 |
+| suavis et mitis (Ps. lxxxv, 4) | sweet and mild | Douay-Rheims; suavis et dulcis "sweet and pleasant" in his paraphrase; mansuetudo "meekness" | Ps 85 |
+| multæ misericordiæ (Ps. lxxxv, 4, 14) | plenteous in mercy (v. 4); of much mercy (v. 14) | Douay-Rheims | Ps 85 |
+| benignus; beneficus | kind; bountiful | of the Hebrew tob | Ps 85 |
+| propitiabilis | easy to be appeased | with the Latin; propitiatur "is appeased" | Ps 85 |
+| evagationes (in prayer) | wanderings | | Ps 85 |
+| auribus percipe; intende voci deprecationis (Ps. lxxxv, 5) | give ear; attend to the voice of my petition | Douay-Rheims | Ps 85 |
+| in die tribulationis meæ clamavi ad te (Ps. lxxxv, 6) | I have called upon thee in the day of my trouble | Douay-Rheims; "tribulation" outside the words of the verse | Ps 85 |
+| non est similis tui in diis (Ps. lxxxv, 7) | there is none among the gods like unto thee | Douay-Rheims; dii per participationem "gods by participation" | Ps 85 |
+| adorabunt coram te (Ps. lxxxv, 8) | shall adore before thee | Douay-Rheims; prosternent se "they shall prostrate themselves" | Ps 85 |
+| velint, nolint | will they nill they | | Ps 85 |
+| deduc me (Ps. lxxxv, 10) | conduct me | Douay-Rheims; ingrediar "I will walk" | Ps 85 |
+| unitum, unicum sit cor meum; uni cor meum | let my heart be united, be one; unite my heart | readings of the Hebrew; unicum fac "make one" (St. Jerome) | Ps 85 |
+| confitebor tibi (Ps. lxxxv, 11) | I will praise thee | Douay-Rheims, with a note; confessio laudis "the confession of praise" | Ps 85 |
+| synagoga potentium (Ps. lxxxv, 13) | the assembly of the mighty | Douay-Rheims; congregatio "congregation" | Ps 85 |
+| miserator et misericors, patiens (Ps. lxxxv, 14) | of compassion, and merciful, patient | Douay-Rheims, the Latin given beside the first two; longanimis "long-suffering"; gratificator "one who maketh gracious" | Ps 85 |
+| da imperium tuum puero tuo (Ps. lxxxv, 15) | give thy command to thy servant | Douay-Rheims, with a note; robur "might"; fortitudo "strength" | Ps 85 |
+| signum in bonum (Ps. lxxxv, 16) | a token for good (verse); "sign" in the explanation | Douay-Rheims, with a note | Ps 85 |
