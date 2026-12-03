@@ -1925,3 +1925,24 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | crapulatus a vino (Ps. lxxvii, 71) | surfeited with wine | Douay-Rheims; sopor gravis "a heavy slumber" | Ps 77 |
 | in intellectibus manuum suarum (Ps. lxxvii, 78) | by the skilfulness of his hands (verse); "by the understandings of his hands" where he quotes it | Douay-Rheims; sapientia operis "wisdom of work" | Ps 77 |
 | a sciolis | by smatterers | of those who changed the Hebrew text | Ps 77 |
+| synagoga deorum (Ps. lxxxi, 1) | the congregation of gods | Douay-Rheims; conventus et consessus judicum "the assembly and session of judges"; "synagogue" with the Latin for the synagogue of the Scribes and Pharisees | Ps 81 |
+| stetit (Ps. lxxxi, 1) | hath stood | Douay-Rheims; assistit "standeth by"; adesse "to be present"; manere "to remain" | Ps 81 |
+| in medio autem deos dijudicat (Ps. lxxxi, 1) | and being in the midst of them he judgeth gods | Douay-Rheims; dijudicabit "he will judge" | Ps 81 |
+| dubium; dubitatio (in a verse) | doubt | dissolvere "to resolve"; Respondetur "It is answered" | Ps 81 |
+| carent Hebræi casibus | the Hebrews have no cases | | Ps 81 |
+| judicatis iniquitatem (Ps. lxxxi, 2) | you judge unjustly | Douay-Rheims, with a note giving "judge iniquity" | Ps 81 |
+| facies peccatorum sumitis (Ps. lxxxi, 2) | you accept the persons of the wicked | Douay-Rheims, with a note; sumere faciem "to take the face" where he explains it | Ps 81 |
+| acceptio personarum | the acceptance of persons | personam accipere "to accept the person" | Ps 81 |
+| egenus et pupillus (Ps. lxxxi, 3) | the needy and fatherless | Douay-Rheims | Ps 81 |
+| justificate (Ps. lxxxi, 3) | do justice to (verse); "justify" in the explanation | Douay-Rheims, with a note; absolvere "to absolve"; justum declarare "to declare just" | Ps 81 |
+| eripite; liberate (Ps. lxxxi, 4) | rescue; deliver | Douay-Rheims | Ps 81 |
+| reipsa | in very deed | | Ps 81 |
+| executioni mandare | to put in execution | | Ps 81 |
+| nescierunt, neque intellexerunt (Ps. lxxxi, 5) | they have not known nor understood | Douay-Rheims; cognoscere "to know", intelligere "to understand", with the Latin once | Ps 81 |
+| quid facti; quid juris | what was the fact; what was the law | | Ps 81 |
+| munera (Isa. i, 23; Exod. xxiii, 8) | bribes | Douay-Rheims; "gifts" in Deut. xvi, 19 and Ecclus. xx, 31 | Ps 81 |
+| sermo Dei factus est (John x, 35) | the word of God was made | Douay-Rheims "was spoken"; "was made" kept because the explanation rests on it (note) | Ps 81 |
+| dignatio Dei | the gracious favour of God | | Ps 81 |
+| mediante consensu populi | by means of the consent of the people | immediate "immediately"; jure naturæ "by the law of nature" | Ps 81 |
+| angeli apostatici | the apostate angels | | Ps 81 |
+| hæreditabis in omnibus gentibus (Ps. lxxxi, 8) | thou shalt inherit among all the nations | Douay-Rheims; hæres universorum "heir of all things" | Ps 81 |
