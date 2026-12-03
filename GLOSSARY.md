@@ -2283,3 +2283,34 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | salutare meum (Ps. xc, 16) | my salvation | Douay-Rheims; Latin kept where he sets salus against Salvator | Ps 90 |
 | sanitas (totius hominis) | health (of the whole man) | | Ps 90 |
 | vicissitudo (temporum) | alternation (of seasons) | | Ps 90 |
+| Psalmus Cantici in die Sabbati (title, Ps. xci) | A psalm of a canticle on the sabbath day | Douay-Rheims | Ps 91 |
+| Sabbatum cordis; Sabbatum delicatum | the Sabbath of the heart; a delightful Sabbath | | Ps 91 |
+| otium Sabbati; vacare laudibus Dei | the rest of the Sabbath; to be at leisure for the praises of God | vacare "to be at leisure" as Ps 45 | Ps 91 |
+| opera servilia | servile works | | Ps 91 |
+| confiteri Domino (Ps. xci, 1) | to give praise to the Lord (verse); "to confess to the Lord with the confession of praise" in the explanation | Douay-Rheims; as Ps 32 | Ps 91 |
+| cœlestes potestates | the heavenly powers | | Ps 91 |
+| ad annuntiandum (Ps. xci, 2) | to shew forth | Douay-Rheims; annuntient (v. 14) "that they may shew" | Ps 91 |
+| disciplina correptionis | the discipline of correction | | Ps 91 |
+| in decachordo psalterio (Ps. xci, 3) | upon an instrument of ten strings, upon the psaltery | Douay-Rheims; Jerome's *in decachordo et in psalterio* kept in Latin with the English in brackets | Ps 91 |
+| abundare (of particles) | to be superfluous | | Ps 91 |
+| factura tua (Ps. xci, 4) | thy doings | Douay-Rheims; "thou hast given me a delight in thy doings" | Ps 91 |
+| muscipulæ pedibus insipientium | snares to the feet of the unwise | after *Wis.* xiv, 11, Douay-Rheims | Ps 91 |
+| nimis profundæ factæ sunt cogitationes tuæ (Ps. xci, 5) | thy thoughts are exceeding deep | Douay-Rheims | Ps 91 |
+| opifex | the Maker | | Ps 91 |
+| animalcula | little animals | | Ps 91 |
+| vir insipiens / stultus (Ps. xci, 6) | the senseless man / the fool | Douay-Rheims; jumenta insipientia "the senseless beasts" | Ps 91 |
+| docta ignorantia | learned ignorance | | Ps 91 |
+| ariditas (æterna) | (everlasting) dryness | | Ps 91 |
+| exsecratio; exsecrandus | execration; to be execrated | | Ps 91 |
+| pietatis affectus | the affection of piety | | Ps 91 |
+| curvitas; rectitudinis regula | crookedness; the rule of rightness | | Ps 91 |
+| in misericordia uberi (Ps. xci, 10) | in plentiful mercy | Douay-Rheims; *in oleo uberi* (in plentiful oil) | Ps 91 |
+| vacuitas passionum | freedom from passions | | Ps 91 |
+| despexit / respexit (Ps. xci, 11) | hath looked down upon / hath looked upon | Douay-Rheims for the first | Ps 91 |
+| in insurgentibus in me malignantibus audiet auris mea (Ps. xci, 11) | my ear shall hear of the downfall of the malignant that rise up against me | Douay-Rheims; aggressio "assault" | Ps 91 |
+| laquearia | panelled ceilings | | Ps 91 |
+| clibanus gehennæ | the oven of hell fire | gehenna as Ps 6 | Ps 91 |
+| flores honestatis | the flowers of honourable life | honestas actionis "moral goodness" in the Theologia moralis | Ps 91 |
+| senecta uberi; bene patientes (Ps. xci, 14) | a fruitful old age; well treated | Douay-Rheims; *pingues* (fat), *frondentes* (leafy), *bene affectos* (in good condition) | Ps 91 |
+| proprietas sermonis | the proper use of speech | | Ps 91 |
+| rectus (Ps. xci, 15) | righteous | Douay-Rheims | Ps 91 |
