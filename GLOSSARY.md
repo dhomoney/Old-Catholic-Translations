@@ -2060,3 +2060,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | miserator et misericors, patiens (Ps. lxxxv, 14) | of compassion, and merciful, patient | Douay-Rheims, the Latin given beside the first two; longanimis "long-suffering"; gratificator "one who maketh gracious" | Ps 85 |
 | da imperium tuum puero tuo (Ps. lxxxv, 15) | give thy command to thy servant | Douay-Rheims, with a note; robur "might"; fortitudo "strength" | Ps 85 |
 | signum in bonum (Ps. lxxxv, 16) | a token for good (verse); "sign" in the explanation | Douay-Rheims, with a note | Ps 85 |
+| Filiis Core, Psalmus Cantici (title of Ps. lxxxvi) | For the sons of Core, a psalm of a canticle | Douay-Rheims | Ps 86 |
+| fundamenta ejus (Ps. lxxxvi, 1) | the foundations thereof | Douay-Rheims; *ejus* kept with "(thereof)" where he treats the pronoun | Ps 86 |
+| præter ordinem | beside the order | of a noun joined with a verb or pronoun of another gender | Ps 86 |
+| Institutiones linguæ hebraicæ | the *Institutes of the Hebrew Tongue* | Bellarmine's grammar; title in italics | Ps 86 |
+| Fundamentum fundamentorum; Pastor pastorum | the Foundation of foundations; the Shepherd of shepherds | St. Augustine | Ps 86 |
+| distinctio et interpunctio Rabbinorum | the division and pointing of the Rabbins | as the Ps 75 row | Ps 86 |
+| fundamentum primarium / secundarium | the primary / secondary foundation | Christ and Peter | Ps 86 |
+| lapis angularis; lapis fundamentalis | the corner stone; the foundation stone | summus angularis lapis "the chief corner stone" (Ephes. ii, 20) | Ps 86 |
+| Prælatus; portare et portari | Prelate; to carry and to be carried | sustentare "to bear up"; subditi "subjects" | Ps 86 |
+| Vicarius Christi generalis | the general Vicar of Christ | | Ps 86 |
+| seræ portarum (Ps. cxlvii, 13) | the bolts of thy gates | Douay-Rheims; inexpugnabilis "impregnable" | Ps 86 |
+| ostium (John x, 9); porta | the door; the gate | Douay-Rheims for the quotation | Ps 86 |
+| gloriosa dicta sunt de te (Ps. lxxxvi, 2) | glorious things are said of thee | Douay-Rheims; ex abrupto "abruptly"; encomia "praises" | Ps 86 |
+| Raab (Ps. lxxxvi, 3) | Rahab | Douay-Rheims, with a note; superbum "the proud one" (Ps. lxxxviii, 11; Isa. li, 9) | Ps 86 |
+| scientium me / scientibus me (Ps. lxxxvi, 3) | knowing me (verse); Latin kept as readings: "of them that know me" / "to them that know me" | Douay-Rheims | Ps 86 |
+| aspiratio gravis / lenis | the heavy / light aspiration | | Ps 86 |
+| alienigenæ (Ps. lxxxvi, 4) | the foreigners | Douay-Rheims; Palæstini "the Philistines"; Palæstina "Palestine" | Ps 86 |
+| more prophetico | after the prophetic manner | the past put for the future | Ps 86 |
+| nova generatio / antiqua generatio | the new generation / the old generation | renati "born again" | Ps 86 |
+| Numquid Sion dicet: Homo et homo natus est in ea (Ps. lxxxvi, 5) | Shall not Sion say: This man and that man is born in her? (verse); "Shall a man say to Sion: And a man is born in her" in the explanation | Douay-Rheims, with a note; casus dandi "the dative case" | Ps 86 |
+| adversus Praxeam | *Against Praxeas* | Tertullian | Ps 86 |
+| ab aliquo sciolo | by some smatterer | as the Ps 77 row | Ps 86 |
+| narrabit in scripturis populorum et principum (Ps. lxxxvi, 6) | shall tell in his writings of peoples and of princes (verse); "in the writings of peoples" in the explanation | Douay-Rheims, with a note; numerabit "shall number" | Ps 86 |
+| sicut lætantium omnium habitatio est in te (Ps. lxxxvi, 7) | the dwelling in thee is as it were of all rejoicing | Douay-Rheims; tripudiantium "of them that dance"; in choris "in choirs" | Ps 86 |
+| punctum in dextro / sinistro cornu litteræ | the point on the right / left horn of the letter | of שרים | Ps 86 |
