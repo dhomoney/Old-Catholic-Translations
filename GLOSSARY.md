@@ -2177,3 +2177,47 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | quod continui in sinu meo (Ps. lxxxviii, 49) | which I have held in my bosom | Douay-Rheims; portavi "have borne" | Ps 88 |
 | commutatio Christi tui (Ps. lxxxviii, 50) | the change of thy anointed | Douay-Rheims, with a note; compensatio "recompense"; commutatio in Matt. xvi, 26 "exchange" | Ps 88 |
 | Fiat, fiat (Ps. lxxxviii, 51) | So be it. So be it. | Douay-Rheims | Ps 88 |
+| Oratio Moysi hominis Dei (title of Ps. lxxxix) | A prayer of Moses the man of God | Douay-Rheims | Ps 89 |
+| refugium; habitatio (מעון) | refuge; *habitationem* (a dwelling) | | Ps 89 |
+| arx munita | a fortified citadel | | Ps 89 |
+| proprietas vocum hebraicarum | the proper force of the Hebrew words | | Ps 89 |
+| nascerentur; parturiretur | *nascerentur* (were born); *parturiretur* (was brought forth in travail) | of the mountains and the earth, Ps. lxxxix, 2 | Ps 89 |
+| orbis (habitabilis); terra inculta | the world (habitable); the earth untilled | *thebel* | Ps 89 |
+| a sæculo et usque in sæculum (Ps. lxxxix, 2) | from eternity and to eternity | Douay-Rheims, with a note; ab æterno "from everlasting" | Ps 89 |
+| in humilitatem (Ps. lxxxix, 3) | to be brought low | Douay-Rheims heading with a note; *humilitatis* (of humility) where he sets the virtue aside | Ps 89 |
+| vilitas; abjectio | vileness; abjection | | Ps 89 |
+| attenuatio | *attenuationem* (a wasting away) | of דכא | Ps 89 |
+| custodia in nocte; nocturna vigilia | a watch in the night; night watch | Douay-Rheims | Ps 89 |
+| quæ pro nihilo habentur | things that are counted nothing | Douay-Rheims; contemptibilia "things of no account" | Ps 89 |
+| inundatio; fluxus | overflowing; flowing away | of *zirmatham* | Ps 89 |
+| transeat, floreat, decidat, induret, arescat (Ps. lxxxix, 6) | Douay-Rheims futures in the heading; "pass on", "grow hard" in the comment | with a note on the subjunctives | Ps 89 |
+| virilitas | manhood | between juventus "youth" and senectus "old age" | Ps 89 |
+| furor (Ps. lxxxix, 7) | indignation (verse, Douay-Rheims); "fury" where he denies it of God | | Ps 89 |
+| perturbatio | perturbation | of passions denied of God | Ps 89 |
+| sæculum nostrum (Ps. lxxxix, 8) | our life (verse, Douay-Rheims); *sæculum nostrum* (our age) among the senses of the Hebrew | with a note | Ps 89 |
+| in illuminatione vultus tui | in the light of thy countenance | Douay-Rheims | Ps 89 |
+| occulta nostra; adolescentiam nostram; negligentias nostras | our hidden things; our youth; our negligences | senses of עלמנו | Ps 89 |
+| in idem recidunt | come to the same | | Ps 89 |
+| contrahere (vitam, tempus vitæ) | to draw in | of the shortening of human life | Ps 89 |
+| meditabuntur (Ps. lxxxix, 10) | shall be considered (heading, Douay-Rheims); "shall be exercised" in the comment | with a note | Ps 89 |
+| in potentatibus (Ps. lxxxix, 11) | in the strong (heading, Douay-Rheims); *in potentatibus* (in powers) in the comment | with a note | Ps 89 |
+| casus nominandi | nominative case | | Ps 89 |
+| complexio | bodily temper | vis et potentia complexionis; complexionis vitium "a fault of the bodily temper" | Ps 89 |
+| et amplius eorum | and what is more of them | Douay-Rheims | Ps 89 |
+| mansuetudo (Ps. lxxxix, 12) | mildness | Douay-Rheims | Ps 89 |
+| corripiemur | we shall be corrected | Douay-Rheims; erudiamur "are taught" | Ps 89 |
+| tonsio | the mowing | Hebrew of Ps. lxxxix, 12 as Bellarmine gives it | Ps 89 |
+| interpunctio | pointing | of the division of verses by the Rabbins | Ps 89 |
+| præ timore tuo | for thy fear | Douay-Rheims | Ps 89 |
+| eruditos corde in sapientia | men learned in heart, in wisdom | Douay-Rheims | Ps 89 |
+| deprecabilis esto; exorabilis | be entreated; easy to be entreated | Douay-Rheims for the first | Ps 89 |
+| usquequo / aliquando | how long / at some time | | Ps 89 |
+| modus imperandi seu deprecandi | the mood of commanding, or of entreating | | Ps 89 |
+| tempus patriæ | the time of our country | set against tempus vitæ "the time of this life" | Ps 89 |
+| Sol justitiæ | the Sun of justice | | Ps 89 |
+| sol increatus | the uncreated sun | of God | Ps 89 |
+| in opera tua (Ps. lxxxix, 18) | upon thy works | from the Latin; Douay-Rheims "their works", with a note | Ps 89 |
+| gratia præveniens et comitans | grace going before and accompanying | | Ps 89 |
+| numerus multitudinis | the plural number | | Ps 89 |
+| splendor; decor; dulcedo | brightness; comeliness; sweetness | of נעם, Ps. lxxxix, 19 | Ps 89 |
+| stabilire | to establish | of כוננה | Ps 89 |
