@@ -1984,3 +1984,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | solutio captivitatis | the release from the captivity | | Controversiae, De verbo Dei I, 7 |
 | argumenta diluere | to dissolve the arguments | tergiversatio "evasion" | Controversiae, De verbo Dei I, 7 |
 | auctoritas maxima atque antiquissima | authority very great and of the highest account | | Controversiae, De verbo Dei I, 7 |
+| In finem pro torcularibus, filiis Core, Psalmus (title of Ps. lxxxiii) | Unto the end, for the winepresses, a psalm for the sons of Core | Douay-Rheims; Coritæ "the Corites" | Ps 83 |
+| humiliter exponere | to expound meanly | of a sense too low | Ps 83 |
+| Ecclesia peregrinans | the Church on her pilgrimage | vir pius peregrinans "a godly man on pilgrimage"; patria "the country" (Ps 41 row) | Ps 83 |
+| quam dilecta tabernacula tua (Ps. lxxxiii, 1) | how lovely are thy tabernacles | Douay-Rheims; mansiones "mansions" | Ps 83 |
+| Domine virtutum (Ps. lxxxiii, 1, 4, 8, 13) | O Lord of hosts | Douay-Rheims, with a note; exercituum "of armies"; rows Ps 23, Ps 47 | Ps 83 |
+| concupiscit, et deficit anima mea (Ps. lxxxiii, 1) | my soul longeth and fainteth | Douay-Rheims; languere "to languish"; deliquium pati "to suffer a swoon" | Ps 83 |
+| exultaverunt (Ps. lxxxiii, 2) | have rejoiced | Douay-Rheims; jubilaverunt "have shouted for joy"; jubilatio "jubilation" | Ps 83 |
+| propriissime vivit | liveth most properly | principium motus "principle of motion"; res inanimæ "things without life" | Ps 83 |
+| passer; turtur (Ps. lxxxiii, 3) | the sparrow; the turtle | Douay-Rheims; nidulus "little nest"; pulli "young ones"; hirundo "swallow"; turtur viduus "a widowed turtle" | Ps 83 |
+| aucupes | fowlers | | Ps 83 |
+| ascensiones in corde suo disposuit (Ps. lxxxiii, 6) | in his heart he hath disposed to ascend by steps (verse); "he hath disposed ascensions in his heart" in the explanation | Douay-Rheims, with a note; gradus "steps"; altæ semitæ "high paths" | Ps 83 |
+| in valle lacrymarum, in loco quem posuit (Ps. lxxxiii, 6) | in the vale of tears, in the place which he hath set | Douay-Rheims; convallis lacrymarum "the valley of tears"; convallis plorationum "the valley of weepings"; meta "goal" | Ps 83 |
+| si non in re, saltem in spe | if not in possession, at least in hope | as the Ps 22 row | Ps 83 |
+| suo / ejus | *suo* (his own) / *ejus* (his) | the Latin kept where he compares the two pronouns | Ps 83 |
+| constructiones grammaticales | the grammatical constructions | Interpres latinus "the Latin Interpreter" | Ps 83 |
+| benedictionem dabit legislator (Ps. lxxxiii, 7) | the lawgiver shall give a blessing | Douay-Rheims; amicietur Doctor "the Teacher shall be clothed"; doctor "teacher" | Ps 83 |
+| de virtute in virtutem (Ps. lxxxiii, 7) | from virtue to virtue | Douay-Rheims; virtus here robur et potentia "strength and power"; vis et robur "force and strength"; "power" with the Latin in v. 8 | Ps 83 |
+| sententia propria / metaphorica | the proper sentence / the metaphorical | | Ps 83 |
+| participatione dii | gods by participation | | Ps 83 |
+| protector noster aspice (Ps. lxxxiii, 9) | behold, O God our protector | Douay-Rheims; clypeus "shield"; respice "look on" | Ps 83 |
+| merita prævisa (passionis Christi) | the foreseen merits | | Ps 83 |
+| abjectus esse (Ps. lxxxiii, 11) | to be an abject | Douay-Rheims; sedere ad januam more janitoris "to sit at the door after the manner of a doorkeeper"; limen "threshold" | Ps 83 |
+| tentoria | tents | set against stabilis mansio "a stable mansion" | Ps 83 |
+| per fidem / per speciem | by faith / by sight | II Cor. v, 7 (Douay-Rheims) | Ps 83 |
+| De Liber. arbit. | *Of Free Will* | St. Augustine | Ps 83 |
