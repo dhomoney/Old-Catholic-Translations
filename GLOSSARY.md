@@ -2009,3 +2009,29 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tentoria | tents | set against stabilis mansio "a stable mansion" | Ps 83 |
 | per fidem / per speciem | by faith / by sight | II Cor. v, 7 (Douay-Rheims) | Ps 83 |
 | De Liber. arbit. | *Of Free Will* | St. Augustine | Ps 83 |
+| In finem, filiis Core, Psalmus (title of Ps. lxxxiv) | Unto the end, for the sons of Core, a psalm | Douay-Rheims | Ps 84 |
+| benedixisti terram tuam (Ps. lxxxiv, 1) | thou hast blessed thy land | Douay-Rheims; "our land" v. 10, "our earth" v. 13, as the Douay-Rheims in each | Ps 84 |
+| avertisti captivitatem Jacob (Ps. lxxxiv, 1) | thou hast turned away the captivity of Jacob | Douay-Rheims; reduxisti "thou hast brought back"; dissolvere "to dissolve" | Ps 84 |
+| bene tibi placuisti in; bene voluisti (terræ tuæ) | thou hast been well pleased in; thou hast willed well to | of the Hebrew and of εὐδόκησας; εὐδοκία kept in Greek | Ps 84 |
+| prima causa / ultimus effectus (liberationis) | the first cause / the last effect | | Ps 84 |
+| remisisti; operuisti (Ps. lxxxiv, 2) | thou hast forgiven; thou hast covered | Douay-Rheims; condonare "to pardon"; delere "to blot out"; remissio "forgiveness" | Ps 84 |
+| quasi emplastro curante | as with a plaster that cureth | velo occultante "with a veil that hideth" | Ps 84 |
+| mitigasti omnem iram tuam; ab ira indignationis tuæ (Ps. lxxxiv, 3) | thou hast mitigated all thy anger; from the wrath of thy indignation | Douay-Rheims; ira furoris "the wrath of thy rage" | Ps 84 |
+| placatio Dei; placatus | the appeasing of God; appeased | as the Ps 48 row | Ps 84 |
+| justitia punitiva | punitive justice | | Ps 84 |
+| converte nos, Deus salutaris noster; averte iram (Ps. lxxxiv, 4) | convert us, O God our saviour; turn off thy anger | Douay-Rheims | Ps 84 |
+| gratia præveniens; prævenire | preventing grace; to prevent | | Ps 84 |
+| extendes iram tuam (Ps. lxxxiv, 5) | wilt thou extend thy wrath | Douay-Rheims; ira elsewhere in this Psalm "anger" | Ps 84 |
+| Deus, tu conversus vivificabis nos (Ps. lxxxiv, 6) | Thou wilt turn, O God, and bring us to life (verse); "O God, thou being turned ... wilt bring us to life" in the explanation | Douay-Rheims, with a note; convertens "turning"; vivificatio "the bringing to life" | Ps 84 |
+| salutare tuum da nobis (Ps. lxxxiv, 7) | grant us thy salvation | Douay-Rheims; salus "salvation"; Salvator "Saviour" | Ps 84 |
+| benignitas et humanitas (Tit. iii, 4) | the goodness and kindness | Douay-Rheims | Ps 84 |
+| loquatur in me (Ps. lxxxiv, 8) | will speak in me | Douay-Rheims; locutio interior "inward speaking"; "in Osee" kept at Osee i, 2 (note) | Ps 84 |
+| annuntiatio (pacis) | the declaring | annuntiare "to declare", as the Ps 74 row | Ps 84 |
+| visio pacis | the vision of peace | of Jerusalem | Ps 84 |
+| qui convertuntur ad cor (Ps. lxxxiv, 9) | them that are converted to the heart | Douay-Rheims; redire ad cor "to come back to the heart"; convertere cor "to turn the heart"; ad stultitiam "to folly" | Ps 84 |
+| imago / exemplar | the image / the exemplar | of the rational soul and God | Ps 84 |
+| verumtamen prope timentes eum salutare ipsius (Ps. lxxxiv, 10) | surely his salvation is near to them that fear him | Douay-Rheims; timor reverentiæ et pietatis "the fear of reverence and piety" | Ps 84 |
+| obviaverunt sibi; osculatæ sunt (Ps. lxxxiv, 11) | have met each other; have kissed | Douay-Rheims; fidelitas "faithfulness" | Ps 84 |
+| orta est; prospexit (Ps. lxxxiv, 12) | is sprung; hath looked down | Douay-Rheims | Ps 84 |
+| dabit benignitatem (Ps. lxxxiv, 13) | will give goodness | Douay-Rheims; dabit fructum suum "shall yield her fruit" | Ps 84 |
+| ponet in via gressus suos (Ps. lxxxiv, 14) | shall set his steps in the way | Douay-Rheims; peregrinatio "pilgrimage"; patria "country" (Ps 41 row) | Ps 84 |
