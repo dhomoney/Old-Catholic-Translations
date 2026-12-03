@@ -2085,3 +2085,34 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | narrabit in scripturis populorum et principum (Ps. lxxxvi, 6) | shall tell in his writings of peoples and of princes (verse); "in the writings of peoples" in the explanation | Douay-Rheims, with a note; numerabit "shall number" | Ps 86 |
 | sicut lætantium omnium habitatio est in te (Ps. lxxxvi, 7) | the dwelling in thee is as it were of all rejoicing | Douay-Rheims; tripudiantium "of them that dance"; in choris "in choirs" | Ps 86 |
 | punctum in dextro / sinistro cornu litteræ | the point on the right / left horn of the letter | of שרים | Ps 86 |
+| Canticum Psalmi filiis Core, in finem pro Maheleth, ad respondendum, intellectus Eman Ezraitæ (title of Ps. lxxxvii) | A canticle of a psalm for the sons of Core: unto the end, for Maheleth, to answer, understanding of Eman the Ezrahite | Douay-Rheims; comma after "to answer" since he treats the phrases apart | Ps 87 |
+| pro Maheleth; per chorum; ad præcinendum | for Maheleth; *per chorum* (by the choir); *ad præcinendum* (to lead the singing) | St. Jerome's renderings kept in Latin with English in brackets | Ps 87 |
+| Eman Ezraita | Eman the Ezrahite | Douay-Rheims title; "Hemam" in 1 Par. vi is not used | Ps 87 |
+| Deus salutis meæ | the God of my salvation | Douay-Rheims | Ps 87 |
+| orator (of a prayer admitted to God's presence) | ambassador | not "orator" | Ps 87 |
+| ad precem meam | to my petition | Douay-Rheims; *oratio* stays "prayer" | Ps 87 |
+| lacus (Ps. lxxxvii, 4. 6) | the pit; the lower pit | Douay-Rheims | Ps 87 |
+| inter mortuos liber | free among the dead | Douay-Rheims | Ps 87 |
+| morti addicti | those made over to death | | Ps 87 |
+| vulnerati (Ps. lxxxvii, 5) | the slain | Douay-Rheims; note gives "the wounded"; *vulneribus occisi* "slain by wounds" | Ps 87 |
+| in rerum natura | in the nature of things | | Ps 87 |
+| limbus | limbo | "The lower place is limbo" | Ps 87 |
+| in tenebrosis, et in umbra mortis | in the dark places, and in the shadow of death | Douay-Rheims | Ps 87 |
+| confirmatus est furor tuus | Thy wrath is strong (heading); "is made strong" in the comment | Douay-Rheims heading with a note; *furor* "wrath" | Ps 87 |
+| fluctus pœnalis | wave of punishment | | Ps 87 |
+| noti (Ps. lxxxvii, 8. 19) | acquaintance | Douay-Rheims; *notos* kept in italics where he weighs the word | Ps 87 |
+| posuerunt me abominationem sibi | they have set me an abomination to themselves | Douay-Rheims | Ps 87 |
+| juramentum execratorium | an oath of cursing | of St. Peter's denial | Ps 87 |
+| sacramentum Dominicæ passionis | the mystery of the Lord's passion | *sacramentum* as mystery here | Ps 87 |
+| deprecari mortem | to pray to be spared death | not "pray for" | Ps 87 |
+| præ inopia | through poverty | Douay-Rheims; "through poverty" of moisture | Ps 87 |
+| præscientia et prædefinitio | foreknowledge and foreordaining | | Ps 87 |
+| dies naturalis | the natural day | day and night together | Ps 87 |
+| in perditione | in destruction | Douay-Rheims | Ps 87 |
+| in terra oblivionis | in the land of forgetfulness | Douay-Rheims | Ps 87 |
+| gigantes; rephaim; ropheim | giants; *rephaim*; *ropheim* | transliterations as he gives them | Ps 87 |
+| oratio mea præveniet te | my prayer shall prevent thee | Douay-Rheims | Ps 87 |
+| absolute velle; absolute petere | to will absolutely; to ask absolutely | | Ps 87 |
+| a pueritia; ab infantia | from my childhood; from my infancy | | Ps 87 |
+| iræ tuæ (Ps. lxxxvii, 17) | Thy wrath | Douay-Rheims singular, with a note on the plural | Ps 87 |
+| a miseria (Ps. lxxxvii, 19) | because of misery (heading); "from misery" in the comment | Douay-Rheims heading with a note | Ps 87 |
