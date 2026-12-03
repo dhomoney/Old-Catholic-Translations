@@ -1946,3 +1946,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | mediante consensu populi | by means of the consent of the people | immediate "immediately"; jure naturæ "by the law of nature" | Ps 81 |
 | angeli apostatici | the apostate angels | | Ps 81 |
 | hæreditabis in omnibus gentibus (Ps. lxxxi, 8) | thou shalt inherit among all the nations | Douay-Rheims; hæres universorum "heir of all things" | Ps 81 |
+| Recentiores | the more recent writers | | Ps 82 |
+| Mahumetani | the Mahometans | Agareni "Agarens", Ismaelitæ "Ismahelites" (Douay-Rheims) | Ps 82 |
+| ne taceas, neque compescaris (Ps. lxxxii, 1) | hold not thy peace, neither be thou still | Douay-Rheims, with a note; se compescere "to restrain oneself"; dissimulare "to forbear"; quiescere "to be at rest"; silere "to be silent" | Ps 82 |
+| sonuerunt (Ps. lxxxii, 2) | have made a noise | Douay-Rheims; tumultuati sunt "have made a tumult"; sonitus inconditus "disordered noise" | Ps 82 |
+| malignaverunt consilium (Ps. lxxxii, 3) | have taken a malicious counsel | Douay-Rheims; malignum "malignant"; malitiosum et astutum "malicious and crafty" | Ps 82 |
+| cogitaverunt (Ps. lxxxii, 3, 5) | have consulted (v. 3); have contrived (v. 5) | Douay-Rheims; excogitaverunt "have devised"; consultaverunt "have consulted" | Ps 82 |
+| absconditi Dei | the hidden ones of God | abscondita "hidden things"; arcana "secrets" | Ps 82 |
+| in typo et figura | in type and figure | utcumque "in some sort" | Ps 82 |
+| castra Sanctorum | the camp of the Saints | Apoc. xx, 8 (Douay-Rheims) | Ps 82 |
+| disperdamus eos de gente (Ps. lxxxii, 4) | let us destroy them, so that they be not a nation (verse); "destroy them from the nation" in the explanation | Douay-Rheims, with a note | Ps 82 |
+| testamentum disposuerunt (Ps. lxxxii, 5) | they have made a covenant | Douay-Rheims, with a note; pactum "pact"; fœdus "league" | Ps 82 |
+| unanimiter simul (Ps. lxxxii, 5) | with one consent ... together | Douay-Rheims; uno animo "with one mind" | Ps 82 |
+| alienigenæ (Ps. lxxxii, 6) | the Philistines (verse); "the foreigners" in the explanation | Douay-Rheims, with a note; as the Ps 59 row | Ps 82 |
+| Assur (Ps. lxxxii, 7) | the Assyrian (verse); Assur in the explanation | Douay-Rheims | Ps 82 |
+| emporium nobilissimum | a most noble mart | of Tyre | Ps 82 |
+| per modum imprecationis | by way of imprecation | exterminium "extermination" | Ps 82 |
+| torrens Cisson | the brook of Cisson | Douay-Rheims; princeps militiæ "general of the army" (Judges iv, 2) | Ps 82 |
+| hæreditate possideamus sanctuarium Dei (Ps. lxxxii, 11) | let us possess the sanctuary of God for an inheritance | Douay-Rheims; habitacula "dwellings" | Ps 82 |
+| rota; stipula (Ps. lxxxii, 12) | a wheel; stubble | Douay-Rheims; instabilitas "instability" | Ps 82 |
+| in tempestate tua; in ira tua (Ps. lxxxii, 14) | with thy tempest; in thy wrath | Douay-Rheims; turbo "whirlwind" | Ps 82 |
+| ignominia (Ps. lxxxii, 15) | shame | Douay-Rheims; confusio "confusion"; verecundati "abashed"; pudefacti "put to shame" | Ps 82 |
+| per flagella erudiendi | to be taught by scourges | | Ps 82 |
