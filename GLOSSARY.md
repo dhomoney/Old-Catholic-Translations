@@ -2116,3 +2116,64 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | a pueritia; ab infantia | from my childhood; from my infancy | | Ps 87 |
 | iræ tuæ (Ps. lxxxvii, 17) | Thy wrath | Douay-Rheims singular, with a note on the plural | Ps 87 |
 | a miseria (Ps. lxxxvii, 19) | because of misery (heading); "from misery" in the comment | Douay-Rheims heading with a note | Ps 87 |
+| Intellectus Ethan Ezraitæ (Ps. lxxxviii, title) | Understanding of Ethan the Ezrahite | Ethan Israelitæ "of Ethan the Israelite" | Ps 88 |
+| misericordiæ David fideles (Isa. lv, 3) | the faithful mercies of David | Douay-Rheims | Ps 88 |
+| annuntiabo veritatem tuam in ore meo (Ps. lxxxviii, 2) | I will shew forth thy truth with my mouth | Douay-Rheims; veritas explained as fidelitas "faithfulness", veracitas "truthfulness" | Ps 88 |
+| misericordia ædificabitur; præparabitur veritas tua (Ps. lxxxviii, 3) | mercy shall be built up; thy truth shall be prepared | Douay-Rheims; firmabitur "shall be made firm", fundabitur "shall be founded" | Ps 88 |
+| litterula | little letter | of the Hebrew | Ps 88 |
+| distinctio et lectio communis vulgatæ editionis | the pointing and common reading of the Vulgate edition | | Ps 88 |
+| Disposui testamentum electis meis (Ps. lxxxviii, 4) | I have made a covenant with my elect | Douay-Rheims, with a note; beside the Latin "I have disposed a testament"; pepigi pactum "I have struck a pact"; percussi fœdus "I have struck a league"; rows Ps 49, Ps 82 | Ps 88 |
+| præparabo semen tuum; ædificabo sedem tuam (Ps. lxxxviii, 4, 5) | Thy seed will I settle; I will build up thy throne | Douay-Rheims, with a note | Ps 88 |
+| ædificare domum (hebraica phrasi) | to build a house (in the Hebrew phrase) | that is, to multiply offspring | Ps 88 |
+| hallucinari | to be deluded | of the Jews' hope of a temporal Messias | Ps 88 |
+| confitebuntur cœli mirabilia tua (Ps. lxxxviii, 6) | the heavens shall confess thy wonders | Douay-Rheims; etenim "and", with a note | Ps 88 |
+| particula rationalis / conjunctiva | a causal particle / a joining particle | of *etenim* | Ps 88 |
+| in consilio sanctorum (Ps. lxxxviii, 8) | in the assembly of the saints (verse); "in the council of the Saints" in the comment | Douay-Rheims heading with a note; secretum consilium "secret council", consilia "counsels" | Ps 88 |
+| superni Senatores | the Senators on high | of the Angels | Ps 88 |
+| Domine, Deus virtutum (Ps. lxxxviii, 9) | O Lord God of hosts | Douay-Rheims; exercituum "of armies"; rows Ps 23, Ps 79 | Ps 88 |
+| absolute potens | absolutely mighty | potentia "power", "might" | Ps 88 |
+| cingulum / cinctorium (Isa. xi, 5) | girdle / girdle | Douay-Rheims | Ps 88 |
+| potestati maris; motum fluctuum mitigas (Ps. lxxxviii, 10) | the power of the sea; appeasest the motion of the waves | Douay-Rheims; elatio "lifting up", "swelling" | Ps 88 |
+| sicut vulneratum superbum (Ps. lxxxviii, 11) | the proud one, as one that is slain | Douay-Rheims, with a note; "wounded" in the comment | Ps 88 |
+| orbis terrarum / orbis terræ; plenitudo ejus (Ps. lxxxviii, 12) | the world; the fulness thereof | Douay-Rheims | Ps 88 |
+| Aquilo / Auster / Oriens / Occidens | the North / the South / the East / the West | mare Oceanum "the Ocean sea" | Ps 88 |
+| Tuum brachium cum potentia (Ps. lxxxviii, 13) | Thy arm is with might | Douay-Rheims; exultabunt "shall rejoice" | Ps 88 |
+| præparatio sedis tuæ (Ps. lxxxviii, 14) | the preparation of thy throne | Douay-Rheims; solium, thronus "throne" | Ps 88 |
+| causidici | advocates | | Ps 88 |
+| qui scit jubilationem (Ps. lxxxviii, 15) | that knoweth jubilation | Douay-Rheims; jubilare "to shout for joy"; jubilus cordis "the jubilation of the heart" | Ps 88 |
+| in lumine vultus tui (Ps. lxxxviii, 16) | in the light of thy countenance | Douay-Rheims | Ps 88 |
+| gloria virtutis eorum; in beneplacito tuo; cornu nostrum (Ps. lxxxviii, 17) | the glory of their strength; in thy good pleasure; our horn | Douay-Rheims; bona voluntas "good will" | Ps 88 |
+| Domini est assumptio nostra (Ps. lxxxviii, 18) | our protection is of the Lord (verse); "our taking up is of the Lord" in the comment | Douay-Rheims heading with a note; assumere "to take up"; populus peculiaris "peculiar people" | Ps 88 |
+| Sanctus Israelis | the Holy One of Israel | verse: "the holy one of Israel" (Douay-Rheims) | Ps 88 |
+| posui adjutorium in potente (Ps. lxxxviii, 19) | I have laid help upon one that is mighty | Douay-Rheims; electum de plebe mea "one chosen out of my people" | Ps 88 |
+| sexta editio / communis editio | the sixth edition / the common edition | of the Greek versions, from St. Jerome to Sunia and Fretela | Ps 88 |
+| nihil proficiet inimicus in eo; non apponet nocere ei (Ps. lxxxviii, 22) | the enemy shall have no advantage over him; nor have power to hurt him | Douay-Rheims; circumvenire "to overreach" | Ps 88 |
+| concidam a facie ipsius (Ps. lxxxviii, 23) | I will cut down before his face | Douay-Rheims | Ps 88 |
+| unio hypostatica; hypostatice unitus | the hypostatic union; hypostatically united | | Ps 88 |
+| ponam in mari manum ejus (Ps. lxxxviii, 25) | I will set his hand in the sea | Douay-Rheims; meditullium "the midmost part"; gentilitas "the Gentile world" | Ps 88 |
+| invocabit me; susceptor salutis meæ (Ps. lxxxviii, 26) | He shall cry out to me; the support of my salvation | Douay-Rheims, with a note; invocare in the comment "to call upon"; suscepisti custodiendam "thou hast taken up to keep" | Ps 88 |
+| unigenitus / primogenitus | the only-begotten / the firstborn | primogenitus mortuorum "the first begotten of the dead" (Apoc. i, 5, Douay-Rheims) | Ps 88 |
+| excelsus / altissimus | high / most High | of the Hebrew name עליון | Ps 88 |
+| in sæculum sæculi (Ps. lxxxviii, 29) | for evermore | Douay-Rheims of the verse; Ps. cxlviii, 6 "for ever, and for ages of ages" | Ps 88 |
+| lex judicialis, cæremonialis, moralis | the judicial, the ceremonial, the moral law | | Ps 88 |
+| neque nocebo in veritate mea (Ps. lxxxviii, 33) | nor will I suffer my truth to fail | Douay-Rheims, with a note; nocere "to hurt" in the comment | Ps 88 |
+| non dispergam ab eo (Ps. lxxxviii, 33) | I will not take away from him | Douay-Rheims | Ps 88 |
+| irritum facere | to make void | | Ps 88 |
+| in sancto meo; si David mentiar (Ps. lxxxviii, 35) | by my holiness; I will not lie unto David | Douay-Rheims, with a note; the Latin kept in the comment with "in my holy", "if I lie unto David" | Ps 88 |
+| juramentum execratorium | an oath of imprecation | | Ps 88 |
+| arcus cœlestis / Iris | the bow of heaven / the Rainbow | | Ps 88 |
+| luna perfecta / luna plena | the moon perfect (Douay-Rheims) / the full moon | | Ps 88 |
+| illustris et perspicua (of the Church) | illustrious and manifest | | Ps 88 |
+| distulisti Christum tuum (Ps. lxxxviii, 37) | thou hast been angry with thy anointed (heading, Douay-Rheims); "thou hast put off thy anointed" in the comment | with a note; differre "to put off"; elongare "to remove far" | Ps 88 |
+| evertisti testamentum (Ps. lxxxviii, 38) | thou hast overthrown the covenant | Douay-Rheims; retractare pactum "to recall the pact" | Ps 88 |
+| sanctuarium / sanctificatio / sanctitas | sanctuary / sanctification / holiness | of ἁγίασμα; diadema "diadem" | Ps 88 |
+| sepes; maceriæ | hedges; walls | Ps. lxxxviii, 39 | Ps 88 |
+| firmamentum ejus formidinem (Ps. lxxxviii, 39) | his strength fear | Douay-Rheims, with a note; munitio "defence" | Ps 88 |
+| exaltasti dexteram deprimentium eum (Ps. lxxxviii, 41) | thou hast set up the right hand of them that oppress him | Douay-Rheims, with a note | Ps 88 |
+| destruxisti eum ab emundatione (Ps. lxxxviii, 43) | thou hast made his purification to cease | Douay-Rheims, with a note; emundatio in the comment "cleansing"; munditia "cleanness"; nitor "brightness"; cultus regius "the royal apparel" | Ps 88 |
+| minorasti dies temporis ejus (Ps. lxxxviii, 44) | thou hast shortened the days of his time | Douay-Rheims; adolescentia "youth"; sæcula "ages" | Ps 88 |
+| substantia (Ps. lxxxviii, 46) | substance | Douay-Rheims; subsistentia "subsistence"; ærumnosus "full of hardship" | Ps 88 |
+| de manu inferi (Ps. lxxxviii, 47) | from the hand of hell | Douay-Rheims; ad inferos "to hell" | Ps 88 |
+| quod continui in sinu meo (Ps. lxxxviii, 49) | which I have held in my bosom | Douay-Rheims; portavi "have borne" | Ps 88 |
+| commutatio Christi tui (Ps. lxxxviii, 50) | the change of thy anointed | Douay-Rheims, with a note; compensatio "recompense"; commutatio in Matt. xvi, 26 "exchange" | Ps 88 |
+| Fiat, fiat (Ps. lxxxviii, 51) | So be it. So be it. | Douay-Rheims | Ps 88 |
