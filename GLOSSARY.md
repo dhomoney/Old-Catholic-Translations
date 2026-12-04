@@ -2390,3 +2390,23 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sedes iniquitatis; fingere laborem in præcepto (Ps. xciii, 20) | the seat of iniquity; to frame labour in commandment | Douay-Rheims; thronus "throne"; præceptum "precept" in St. Augustine's exposition, set against mandatum "command" | Ps 93 |
 | captare in animam (Ps. xciii, 21) | to hunt after the soul | Douay-Rheims; venari "to hunt"; insidiari "to lie in wait" | Ps 93 |
 | adjutorium spei; fundamentum spei | the help of hope; the foundation of hope | | Ps 93 |
+| canticum novum (Ps. xcv, 1) | a new canticle | Douay-Rheims | Ps 95 |
+| annuntiate (Ps. xcv, 2 and 3) | shew forth (verse 2); declare (verse 3) | Douay-Rheims, with a note; bonum nuntium afferte, bene nuntiate "bring good tidings"; evangelizate "preach the gospel" | Ps 95 |
+| terribilis super omnes deos (Ps. xcv, 4) | to be feared above all gods (verse); "terrible" in the comment | Douay-Rheims, with a note | Ps 95 |
+| dii gentium dæmonia (Ps. xcv, 5) | the gods of the Gentiles are devils | Douay-Rheims; sculptilia "graven things" | Ps 95 |
+| deiculi; deastri | little gods; sorry gods | of the Hebrew *elilim* | Ps 95 |
+| mancipia | bondslaves | set beside servi "servants" | Ps 95 |
+| confessio et pulchritudo (Ps. xcv, 6) | praise and beauty (verse) | Douay-Rheims, with a note; confessio laudis "the confession of praise"; decor "comeliness" | Ps 95 |
+| sanctimonia et magnificentia in sanctificatione ejus (Ps. xcv, 6) | holiness and majesty in his sanctuary (verse) | Douay-Rheims, with a note; magnificentia "magnificence" and sanctificatio "sanctification" in the comment | Ps 95 |
+| patriæ gentium (Ps. xcv, 7) | kindreds of the Gentiles | Douay-Rheims, with a note; familiæ "families" | Ps 95 |
+| tollite hostias (Ps. xcv, 8) | bring up sacrifices | Douay-Rheims; spirituales hostiæ "spiritual sacrifices"; victimæ "victims" | Ps 95 |
+| hostia incruenta | an unbloody sacrifice | of the Hebrew *minchah* | Ps 95 |
+| decor sanctitatis | the beauty of holiness | of the Hebrew for atrium sanctum "holy court" | Ps 95 |
+| commoveatur a facie ejus (Ps. xcv, 9) | let (all the earth) be moved at his presence | Douay-Rheims; paveat "let it fear" | Ps 95 |
+| regnavit a ligno | hath reigned from the wood | St. Augustine's reading | Ps 95 |
+| regnum auspicari | to enter upon his kingdom | | Ps 95 |
+| correxit orbem terræ (Ps. xcv, 10) | he hath corrected the world | Douay-Rheims, with a note; stabilire, firmare, dirigere "to establish, to make firm, to direct"; nutare "to totter" | Ps 95 |
+| in æquitate (Ps. xcv, 10 and 13) | with justice (verse), Latin beside it at verse 13 | Douay-Rheims, with a note; æquitas as a Latin word "equity" | Ps 95 |
+| ligna sylvarum (Ps. xcv, 12) | the trees of the woods | Douay-Rheims | Ps 95 |
+| judicium novissimum | the last judgment | | Ps 95 |
+| torpor | sluggishness | | Ps 95 |
