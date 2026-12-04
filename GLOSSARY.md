@@ -2683,3 +2683,45 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in protectionem (Ps. civ, 38); coturnix (v. 39); dirupit petram (v. 40) | for their protection; the quail; he opened the rock | Douay-Rheims; *in tentorium* (for a tent); columna nubis "pillar of a cloud" | Ps 104 |
 | puerum suum (Ps. civ, 41) | his servant (verse); *puer* (child) beside it in the comment | Douay-Rheims | Ps 104 |
 | justificationes; legem requirere (Ps. civ, 44) | justifications; to seek after the law | Douay-Rheims; tributum "tribute"; cæremoniæ et judicia "ceremonies and judgments" | Ps 104 |
+| magnificatus es vehementer (Ps. ciii, 1) | thou art exceedingly great | Douay-Rheims, with a note; magnificari of God "to be magnified" | Ps 103 |
+| confessionem et decorem induisti (Ps. ciii, 2) | thou hast put on praise and beauty | Douay-Rheims, with a note; confessio laudis "the confession of praise"; decor "comeliness" | Ps 103 |
+| extendens cœlum sicut pellem (Ps. ciii, 3) | who stretchest out the heaven like a pavilion | Douay-Rheims, with a note; tentorium ex pellibus "a tent made of skins" | Ps 103 |
+| superiora ejus (Ps. ciii, 3) | the higher rooms thereof | Douay-Rheims; superior pars cœli "the higher part of the heaven"; de superioribus suis (v. 14) "from thy upper rooms" | Ps 103 |
+| cœlum æthereum | the ethereal heaven | cœlum aereum "the airy heaven" (row Ps 49) | Ps 103 |
+| extensio; expansio (of רקיע) | a stretching out; a spreading out | Latin kept beside | Ps 103 |
+| epistola ad Suniam et Fretellam | the Epistle *to Sunia and Fretela* | as the Ps 88 row | Ps 103 |
+| editio latina Vulgata | the Latin Vulgate edition | | Ps 103 |
+| ascensum tuum (Ps. ciii, 4) | thy chariot | Douay-Rheims, with a note; ascensus "ascent", currus "chariot" beside the Latin | Ps 103 |
+| more poetico | after the manner of poets | more humano "after the manner of men" | Ps 103 |
+| nutus (Dei) | beck | ejus nutu "at his beck" | Ps 103 |
+| ignem urentem (Ps. ciii, 5) | a burning fire | Douay-Rheims; fulgura "lightnings", fulmina "thunderbolts"; efficacitas "efficacy" | Ps 103 |
+| super stabilitatem suam (Ps. ciii, 6) | upon its own bases | Douay-Rheims, with a note; stabilitas "stability" in the comment | Ps 103 |
+| abyssus; amictus (Ps. ciii, 7) | the deep; clothing | Douay-Rheims; profunditas aquarum "the depth of the waters" | Ps 103 |
+| condensatio aquarum; vapores aquei | the thickening of the waters; watery vapours | | Ps 103 |
+| futurum; præteritum imperfectum | the future; the past imperfect | continuatio "continuance" | Ps 103 |
+| terminus (Ps. ciii, 10) | bound | Douay-Rheims | Ps 103 |
+| montes (Ps. ciii, 11, 14, 19) | hills (verse) | Douay-Rheims; "mountains" in the comment and in vv. 7, 9, 33 | Ps 103 |
+| onagri exspectabunt in siti sua (Ps. ciii, 12) | the wild asses shall expect in their thirst | Douay-Rheims; asini silvestres "asses of the woods"; siticulosus "thirsty" | Ps 103 |
+| cum puncto in sinistro / dextro cornu | with the point on the left / right horn | of the Hebrew letter shin | Ps 103 |
+| satiabitur terra; saturabuntur ligna (Ps. ciii, 14, 18) | the earth shall be filled; the trees shall be filled | Douay-Rheims | Ps 103 |
+| herba servituti hominum (Ps. ciii, 15) | herb for the service of men | Douay-Rheims; fænum "grass"; fruges "corn" or "fruits"; legumina "pulse"; olera "potherbs" | Ps 103 |
+| exhilaret faciem in oleo (Ps. ciii, 17) | make the face cheerful with oil | Douay-Rheims; lætificet "cheer", confirmet "strengthen" | Ps 103 |
+| parens vere pius | a parent truly tender | as pia mater, row Ps 34 | Ps 103 |
+| crapula et ebrietas; irritamenta gulæ | surfeiting and drunkenness; provocations of gluttony | supervacaneæ deliciæ "superfluous delicacies" | Ps 103 |
+| ligna campi; ligna Domini (Ps. ciii, 18) | the trees of the field; the trees of the Lord | Douay-Rheims; arbores silvestres "the trees of the woods" | Ps 103 |
+| herodii domus dux est eorum (Ps. ciii, 19) | the highest of them is the house of the heron | Douay-Rheims, with a note; milvus "kite", fulica "coot", ardea "heron", ciconia "stork"; abietes "fir trees" | Ps 103 |
+| herinacii (Ps. ciii, 19) | irchins | Douay-Rheims; hericius "hedgehog"; lepores "hares"; cervi "harts" | Ps 103 |
+| in tempora (Ps. ciii, 20) | for seasons | Douay-Rheims; in tempore "in season"; tempora opportuna "fit times" | Ps 103 |
+| operatio (Ps. ciii, 24) | labour | Douay-Rheims; labor "toil", servitus "service" beside it | Ps 103 |
+| ex raptu vivere; rapinæ; insidiæ | to live by ravin; robberies; ambushes | fures et latrones "thieves and robbers" | Ps 103 |
+| quam magnificata sunt opera tua; possessione tua (Ps. ciii, 25) | how great are thy works; with thy riches | Douay-Rheims, with notes; "the possession of God" in the comment | Ps 103 |
+| artificium auctoris naturæ | the workmanship of the author of nature | Galen, *De Partibus* "*Of the Parts*" | Ps 103 |
+| spatiosum manibus (Ps. ciii, 26) | which stretcheth wide its arms | Douay-Rheims, with a note; Latin kept with "wide in hands" where the words are discussed | Ps 103 |
+| reptilia; animalia pusilla cum magnis (Ps. ciii, 26, 27) | creeping things; creatures little and great | Douay-Rheims; aquatilia "the creatures of the waters" | Ps 103 |
+| draco iste, quem formasti ad illudendum ei (Ps. ciii, 28) | this sea dragon which thou hast formed to play therein | Douay-Rheims, with a note; illudere ei "to make sport of him"; ludere in eo "to play in it"; cete grandia, balænæ "the great whales" | Ps 103 |
+| a Nostris (exponitur) | by our own writers | set against the Rabbins | Ps 103 |
+| implebuntur bonitate (Ps. ciii, 29) | they shall be filled with good | Douay-Rheims, with a note; bonitas "goodness"; probitas "uprightness"; utilitas "usefulness", benignitas "kindness" | Ps 103 |
+| auferes spiritum eorum (Ps. ciii, 30) | thou shalt take away their breath | Douay-Rheims; spiritus vitalis "the vital spirit" (row Ps 102) | Ps 103 |
+| restitutio in individuo / in specie | a restoring in the individual / in the species | productio in genere "producing in general" | Ps 103 |
+| eloquium meum (Ps. ciii, 35) | my speech | Douay-Rheims; jucundum "acceptable" | Ps 103 |
+| iniqui (Ps. ciii, 36) | the unjust (verse) | Douay-Rheims; elsewhere "men of iniquity" | Ps 103 |
