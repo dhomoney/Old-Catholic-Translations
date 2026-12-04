@@ -2444,3 +2444,33 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | lux seminata est justo | light is sown for the just | the Hebrew reading | Ps 96 |
 | ratio metaphoræ | the reason of the metaphor | | Ps 96 |
 | confitemini memoriæ sanctificationis ejus (Ps. xcvi, 13) | give praise to the remembrance of his holiness (heading); "of his sanctification" in the comment | Douay-Rheims heading with a note; sanctitas "sanctity" | Ps 96 |
+| Psalmus ipsi David (Ps. xcvii, title) | A psalm for David himself | Douay-Rheims | Ps 97 |
+| mirabilia fecit (Ps. xcvii, 1) | he hath done wonderful things | Douay-Rheims; mirabile "wonderful thing"; opera mirabilia "wonderful works" | Ps 97 |
+| homines idiotæ et viles | men unlearned and mean | | Ps 97 |
+| domuit orbem, non ferro, sed ligno | he subdued the world, not with iron, but with wood | St. Augustine | Ps 97 |
+| salvavit sibi dextera ejus, et brachium sanctum ejus (Ps. xcvii, 2) | his right hand hath wrought for him salvation, and his arm is holy | Douay-Rheims heading with a note; *salvavit* (hath saved), *sibi* (for himself) kept in Latin in the comment | Ps 97 |
+| secundum hebraicam phrasim | according to the Hebrew phrase | | Ps 97 |
+| abi tibi; imber abiit sibi | go for thyself; the rain is gone for itself | Latin kept beside the English | Ps 97 |
+| expositio maxime litteralis | the most literal exposition | | Ps 97 |
+| notum fecit salutare suum; revelavit justitiam suam (Ps. xcvii, 3) | hath made known his salvation; hath revealed his justice | Douay-Rheims; salutare of Christ "the Saviour" | Ps 97 |
+| mysterium absconditum et velatum a sæculo | the mystery hidden and veiled from the beginning of the world | | Ps 97 |
+| adimpletio promissionis | the fulfilment of the promise | | Ps 97 |
+| satisfactio Christi ex rigore justitiæ | the satisfaction of Christ, out of the rigour of justice | | Ps 97 |
+| recordatus est (Ps. xcvii, 4) | he hath remembered | Douay-Rheims; oblivio "forgetfulness"; metaphorice "by a metaphor" | Ps 97 |
+| fidelitas | faithfulness | of God's truth in fulfilling the promise | Ps 97 |
+| termini terræ (Ps. xcvii, 5) | the ends of the earth | Douay-Rheims | Ps 97 |
+| energiam habet | hath force | of a word | Ps 97 |
+| fides actualis / habitualis | actual / habitual faith | | Ps 97 |
+| jubilate; cantate, exultate, psallite (Ps. xcvii, 6) | sing joyfully; make melody, rejoice, sing | Douay-Rheims; exultare et jubilare (prose) "to exult and to shout for joy" | Ps 97 |
+| psallite moribus | sing with your manners | mores "manners" | Ps 97 |
+| in voce Psalmi; in sonitu Psalterii (Ps. xcvii, 7) | with the voice of a psalm; with the sound of the psaltery | Latin kept beside the English | Ps 97 |
+| tuba ductilis; tuba cornea (Ps. xcvii, 7) | long trumpets; cornet (heading); "the beaten trumpet", "the trumpet of horn" in the comment | Douay-Rheims heading with a note | Ps 97 |
+| virtutes cardinales: prudentia, justitia, fortitudo, temperantia | the cardinal virtues: prudence, justice, fortitude, temperance | | Ps 97 |
+| concentus | harmony | | Ps 97 |
+| præcursor Domini | the forerunner of the Lord | | Ps 97 |
+| jubilate in conspectu Regis Domini (Ps. xcvii, 8) | make a joyful noise before the Lord our king | Douay-Rheims heading with a note | Ps 97 |
+| moveatur mare, et plenitudo ejus (Ps. xcvii, 8) | let the sea be moved and the fulness thereof | Douay-Rheims; motus exultationis "the motion of exultation" | Ps 97 |
+| flumina plaudent manibus; montes exultabunt (Ps. xcvii, 9) | the rivers shall clap their hands; the mountains shall rejoice | Douay-Rheims; complosio manuum "the clapping of hands"; fremitus "roaring" | Ps 97 |
+| tonet mare; montes laudabunt | let the sea thunder; the mountains shall praise | of the Hebrew; Latin kept beside the English | Ps 97 |
+| in æquitate (Ps. xcvii, 10) | with equity | Douay-Rheims; directio "a making straight"; rectitudo "rightness" | Ps 97 |
+| nihil obliquum, nihil iniquum | nothing crooked, nothing unjust | | Ps 97 |
