@@ -2504,3 +2504,30 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prælati sancti | holy prelates | | Ps 98 |
 | adorate in monte sancto ejus (Ps. xcviii, 10) | adore at his holy mountain (heading); "adore on his holy mountain" for the Latin words | Douay-Rheims heading with a note | Ps 98 |
 | Sion spiritualis | the spiritual Sion | of the Catholic Church | Ps 98 |
+| Psalmus in confessione (Ps. xcix, title) | A psalm of praise | Douay-Rheims, with a note; confessio laudis "the confession of praise" | Ps 99 |
+| jubilate Deo (Ps. xcix, 1) | sing joyfully to God | Douay-Rheims; jubilare kept in Latin with "to sing joyfully, to shout for joy" where it is defined | Ps 99 |
+| servite Domino in lætitia (Ps. xcix, 1) | serve ye the Lord with gladness | Douay-Rheims | Ps 99 |
+| coacte / spontanee | by constraint / of your own accord | | Ps 99 |
+| ut mancipia / ut liberi | as bondslaves / as free men | | Ps 99 |
+| Veritas nos liberavit, sed charitas servos fecit | Truth hath made us free, but charity hath made us servants | St. Augustine; the marginal gloss has facit "maketh" | Ps 99 |
+| Servire Deo, regnare est | To serve God is to reign | | Ps 99 |
+| in exultatione (Ps. xcix, 2) | with exceeding great joy | Douay-Rheims, with a note; in exultatione cordis "with exultation of heart" | Ps 99 |
+| animo erecto et inflammato | with a mind lifted up and inflamed | | Ps 99 |
+| ipse fecit nos, et non ipsi nos (Ps. xcix, 3) | he made us, and not we ourselves | Douay-Rheims; ipsius nos "we are his" (St. Jerome) | Ps 99 |
+| principium efficiens | efficient cause | | Ps 99 |
+| parentes carnales | parents according to the flesh | marginal gloss | Ps 99 |
+| per aleph / per vau | with aleph / with vau | of the Hebrew spelling | Ps 99 |
+| quidam recens auctor | a certain recent author | | Ps 99 |
+| cacophonia | harshness of sound | | Ps 99 |
+| hebraicum magis correctum | the more correct Hebrew | | Ps 99 |
+| auctor vitæ sibi | the author of life to himself | | Ps 99 |
+| oves pascuæ ejus (Ps. xcix, 4) | the sheep of his pasture | Douay-Rheims; rationales oves "reasonable sheep" | Ps 99 |
+| in confessione; confitemini illi (Ps. xcix, 4) | with praise; give glory to him (verse) | Douay-Rheims, with a note; "with the confession of praise", "confess ye to him" in the comment | Ps 99 |
+| suavis, misericors, verax | sweet, merciful, truthful | the three properties of God; row Ps 33 for suavis | Ps 99 |
+| tremenda majestas | dreadful majesty | | Ps 99 |
+| asper et terribilis | harsh and terrible | against suavis | Ps 99 |
+| planum / asperum / distortum | level / rough / crooked | distorti sive pravi corde "crooked or perverse of heart" | Ps 99 |
+| contemptores | the despisers | | Ps 99 |
+| cor dirigere | to make the heart straight | | Ps 99 |
+| Virgo Deipara | the Virgin Mother of God | | Ps 99 |
+| veracitas et fidelitas | truthfulness and faithfulness | of veritas ejus; row Ps 90 | Ps 99 |
