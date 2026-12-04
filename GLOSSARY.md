@@ -2359,3 +2359,34 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ut juravi … si introibunt (Ps. xciv, 11) | so I swore … that they shall not enter (heading); "as I swore … if they shall enter" in the comment | Douay-Rheims heading with a note | Ps 94 |
 | sensus historicus; sensus anagogicus | the historical sense; the anagogical sense | | Ps 94 |
 | cœlestis patria | the heavenly country | | Ps 94 |
+| quarta Sabbati | on the fourth day of the week (title); *quarta Sabbati* (on the fourth of the Sabbath) in the comment | secunda feria "the second feria" | Ps 93 |
+| Deus ultionum (Ps. xciii, 1) | the God to whom revenge belongeth; the God of revenge | Douay-Rheims, with a note on the plural; "the God of revenges" where he speaks of the word | Ps 93 |
+| libere egit (Ps. xciii, 1) | hath acted freely | Douay-Rheims; fiducialiter agam "I will deal confidently" (Ps. xi, 6) | Ps 93 |
+| vindicta; ultio (in the comment on Ps. xciii) | vengeance; revenge (revenging) | ultor "avenger"; "Revenge is mine" in Rom. xii, 19 | Ps 93 |
+| antonomastice | by antonomasia | | Ps 93 |
+| personam accipere | to accept a person | | Ps 93 |
+| pœnalis | penal | of things God maketh a punishment | Ps 93 |
+| retributio (Ps. xciii, 2) | a reward | Douay-Rheims; retributio vindictæ "the reward of vengeance" | Ps 93 |
+| regina vitiorum | the queen of vices | of pride | Ps 93 |
+| effabuntur (Ps. xciii, 4) | shall they utter | Douay-Rheims; garrient "they shall prate" (St. Jerome) | Ps 93 |
+| humiliaverunt; vexaverunt (Ps. xciii, 5) | they have brought low; they have afflicted | Douay-Rheims | Ps 93 |
+| advena; pupillus (Ps. xciii, 6) | the stranger; the fatherless | Douay-Rheims | Ps 93 |
+| insipientes in populo (Ps. xciii, 8) | ye senseless among the people | Douay-Rheims; insipientiores "more senseless" | Ps 93 |
+| corripere; arguere; erudire (Ps. xciii, 10, 12) | to chastise; to rebuke; to instruct | Douay-Rheims; castigare "to chasten" | Ps 93 |
+| improperare (James i, 5) | to upbraid | Douay-Rheims; exprobrare "to reproach" | Ps 93 |
+| de lege tua; ex lege tua; a lege tua | out of thy law (verse); the Latin kept with "of", "out of", "from" where the readings are compared | | Ps 93 |
+| mitigare; mitigatio (Ps. xciii, 13) | to give rest (verse); to assuage; assuaging (comment) | Douay-Rheims heading with a note | Ps 93 |
+| fovea; effossio foveæ | a pit; the digging of the pit | | Ps 93 |
+| plebs sua (Ps. xciii, 14) | his people | Douay-Rheims | Ps 93 |
+| in habitu; in actum; justitia habitualis / actualis | in habit; into act; habitual / actual justice | of the divine justice before and at the judgment | Ps 93 |
+| recti corde; recto corde | the upright in heart (verse); right in heart, of a right heart (comment) | rectitudo "rightness" | Ps 93 |
+| retractare et irritare (judicia) | to reverse and make void | | Ps 93 |
+| malignantes (Ps. xciii, 16) | the evildoers | Douay-Rheims; maligni homines "evil men" | Ps 93 |
+| paulo minus (Ps. xciii, 17) | almost (verse); "a little less" where he speaks of the word; paulo post "a little after" | Douay-Rheims with a note | Ps 93 |
+| dogma Pelagianum | a Pelagian doctrine | | Ps 93 |
+| consolationes (Ps. xciii, 19) | comforts | Douay-Rheims; consolatio "comfort" throughout the comment | Ps 93 |
+| scoria vitiorum | the dross of vices | | Ps 93 |
+| summæ frondes | the topmost boughs | of the Hebrew word in Ps. xciii, 19 | Ps 93 |
+| sedes iniquitatis; fingere laborem in præcepto (Ps. xciii, 20) | the seat of iniquity; to frame labour in commandment | Douay-Rheims; thronus "throne"; præceptum "precept" in St. Augustine's exposition, set against mandatum "command" | Ps 93 |
+| captare in animam (Ps. xciii, 21) | to hunt after the soul | Douay-Rheims; venari "to hunt"; insidiari "to lie in wait" | Ps 93 |
+| adjutorium spei; fundamentum spei | the help of hope; the foundation of hope | | Ps 93 |
