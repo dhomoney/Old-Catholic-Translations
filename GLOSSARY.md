@@ -2564,3 +2564,40 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | qui facit superbiam (Ps. c, 9) | he that worketh pride | Douay-Rheims; opera superba "proud works" | Ps 100 |
 | in matutino (Ps. c, 10) | in the morning | Douay-Rheims; in matutino futuri sæculi "in the morning of the world to come" | Ps 100 |
 | perturbatores | disturbers | | Ps 100 |
+| pauper (Ps. ci, title) | the poor man | Douay-Rheims; anxius "anxious"; anxiari "to be made anxious" | Ps 101 |
+| cum anxius fuerit; effuderit (title) | when he was anxious; poured out (title, Douay-Rheims); "when he shall be anxious ... shall pour out" in the comment | with a note | Ps 101 |
+| precem suam (title) | his supplication | Douay-Rheims; *eloquium suum* (his speech) for the Hebrew | Ps 101 |
+| formula orandi; forma orationis | form of praying; form of prayer | | Ps 101 |
+| audientia | a hearing | petenda a Deo | Ps 101 |
+| spiritus precum | the spirit of prayers | | Ps 101 |
+| respectus Dei | the regard of God | respici "to be looked upon" | Ps 101 |
+| subiratus | somewhat angry | of God | Ps 101 |
+| spiritus contribulatus | an afflicted spirit | Douay-Rheims of Ps. l, 19 | Ps 101 |
+| cremium (Ps. ci, 4) | fuel for the fire (verse, Douay-Rheims); *cremium* kept where he explains it | with a note | Ps 101 |
+| frixorium; confrixa; frixa | frying pan; fried | of St. Augustine's and St. Jerome's readings | Ps 101 |
+| editio antiqua Romana | the old Roman edition | | Ps 101 |
+| percussus sum ut fœnum (Ps. ci, 5) | I am smitten as grass | Douay-Rheims; aruit "is withered" | Ps 101 |
+| pelicanus; onocrotalus | pelican; onocrotalus | | Ps 101 |
+| nycticorax; noctua; bubo | night raven; night owl; horned owl | Douay-Rheims "night raven" | Ps 101 |
+| passer solitarius in tecto (Ps. ci, 8) | a sparrow all alone on the housetop | Douay-Rheims | Ps 101 |
+| in domicilio; parietinæ | in the house; ruined walls | supply *diruto* (ruined) | Ps 101 |
+| tecta acuminata; plana; solaria; doma | pointed roofs; flat ones; *solaria*; *doma* | *solaria* and *doma* kept | Ps 101 |
+| anachoretæ; cœnobia; cellulæ; tuguria | anchorites; monasteries; cells; huts | | Ps 101 |
+| panis subcinericius | bread baked under the ashes | hordeaceus "of barley"; furfureus "of bran" | Ps 101 |
+| elevans allisisti me (Ps. ci, 11); allisio | having lifted me up thou hast thrown me down (verse, Douay-Rheims); "dashed down", "the dashing down" in the comment | with a note | Ps 101 |
+| memoriale (Ps. ci, 13) | memorial | Douay-Rheims; memoria tua "the remembrance of thee" | Ps 101 |
+| permanes (Ps. ci, 13, 27) | endurest (v. 13); remainest (v. 27) | Douay-Rheims | Ps 101 |
+| misereri (terræ ejus, Ps. ci, 15) | to have pity | Douay-Rheims; v. 14 "have mercy" | Ps 101 |
+| renovatio; reparatio (Ecclesiæ) | renewing; repairing | | Ps 101 |
+| compediti; vincti (Ps. ci, 21) | them that are in fetters; of the bound man | Douay-Rheims for the first | Ps 101 |
+| filii interemptorum; filii mortis; filii mortificatorum | the children of the slain; the children of death; the children of them that have been put to death | Douay-Rheims of Ps. ci, 21 and lxxviii, 11 | Ps 101 |
+| in conveniendo populos in unum (Ps. ci, 23) | when the people assemble together | Douay-Rheims; "shall come together into one" in the comment | Ps 101 |
+| in via virtutis suæ (Ps. ci, 24) | in the way of his strength | Douay-Rheims; fortitudo "strength" | Ps 101 |
+| paucitatem dierum meorum nuntia mihi | declare unto me the fewness of my days | Douay-Rheims | Ps 101 |
+| ne revoces me (Ps. ci, 25) | call me not away | Douay-Rheims; ne rapias "snatch me not away" | Ps 101 |
+| opertorium (Ps. ci, 28) | vesture | Douay-Rheims; pallium "cloak" | Ps 101 |
+| ratio a priori | a reason a priori | ut scholæ loquuntur "as the schools speak" | Ps 101 |
+| ex hypothesi / absolute | by supposition / absolutely | of two ways of understanding | Ps 101 |
+| de non esse ad esse | from not being to being | | Ps 101 |
+| in potentia ad aliquid acquirendum | in potency to acquiring something | actus purus "pure act", row Ps 32 | Ps 101 |
+| habitabunt; dirigetur (Ps. ci, 29) | shall continue; shall be directed (verse, Douay-Rheims); "shall dwell" in the comment | with a note | Ps 101 |

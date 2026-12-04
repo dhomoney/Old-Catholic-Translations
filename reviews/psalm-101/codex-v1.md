@@ -1,0 +1,11 @@
+# Psalm 101 — Codex review v1
+
+Verdict: PASS
+
+English: `c2d4c26`. Latin: `a23aef2`.
+
+1. Nonblocking STYLE.md §3 point, verses 19 and 22 commentary. Latin: `S. Petrus in Epist. I, cap. I` and `S. Petrus in I Epist. cap. II`. Current English: “St. Peter ... in *Epist.* I, chap. i” and “St. Peter ... in I *Epist.* chap. ii”. The references are intelligible, but the style specifies abbreviated Scripture book names. Suggested fix: “St. Peter ... in I *Pet.* i” and “St. Peter ... in I *Pet.* ii”.
+
+Completed checks: independent line-by-line comparison of the title, argument, 29 lemmas, commentary, margins and all 21 translator’s notes against the Latin, STYLE.md and the 37 Psalm 101 glossary rows. All 117 blocks and eight page markers align. The lemmas and note 2’s concordance agree with [Douay-Rheims Psalm 101](https://www.drbo.org/chapter/21101.htm). The title’s tense distinction, prevenient grace, penance and its three forms, loss of grace and original mortality, the argument from Hebrews for Christ’s divinity, the Church’s renewal, the alternative speakers in verse 24, divine immutability and pure act, and the distinction between change of the world’s substance and manner are faithfully represented. The closing promise preserves both perseverance in faith and love and the exclusion of future bodily generation. No meaning-affecting mistranslation, omission, addition or doctrinal error found.
+
+Independent Latin scan proof: displayed and read word by word all eight relevant pages of bellermine-on-psalms-2.pdf, PDF 189–196 (printed 178–185), including margins, Greek and Hebrew; later editorial apparatus excluded. No definite Scribe transcription error found. Confirmed Eccli. VII, PACTUS, curis ejus vitæ, Act. XI, Psalm. XCV, Rom. XIII, Joan. IV, filios veteres Adami et Evæ, the doubled in, regna serviunt, in via virtutem ejus, tunc, the latter epistle’s II, filios ac filios servorum, parmanere and Permanet cum sole. These are faithfully retained or sensibly translated with disclosure where needed. The verse 21 phrase “the children of Adam and Eve of old” is intelligible in context; the doubled preposition requires no duplicated English. The present-tense Psalm 71 quotation and the repeated children in verse 29 are disclosed. Images: /tmp/jo101-189.png through /tmp/jo101-196.png. O’Sullivan not consulted; no other critic’s findings used.
