@@ -2474,3 +2474,33 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tonet mare; montes laudabunt | let the sea thunder; the mountains shall praise | of the Hebrew; Latin kept beside the English | Ps 97 |
 | in æquitate (Ps. xcvii, 10) | with equity | Douay-Rheims; directio "a making straight"; rectitudo "rightness" | Ps 97 |
 | nihil obliquum, nihil iniquum | nothing crooked, nothing unjust | | Ps 97 |
+| Psalmus ipsi David (Ps. xcviii, title) | A psalm for David himself | Douay-Rheims | Ps 98 |
+| irascantur populi (Ps. xcviii, 1) | let the people be angry | Douay-Rheims; "the peoples" in the comment where the plural is the point | Ps 98 |
+| qui sedet super Cherubim | he that sitteth on the cherubims | Douay-Rheims in the verse; "upon the Cherubim" in the comment | Ps 98 |
+| plenitudo scientiæ | fulness of knowledge | of the name Cherubim | Ps 98 |
+| plenitudo legis est dilectio (Rom. xiii, 10) | love is the fulness of the law | from the Latin, with a note; Douay-Rheims "the fulfilling of the law" | Ps 98 |
+| scabellum pedum ejus (Ps. xcviii, 5) | his footstool (heading); "the footstool of his feet" in the comment | Douay-Rheims heading with a note | Ps 98 |
+| scabellum suppedaneum | a footstool set beneath (a throne) | | Ps 98 |
+| deauratus | overlaid with gold | of the Cherubim of wood | Ps 98 |
+| responsa dare | to give answers | of God from the propitiatory | Ps 98 |
+| honor regis (Ps. xcviii, 3) | the king's honour | Douay-Rheims; explained as the kingly dignity or authority | Ps 98 |
+| dignitas regia; auctoritas regia | the kingly dignity; the kingly authority | | Ps 98 |
+| directiones (Ps. xcviii, 4) | directions | Douay-Rheims; explained as most right laws | Ps 98 |
+| honoraria adoratio | an adoration of honour | of sacred things | Ps 98 |
+| propter relationem ad Deum | by reason of (its) relation to God | | Ps 98 |
+| adorate ad scabellum; prosternite vos ad scabellum | adore towards the footstool; prostrate yourselves towards the footstool | Latin kept with the English in brackets | Ps 98 |
+| unio extrinseca | an outward union | of the tables of the law in the ark | Ps 98 |
+| species sacramentales | the sacramental species | | Ps 98 |
+| summus princeps politicus | the supreme civil ruler | of Moses and Samuel | Ps 98 |
+| summus sacerdos | the high priest | | Ps 98 |
+| respublica judaica | the Jewish commonwealth | | Ps 98 |
+| simplex levita | a simple Levite | of Samuel | Ps 98 |
+| amictus ephod lineo | girded with a linen ephod | I Kings ii, 18 | Ps 98 |
+| in columna nubis (Ps. xcviii, 7) | in the pillar of the cloud | Douay-Rheims | Ps 98 |
+| obscura locutio | an obscure manner of speaking | St. Augustine on the pillar of the cloud | Ps 98 |
+| ulciscens in omnes adinventiones eorum (Ps. xcviii, 9) | taking vengeance on all their inventions | Douay-Rheims | Ps 98 |
+| propitiatio et vindicta peccati | the forgiveness and the vengeance of sin | | Ps 98 |
+| opificia; artifex; imperitus inspector | works of craft; the craftsman; the unskilled beholder | St. Augustine's example | Ps 98 |
+| prælati sancti | holy prelates | | Ps 98 |
+| adorate in monte sancto ejus (Ps. xcviii, 10) | adore at his holy mountain (heading); "adore on his holy mountain" for the Latin words | Douay-Rheims heading with a note | Ps 98 |
+| Sion spiritualis | the spiritual Sion | of the Catholic Church | Ps 98 |
