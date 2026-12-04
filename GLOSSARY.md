@@ -2631,3 +2631,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ad audiendam vocem sermonum ejus (Ps. cii, 20) | hearkening to the voice of his orders (verse); "to hear the voice of his words" beside the Latin | Douay-Rheims, with a note | Ps 102 |
 | virtutes (Ps. cii, 21) | hosts (verse); "powers" beside the Latin | Douay-Rheims, with a note; exercitus "hosts"; militia cœlestis exercitus "the soldiery of the heavenly army"; row Ps 43 | Ps 102 |
 | Principatus, Dominationes | Principalities, Dominations | orders of angels | Ps 102 |
+| Joannes Driedo, De Scripturis et dogmatibus Ecclesiasticis | John Driedo, *Of the Scriptures and Ecclesiastical Dogmas* | cap. ult. "last chap." | Controversiae, De verbo Dei I, 8 |
+| Kemnitius in exam. IV sessionis Concilii Tridentini | Chemnitz in the *Examination* of the IV session of the Council of Trent | Martin Chemnitz, *Examen Concilii Tridentini* | Controversiae, De verbo Dei I, 8 |
+| Institut. (Calvini) | the *Institutes* | as in the Preface | Controversiae, De verbo Dei I, 8 |
+| disertis verbis | in express words | nominatim "by name" | Controversiae, De verbo Dei I, 8 |
+| catalogum texere | to weave the catalogue | of the sacred books | Controversiae, De verbo Dei I, 8 |
+| in profesto Pentecostes | on the eve of Pentecost | palam legi "to be read publicly"; lectio "lesson" | Controversiae, De verbo Dei I, 8 |
+| Contra Judæos (Cypriani); Ser. de orat. Dominica | *Against the Jews*; the Sermon *Of the Lord's Prayer* | titles, in italics | Controversiae, De verbo Dei I, 8 |
+| Pædagogus (Clementis Alexandrini) | the *Instructor* | title; pædagogi of the angels stays "tutors" (Ps 90) | Controversiae, De verbo Dei I, 8 |
+| de fide; de Pœnitentia; Hexam. (Ambrosii) | *Of Faith*; *Of Penance*; the *Hexameron* | titles, in italics | Controversiae, De verbo Dei I, 8 |
+| Demon. Evang. (Eusebii) | the *Demonstration of the Gospel* | as *Preparation of the Gospel* | Controversiae, De verbo Dei I, 8 |
+| in Eunomium; oratio quod Christus sit Deus, contra gentes | *Against Eunomius*; the oration *That Christ is God, against the Gentiles* | titles, in italics | Controversiae, De verbo Dei I, 8 |
+| Theod. | Theodoret | as in De verbo Dei I, 3 | Controversiae, De verbo Dei I, 8 |
+| Veteres | the Ancients | capital as the Latin; veteres Patres "the ancient Fathers" | Controversiae, De verbo Dei I, 8 |
+| Notarius (Hieremiæ) | Notary | of Baruch; capital as the Latin | Controversiae, De verbo Dei I, 8 |
+| non æstimabitur alius ad eum (Baruch iii, 36) | there shall no other be accounted of in comparison of him | Douay-Rheims; so too in Ambrose's words | Controversiae, De verbo Dei I, 8 |
+| in sensu autem tibi debet adorari Deus | but in the mind God ought to be adored by thee | Cyprian's wording of Baruch vi, 5, with a note | Controversiae, De verbo Dei I, 8 |
+| discutere | to examine | Quid discutimus eum | Controversiae, De verbo Dei I, 8 |
+| repudiare (librum) | to reject | as De verbo Dei I, 5 | Controversiae, De verbo Dei I, 8 |
