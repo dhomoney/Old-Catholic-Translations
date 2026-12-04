@@ -2334,3 +2334,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | temeritas | rashness | | Ps 92 |
 | mundi consummatio | the consummation of the world | Douay-Rheims, Matt. xxviii, 20 | Ps 92 |
 | ad Laudes | at Lauds | in aurora diei Dominicæ "at the dawn of the Lord's day" | Ps 92 |
+| Laus Cantici ipsi David (Ps. xciv, title) | Praise of a canticle for David himself | Douay-Rheims | Ps 94 |
+| nocturna psalmodia | the nightly psalmody | initium officii matutini "the beginning of the morning office" | Ps 94 |
+| exultemus; jubilemus (Ps. xciv, 1) | let us praise with joy; let us joyfully sing | Douay-Rheims heading with a note; exultatio spiritus "exultation of spirit", jubilatio vocis "jubilation of voice" in the comment | Ps 94 |
+| præoccupemus faciem ejus in confessione (Ps. xciv, 2) | let us come before his presence with thanksgiving (heading); "with confession" in the second exposition | Douay-Rheims heading with a note | Ps 94 |
+| confessio propriæ miseriæ; confessio misericordiæ Dei | the confession of our own misery; the confession of the mercy of God | | Ps 94 |
+| nomen appellativum | the appellative name | of *magnus* | Ps 94 |
+| dii gentium dæmonia (Ps. xcv, 5) | the gods of the Gentiles are devils | Douay-Rheims | Ps 94 |
+| investigationes terræ | the searchings of the earth | of the Hebrew for *fines terræ*; investigare "to search out", scrutari "to search" | Ps 94 |
+| fundamenta terræ; excelsa montium | the foundations of the earth; the high places of the mountains | St. Jerome's rendering | Ps 94 |
+| genua flectamus; ploremus | let us bend the knees; let us weep | readings compared, Latin kept | Ps 94 |
+| veteres tractatores | the ancient expositors | tractatores "expositors" (Ps 57) | Ps 94 |
+| transpositio verborum | a transposition of the words | | Ps 94 |
+| oves manus ejus (Ps. xciv, 7) | the sheep of his hand | Douay-Rheims | Ps 94 |
+| summus pastor | the chief shepherd | of God; pastores "pastors" of the Church's ministers | Ps 94 |
+| sacrificium operis | the sacrifice of work | | Ps 94 |
+| induratio cordis; obdurare; durities cordis | the hardening of the heart; to harden; the hardness of the heart | Douay-Rheims "harden" | Ps 94 |
+| fallacia peccati (Heb. iii, 13) | the deceitfulness of sin | Douay-Rheims | Ps 94 |
+| irritatio (Ps. xciv, 9) | the provocation | Douay-Rheims; irritare "to provoke", exacerbare "to embitter" | Ps 94 |
+| offensus; infensus | offended; incensed against | of the Psalm and of Heb. iii, with a note | Ps 94 |
+| litigavi cum illis; abominatus sum illos | I contended with them; I abhorred them | of the Hebrew word | Ps 94 |
+| proximus fui generationi huic | I was near to this generation | Roman Psalter | Ps 94 |
+| cognitio approbationis; simplex notitia | the knowledge of approval; simple knowledge | | Ps 94 |
+| ut juravi … si introibunt (Ps. xciv, 11) | so I swore … that they shall not enter (heading); "as I swore … if they shall enter" in the comment | Douay-Rheims heading with a note | Ps 94 |
+| sensus historicus; sensus anagogicus | the historical sense; the anagogical sense | | Ps 94 |
+| cœlestis patria | the heavenly country | | Ps 94 |
