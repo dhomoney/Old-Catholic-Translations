@@ -2531,3 +2531,36 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | cor dirigere | to make the heart straight | | Ps 99 |
 | Virgo Deipara | the Virgin Mother of God | | Ps 99 |
 | veracitas et fidelitas | truthfulness and faithfulness | of veritas ejus; row Ps 90 | Ps 99 |
+| Ipsi David Psalmus (Ps. c, title) | A psalm for David himself | Douay-Rheims | Ps 100 |
+| bonus princeps | a good prince | | Ps 100 |
+| familiares; domestici | familiars; those of the household | intimi familiares "inmost familiars" | Ps 100 |
+| verba temporis futuri / tempus præteritum imperfectum | verbs of the future tense / the imperfect past tense | | Ps 100 |
+| Propheta regius | the royal Prophet | | Ps 100 |
+| causa efficiens (bonorum operum) | the efficient cause | | Ps 100 |
+| psallam (Ps. c, 2) | I will sing (verse); "I will strike the psaltery" in the comment | Douay-Rheims, with a note; row Ps 12 | Ps 100 |
+| intelligam in via immaculata (Ps. c, 2) | I will understand in the unspotted way | Douay-Rheims | Ps 100 |
+| via immaculata (Ps. c, 8) | the perfect way (verse); "unspotted manners" in the comment | Douay-Rheims, with a note | Ps 100 |
+| ultima particula (versiculi) | the last particle | of the closing words of a verse | Ps 100 |
+| vox optantis | the voice of one wishing | | Ps 100 |
+| latina et vulgata lectio | the Latin and vulgate reading | | Ps 100 |
+| perambulabam (Ps. c, 3) | I walked (verse); "I walked through" in the comment | Douay-Rheims | Ps 100 |
+| in penetralibus domus | in the inmost parts of the house | | Ps 100 |
+| cubiculum cordis | the chamber of the heart | | Ps 100 |
+| facientes prævaricationes (Ps. c, 4) | the workers of iniquities (verse); "transgression(s)" in the comment | Douay-Rheims, with a note | Ps 100 |
+| verbum Belial; absque jugo; viri Belial | a word of Belial; without yoke; men of Belial | | Ps 100 |
+| indisciplinati, immorigerati | undisciplined, unruly | | Ps 100 |
+| cor pravum (Ps. c, 5) | the perverse heart | Douay-Rheims | Ps 100 |
+| declinantem a me malignum non cognoscebam (Ps. c, 5) | the malignant, that turned aside from me, I would not know | Douay-Rheims, with a note; "I knew not" in the comment | Ps 100 |
+| distinguere (ex hebræo); distinctio et versio | to divide; division and version | as distinctio, Ps 9 | Ps 100 |
+| delatores iniqui; injuste delati | wicked informers; those unjustly denounced | row Ps 51 | Ps 100 |
+| persequebar (Ps. c, 6) | I persecuted; "him did I persecute" in the verse | Douay-Rheims | Ps 100 |
+| exscindere | to cut off | of the Hebrew behind persequebar; disperdere also "to cut off" (Ps. c, 10, Douay-Rheims) | Ps 100 |
+| superbo oculo, et insatiabili corde (Ps. c, 7) | with him that had a proud eye, and an unsatiable heart | Douay-Rheims; "of proud eye", "unsatiable of heart" in the comment | Ps 100 |
+| convesci | to eat together with | | Ps 100 |
+| dux militiæ; princeps militiæ | captain of the host; chief of the host | | Ps 100 |
+| fideles terræ (Ps. c, 8) | the faithful of the earth | Douay-Rheims; "in the land" in the comment | Ps 100 |
+| fideles et probi (ministri) | faithful and upright | | Ps 100 |
+| non direxit (Ps. c, 9) | did not prosper (verse); also "did not direct" in the comment | Douay-Rheims, with a note | Ps 100 |
+| qui facit superbiam (Ps. c, 9) | he that worketh pride | Douay-Rheims; opera superba "proud works" | Ps 100 |
+| in matutino (Ps. c, 10) | in the morning | Douay-Rheims; in matutino futuri sæculi "in the morning of the world to come" | Ps 100 |
+| perturbatores | disturbers | | Ps 100 |
