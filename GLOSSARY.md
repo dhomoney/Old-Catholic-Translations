@@ -2601,3 +2601,33 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | de non esse ad esse | from not being to being | | Ps 101 |
 | in potentia ad aliquid acquirendum | in potency to acquiring something | actus purus "pure act", row Ps 32 | Ps 101 |
 | habitabunt; dirigetur (Ps. ci, 29) | shall continue; shall be directed (verse, Douay-Rheims); "shall dwell" in the comment | with a note | Ps 101 |
+| retributiones (Ps. cii, 2) | all he hath done for thee (verse); "retributions" beside the Latin | Douay-Rheims, with a note; retribuere "to render (back)" | Ps 102 |
+| qui propitiatur (Ps. cii, 3) | who forgiveth (verse); "is merciful to" in the comment | Douay-Rheims, with a note | Ps 102 |
+| infirmitates (Ps. cii, 3) | diseases (verse); infirmitas "infirmity", languor "sickness" in the comment | Douay-Rheims, with a note | Ps 102 |
+| mancipium | bondslave | de mancipiis filios "of bondslaves sons" | Ps 102 |
+| Medicus cœlestis | the heavenly Physician | | Ps 102 |
+| de interitu (Ps. cii, 4) | from destruction | Douay-Rheims | Ps 102 |
+| in misericordia et miserationibus (Ps. cii, 4) | with mercy and compassion (verse); "in mercy and compassions" in the comment | Douay-Rheims | Ps 102 |
+| corona gloriæ; corona justitiæ | the crown of glory; the crown of justice | | Ps 102 |
+| qui replet in bonis desiderium tuum (Ps. cii, 5) | who satisfieth thy desire with good things (verse); "who filleth" beside the Latin | Douay-Rheims, with a note | Ps 102 |
+| satietas desiderii | the satisfying of desire | fames cordis "the hunger of the heart" | Ps 102 |
+| ornamentum; os, bucca | ornament; mouth, cheek | of the Hebrew word in Ps. cii, 5 | Ps 102 |
+| delirium; delirans | raving | Pelagii delirium "the raving of Pelagius" | Ps 102 |
+| faciens justitias | doing justices | the Hebrew of Ps. cii, 6, beside the Latin | Ps 102 |
+| eleemosyna | alms; almsdeed (Matt. vi, 2) | Douay-Rheims in the quotation | Ps 102 |
+| voluntates suas (Ps. cii, 7) | his wills | Douay-Rheims | Ps 102 |
+| longanimis; multum misericors (Ps. cii, 8) | longsuffering; plenteous in mercy | Douay-Rheims, the Latin given beside the names; tardus ad iram "slow to anger"; row Ps 85 | Ps 102 |
+| longus naribus | long of nostrils | the Hebrew of longanimis, beside the Latin | Ps 102 |
+| evagationes; instabilitates cordis | wanderings; unsteadinesses of the heart | in prayer | Ps 102 |
+| comminabitur (Ps. cii, 9) | will he threaten | Douay-Rheims; minas intentare "to hold out threats" | Ps 102 |
+| litigabit; reservabit | will contend; will keep | the Hebrew of Ps. cii, 9, beside the Latin | Ps 102 |
+| non imputatio peccati; infusio justitiæ | the not imputing of sin; the infusion of justice | against the Lutherans | Ps 102 |
+| corroboravit (Ps. cii, 11) | hath strengthened | Douay-Rheims; confirmavit et stabilivit "hath confirmed and established" | Ps 102 |
+| figmentum nostrum (Ps. cii, 13) | our frame (verse); "a thing formed" in the comment | Douay-Rheims, with a note; plasmatus "moulded"; row Ps 9 | Ps 102 |
+| non subsistet (Ps. cii, 15) | he shall not be (verse); "shall not abide" in the comment | Douay-Rheims, with a note | Ps 102 |
+| spiritus vitalis; vita corporalis | the vital spirit; the bodily life | set against anima rationalis "the rational soul" | Ps 102 |
+| glorificatio | glorification | beneficium glorificationis | Ps 102 |
+| thronus judiciarius | seat of judgment | of sedem suam, Ps. cii, 19 | Ps 102 |
+| ad audiendam vocem sermonum ejus (Ps. cii, 20) | hearkening to the voice of his orders (verse); "to hear the voice of his words" beside the Latin | Douay-Rheims, with a note | Ps 102 |
+| virtutes (Ps. cii, 21) | hosts (verse); "powers" beside the Latin | Douay-Rheims, with a note; exercitus "hosts"; militia cœlestis exercitus "the soldiery of the heavenly army"; row Ps 43 | Ps 102 |
+| Principatus, Dominationes | Principalities, Dominations | orders of angels | Ps 102 |
