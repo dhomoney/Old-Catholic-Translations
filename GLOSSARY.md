@@ -2649,3 +2649,37 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in sensu autem tibi debet adorari Deus | but in the mind God ought to be adored by thee | Cyprian's wording of Baruch vi, 5, with a note | Controversiae, De verbo Dei I, 8 |
 | discutere | to examine | Quid discutimus eum | Controversiae, De verbo Dei I, 8 |
 | repudiare (librum) | to reject | as De verbo Dei I, 5 | Controversiae, De verbo Dei I, 8 |
+| Confitemini Domino (Ps. civ, 1) | Give glory to the Lord (verse); "with the confession of praise" in the comment | Douay-Rheims, with a note; opera ejus "his deeds" (verse), mirabilia opera "wonderful works" | Ps 104 |
+| verus amator; dilectus | the true lover; the beloved | spiritu fervens "fervent in spirit" | Ps 104 |
+| cantate ei, et psallite ei; mirabilia (Ps. civ, 2) | sing to him, yea sing praises to him; wondrous works | Douay-Rheims | Ps 104 |
+| laudamini in nomine sancto ejus (Ps. civ, 3) | glory ye in his holy name | Douay-Rheims, with a note; *laudate vos ipsos* (praise yourselves), *lætamini* (rejoice ye), *exultate* (exult) kept as readings | Ps 104 |
+| confirmamini (Ps. civ, 4) | be strengthened | Douay-Rheims; *roboramini* (be made strong); robur "might", virtus ejus "his strength"; semper "evermore" | Ps 104 |
+| impedimenta removere / media adhibere | to remove the hindrances / to use the means | pravæ cupiditates "perverse cupidities", row Ps 50 | Ps 104 |
+| mirabilia; prodigia; judicia oris ejus (Ps. civ, 5) | marvellous works; wonders; the judgments of his mouth | Douay-Rheims; materia laudis "the matter of praise"; scala "ladder" | Ps 104 |
+| semen Abraham servi ejus, filii Jacob electi ejus (Ps. civ, 6) | O ye seed of Abraham his servant; ye sons of Jacob his chosen (verse); "his servants, and his chosen" in the comment | Douay-Rheims, with a note; the Latin kept where the singular and plural are compared | Ps 104 |
+| memor fuit in sæculum testamenti sui (Ps. civ, 8) | he hath remembered his covenant for ever | Douay-Rheims; fœdus "league", fœdus percutere "to strike a league", as rows Ps 24 and Ps 88 | Ps 104 |
+| in mille generationes | to a thousand generations | Douay-Rheims; numerus millenarius "the number of a thousand"; prima conditio / ultima consummatio "first creation / last consummation" | Ps 104 |
+| quod disposuit ad Abraham (Ps. civ, 9) | which he made to Abraham (verse); "which he disposed to Abraham" in the comment | Douay-Rheims, with a note; pactum "pact"; promissum juratum "sworn promise" | Ps 104 |
+| in præceptum; in testamentum æternum (Ps. civ, 10) | for a law; for an everlasting testament | Douay-Rheims; statutum "statute", decretum "decree" | Ps 104 |
+| funiculum hæreditatis vestræ (Ps. civ, 11) | the lot of your inheritance | Douay-Rheims, with a note; funiculo divisa "divided by the cord", row Ps 2 | Ps 104 |
+| incolæ (Ps. civ, 12); accola (v. 22) | sojourners; a sojourner | Douay-Rheims; peregrini et advenæ here "pilgrims and strangers" | Ps 104 |
+| dignatio (Dei erga patriarchas) | gracious regard | condescendentia is "condescension" | Ps 104 |
+| non reliquit hominem nocere eis; corripuit pro eis reges (Ps. civ, 14) | he suffered no man to hurt them; he reproved kings for their sakes | Douay-Rheims | Ps 104 |
+| christos meos; in prophetis meis nolite malignari (Ps. civ, 15) | my anointed; do no evil to my prophets | Douay-Rheims; *Christi* (Christs), that is, anointed; unctio "unction" | Ps 104 |
+| in servum venundatus est Joseph (Ps. civ, 17) | Joseph, who was sold for a slave | Douay-Rheims | Ps 104 |
+| ferrum pertransiit animam ejus (Ps. civ, 18) | the iron pierced his soul | Douay-Rheims; the Greek reading *anima ejus* "his soul passed through iron"; compedes "fetters" | Ps 104 |
+| eloquium Domini inflammavit eum (Ps. civ, 19) | the word of the Lord inflamed him | Douay-Rheims; *probavit* (tried); eloquium ignitum "a fiery word" | Ps 104 |
+| princeps populorum; solvit, dimisit (Ps. civ, 19) | the ruler of the people; released, set at liberty | Douay-Rheims; "of all the peoples" in the comment | Ps 104 |
+| dominum domus suæ; principem (Ps. civ, 20); senes (v. 21) | master of his house; ruler; ancients | Douay-Rheims; prudentiam "wisdom" in the verse, sapientia et prudentia "wisdom and prudence" in the comment | Ps 104 |
+| ad nutum servire | to serve at (his) beck | more poetico "after the manner of poets"; stabilimentum "the stay" | Ps 104 |
+| dolum facere in servos ejus (Ps. civ, 24) | to deal deceitfully with his servants | Douay-Rheims | Ps 104 |
+| quem elegit ipsum (Ps. civ, 25) | the man whom he had chosen (verse); *ipsum* (him) kept as a reading | Douay-Rheims | Ps 104 |
+| posuit in eis verba signorum suorum (Ps. civ, 26) | he gave them power to shew his signs (verse); "the words of signs" in the comment | Douay-Rheims, with a note | Ps 104 |
+| non exacerbavit sermones suos (Ps. civ, 27) | grieved not his words | Douay-Rheims; exacerbare "to grieve" throughout this Psalm (elsewhere rows Ps 9, Ps 94); obscuravit "made it obscure" | Ps 104 |
+| incuria librariorum | by the carelessness of the copyists | vitio librariorum, row Ps 96 | Ps 104 |
+| ciniphes; bruchus; lignum finium; primitiæ laboris (Ps. civ, 30-35) | sciniphs; the bruchus; the trees of their coasts; the firstfruits of their labour | Douay-Rheims; cœnomyia as row Ps 77 | Ps 104 |
+| infirmus (Ps. civ, 36); incubuit timor (v. 37) | one that was feeble; the fear lay upon | Douay-Rheims; in profectione eorum "when they departed" | Ps 104 |
+| dispensare in præcepto | to dispense in the precept | dispensatio "dispensation"; commodato accipere "to receive on loan"; per speciem mutui vel commodati as row Ps 36 | Ps 104 |
+| in protectionem (Ps. civ, 38); coturnix (v. 39); dirupit petram (v. 40) | for their protection; the quail; he opened the rock | Douay-Rheims; *in tentorium* (for a tent); columna nubis "pillar of a cloud" | Ps 104 |
+| puerum suum (Ps. civ, 41) | his servant (verse); *puer* (child) beside it in the comment | Douay-Rheims | Ps 104 |
+| justificationes; legem requirere (Ps. civ, 44) | justifications; to seek after the law | Douay-Rheims; tributum "tribute"; cæremoniæ et judicia "ceremonies and judgments" | Ps 104 |
