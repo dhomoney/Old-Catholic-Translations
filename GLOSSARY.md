@@ -2410,3 +2410,37 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ligna sylvarum (Ps. xcv, 12) | the trees of the woods | Douay-Rheims | Ps 95 |
 | judicium novissimum | the last judgment | | Ps 95 |
 | torpor | sluggishness | | Ps 95 |
+| Huic David, quando terra ejus restituta est (Ps. xcvi, title) | For the same David, when his land was restored again to him | Douay-Rheims | Ps 96 |
+| restituta; constituta (of the land) | restored; established | constituta kept in Latin where it is glossed "confirmed and made stable" | Ps 96 |
+| continens terra | the mainland | set against insulæ "islands" | Ps 96 |
+| in ordinem redigere | to bring into order | | Ps 96 |
+| nec de jure, nec de facto | neither of right nor in fact | | Ps 96 |
+| dignatione; creatione; redemptione | by his condescension; by creation; by redemption | | Ps 96 |
+| nubes et caligo (Ps. xcvi, 2) | clouds and darkness | Douay-Rheims | Ps 96 |
+| correctio sedis ejus (Ps. xcvi, 2) | the establishment of his throne (heading); *correctio* (a setting right) in the comment | Douay-Rheims heading with a note; rectitudo "rightness"; directio "direction" | Ps 96 |
+| firmamentum; stabilitas; præparatio (renderings of the Hebrew word) | a firm support; stability; preparation | | Ps 96 |
+| potestas judiciaria | judicial power | | Ps 96 |
+| obliquitas | crookedness | of the thrones of kings | Ps 96 |
+| inflammabit in circuitu inimicos ejus (Ps. xcvi, 3) | shall burn his enemies round about | Douay-Rheims | Ps 96 |
+| effugium | escape | | Ps 96 |
+| illuxerunt fulgura ejus orbi terræ; commota est (Ps. xcvi, 4) | his lightnings have shone forth to the world; trembled | Douay-Rheims | Ps 96 |
+| poetica descriptio | a poetical description | | Ps 96 |
+| montes sicut cera fluxerunt a facie Domini (Ps. xcvi, 5) | the mountains melted like wax, at the presence of the Lord | Douay-Rheims; a facie ignis "before the face of fire" | Ps 96 |
+| a facie Domini omnis terra (Ps. xcvi, 5) | at the presence of the Lord of all the earth (heading) | Douay-Rheims heading with a note; the Latin has "all the earth" in the nominative | Ps 96 |
+| dominator | ruler | in St. Jerome's rendering of Ps. xcvi, 5 | Ps 96 |
+| vitio librariorum | by the fault of the copyists | | Ps 96 |
+| moderator orbis terræ | governor of the world | | Ps 96 |
+| conversiones (of the heavenly bodies) | revolutions | | Ps 96 |
+| annuntiatores justitiæ Dei | the declarers of the justice of God | | Ps 96 |
+| angelica tuba | the angelic trumpet | | Ps 96 |
+| sculptilia; simulacra (Ps. xcvi, 7) | graven things; idols (heading), "images" in the comment | Douay-Rheims heading; a note at "images" | Ps 96 |
+| filiæ Judæ (Ps. xcvi, 9) | the daughters of Juda | Douay-Rheims; oppida "towns" | Ps 96 |
+| pro tribunali sedens | sitting on the judgment seat | | Ps 96 |
+| diserte affirmat | expressly affirmeth | | Ps 96 |
+| nimis exaltatus es (Ps. xcvi, 10) | thou art exalted exceedingly | Douay-Rheims; maxime "most highly" | Ps 96 |
+| custodit Dominus animas sanctorum suorum (Ps. xcvi, 11) | the Lord preserveth the souls of his saints | Douay-Rheims; custos "keeper" | Ps 96 |
+| fugite malum; declinate a malo; odite malum | flee evil; decline from evil; hate evil | kept in Latin with the English in brackets | Ps 96 |
+| lux orta est justo, et rectis corde lætitia (Ps. xcvi, 12) | light is risen to the just, and joy to the right of heart | Douay-Rheims | Ps 96 |
+| lux seminata est justo | light is sown for the just | the Hebrew reading | Ps 96 |
+| ratio metaphoræ | the reason of the metaphor | | Ps 96 |
+| confitemini memoriæ sanctificationis ejus (Ps. xcvi, 13) | give praise to the remembrance of his holiness (heading); "of his sanctification" in the comment | Douay-Rheims heading with a note; sanctitas "sanctity" | Ps 96 |
