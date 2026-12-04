@@ -1,6 +1,6 @@
 # PSALM CIII.
 
-<!-- Translated from latin/psalm-103.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 622cab4). Source: bellermine-on-psalms-2.pdf, PDF pp. 207-214 (printed pp. 196-203). The Scribe proofed the Latin against the page images on 4 Dec 2026. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Hebrew and Greek are copied from the Latin file. Misprints kept in the Latin and translated by the sense are named in the translator's notes. Translator's notes are footnotes; they are not Bellarmine's. -->
+<!-- Translated from latin/psalm-103.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 9b0cf6c). Source: bellermine-on-psalms-2.pdf, PDF pp. 207-214 (printed pp. 196-203). The Scribe proofed the Latin against the page images on 4 Dec 2026. Paragraphs, page markers and marginal glosses follow the Latin file one for one. Hebrew and Greek are copied from the Latin file. Misprints kept in the Latin and translated by the sense are named in the translator's notes. Translator's notes are footnotes; they are not Bellarmine's. -->
 
 <!-- p. 196 (PDF 207) -->
 
