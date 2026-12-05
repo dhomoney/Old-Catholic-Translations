@@ -2792,3 +2792,46 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Lupus, Tabiena, Sylvester, Angelus, Henriquez, Angles, Pelbartus, Abbas, Terillus | Lupus, Tabiena, Sylvester, Angelus, Henriquez, Angles, Pelbartus, Abbas, Terillus | names as printed | Theologia moralis, Dissertatio (012) |
 | In consolat.; In summa verb. Scrupulus; Manual.; De iust. et iure | the *Consolation*; the *Summa*, at the word *Scrupulus*; *Manual*; *Of Justice and Right* | titles in the reference notes | Theologia moralis, Dissertatio (012) |
 | Apologia casuistarum; La regola prossima delle umane azioni; Dell'uso moderato dell'opinione egualmente probabile | kept as printed, in italics, with the English after them in brackets: (Apology of the casuists); (The proximate rule of human actions); (Of the moderate use of the equally probable opinion) | Latin and Italian titles in the notes; as the Italian quotations of unit 011 | Theologia moralis, Dissertatio (012) |
+| Confitemini Domino quoniam bonus (Ps. cv, 1) | Give glory to the Lord, for he is good | Douay-Rheims; confessio laudis "the confession of praise"; populus pœnitens "the people doing penance" | Ps 105 |
+| quis loquetur potentias Domini; auditas faciet omnes laudes ejus (Ps. cv, 2) | who shall declare the powers of the Lord; shall set forth all his praises | Douay-Rheims, with a note; loquendo facere ut audiantur "by speaking to cause to be heard" | Ps 105 |
+| pro modulo suo; pro modo fragilitatis humanæ | according to his small measure; according to the measure of human frailty | utcumque "in some sort" (row Ps 82) | Ps 105 |
+| in beneplacito populi tui; in salutari tuo (Ps. cv, 4) | in the favour of thy people; with thy salvation | Douay-Rheims, with a note; beneplacitum in the comment "good pleasure" (row Ps 5); salus inchoata "salvation begun" | Ps 105 |
+| ad videndum in bonitate electorum tuorum (Ps. cv, 5) | that we may see the good of thy chosen | Douay-Rheims, with a note; bonitas beside the Latin "goodness", probitas "uprightness" (row Ps 103) | Ps 105 |
+| ante mundi constitutionem | before the foundation of the world | as Ephes. i, 4 in the Douay-Rheims; pusillus grex "little flock" (Luke xii, 32) | Ps 105 |
+| opifex / opificium | the maker / the thing made | of God and his inheritance; artifex "craftsman" (row Ps 98); opus egregium et incomparabile "a work excellent and incomparable" | Ps 105 |
+| verba modi infinitivi; gerundia | verbs of the infinitive mood; gerunds | ad videndum, ad lætandum, ad laudandum "for seeing, for rejoicing, for praising", Latin kept | Ps 105 |
+| modus interpretationis | the manner of translating | of the Latin Interpreter varying the third member | Ps 105 |
+| sensus altior et magis intentus a Spiritu Sancto | the higher sense, and the one more intended by the Holy Ghost |  | Ps 105 |
+| irritaverunt ascendentes in mare, mare Rubrum (Ps. cv, 8) | they provoked to wrath going up to the sea, even the Red Sea | Douay-Rheims; in mari "in the sea", in mare "into the sea", ad mare "at the sea" beside the Latin; virgula "comma" | Ps 105 |
+| animum despondere | to lose heart | diffidentia et incredulitas "distrust and unbelief" | Ps 105 |
+| deduxit eos in abyssis, sicut in deserto (Ps. cv, 10) | he led them through the depths, as in a wilderness | Douay-Rheims; abyssus "the depth"; locutio "a manner of speaking" | Ps 105 |
+| laudaverunt laudem ejus (Ps. cv, 13) | they sang his praises (verse); "they praised his praise" beside the Latin | Douay-Rheims, with a note | Ps 105 |
+| cito fecerunt; non sustinuerunt consilium ejus (Ps. cv, 14) | they had quickly done; they waited not for his counsels | Douay-Rheims; festinaverunt, acceleraverunt "they made haste, or hastened"; consilium in the comment "counsel" | Ps 105 |
+| concupierunt concupiscentiam (Ps. cv, 15) | they coveted their desire (verse); "they coveted a coveting" beside the Latin | Douay-Rheims; res concupita "the thing coveted" | Ps 105 |
+| petitio (Ps. cv, 16) / saturitas | request / fulness | Douay-Rheims; res petita "the thing requested"; tenuitas, macies "thinness, leanness"; complacentia "complacence" (row Ps 76) | Ps 105 |
+| operuit super congregationem Abiron; synagoga eorum (Ps. cv, 18, 19) | covered the congregation of Abiron; their congregation | Douay-Rheims, with a note on *super* "over"; St. Jerome's synagogam also "congregation" | Ps 105 |
+| flamma combussit peccatores (Ps. cv, 19) | the flame burned the wicked | Douay-Rheims, with a note; peccatores beside the Latin "sinners"; impios "the wicked" (row Ps 1) | Ps 105 |
+| schismatici; fautores | schismatics; abettors | of Core, Dathan and Abiron | Ps 105 |
+| sculptile / conflatile (Ps. cv, 20) | a graven thing / a molten thing | Douay-Rheims; conflator / sculptor "founder / graver"; sculptilia in vv. 35 and 37 "idols" as the Douay-Rheims there | Ps 105 |
+| fœnum (Ps. cv, 21) | grass | Douay-Rheims, as the Ps 101 row; animans brutum "a brute beast" | Ps 105 |
+| magnalia (Ps. cv, 22) | great things | Douay-Rheims here; elsewhere "great works" (rows Ps 43, 47) | Ps 105 |
+| deus inanis et imbellis; simulacrum mutum et inutile | a god empty and unwarlike; an image dumb and unprofitable | of the golden calf | Ps 105 |
+| De Reliquiis et imaginibus (Bellarmini) | *Of Relics and Images* | title, in italics | Ps 105 |
+| in confractione (Ps. cv, 23) | in the breach | Douay-Rheims; in divisione, in disruptione "in the division, in the breaking asunder"; in fractura "in the breaking"; irruptio "breaking in" | Ps 105 |
+| placare, placatus (of God) | to appease, appeased | as the Ps 84 row; "pacified" only in the Douay-Rheims words of v. 31 | Ps 105 |
+| pro nihilo habuerunt terram desiderabilem (Ps. cv, 24) | they set at nought the desirable land | Douay-Rheims; despexerunt, spreverunt "despised"; contempserunt "contemned"; terra promissionis "the land of promise" | Ps 105 |
+| initiati sunt Beelphegor; sacrificia mortuorum (Ps. cv, 29) | were initiated to Beelphegor; the sacrifices of the dead | Douay-Rheims; consecrari "to be consecrated"; dii mortui "dead gods"; referri in deos "to be reckoned among the gods" | Ps 105 |
+| adinventiones; ruina (Ps. cv, 30, 38) | inventions; destruction | Douay-Rheims in this Psalm (adinventiones elsewhere "devices", row Ps 9); inventores "inventors"; in ruinam (v. 35 comment) "a ruin" | Ps 105 |
+| placavit; cessavit quassatio (Ps. cv, 31) | pacified him; the slaughter ceased | Douay-Rheims; oratione placare "to appease by prayer"; dijudicavit "judged"; strages "slaughter"; cædes "slaying" | Ps 105 |
+| reputatum est ei in justitiam (Ps. cv, 32) | it was reputed to him unto justice | Douay-Rheims; summum sacerdotium "the high priesthood" | Ps 105 |
+| aquæ contradictionis; vexatus est; exacerbaverunt spiritum ejus (Ps. cv, 33) | the waters of contradiction; was afflicted; they exasperated his spirit | Douay-Rheims; exacerbare follows the Douay-Rheims verse in each place: "exasperated" in v. 33, "provoked" in v. 42 (rows Ps 9, 94, 104, 106); altercari "to wrangle"; jurgari, jurgia "to chide, chidings"; hæsitare, hæsitatio "to waver, wavering" | Ps 105 |
+| distinxit in labiis suis (Ps. cv, 34) | he distinguished with his lips | Douay-Rheims; distinguere labiis "to distinguish with the lips"; pronuntiare "to pronounce"; distincte loqui "to speak distinctly"; quæ distinxerunt labia mea (Ps. lxv, 14) "which my lips have uttered", Latin beside | Ps 105 |
+| salvo meliore judicio | saving a better judgment |  | Ps 105 |
+| exterminare (gentes) | to root out | disperdere in the verse "to destroy" (Douay-Rheims) | Ps 105 |
+| commixti sunt inter gentes; factum est illis in scandalum (Ps. cv, 35) | they were mingled among the heathens; it became a stumblingblock to them | Douay-Rheims; gentes idololatræ "the idolatrous nations" | Ps 105 |
+| infecta est terra in sanguinibus; fornicati sunt in adinventionibus suis (Ps. cv, 38) | the land was polluted with blood; they went aside after their own inventions | Douay-Rheims, with a note; beside the Latin "stained" and "they committed fornication"; interfecta "slain"; destructa, desolata "destroyed, made desolate" | Ps 105 |
+| jugum suave Conditoris / compedes destructoris | the sweet yoke of the Creator / the fetters of the destroyer | tyrannis dæmoniorum "the tyranny of the devils" | Ps 105 |
+| humiliati sunt (Ps. cv, 41, 42) | they were humbled (v. 41); they were brought low (v. 42) | Douay-Rheims in each place | Ps 105 |
+| dedit eos in misericordias; qui ceperant eos (Ps. cv, 45) | he gave them unto mercies; those that had made them captives | Douay-Rheims; testamentum (v. 44) "covenant" | Ps 105 |
+| vir strenuus | a valiant man | of the Judges | Ps 105 |
+| Fiat, fiat (Ps. cv, 48) | So be it, so be it | Douay-Rheims; *Amen, amen* kept beside | Ps 105 |
