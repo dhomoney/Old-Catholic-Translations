@@ -2763,3 +2763,32 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ad Simplic.; De Gratia et libero arbitrio (Augustine) | *to Simplician*; *Of Grace and Free Will* | titles, in italics | Ps 106 |
 | oppilabit os suum (Ps. cvi, 42) | shall stop their mouth | Douay-Rheims; obmutescere "to be dumb" | Ps 106 |
 | vicissitudines rerum | the changes of things | | Ps 106 |
+| In dubiis tutior via est eligenda | In doubts the safer way is to be chosen | rule of the canons; semita tutior "the safer path"; as unit 006 | Theologia moralis, Dissertatio (012) |
+| cap. Illud Dominus, de clerico excomm. deposito; cap. Ad audientiam, de homic.; cap. Petitio tua; cap. Iuvenis de sponsal.; cap. Laudabilem, de frigid. et mal. | chap. *Illud Dominus, de clerico excomm. deposito*; chap. *Ad audientiam, de homic.*; chap. *Petitio tua*; chap. *Iuvenis de sponsal.*; chap. *Laudabilem, de frigid. et mal.* | canon law: Latin incipit and title kept, in italics; eod. tit. "of the same title" | Theologia moralis, Dissertatio (012) |
+| Clement. Exivi, de verb. signif. | the Clementine *Exivi*, *de verb. signif.* |  | Theologia moralis, Dissertatio (012) |
+| dubia practica et facti / speculativa et iuris | practical doubts and doubts of fact / speculative doubts and doubts of law |  | Theologia moralis, Dissertatio (012) |
+| de consilio / de praecepto | of counsel / of precept | de honestate et meriti maioritate "of moral goodness and of the greater merit" | Theologia moralis, Dissertatio (012) |
+| pro unice vera; unice tuta; unice secura | for the only true one; the only safe one; the only secure one |  | Theologia moralis, Dissertatio (012) |
+| pars securior (Clement. Exivi) | the more secure side | tutior "safer"; securitas materialis / formalis "material / formal security" | Theologia moralis, Dissertatio (012) |
+| certius (non tutius) (cap. Iuvenis) | *certius* (more certain), not *tutius* (safer) | the two words kept in Latin where he sets one against the other | Theologia moralis, Dissertatio (012) |
+| remorsus conscientiae | remorses of conscience | plural as the Latin | Theologia moralis, Dissertatio (012) |
+| aequipollentia praeceptis | things equivalent to precepts | verba praeceptiva "preceptive words"; imperativi modi "of the imperative mood" | Theologia moralis, Dissertatio (012) |
+| fratres minores; religio (of an order) | the friars minor; the religion | religionem intrare "to enter religion" | Theologia moralis, Dissertatio (012) |
+| honestas ecclesiae | the decency of the Church | sartam tectam servare "to keep whole and sound"; honestas actionis stays "moral goodness" | Theologia moralis, Dissertatio (012) |
+| cohonestare (usum opinionis) | to make morally good | as honestas "moral goodness" | Theologia moralis, Dissertatio (012) |
+| matrimonium ratum; copula | marriage ratified; copulation |  | Theologia moralis, Dissertatio (012) |
+| certitudo moralis | moral certitude | moraliter certus "morally certain" | Theologia moralis, Dissertatio (012) |
+| probabilissima (opinio); probabiliter probabilis | the most probable; the probably probable |  | Theologia moralis, Dissertatio (012) |
+| tutiorismus; antiprobabilistae; probabilismus | tutiorism; antiprobabilists; probabilism |  | Theologia moralis, Dissertatio (012) |
+| Qui probabiliter agit prudenter agit | He who acteth probably acteth prudently | as unit 006 | Theologia moralis, Dissertatio (012) |
+| In dubio melior est conditio possidentis | In doubt the condition of the possessor is the better |  | Theologia moralis, Dissertatio (012) |
+| consessus episcoporum gallorum; gallicani praesules | an assembly of the bishops of France; the Gallican prelates | edicta "edicts" | Theologia moralis, Dissertatio (012) |
+| effatum; dictum | maxim; saying |  | Theologia moralis, Dissertatio (012) |
+| rationum momenta | weights of reasons | of the decree of the bishops; utriusque sententiae momenta "the weights of each opinion" | Theologia moralis, Dissertatio (012) |
+| auctoritas extrinseca / ratio, vis intrinseca | extrinsic authority / intrinsic reason, force |  | Theologia moralis, Dissertatio (012) |
+| opusculum (Liguori); libellus (Liguori) | little work; pamphlet | libellus as the row of unit 006 | Theologia moralis, Dissertatio (012) |
+| systema rigidum; oretenus | the rigid system; by word of mouth | de proposito "of set purpose" | Theologia moralis, Dissertatio (012) |
+| discrimen (peccati mortalis) | hazard | periculum "danger" | Theologia moralis, Dissertatio (012) |
+| Lupus, Tabiena, Sylvester, Angelus, Henriquez, Angles, Pelbartus, Abbas, Terillus | Lupus, Tabiena, Sylvester, Angelus, Henriquez, Angles, Pelbartus, Abbas, Terillus | names as printed | Theologia moralis, Dissertatio (012) |
+| In consolat.; In summa verb. Scrupulus; Manual.; De iust. et iure | the *Consolation*; the *Summa*, at the word *Scrupulus*; *Manual*; *Of Justice and Right* | titles in the reference notes | Theologia moralis, Dissertatio (012) |
+| Apologia casuistarum; La regola prossima delle umane azioni; Dell'uso moderato dell'opinione egualmente probabile | kept as printed, in italics, with the English after them in brackets: (Apology of the casuists); (The proximate rule of human actions); (Of the moderate use of the equally probable opinion) | Latin and Italian titles in the notes; as the Italian quotations of unit 011 | Theologia moralis, Dissertatio (012) |
