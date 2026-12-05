@@ -2770,6 +2770,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | de consilio / de praecepto | of counsel / of precept | de honestate et meriti maioritate "of moral goodness and of the greater merit" | Theologia moralis, Dissertatio (012) |
 | pro unice vera; unice tuta; unice secura | for the only true one; the only safe one; the only secure one |  | Theologia moralis, Dissertatio (012) |
 | pars securior (Clement. Exivi) | the more secure side | tutior "safer"; securitas materialis / formalis "material / formal security" | Theologia moralis, Dissertatio (012) |
+| certius (non tutius) (cap. Iuvenis) | *certius* (more certain), not *tutius* (safer) | the two words kept in Latin where he sets one against the other | Theologia moralis, Dissertatio (012) |
 | remorsus conscientiae | remorses of conscience | plural as the Latin | Theologia moralis, Dissertatio (012) |
 | aequipollentia praeceptis | things equivalent to precepts | verba praeceptiva "preceptive words"; imperativi modi "of the imperative mood" | Theologia moralis, Dissertatio (012) |
 | fratres minores; religio (of an order) | the friars minor; the religion | religionem intrare "to enter religion" | Theologia moralis, Dissertatio (012) |
@@ -2790,7 +2791,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | discrimen (peccati mortalis) | hazard | periculum "danger" | Theologia moralis, Dissertatio (012) |
 | Lupus, Tabiena, Sylvester, Angelus, Henriquez, Angles, Pelbartus, Abbas, Terillus | Lupus, Tabiena, Sylvester, Angelus, Henriquez, Angles, Pelbartus, Abbas, Terillus | names as printed | Theologia moralis, Dissertatio (012) |
 | In consolat.; In summa verb. Scrupulus; Manual.; De iust. et iure | the *Consolation*; the *Summa*, at the word *Scrupulus*; *Manual*; *Of Justice and Right* | titles in the reference notes | Theologia moralis, Dissertatio (012) |
-| Apologia casuistarum; La regola prossima delle umane azioni; Dell'uso moderato dell'opinione egualmente probabile | kept as printed, in italics | Latin and Italian titles in the notes | Theologia moralis, Dissertatio (012) |
+| Apologia casuistarum; La regola prossima delle umane azioni; Dell'uso moderato dell'opinione egualmente probabile | kept as printed, in italics, with the English after them in brackets: (Apology of the casuists); (The proximate rule of human actions); (Of the moderate use of the equally probable opinion) | Latin and Italian titles in the notes; as the Italian quotations of unit 011 | Theologia moralis, Dissertatio (012) |
 | Confitemini Domino quoniam bonus (Ps. cv, 1) | Give glory to the Lord, for he is good | Douay-Rheims; confessio laudis "the confession of praise"; populus pœnitens "the people doing penance" | Ps 105 |
 | quis loquetur potentias Domini; auditas faciet omnes laudes ejus (Ps. cv, 2) | who shall declare the powers of the Lord; shall set forth all his praises | Douay-Rheims, with a note; loquendo facere ut audiantur "by speaking to cause to be heard" | Ps 105 |
 | pro modulo suo; pro modo fragilitatis humanæ | according to his small measure; according to the measure of human frailty | utcumque "in some sort" (row Ps 82) | Ps 105 |
