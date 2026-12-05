@@ -2725,3 +2725,41 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | restitutio in individuo / in specie | a restoring in the individual / in the species | productio in genere "producing in general" | Ps 103 |
 | eloquium meum (Ps. ciii, 35) | my speech | Douay-Rheims; jucundum "acceptable" | Ps 103 |
 | iniqui (Ps. ciii, 36) | the unjust (verse) | Douay-Rheims; elsewhere "men of iniquity" | Ps 103 |
+| Confitemini Domino (Ps. cvi, 1); Confiteantur Domino misericordiæ ejus (vv. 8, 15, 21, 31) | Give glory to the Lord; Let the mercies of the Lord give glory to him (verses) | Douay-Rheims, with a note; "confess praise to God" in the comment; the Hebrew reading *misericordiam ejus* "let them confess to the Lord his mercy" | Ps 106 |
+| de necessitatibus eorum eripuit / liberavit / eduxit (Ps. cvi, 6, 13, 19, 28) | he delivered them out of their distresses; he brought them out (v. 28) | Douay-Rheims; cum tribularentur "in their tribulation" (v. 6), "in their affliction" (vv. 13, 19, 28) | Ps 106 |
+| versus intercalaris | the intercalary verse | of the verse four times repeated | Ps 106 |
+| in inaquoso; viam civitatis habitaculi (Ps. cvi, 4) | in a place without water; the way of a city for their habitation | Douay-Rheims; invia et inaquosa solitudo "a pathless and waterless wilderness" | Ps 106 |
+| satiavit animam inanem; animam esurientem satiavit bonis (Ps. cvi, 9) | he hath satisfied the empty soul; hath filled the hungry soul with good things | Douay-Rheims; *esurientes saturavit bonis* (his words in the comment) "the hungry he hath filled with good things", with a note | Ps 106 |
+| miseriæ communes corporales / spirituales | common corporal / spiritual miseries | | Ps 106 |
+| principium extrinsecum / internum, naturale / voluntarium | outward / inward, natural / voluntary principle | of the four miseries | Ps 106 |
+| vulnera naturæ: ignorantia, concupiscentia, infirmitas, malitia | the wounds of nature: ignorance, concupiscence, infirmity, malice | appetitus concupiscibilis / irascibilis "the concupiscible / irascible appetite" | Ps 106 |
+| morbus, sive ægrotatio; languor | disease, or sickness; sickness | pharmaca et medicamenta "drugs and other medicines" | Ps 106 |
+| alimonia | nourishment | | Ps 106 |
+| medium ad finem | the means to the end | finis ultimus "the last end" (Ps 33) | Ps 106 |
+| sedentes in tenebris et umbra mortis, vinctos in mendicitate et ferro (Ps. cvi, 10) | such as sat in darkness and in the shadow of death: bound in want and in iron | Douay-Rheims, with a note; mendicitas "want" in the comment too; compedes "fetters" | Ps 106 |
+| exacerbaverunt eloquia Dei; consilium Altissimi irritaverunt (Ps. cvi, 11) | they had exasperated the words of God; provoked the counsel of the most High | Douay-Rheims; exacerbare is "to exasperate" in this Psalm only (rows Ps 9, Ps 94, Ps 104); ad iram provocare "to provoke to anger"; contemnere, spernere "to contemn, to despise" | Ps 106 |
+| infirmati sunt (Ps. cvi, 12) | they were weakened | Douay-Rheims; debiles facti "made feeble" | Ps 106 |
+| portas æreas; vectes ferreos (Ps. cvi, 16) | gates of brass; the iron bars | Douay-Rheims; reserare "to unbar" | Ps 106 |
+| suscepit eos de via iniquitatis eorum; humiliati sunt (Ps. cvi, 17) | he took them out of the way of their iniquity; they were brought low | Douay-Rheims, with a note; *suscipere* "to take up" where the word is explained; *pro susceptione* "for the taking up" (row Ps 21) | Ps 106 |
+| dictionaria | dictionaries | of the Hebrew | Ps 106 |
+| de interitionibus eorum (Ps. cvi, 20) | from their destructions | Douay-Rheims | Ps 106 |
+| malagma (Wis. xvi, 12) | mollifying plaster | Douay-Rheims | Ps 106 |
+| fastidium; tædium | loathing; weariness | of spiritual food | Ps 106 |
+| qui descendunt mare in navibus, facientes operationem in aquis multis (Ps. cvi, 23) | they that go down to the sea in ships, doing business in the great waters | Douay-Rheims; operari in aquis "to work in the waters" | Ps 106 |
+| dixit, et stetit spiritus procellæ (Ps. cvi, 25) | he said the word, and there arose a storm of wind | Douay-Rheims, with a note; *stetit* "stood" beside the Latin | Ps 106 |
+| statuit procellam ejus in auram (Ps. cvi, 29) | he turned the storm into a breeze | Douay-Rheims; *statuit* "he set", *surgere fecit* "he made to rise"; aura lenis "a soft breeze"; tranquillitas "a calm" | Ps 106 |
+| in portum voluntatis eorum (Ps. cvi, 30) | to the haven which they wished for | Douay-Rheims, with a note; "the haven of their will" in the comment | Ps 106 |
+| in ecclesia plebis; in cathedra seniorum (Ps. cvi, 32) | in the church of the people; in the chair of the ancients | Douay-Rheims; consessus majorum "the assembly of the elders"; senatores "senators" | Ps 106 |
+| misericors et pius (of God) | merciful and tender | as rows Ps 34, Ps 103; pii homines "godly men" | Ps 106 |
+| exitus aquarum in sitim (Ps. cvi, 33) | the sources of water into dry ground | Douay-Rheims, with a note; exitus aquarum (v. 35) "water springs" | Ps 106 |
+| in salsuginem (Ps. cvi, 34) | into barrenness | Douay-Rheims, with a note ("into saltness") | Ps 106 |
+| stagna aquarum (Ps. cvi, 35; Isa. xli, 18) | pools of water; pools of waters (Isaias) | Douay-Rheims in each place; terra invia "the impassable land" | Ps 106 |
+| fructum nativitatis (Ps. cvi, 37) | fruit of birth | Douay-Rheims | Ps 106 |
+| jumenta eorum non minoravit (Ps. cvi, 38) | their cattle he suffered not to decrease | Douay-Rheims | Ps 106 |
+| a tribulatione malorum et dolore (Ps. cvi, 39) | through the trouble of evils and sorrow | Douay-Rheims; *malarum rerum* "of evil things" | Ps 106 |
+| effusa est contemptio super principes (Ps. cvi, 40) | contempt was poured forth upon their princes | Douay-Rheims; the old reading *contentio* "contention"; despectio (Job xii, 21) "contempt"; contemptibilis "contemptible" | Ps 106 |
+| in invio, et non in via (Ps. cvi, 40) | where there was no passing, and out of the way | Douay-Rheims; per devia "through byways" | Ps 106 |
+| excæcare; impartiri; irrogare; erogare (Augustine) | to blind; to impart; to lay upon; to bestow | obdurare "to harden" (Ps 94); seducere "to seduce" in his wording of Ezech. xiv, 9, with a note | Ps 106 |
+| ad Simplic.; De Gratia et libero arbitrio (Augustine) | *to Simplician*; *Of Grace and Free Will* | titles, in italics | Ps 106 |
+| oppilabit os suum (Ps. cvi, 42) | shall stop their mouth | Douay-Rheims; obmutescere "to be dumb" | Ps 106 |
+| vicissitudines rerum | the changes of things | | Ps 106 |
