@@ -1105,6 +1105,31 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | actus imperatus | commanded act | set against actus elicitus | Suarez, De gratia, Proleg. I, cap. 6 (018) |
 | bifariam | in two ways | Anselm | Suarez, De gratia, Proleg. I, cap. 6 (018) |
 | necessitas præcedens / sequens (Anselm, Cur Deus homo II, 18) | preceding / following necessity | subsequens "subsequent", 017 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| partitio adæquata; divisio adæquata | an adequate partition; adequate division | descriptio præcisa et adæquata "a precise and adequate description" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| impertinens (ad rem) | impertinent (to the matter) |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| motivum (ad expositionem) | the motive (for the exposition) |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| necessitas extranea voluntati (Waldensis) | a necessity extraneous to the will | ab extrinseca causa "from an extrinsic cause" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| necessitas præveniens | a preventing necessity | as præcedens "preceding", 018 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| non compatitur (libertatem) | suffereth not | of preceding necessity, in Waldensis | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| se tenet ex parte (causæ) | standeth on the part of |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| actus vitalis | a vital act | ab intrinseco principio vitæ | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| immissa necessitas | a necessity sent into him |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| vehementius influit; vehementia influxus | floweth in more vehemently; the vehemence of the influx | as influxus, 007 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| præfinitio | predefinition | beside præscientia "foreknowledge" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| prædictio (negationis Petri) | the foretelling | promissio "the promise" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| concomitans (usum includit) | as concomitant |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| in sua hypothesi | in its hypothesis | of the composite sense, n. 23; ex suppositione stays "from supposition" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| necessarium ex conditione vel suppositione | necessary from condition or supposition | St. Thomas on the *Physics* | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Impossibile est idem simul esse et non esse | It is impossible for the same thing at once to be and not to be |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Omne quod est, quando est, necesse est esse | Everything which is, when it is, must needs be | Aristotle's axiom; as 017 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| clarissimo ore | with most clear mouth | Waldensis of Anselm and St. Thomas | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Alens.; Albert.; Richard.; Wald. | Alexander of Hales; Albert; Richard; Waldensis | names written out where certain; Wald. as Vualden., 008 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Wicleph.; Calvinus | Wyclif; Calvin |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| de Corrept. et grat. (Augustine) | *Of Correction and Grace* |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Doctrin. fid.; Doctrin. fid. antiq. (Waldensis) | the *Doctrine of the Faith*; the *Doctrine of the Ancient Faith* | as 008 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| 3 contra Gent.; l. 2 Physicor., lection. 15 | Book III *Against the Gentiles*; Book II of the *Physics*, lect. 15 | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| angelicus doctor; divus Thomas, D. Thom. | the Angelic Doctor; St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| evasio; expositio nihil præstat | evasion; the exposition availeth nothing | evasio as 018 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
