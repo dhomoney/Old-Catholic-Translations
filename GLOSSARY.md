@@ -90,6 +90,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | scandalizari | to be scandalized | | Ps 9 |
 | concupiscentia | concupiscence | | Ps 9 |
 | Antichristus | Antichrist | | Ps 9 |
+| spiritus avaritiæ | the spirit of covetousness | vinculum cupiditatis "the chain of covetousness" | Ps 108 |
+| compunctio culpæ / pœnæ | the compunction of guilt / of pain | of Christ *compunctus corde* | Ps 108 |
+| cumulus bonorum / malorum omnium | the heap of all goods / of all evils | of the blessing and the cursing of God | Ps 108 |
+| unicus mediator | the one mediator | per Christum mediatorem "through Christ the mediator" | Ps 108 |
+| corpus mysticum | his mystical body | corpus suum, quod est Ecclesia "his body, which is the Church" | Ps 108 |
+| pretium redemptionis | the price of redemption | a Patre decretum et ordinatum | Ps 108 |
+| tenebræ exteriores | the exterior darkness | Douay-Rheims (Matt. viii, 12) | Ps 108 |
+| sacerdotium Aaronicum | the priesthood of Aaron | translatum "translated"; pontifices "high priests" | Ps 108 |
+| fons essendi | the fountain of being | of the name of four letters | Ps 108 |
 
 ## Terms of exposition
 
@@ -140,6 +149,24 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | græcismus | Grecism | | Ps 9 |
 | membrum (versus) | member | | Ps 9 |
 | apostrophe, periphrasis | apostrophe, periphrasis | | Ps 9 |
+| non eget explicatione | needeth no explanation | of a Psalm made up of parts already expounded | Ps 107 |
+| ratio magis recondita | a more hidden reason | *subsit*, lie under it | Ps 107 |
+| compleretur numerus | that the number might be filled up | of the hundred and fifty Psalms | Ps 107 |
+| per modum imprecationis; per modum imprecantis | after the manner of an imprecation; of one imprecating | per modum precationis "after the manner of a prayer" | Ps 108 |
+| gerere personam (totius Synagogæ, Ecclesiæ) | to bear the person of | typum gerere "to bear the type of" | Ps 108 |
+| Synagoga (the Jewish people) | the Synagogue | synagogæ "synagogues" of their places of prayer | Ps 108 |
+| non declinant nomina per casus | do not decline nouns by cases | laus mea / laudem meam kept in Latin, "in the first case", "in the fourth case" | Ps 108 |
+| ambigua (vox); ambiguitas | doubtful; doubtfulness | active / passive "actively / passively" | Ps 108 |
+| inspicere et visitare | to overlook and visit | of the Hebrew for *episcopatus* | Ps 108 |
+| fausta commemoratio | a happy commemoration | commemoratio viget "the commemoration flourisheth" | Ps 108 |
+| expositio maxime litteralis | most literal exposition | as ad litteram "to the letter" | Ps 108 |
+| ex tribus capitibus | on three heads |  | Ps 108 |
+| prædictio; precatio et prædictio | a foretelling; a prayer and a foretelling |  | Ps 108 |
+| Josephus, De Bello Judaico | Josephus, *Of the Jewish War* | reference as printed | Ps 108 |
+| Magister Sententiarum | the Master of the Sentences | theologi apud Magistrum "the theologians on the Master" | Ps 108 |
+| sub ratione (maledictionis) | under the notion of |  | Ps 108 |
+| in theatro mundi totius | in the theatre of the whole world | in theatro orbis terrarum "of the whole earth" | Ps 108 |
+| patronus; advocatus | patron; advocate | sententiam revocari "the sentence to be recalled"; morti adjudicare "to adjudge to death" | Ps 108 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -1102,6 +1129,31 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | actus imperatus | commanded act | set against actus elicitus | Suarez, De gratia, Proleg. I, cap. 6 (018) |
 | bifariam | in two ways | Anselm | Suarez, De gratia, Proleg. I, cap. 6 (018) |
 | necessitas præcedens / sequens (Anselm, Cur Deus homo II, 18) | preceding / following necessity | subsequens "subsequent", 017 | Suarez, De gratia, Proleg. I, cap. 6 (018) |
+| partitio adæquata; divisio adæquata | an adequate partition; adequate division | descriptio præcisa et adæquata "a precise and adequate description" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| impertinens (ad rem) | impertinent (to the matter) |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| motivum (ad expositionem) | the motive (for the exposition) |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| necessitas extranea voluntati (Waldensis) | a necessity extraneous to the will | ab extrinseca causa "from an extrinsic cause" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| necessitas præveniens | a preventing necessity | as præcedens "preceding", 018 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| non compatitur (libertatem) | suffereth not | of preceding necessity, in Waldensis | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| se tenet ex parte (causæ) | standeth on the part of |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| actus vitalis | a vital act | ab intrinseco principio vitæ | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| immissa necessitas | a necessity sent into him |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| vehementius influit; vehementia influxus | floweth in more vehemently; the vehemence of the influx | as influxus, 007 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| præfinitio | predefinition | beside præscientia "foreknowledge" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| prædictio (negationis Petri) | the foretelling | promissio "the promise" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| concomitans (usum includit) | as concomitant |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| in sua hypothesi | in its hypothesis | of the composite sense, n. 23; ex suppositione stays "from supposition" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| necessarium ex conditione vel suppositione | necessary from condition or supposition | St. Thomas on the *Physics* | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Impossibile est idem simul esse et non esse | It is impossible for the same thing at once to be and not to be |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Omne quod est, quando est, necesse est esse | Everything which is, when it is, must needs be | Aristotle's axiom; as 017 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| clarissimo ore | with most clear mouth | Waldensis of Anselm and St. Thomas | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Alens.; Albert.; Richard.; Wald. | Alexander of Hales; Albert; Richard; Waldensis | names written out where certain; Wald. as Vualden., 008 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Wicleph.; Calvinus | Wyclif; Calvin |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| de Corrept. et grat. (Augustine) | *Of Correction and Grace* |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| Doctrin. fid.; Doctrin. fid. antiq. (Waldensis) | the *Doctrine of the Faith*; the *Doctrine of the Ancient Faith* | as 008 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| 3 contra Gent.; l. 2 Physicor., lection. 15 | Book III *Against the Gentiles*; Book II of the *Physics*, lect. 15 | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| angelicus doctor; divus Thomas, D. Thom. | the Angelic Doctor; St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| evasio; expositio nihil præstat | evasion; the exposition availeth nothing | evasio as 018 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
 | intelligit super egenum et pauperem (Ps. xl, 1) | understandeth concerning the needy and the poor | Douay-Rheims; egestas "need", penuria "dearth" as the Ps 36 row | Ps 40 |
 | in animam inimicorum (Ps. xl, 2) | to the will of his enemies | Douay-Rheims; the Latin is given beside it where Bellarmine explains anima as "will" | Ps 40 |
 | lectus doloris / stratum / infirmitas (Ps. xl, 3) | bed of sorrow / couch / sickness | Douay-Rheims | Ps 40 |
@@ -2835,59 +2887,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | dedit eos in misericordias; qui ceperant eos (Ps. cv, 45) | he gave them unto mercies; those that had made them captives | Douay-Rheims; testamentum (v. 44) "covenant" | Ps 105 |
 | vir strenuus | a valiant man | of the Judges | Ps 105 |
 | Fiat, fiat (Ps. cv, 48) | So be it, so be it | Douay-Rheims; *Amen, amen* kept beside | Ps 105 |
-| non eget explicatione | needeth no explanation | of a Psalm made up of parts already expounded | Ps 107 |
-| ratio magis recondita | a more hidden reason | *subsit*, lie under it | Ps 107 |
-| compleretur numerus | that the number might be filled up | of the hundred and fifty Psalms | Ps 107 |
 | Paratum cor meum Deus (Ps. cvii, 2) | My heart is ready, O God | Douay-Rheims; the heading of Ps. cvii | Ps 107 |
-| partitio adæquata; divisio adæquata | an adequate partition; adequate division | descriptio præcisa et adæquata "a precise and adequate description" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| impertinens (ad rem) | impertinent (to the matter) |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| motivum (ad expositionem) | the motive (for the exposition) |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| necessitas extranea voluntati (Waldensis) | a necessity extraneous to the will | ab extrinseca causa "from an extrinsic cause" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| necessitas præveniens | a preventing necessity | as præcedens "preceding", 018 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| non compatitur (libertatem) | suffereth not | of preceding necessity, in Waldensis | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| se tenet ex parte (causæ) | standeth on the part of |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| actus vitalis | a vital act | ab intrinseco principio vitæ | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| immissa necessitas | a necessity sent into him |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| vehementius influit; vehementia influxus | floweth in more vehemently; the vehemence of the influx | as influxus, 007 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| præfinitio | predefinition | beside præscientia "foreknowledge" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| prædictio (negationis Petri) | the foretelling | promissio "the promise" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| concomitans (usum includit) | as concomitant |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| in sua hypothesi | in its hypothesis | of the composite sense, n. 23; ex suppositione stays "from supposition" | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| necessarium ex conditione vel suppositione | necessary from condition or supposition | St. Thomas on the *Physics* | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| Impossibile est idem simul esse et non esse | It is impossible for the same thing at once to be and not to be |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| Omne quod est, quando est, necesse est esse | Everything which is, when it is, must needs be | Aristotle's axiom; as 017 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| clarissimo ore | with most clear mouth | Waldensis of Anselm and St. Thomas | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| Alens.; Albert.; Richard.; Wald. | Alexander of Hales; Albert; Richard; Waldensis | names written out where certain; Wald. as Vualden., 008 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| Wicleph.; Calvinus | Wyclif; Calvin |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| de Corrept. et grat. (Augustine) | *Of Correction and Grace* |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| Doctrin. fid.; Doctrin. fid. antiq. (Waldensis) | the *Doctrine of the Faith*; the *Doctrine of the Ancient Faith* | as 008 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| 3 contra Gent.; l. 2 Physicor., lection. 15 | Book III *Against the Gentiles*; Book II of the *Physics*, lect. 15 | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| angelicus doctor; divus Thomas, D. Thom. | the Angelic Doctor; St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| evasio; expositio nihil præstat | evasion; the exposition availeth nothing | evasio as 018 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
-| spiritus avaritiæ | the spirit of covetousness | vinculum cupiditatis "the chain of covetousness" | Ps 108 |
-| compunctio culpæ / pœnæ | the compunction of guilt / of pain | of Christ *compunctus corde* | Ps 108 |
-| cumulus bonorum / malorum omnium | the heap of all goods / of all evils | of the blessing and the cursing of God | Ps 108 |
-| unicus mediator | the one mediator | per Christum mediatorem "through Christ the mediator" | Ps 108 |
-| corpus mysticum | his mystical body | corpus suum, quod est Ecclesia "his body, which is the Church" | Ps 108 |
-| pretium redemptionis | the price of redemption | a Patre decretum et ordinatum | Ps 108 |
-| tenebræ exteriores | the exterior darkness | Douay-Rheims (Matt. viii, 12) | Ps 108 |
-| sacerdotium Aaronicum | the priesthood of Aaron | translatum "translated"; pontifices "high priests" | Ps 108 |
-| fons essendi | the fountain of being | of the name of four letters | Ps 108 |
-| per modum imprecationis; per modum imprecantis | after the manner of an imprecation; of one imprecating | per modum precationis "after the manner of a prayer" | Ps 108 |
-| gerere personam (totius Synagogæ, Ecclesiæ) | to bear the person of | typum gerere "to bear the type of" | Ps 108 |
-| Synagoga (the Jewish people) | the Synagogue | synagogæ "synagogues" of their places of prayer | Ps 108 |
-| non declinant nomina per casus | do not decline nouns by cases | laus mea / laudem meam kept in Latin, "in the first case", "in the fourth case" | Ps 108 |
-| ambigua (vox); ambiguitas | doubtful; doubtfulness | active / passive "actively / passively" | Ps 108 |
-| inspicere et visitare | to overlook and visit | of the Hebrew for *episcopatus* | Ps 108 |
-| fausta commemoratio | a happy commemoration | commemoratio viget "the commemoration flourisheth" | Ps 108 |
-| expositio maxime litteralis | most literal exposition | as ad litteram "to the letter" | Ps 108 |
-| ex tribus capitibus | on three heads |  | Ps 108 |
-| prædictio; precatio et prædictio | a foretelling; a prayer and a foretelling |  | Ps 108 |
-| Josephus, De Bello Judaico | Josephus, *Of the Jewish War* | reference as printed | Ps 108 |
-| Magister Sententiarum | the Master of the Sentences | theologi apud Magistrum "the theologians on the Master" | Ps 108 |
-| sub ratione (maledictionis) | under the notion of |  | Ps 108 |
-| in theatro mundi totius | in the theatre of the whole world | in theatro orbis terrarum "of the whole earth" | Ps 108 |
-| patronus; advocatus | patron; advocate | sententiam revocari "the sentence to be recalled"; morti adjudicare "to adjudge to death" | Ps 108 |
 | laudem meam ne tacueris (Ps. cviii, 2) | be not thou silent in my praise | Douay-Rheims, with a note; laudem non taceat "be not silent of his praise" | Ps 108 |
 | os peccatoris, et os dolosi (Ps. cviii, 2) | the mouth of the wicked and the mouth of the deceitful man (verse); "sinner" where the word is explained | Douay-Rheims, with a note | Ps 108 |
 | expugnaverunt me gratis (Ps. cviii, 3) | have fought against me without cause | Douay-Rheims; expugnaverunt / oppugnaverunt / pugnaverunt kept in Latin; oppugnare "to assail" | Ps 108 |
