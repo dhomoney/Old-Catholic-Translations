@@ -2835,3 +2835,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | dedit eos in misericordias; qui ceperant eos (Ps. cv, 45) | he gave them unto mercies; those that had made them captives | Douay-Rheims; testamentum (v. 44) "covenant" | Ps 105 |
 | vir strenuus | a valiant man | of the Judges | Ps 105 |
 | Fiat, fiat (Ps. cv, 48) | So be it, so be it | Douay-Rheims; *Amen, amen* kept beside | Ps 105 |
+| non eget explicatione | needeth no explanation | of a Psalm made up of parts already expounded | Ps 107 |
+| ratio magis recondita | a more hidden reason | *subsit*, lie under it | Ps 107 |
+| compleretur numerus | that the number might be filled up | of the hundred and fifty Psalms | Ps 107 |
+| Paratum cor meum Deus (Ps. cvii, 2) | My heart is ready, O God | Douay-Rheims; the heading of Ps. cvii | Ps 107 |
