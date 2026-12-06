@@ -166,7 +166,7 @@ The Prophet addeth that that cursing shall not only pierce everywhere, but shall
 
 **19. THIS IS THE WORK OF THEM WHO DETRACT ME BEFORE THE LORD; AND WHO SPEAK EVILS AGAINST MY SOUL.**
 
-The Prophet concludeth the foretelling of the miseries of Judas, saying: "This is the work of them," that is, this shall be the wages of their work. For in Scripture work is taken for the wages of work, as *Levit.* xix: "The work of thy hired servant shall not abide with thee until the morning."[^14] "Who detract me," that is, who call me a seducer, who deny that I am the Son of God, etc., "before the Lord," that is, this shall be their wages before the Lord, or from the Lord, as is had more clearly in the Hebrew text, which St. Jerome rendered thus: *Hæc est retributio a Domino his qui mihi adversantur, et qui loquuntur mala adversus animam meam* (This is the reward from the Lord to them that are adversaries to me, and that speak evils against my soul), that is, who speak evil of me. For this latter part of the verse is a repetition and explanation of the former.
+The Prophet concludeth the foretelling of the miseries of Judas, saying: "This is the work of them," that is, this shall be the wages of their work. For in Scripture work is taken for the wages of work, as *Levit.* xix: "The wages of him that hath been hired by thee shall not abide with thee until the morning."[^14] "Who detract me," that is, who call me a seducer, who deny that I am the Son of God, etc., "before the Lord," that is, this shall be their wages before the Lord, or from the Lord, as is had more clearly in the Hebrew text, which St. Jerome rendered thus: *Hæc est retributio a Domino his qui mihi adversantur, et qui loquuntur mala adversus animam meam* (This is the reward from the Lord to them that are adversaries to me, and that speak evils against my soul), that is, who speak evil of me. For this latter part of the verse is a repetition and explanation of the former.
 
 [Margin: Verse 20.]
 
@@ -270,7 +270,7 @@ This is the reason of so great confession and praise, because God by his help "h
 
 [^13]: Translator's note: here Bellarmine puts *ea maledictio* (that cursing) within the quotation marks; the words are not in the verse heading.
 
-[^14]: Translator's note: the Latin is *Non morabitur opus mercenarii tui apud te usque mane,* given here word for word, because Bellarmine argues from the word *opus* (work). The Douay-Rheims Bible has "The wages of him that hath been hired by thee shall not abide with thee until the morning" (*Levit.* xix, 13).
+[^14]: Translator's note: the Latin is *Non morabitur opus mercenarii tui apud te usque mane* (*Levit.* xix, 13), where the Vulgate has *opus* (work) for what the Douay-Rheims Bible gives as "the wages"; word for word, "The work of thy hired servant shall not abide with thee until the morning." Bellarmine argues from the word *opus,* which is taken here for *merces operis* (the wages of work).
 
 [^15]: Translator's note: the Latin of the verse has *Domine, Domine* (O Lord, O Lord), and Bellarmine explains the two names; the Douay-Rheims Bible has "But thou, O Lord, do with me."
 
