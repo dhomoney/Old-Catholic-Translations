@@ -2864,3 +2864,51 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | 3 contra Gent.; l. 2 Physicor., lection. 15 | Book III *Against the Gentiles*; Book II of the *Physics*, lect. 15 | references as printed | Suarez, De gratia, Proleg. I, cap. 6 (019) |
 | angelicus doctor; divus Thomas, D. Thom. | the Angelic Doctor; St. Thomas |  | Suarez, De gratia, Proleg. I, cap. 6 (019) |
 | evasio; expositio nihil præstat | evasion; the exposition availeth nothing | evasio as 018 | Suarez, De gratia, Proleg. I, cap. 6 (019) |
+| spiritus avaritiæ | the spirit of covetousness | vinculum cupiditatis "the chain of covetousness" | Ps 108 |
+| compunctio culpæ / pœnæ | the compunction of guilt / of pain | of Christ *compunctus corde* | Ps 108 |
+| cumulus bonorum / malorum omnium | the heap of all goods / of all evils | of the blessing and the cursing of God | Ps 108 |
+| unicus mediator | the one mediator | per Christum mediatorem "through Christ the mediator" | Ps 108 |
+| corpus mysticum | his mystical body | corpus suum, quod est Ecclesia "his body, which is the Church" | Ps 108 |
+| pretium redemptionis | the price of redemption | a Patre decretum et ordinatum | Ps 108 |
+| tenebræ exteriores | the exterior darkness | Douay-Rheims (Matt. viii, 12) | Ps 108 |
+| sacerdotium Aaronicum | the priesthood of Aaron | translatum "translated"; pontifices "high priests" | Ps 108 |
+| fons essendi | the fountain of being | of the name of four letters | Ps 108 |
+| per modum imprecationis; per modum imprecantis | after the manner of an imprecation; of one imprecating | per modum precationis "after the manner of a prayer" | Ps 108 |
+| gerere personam (totius Synagogæ, Ecclesiæ) | to bear the person of | typum gerere "to bear the type of" | Ps 108 |
+| Synagoga (the Jewish people) | the Synagogue | synagogæ "synagogues" of their places of prayer | Ps 108 |
+| non declinant nomina per casus | do not decline nouns by cases | laus mea / laudem meam kept in Latin, "in the first case", "in the fourth case" | Ps 108 |
+| ambigua (vox); ambiguitas | doubtful; doubtfulness | active / passive "actively / passively" | Ps 108 |
+| inspicere et visitare | to overlook and visit | of the Hebrew for *episcopatus* | Ps 108 |
+| fausta commemoratio | a happy commemoration | commemoratio viget "the commemoration flourisheth" | Ps 108 |
+| expositio maxime litteralis | most literal exposition | as ad litteram "to the letter" | Ps 108 |
+| ex tribus capitibus | on three heads |  | Ps 108 |
+| prædictio; precatio et prædictio | a foretelling; a prayer and a foretelling |  | Ps 108 |
+| Josephus, De Bello Judaico | Josephus, *Of the Jewish War* | reference as printed | Ps 108 |
+| Magister Sententiarum | the Master of the Sentences | theologi apud Magistrum "the theologians on the Master" | Ps 108 |
+| sub ratione (maledictionis) | under the notion of |  | Ps 108 |
+| in theatro mundi totius | in the theatre of the whole world | in theatro orbis terrarum "of the whole earth" | Ps 108 |
+| patronus; advocatus | patron; advocate | sententiam revocari "the sentence to be recalled"; morti adjudicare "to adjudge to death" | Ps 108 |
+| laudem meam ne tacueris (Ps. cviii, 2) | be not thou silent in my praise | Douay-Rheims, with a note; laudem non taceat "be not silent of his praise" | Ps 108 |
+| os peccatoris, et os dolosi (Ps. cviii, 2) | the mouth of the wicked and the mouth of the deceitful man (verse); "sinner" where the word is explained | Douay-Rheims, with a note | Ps 108 |
+| expugnaverunt me gratis (Ps. cviii, 3) | have fought against me without cause | Douay-Rheims; expugnaverunt / oppugnaverunt / pugnaverunt kept in Latin; oppugnare "to assail" | Ps 108 |
+| pro eo ut me diligerent (Ps. cviii, 4) | instead of making me a return of love | Douay-Rheims, with a note; Latin readings kept | Ps 108 |
+| posuerunt adversum me mala pro bonis (Ps. cviii, 5) | they repaid me evil for good | Douay-Rheims | Ps 108 |
+| constitue super eum peccatorem (Ps. cviii, 6) | set thou the sinner over him | Douay-Rheims | Ps 108 |
+| oratio ejus fiat in peccatum (Ps. cviii, 7) | may his prayer be turned to sin | Douay-Rheims; fiet illi in peccatum "shall be turned to sin for him" | Ps 108 |
+| episcopatum ejus accipiat alter (Ps. cviii, 8) | his bishopric let another take | Douay-Rheims | Ps 108 |
+| nutantes transferantur (Ps. cviii, 10) | let his children be carried about vagabonds | Douay-Rheims; instabiles vagaturos "shall wander unsettled" | Ps 108 |
+| scrutetur fœnerator (Ps. cviii, 11) | may the usurer search | Douay-Rheims | Ps 108 |
+| pupillis ejus (Ps. cviii, 12) | his fatherless offspring | Douay-Rheims | Ps 108 |
+| fiant nati ejus in interitum (Ps. cviii, 13) | may his posterity be cut off | Douay-Rheims, with a note; nati "children", interitus "destruction" where explained | Ps 108 |
+| fiant contra Dominum semper (Ps. cviii, 15) | may they be before the Lord continually | Douay-Rheims; *contra Dominum* kept, "against the Lord" | Ps 108 |
+| compunctum corde mortificare (Ps. cviii, 17) | the broken in heart, to put him to death | Douay-Rheims, with a note; "pricked in heart" where explained | Ps 108 |
+| maledictio / benedictio (Ps. cviii, 18) | cursing / blessing | Douay-Rheims | Ps 108 |
+| zona qua semper præcingitur (Ps. cviii, 19) | a girdle with which he is girded continually | Douay-Rheims | Ps 108 |
+| hoc opus eorum (Ps. cviii, 20) | this is the work of them | Douay-Rheims; merces operis "the wages of the work" | Ps 108 |
+| Domine, Domine, fac mecum (Ps. cviii, 21) | O Lord, O Lord, do with me | Douay-Rheims has "O Lord" once: note | Ps 108 |
+| excussus sum sicut locustæ (Ps. cviii, 23) | I am shaken off as locusts | Douay-Rheims; jactatus "tossed" | Ps 108 |
+| immutata est propter oleum (Ps. cviii, 24) | is changed for oil | Douay-Rheims; pinguedo "fatness" | Ps 108 |
+| manus tua hæc (Ps. cviii, 27) | this is thy hand | Douay-Rheims; particles *hæc* and *eam* kept | Ps 108 |
+| sicut diploide (Ps. cviii, 29) | as with a double cloak | Douay-Rheims; vestis duplex "a double garment" | Ps 108 |
+| confitebor Domino nimis in ore meo (Ps. cviii, 30) | I will give great thanks to the Lord with my mouth | Douay-Rheims, with a note; confitebuntur laudes "shall confess praises" | Ps 108 |
+| a persequentibus (Ps. cviii, 31) | from persecutors | Douay-Rheims; *a judicibus* "from the judges" | Ps 108 |
