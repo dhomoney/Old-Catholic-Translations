@@ -99,6 +99,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tenebræ exteriores | the exterior darkness | Douay-Rheims (Matt. viii, 12) | Ps 108 |
 | sacerdotium Aaronicum | the priesthood of Aaron | translatum "translated"; pontifices "high priests" | Ps 108 |
 | fons essendi | the fountain of being | of the name of four letters | Ps 108 |
+| opus creationis / opus gubernationis | the work of creation / the work of government | of the works of God | Ps 110 |
+| præcepta Dei naturalia | the natural precepts of God | immutabilia et indispensabilia "unchangeable and indispensable"; mandata "commandments" in the verse | Ps 110 |
+| prima principia justitiæ | the first principles of justice | of the natural precepts | Ps 110 |
+| Sacramentum Eucharistiæ | the Sacrament of the Eucharist | manna figura "the manna a figure" | Ps 110 |
+| cibus spiritalis | spiritual food | of the Eucharist | Ps 110 |
+| timor sanctus filialis | holy filial fear | as timor filialis, Ps 2; offensio Dei "the offence of God" | Ps 110 |
+| Trinitas divinarum personarum in una essentia | the Trinity of the divine persons in one essence | insinuare "to insinuate" | Ps 110 |
+| habitus / actus (misericors, miserator) | the habit / the act | of the two Latin words | Ps 110 |
 
 ## Terms of exposition
 
@@ -167,6 +175,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sub ratione (maledictionis) | under the notion of |  | Ps 108 |
 | in theatro mundi totius | in the theatre of the whole world | in theatro orbis terrarum "of the whole earth" | Ps 108 |
 | patronus; advocatus | patron; advocate | sententiam revocari "the sentence to be recalled"; morti adjudicare "to adjudge to death" | Ps 108 |
+| perfecte alphabeticus | perfectly alphabetical | as Psalmi alphabetici, Ps 24 | Ps 110 |
+| versiculi iambici; versiculi septem syllabarum | iambic verses; verses of seven syllables | parvi versiculi "little verses" | Ps 110 |
+| qui nunc est in manibus | which is now in hand | of the Psalm being expounded | Ps 110 |
+| materia (confessionis, gloriæ, dedecoris) | the matter of | *gloria* taken for the matter of glory | Ps 110 |
+| vulgaris querimonia | common complaint | why the wicked are exalted | Ps 110 |
+| priores partes tribuuntur (amori) | the first place is given to | | Ps 110 |
+| sensus in idem recidit | the sense cometh to the same | | Ps 110 |
+| continuare textum | to carry on the text | of an exposition | Ps 110 |
+| caput fœderis | the head of the league | fœdus "league", pactum "pact", as Ps 24 and Ps 49; pangere fœdus "to strike a league" | Ps 110 |
+| Hieremias; Hiericho; Chananæi | Jeremias; Jericho; the Chanaanites | Douay-Rheims forms | Ps 110 |
+| Aleph, Beth, Ghimel … Scin, Tau | the letter names as printed | verse headings of Ps. cx | Ps 110 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -2912,3 +2931,23 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sicut diploide (Ps. cviii, 29) | as with a double cloak | Douay-Rheims; vestis duplex "a double garment" | Ps 108 |
 | confitebor Domino nimis in ore meo (Ps. cviii, 30) | I will give great thanks to the Lord with my mouth | Douay-Rheims, with a note; confitebuntur laudes "shall confess praises" | Ps 108 |
 | a persequentibus (Ps. cviii, 31) | from persecutors | Douay-Rheims; *a judicibus* "from the judges" | Ps 108 |
+| Confitebor tibi, Domine, in toto corde meo (Ps. cx, 1) | I will praise thee, O Lord, with my whole heart | Douay-Rheims; *confitebor tibi* beside it; confessio laudis "the confession of praise" | Ps 110 |
+| in consilio justorum, et congregatione (Ps. cx, 1) | in the council of the just, and in the congregation | Douay-Rheims; consilium in the prose "counsel"; secretum "a secret"; synagoga "a synagogue" | Ps 110 |
+| exquisita in omnes voluntates ejus (Ps. cx, 2) | sought out according to all his wills | Douay-Rheims; quæsita et parata "sought and prepared" | Ps 110 |
+| Confessio, et magnificentia opus ejus (Ps. cx, 3) | His work is praise and magnificence | Douay-Rheims, with a note; *confessio* beside "praise" where he explains it | Ps 110 |
+| manet in sæculum sæculi (Ps. cx, 3, 10) | continueth for ever and ever | Douay-Rheims | Ps 110 |
+| Memoriam fecit mirabilium suorum (Ps. cx, 4) | He hath made a remembrance of his wonderful works | Douay-Rheims; in memoriam "for a memorial" | Ps 110 |
+| misericors et miserator Dominus (Ps. cx, 4) | being a merciful and gracious Lord | Douay-Rheims, with a note; the Latin words kept where he distinguishes them; paterne misericors "fatherly merciful" | Ps 110 |
+| Escam dedit timentibus se (Ps. cx, 5) | He hath given food to them that fear him | Douay-Rheims; cultores "worshippers" | Ps 110 |
+| Memor erit in sæculum testamenti sui (Ps. cx, 5) | He will be mindful for ever of his covenant | Douay-Rheims | Ps 110 |
+| Virtutem operum suorum annuntiabit populo suo (Ps. cx, 6) | He will shew forth to his people the power of his works | Douay-Rheims; *virtutem* beside "power"; potentia et fortitudo "might and strength" | Ps 110 |
+| hæreditas gentium (Ps. cx, 7) | the inheritance of the Gentiles | Douay-Rheims | Ps 110 |
+| Opera manuum ejus veritas et judicium (Ps. cx, 7) | The works of his hands are truth and judgment | Douay-Rheims; veritas here fidelitas "faithfulness" | Ps 110 |
+| Fidelia omnia mandata ejus (Ps. cx, 8) | All his commandments are faithful | Douay-Rheims | Ps 110 |
+| confirmata in sæculum sæculi, facta in veritate et æquitate (Ps. cx, 8) | confirmed for ever and ever, made in truth and equity | Douay-Rheims; rectitudo "uprightness" | Ps 110 |
+| Redemptionem misit populo suo (Ps. cx, 9) | He hath sent redemption to his people | Douay-Rheims | Ps 110 |
+| Mandavit in æternum testamentum suum (Ps. cx, 9) | He hath commanded his covenant for ever | Douay-Rheims; jussit et statuit "commanded and appointed" | Ps 110 |
+| Sanctum et terribile nomen ejus (Ps. cx, 9) | Holy and terrible is his name | Douay-Rheims | Ps 110 |
+| Initium sapientiæ timor Domini (Ps. cx, 10) | The fear of the Lord is the beginning of wisdom | Douay-Rheims | Ps 110 |
+| Intellectus bonus omnibus facientibus eum (Ps. cx, 10) | A good understanding to all that do it | Douay-Rheims; intelligentia "understanding", scientia "knowledge" | Ps 110 |
+| Laudatio ejus (Ps. cx, 10) | His praise | Douay-Rheims | Ps 110 |
