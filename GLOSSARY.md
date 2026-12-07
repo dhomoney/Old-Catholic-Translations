@@ -107,6 +107,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | timor sanctus filialis | holy filial fear | as timor filialis, Ps 2; offensio Dei "the offence of God" | Ps 110 |
 | Trinitas divinarum personarum in una essentia | the Trinity of the divine persons in one essence | insinuare "to insinuate" | Ps 110 |
 | habitus / actus (misericors, miserator) | the habit / the act | of the two Latin words | Ps 110 |
+| regnum et sacerdotium Christi | the kingdom and priesthood of Christ | dignitas regia / sacerdotalis "the royal / the priestly dignity" | Ps 109 |
+| Filius Dei incarnatus | the Son of God incarnate | Filius Dei simpliciter "the Son of God simply" | Ps 109 |
+| secundum utramque naturam | according to both natures | ratione naturæ divinæ / humanæ "by reason of the divine / the human nature" | Ps 109 |
+| æqualitas et consortium regni | equality and fellowship of the kingdom | as consortium, Ps 1 | Ps 109 |
+| gratia hypostaticæ unionis | the grace of the hypostatic union | as unio hypostatica, Ps 21 | Ps 109 |
+| consubstantialis Genitori | consubstantial with the Begetter | filius verus, naturalis et consubstantialis "a true, natural and consubstantial son" | Ps 109 |
+| essentia Dei secreta et intima | the secret and inmost essence of God | of *uterus* (the womb) | Ps 109 |
+| lucifer increatus | an uncreated day star | of the Son of God | Ps 109 |
+| sacerdos æternus; sempiternum sacerdotium | an eternal priest; the everlasting priesthood | immediate a Deo institutus "immediately instituted by God" | Ps 109 |
+| sacrificium verum proprieque dictum | a true sacrifice, and properly so called | against the Lutherans | Ps 109 |
+| sub specie panis; in specie vini | under the species of bread; in the species of wine |  | Ps 109 |
+| sacerdos universalis | a universal priest | of Melchisedech; simplex sacerdos "a simple priest" | Ps 109 |
+| merito humiliationis | by the merit of (this) humiliation | sponte susceptæ "willingly undertaken" | Ps 109 |
 
 ## Terms of exposition
 
@@ -186,6 +199,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | caput fœderis | the head of the league | fœdus "league", pactum "pact", as Ps 24 and Ps 49; pangere fœdus "to strike a league" | Ps 110 |
 | Hieremias; Hiericho; Chananæi | Jeremias; Jericho; the Chanaanites | Douay-Rheims forms | Ps 110 |
 | Aleph, Beth, Ghimel … Scin, Tau | the letter names as printed | verse headings of Ps. cx | Ps 110 |
+| obscuritas sententiarum | the obscurity of the sentences |  | Ps 109 |
+| fabulari (Judæi) | to tell fables | excæcati Judæi "the blinded Jews" | Ps 109 |
+| exercitatio grammatica | the grammatical exercise | on the first verse of *Ps.* xxxiii | Ps 109 |
+| nomen proprium Dei; nomen ineffabile | the proper name of God; the ineffable name | as nomen quatuor litterarum, Ps 23; *Iehova* kept | Ps 109 |
+| temporis præteriti (verbum) | of the past tense | rem futuram tanquam præteritam "the thing to come as though past" | Ps 109 |
+| propagatio (regni, fidei); propagare | the spreading; to spread | of the kingdom of Christ and of the faith | Ps 109 |
+| fausta acclamatio et exhortatio | a happy acclamation and exhortation | as fausta commemoratio, Ps 108 | Ps 109 |
+| vexillum crucis | the standard of the cross |  | Ps 109 |
+| confertissimi hostes | enemies most thickly crowded |  | Ps 109 |
+| vicinus Apostolicis temporibus | near to the Apostolic times | of St. Irenæus | Ps 109 |
+| in consummatione sæculi | in the consummation of the world | in fine sæculi "in the end of the world" | Ps 109 |
+| mutatis punctis | the points being changed | of the Hebrew words | Ps 109 |
+| expositio minus principalis | an exposition less principal |  | Ps 109 |
+| stabilimentum (promissionis) | the stay (of the promise) | as Ps 104 | Ps 109 |
+| per metaphoram (pœnitentia Dei) | by a metaphor | repentance said of God | Ps 109 |
+| ritus, lex, traditio, consuetudo | rite, law, tradition, custom | of *ordo* (order) | Ps 109 |
+| in prænotione mea | in my foreknowledge | as prænotio, Ps 53 | Ps 109 |
+| ultimum exterminium | the last extermination | complementum ruinæ "the completing of the ruin" | Ps 109 |
+| prope infiniti | almost infinite | of the proud and wicked | Ps 109 |
+| cursus rerum humanarum | the course of human things | of the torrent | Ps 109 |
+| communis lectio; textus originales | our common reading; the original texts | in præterito / in futuro "in the past / in the future" | Ps 109 |
+| Dialogus contra Tryphonem; in Marcionem | the *Dialogue against Trypho*; *Against Marcion* | Justin; Tertullian | Ps 109 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -2951,3 +2986,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Initium sapientiæ timor Domini (Ps. cx, 10) | The fear of the Lord is the beginning of wisdom | Douay-Rheims | Ps 110 |
 | Intellectus bonus omnibus facientibus eum (Ps. cx, 10) | A good understanding to all that do it | Douay-Rheims; intelligentia "understanding", scientia "knowledge" | Ps 110 |
 | Laudatio ejus (Ps. cx, 10) | His praise | Douay-Rheims | Ps 110 |
+| Dixit Dominus Domino meo: Sede a dextris meis (Ps. cix, 1) | The Lord said to my Lord: Sit thou at my right hand | Douay-Rheims; in *Acts* ii and *Heb.* i "on my right hand" | Ps 109 |
+| donec ponam inimicos tuos scabellum pedum tuorum (Ps. cix, 2) | until I make thy enemies thy footstool | Douay-Rheims | Ps 109 |
+| virgam virtutis tuæ emittet Dominus ex Sion (Ps. cix, 3) | The Lord will send forth the sceptre of thy power out of Sion | Douay-Rheims; *virga* "the rod", *virtutem* "power" beside the Latin | Ps 109 |
+| dominare in medio inimicorum tuorum (Ps. cix, 3) | rule thou in the midst of thy enemies | Douay-Rheims | Ps 109 |
+| tecum principium in die virtutis tuæ (Ps. cix, 4) | With thee is the principality in the day of thy strength | Douay-Rheims; *principium* "beginning", *principatus* "principality" beside the Latin | Ps 109 |
+| in splendoribus sanctorum (Ps. cix, 4) | in the brightness of the saints | Douay-Rheims; "brightnesses" where he discusses the Hebrew | Ps 109 |
+| ex utero ante luciferum genui te (Ps. cix, 4) | from the womb before the day star I begot thee | Douay-Rheims; *aurora* "the dawn", *mane* "the morning" | Ps 109 |
+| juravit Dominus, et non pœnitebit eum (Ps. cix, 5) | The Lord hath sworn, and he will not repent | Douay-Rheims | Ps 109 |
+| tu es sacerdos in æternum secundum ordinem Melchisedech (Ps. cix, 5) | Thou art a priest for ever according to the order of Melchisedech | Douay-Rheims | Ps 109 |
+| Dominus a dextris tuis, confregit in die iræ suæ reges (Ps. cix, 6) | The Lord at thy right hand hath broken kings in the day of his wrath | Douay-Rheims | Ps 109 |
+| judicabit in nationibus, implebit ruinas (Ps. cix, 7) | He shall judge among nations, he shall fill ruins | Douay-Rheims; *implebit foveas* "he shall fill the pits" (St. Jerome) | Ps 109 |
+| conquassabit capita in terra multorum (Ps. cix, 7) | he shall crush the heads in the land of the many | Douay-Rheims; *in terra multa* "in much land" | Ps 109 |
+| de torrente in via bibet, propterea exaltabit caput (Ps. cix, 8) | He shall drink of the torrent in the way: therefore shall he lift up the head | Douay-Rheims | Ps 109 |
