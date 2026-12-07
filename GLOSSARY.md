@@ -2755,6 +2755,31 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in sensu autem tibi debet adorari Deus | but in the mind God ought to be adored by thee | Cyprian's wording of Baruch vi, 5, with a note | Controversiae, De verbo Dei I, 8 |
 | discutere | to examine | Quid discutimus eum | Controversiae, De verbo Dei I, 8 |
 | repudiare (librum) | to reject | as De verbo Dei I, 5 | Controversiae, De verbo Dei I, 8 |
+| Hymnus trium puerorum | the Hymn of the three children | Dan. iii; oratio Azariæ "the prayer of Azarias" | Controversiae, De verbo Dei I, 9 |
+| historia Susannæ; historia draconis interfecti; Belis destructi | the history of Susanna; of the dragon slain; of Bel destroyed | Dan. xiii, xiv | Controversiae, De verbo Dei I, 9 |
+| nihili facere | to make no account of |  | Controversiae, De verbo Dei I, 9 |
+| adulterina et neoterica | spurious and of late making | adulterina as I, 7 | Controversiae, De verbo Dei I, 9 |
+| semichristiani | the half-Christians | of Erasmus | Controversiae, De verbo Dei I, 9 |
+| scholia | scholia |  | Controversiae, De verbo Dei I, 9 |
+| Sabbatum quatuor temporum | the Saturday of the Ember days |  | Controversiae, De verbo Dei I, 9 |
+| preces Officii matutini | the prayers of the morning Office |  | Controversiae, De verbo Dei I, 9 |
+| feria tertia | Tuesday | Dominica quarta Quadragesimæ "the fourth Sunday of Lent" | Controversiae, De verbo Dei I, 9 |
+| Græci vulgati codices | the common Greek copies | as editio vulgata, I, 7 | Controversiae, De verbo Dei I, 9 |
+| editio Theodotionis; editio LXX | the edition of Theodotion; the edition of the Seventy |  | Controversiae, De verbo Dei I, 9 |
+| fabula (of a true narration) | fable | fabularentur (Luke xxiv, 15) "talked", Douay-Rheims, with the Latin beside it | Controversiae, De verbo Dei I, 9 |
+| res fictæ; conficta | feigned things; feigned |  | Controversiae, De verbo Dei I, 9 |
+| transmigratio | the carrying away | of the captivity under Jechonias | Controversiae, De verbo Dei I, 9 |
+| lacus leonum | the den of lions | Douay-Rheims | Controversiae, De verbo Dei I, 9 |
+| per hypothesim loquitur | speaketh by supposition | as ex hypothesi, Ps 101 | Controversiae, De verbo Dei I, 9 |
+| allusio (ab arbore ad actionem) | allusion | of the Greek play on σχῖνος and πρῖνος | Controversiae, De verbo Dei I, 9 |
+| scindere / secare | to cut / to saw | scindet te medium "shall cut thee in two", Douay-Rheims | Controversiae, De verbo Dei I, 9 |
+| schinus, lentiscus; prinus, ilex | mastic tree; holm tree | Douay-Rheims; the Latin names kept in italics where he argues from them | Controversiae, De verbo Dei I, 9 |
+| non ad verbum, sed ad sensum | not word for word, but according to the sense | of the Greek interpreter | Controversiae, De verbo Dei I, 9 |
+| proprietas linguæ | the property of the tongue | Hebraicæ vel Chaldaicæ "Hebrew or Chaldee" | Controversiae, De verbo Dei I, 9 |
+| Julius Africanus; Porphyrius; Ruffinus; Minutius Felix | Julius Africanus; Porphyry; Rufinus; Minutius Felix | names | Controversiae, De verbo Dei I, 9 |
+| de Corona militis; de lapsis; de eleemosyna | *Of the Soldier's Crown*; *Of the Lapsed*; *Of Almsdeeds* | titles, in italics | Controversiae, De verbo Dei I, 9 |
+| De natura boni; Ancoratus; Synopsis; Octavius | *Of the Nature of Good*; the *Ancoratus*; the *Synopsis*; *Octavius* | titles, in italics | Controversiae, De verbo Dei I, 9 |
+| Apologia II contra Ruffinum; in Jovinianum | the II *Apology against Rufinus*; *Against Jovinian* | titles, in italics | Controversiae, De verbo Dei I, 9 |
 | Confitemini Domino (Ps. civ, 1) | Give glory to the Lord (verse); "with the confession of praise" in the comment | Douay-Rheims, with a note; opera ejus "his deeds" (verse), mirabilia opera "wonderful works" | Ps 104 |
 | verus amator; dilectus | the true lover; the beloved | spiritu fervens "fervent in spirit" | Ps 104 |
 | cantate ei, et psallite ei; mirabilia (Ps. civ, 2) | sing to him, yea sing praises to him; wondrous works | Douay-Rheims | Ps 104 |
