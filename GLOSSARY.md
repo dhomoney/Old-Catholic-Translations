@@ -150,6 +150,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ascensio electorum per gradus virtutum | the ascent of the elect by the steps of the virtues | vallis lacrymarum "the vale of tears" | Ps 119 |
 | detractiones, convicia, calumniæ, falsa testimonia | detractions, revilings, calumnies, false testimonies | conviciari "to revile" | Ps 119 |
 | verba adulatoria, simulatoria, fraudulenta | words flattering, feigning, fraudulent | verba deceptionis "words of deceiving" | Ps 119 |
+| populus peculiariter Deo subjectus; populus peculiaris | a people peculiarly subject to God; a peculiar people | peculiaris portio Domini "the peculiar portion of the Lord" | Ps 113 |
+| singularis providentia | a singular providence | memoria Dei "the memory of God" | Ps 113 |
+| forma reipublicæ; summus magistratus | the form of a commonwealth; the chief magistracy | Dei vicarius et interpres "the vicar and interpreter of God" (of Moses) | Ps 113 |
+| numen in illis (idolis) habitans | the divinity dwelling in them | idola "idols"; dii falsi "false gods" | Ps 113 |
+| imaginum veneratio | the veneration of images | imagines Sanctorum "the images of the Saints" | Ps 113 |
+| mortui morte peccati; in morte peccati confirmati | dead by the death of sin; confirmed in the death of sin | vita gratiæ / vita naturæ "the life of grace / of nature" | Ps 113 |
+| cœlestis patriæ cives | citizens of the heavenly country | | Ps 113 |
 
 ## Terms of exposition
 
@@ -284,6 +291,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | amplificatio | amplification | | Ps 119 |
 | tract. in Psalmum postremum (Augustine) | the treatise *On the* last *Psalm* | title, in italics | Ps 119 |
 | Nicolaus Lyranus; Euthymius | Nicholas of Lyra; Euthymius | recentiores "later writers" | Ps 119 |
+| poetica venustate | with poetical grace | more poetico "after the manner of poets" (Ps 103) | Ps 113 |
+| pulcherrima antithesis; per antithesim | a most beautiful antithesis; by antithesis | | Ps 113 |
+| distinctio antiqua (Psalmorum) | the ancient distinction | of the division of the Psalms by the Seventy Elders | Ps 113 |
+| materia sanctificationis et potestatis | the matter of sanctification and of power | as materia, Ps 110 | Ps 113 |
+| pronomen relativum | the relative pronoun | | Ps 113 |
+| sensus accommodatus Hebræis / Christianis | the sense fitted to the Hebrews / to Christians | altiore sensu "in a higher sense" | Ps 113 |
+| expositionem persequi | to follow out an exposition | | Ps 113 |
+| exultare (Ps. cxiii, 4, as a word) | *exultare* (to skip, to exult) | the verse keeps the Douay-Rheims "skipped"; elsewhere "to rejoice" (Ps 2); gestire "to leap for joy" (Ps 34) | Ps 113 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3151,3 +3166,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | habitantes Cedar; tabernacula Cedar | the inhabitants of Cedar; the tents of Cedar | Douay-Rheims (Ps. cxix, 5; Cant. i, 4); pelles Salomonis "the curtains of Solomon" | Ps 119 |
 | Cum his qui oderunt pacem eram pacificus; impugnabant me gratis (Ps. cxix, 6) | With them that hated peace I was peaceable; they fought against me without cause | Douay-Rheims, its verse 7 | Ps 119 |
 | tela nequissimi ignea (Ephes. vi, 16) | the fiery darts of the most wicked one | Douay-Rheims | Ps 119 |
+| de populo barbaro (Ps. cxiii, 1) | from a barbarous people | Douay-Rheims; barbarus "a barbarian" | Ps 113 |
+| facta est Judæa sanctificatio ejus, Israel potestas ejus (Ps. cxiii, 2) | Judea was made his sanctuary, Israel his dominion | Douay-Rheims, with the Latin beside it and a note; in the comment "sanctification", "power" | Ps 113 |
+| montes exultaverunt ut arietes, et colles sicut agni ovium (Ps. cxiii, 4) | the mountains skipped like rams, and the hills like the lambs of the flock | Douay-Rheims | Ps 113 |
+| quid est tibi, mare (Ps. cxiii, 5) | What ailed thee, O thou sea | Douay-Rheims; conversus est retrorsum "was turned back" | Ps 113 |
+| a facie Domini (Ps. cxiii, 7) | at the presence of the Lord | Douay-Rheims | Ps 113 |
+| petram in stagna aquarum, et rupem in fontes aquarum (Ps. cxiii, 8) | the rock into pools of water, and the stony hill into fountains of waters | Douay-Rheims; rupes saxea in the comment "a stony cliff" | Ps 113 |
+| super misericordia tua et veritate tua (Ps. cxiii, 10) | for thy mercy, and for thy truth's sake | Douay-Rheims | Ps 113 |
+| simulacra gentium (Ps. cxiii, 12) | the idols of the gentiles | Douay-Rheims | Ps 113 |
+| non clamabunt in gutture suo (Ps. cxiii, 15) | neither shall they cry out through their throat | Douay-Rheims | Ps 113 |
+| adjutor eorum et protector eorum est (Ps. cxiii, 17) | he is their helper and their protector | Douay-Rheims | Ps 113 |
+| pusillis cum majoribus (Ps. cxiii, 22) | both little and great | Douay-Rheims | Ps 113 |
+| adjiciat Dominus super vos (Ps. cxiii, 23) | May the Lord add blessings upon you | Douay-Rheims, with a note; "add upon you" where Bellarmine supplies the blessing | Ps 113 |
+| cœlum cœli Domino (Ps. cxiii, 25) | the heaven of heaven is the Lord's | Douay-Rheims; cœlum aereum "the airy heaven" | Ps 113 |
+| ros cœli et pinguedo terræ | the dew of heaven and the fatness of the earth | as Gen. xxvii, 28 in the Douay-Rheims | Ps 113 |
