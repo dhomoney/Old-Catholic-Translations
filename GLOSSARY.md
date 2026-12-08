@@ -198,6 +198,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | labi in peccatum | to slip into sin | commoveri pedes "for the feet to be moved"; nutare "to totter" | Ps 120 |
 | tempus prosperitatis / adversitatis | the time of prosperity / of adversity | dies prosperitatis, nox adversitatis | Ps 120 |
 | per fidem / per speciem videre | to see by faith / by sight | Israel interpreted *seeing God* | Ps 120 |
+| cœlestis patria; Jerusalem quæ sursum est | the heavenly country; the Jerusalem which is above | terrena Jerusalem "the earthly Jerusalem"; typus "type" | Ps 121 |
+| paradisus terrestris / cœlestis; status innocentiæ / gloriæ | the earthly / heavenly paradise; the state of innocence / of glory | vestibulum "porch", atrium "court" | Ps 121 |
+| civis Sanctorum et domesticus Dei | a fellow citizen with the Saints and a domestic of God | as Ephes. ii, 19 in the Douay-Rheims; hospes et advena "a stranger and a foreigner" | Ps 121 |
+| lapides vivi; cœlestis ædificatio | living stones; the heavenly building | expoliti et conquadrati "polished and squared"; domos spirituales (I Pet. ii) "spiritual houses" | Ps 121 |
+| carcer damnatorum | the prison of the damned | | Ps 121 |
+| potestas regia et judiciaria (Sanctorum) | the royal and judicial power (of the Saints) | sedes sapientiæ "the seat of wisdom" | Ps 121 |
+| regularia instituta | the regular institutes | of the religious orders; in suo vigore "in their vigour" | Ps 121 |
 
 ## Terms of exposition
 
@@ -376,6 +383,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | umbraculum | shade | kept in Latin with the gloss where he weighs the Hebrew word; umbra "shadow" | Ps 120 |
 | ministerio dexteræ manus | by the ministry of the right hand | | Ps 120 |
 | humana consuetudo; conversari | human conversation; to converse | of living among men, as Acts i | Ps 120 |
+| nuntius (reversionis) | messenger; tidings, message | the person "messenger", the thing "tidings" or "message" | Ps 121 |
+| primaria intentio Spiritus Sancti; sensus posterior | the chief intention of the Holy Ghost; the latter sense | magis intentum "more intended" | Ps 121 |
+| hebraismus (tribus tribus) | a Hebraism | *tribus tribus* (tribes tribes) for *multæ tribus* (many tribes); kept in Latin with glosses | Ps 121 |
+| particula causalis | causal particle | *quia* (because) | Ps 121 |
+| periphrasis pacis | a periphrasis of peace | | Ps 121 |
+| civitas regia; metropolis | the royal city; the mother city | supremum tribunal "the supreme tribunal" | Ps 121 |
+| caritas et inopia | dearness and want | caritas here of the dearness of provisions, not charity | Ps 121 |
+| imprecatio pacis | a wishing of peace | bene precari "to wish" | Ps 121 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3303,3 +3318,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | protectio tua super manum dexteram tuam (Ps. cxx, 5) | thy protection upon thy right hand | Douay-Rheims | Ps 120 |
 | Per diem sol non uret te (Ps. cxx, 6) | The sun shall not burn thee by day | Douay-Rheims | Ps 120 |
 | introitum tuum et exitum tuum; ex hoc nunc et usque in sæculum (Ps. cxx, 8) | thy coming in and thy going out; from henceforth now and for ever | Douay-Rheims; nunc et semper "now and always" | Ps 120 |
+| Lætatus sum in his quæ dicta sunt mihi: In domum Domini ibimus (Ps. cxxi, 1) | I rejoiced at the things that were said to me: We shall go into the house of the Lord | Douay-Rheims; in dicentibus mihi (Hebrew, Greek) "at them that say to me" | Ps 121 |
+| Stantes erant pedes nostri in atriis tuis (Ps. cxxi, 2) | Our feet were standing in thy courts | Douay-Rheims; portæ "gates", plateæ "streets", fora "market places" | Ps 121 |
+| cujus participatio ejus in idipsum (Ps. cxxi, 3) | which is compact together (verse); "partaking together" in the comment | Douay-Rheims, with a note; in idipsum "in the selfsame" (Ps 4) | Ps 121 |
+| testimonium Israel ad confitendum nomini Domini (Ps. cxxi, 4) | the testimony of Israel, to praise the name of the Lord | Douay-Rheims; testimonium "testimony", that is, law or precept | Ps 121 |
+| illic sederunt sedes in judicio (Ps. cxxi, 5) | their seats have sat in judgment (verse); "there seats have sat" in the comment | Douay-Rheims, with a note on *illic* | Ps 121 |
+| Rogate quæ ad pacem sunt Jerusalem (Ps. cxxi, 6) | Pray ye for the things that are for the peace of Jerusalem | Douay-Rheims | Ps 121 |
+| Fiat pax in virtute tua, et abundantia in turribus tuis (Ps. cxxi, 7) | Let peace be in thy strength: and abundance in thy towers | Douay-Rheims; muri "walls", palatia "palaces" (Jerome) | Ps 121 |
+| loquebar pacem de te; quæsivi bona tibi (Ps. cxxi, 8-9) | I spoke peace of thee; I have sought good things for thee | Douay-Rheims | Ps 121 |
