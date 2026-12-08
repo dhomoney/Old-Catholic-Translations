@@ -456,7 +456,7 @@ Because thou art, O Lord, my portion, not only by day, but also by night, nay ev
 
 **7. I AM A PARTAKER WITH ALL THEM THAT FEAR THEE, AND THAT KEEP THY COMMANDMENTS.**
 
-This also is drawn from that first proposition: "The Lord is my portion;" for all that fear God, and keep his commandments, are bound together as living members into one body by the glue of charity, which saith: "The Lord is my portion," and in this manner "each one is a partaker with all," because charity maketh all things common; "and if one member rejoice, all the members rejoice with it; and if one member suffer, all the members suffer with it,"[^19] as the Apostle saith I *Cor.* xii. St. Augustine expoundeth this verse of Christ, who by the taking up of human flesh was made a partaker with all them that fear God, according to that of the Apostle *Heb.* ii: "Because the children are partakers of flesh and blood, he also himself hath been partaker of the same," and a little before: "Wherefore, saith he, he is not ashamed to call them brethren,"[^20] but the former exposition is the common one and more literal.
+This also is drawn from that first proposition: "The Lord is my portion;" for all that fear God, and keep his commandments, are bound together as living members into one body by the glue of charity, which saith: "The Lord is my portion," and in this manner "each one is a partaker with all," because charity maketh all things common; "and if one member rejoice, all the members rejoice with it; and if one member suffer, all the members suffer with it,"[^19] as the Apostle saith I *Cor.* xii. St. Augustine expoundeth this verse of Christ, who by the taking up[^20] of human flesh was made a partaker with all them that fear God, according to that of the Apostle *Heb.* ii: "Because the children are partakers of flesh and blood, he also himself hath been partaker of the same," and a little before: "Wherefore, saith he, he is not ashamed to call them brethren,"[^21] but the former exposition is the common one and more literal.
 
 [Margin: Verse 8.]
 
@@ -474,7 +474,7 @@ I indeed "am a partaker with all them that fear thee;" but partakers of thy merc
 
 [Margin: We for the most part seek knowledge or prudence, about goodness we labour little.]
 
-In this octonary the Prophet asketh of God three gifts necessary for keeping the precepts of the Lord, and showeth from the effects of these gifts their necessity. First therefore he useth a certain proem as it were, saying: "Thou hast done well with thy servant, O Lord," *bonitatem fecisti* (thou hast wrought goodness),[^21] that is, thou hast shown thy sweetness and kindness, or meekness to thy servant, "according to thy word," that is, according to thy promises; for although in the Hebrew there is read טוב, which signifieth *bonum* (good), and it may be rendered, as St. Jerome rendereth it, *benefecisti servo tuo* (thou hast done well to thy servant), yet the Seventy Interpreters read, *tub, bonitatem* (goodness), as also in the following verse; and in both places they rendered χρηστότητα, that is *bonitatem* (goodness), or *suavitatem* (sweetness). There followeth afterwards: "Teach me goodness and discipline and knowledge," that is, as thou, O Lord, hast shown goodness, or sweetness toward thy servant, so I ask that thou teach me the same goodness, or sweetness, which I may show to my neighbours, so that I may will to hurt none, to deceive none, to defraud none; but that thou add also, "that thou teach me discipline," that is prudence, that I may beware of deceivers and the fraudulent; and may so have the sweetness and goodness of the dove, that there be not wanting to me the counsel and prudence of the serpent. Now I understand by the word, *disciplinam* (discipline), the virtue of prudence, because this is required by the Hebrew word טעם, which signifieth properly *saporem* (taste) and *consilium* (counsel); nor do the Greek and the Latin word refuse this signification, since they are general terms. Lastly after goodness and prudence, I ask also knowledge, whereby I may know the mysteries of thy law, which knowledge, as without goodness and prudence it puffeth up, so to them that have goodness and prudence is most useful; there followeth: "For I have believed thy commandments," that is, because I have believed the promises of thy commandments, or, I have believed thy commandments to be divine and most worthy, to be most diligently kept. It is to be observed in this place that most men seek knowledge, or prudence, and labour little about goodness, but that the Prophet taught by the Holy Ghost followed the right order, so as to ask first goodness, then prudence, last of all knowledge.
+In this octonary the Prophet asketh of God three gifts necessary for keeping the precepts of the Lord, and showeth from the effects of these gifts their necessity. First therefore he useth a certain proem as it were, saying: "Thou hast done well with thy servant, O Lord," *bonitatem fecisti* (thou hast wrought goodness),[^22] that is, thou hast shown thy sweetness and kindness, or meekness to thy servant, "according to thy word," that is, according to thy promises; for although in the Hebrew there is read טוב, which signifieth *bonum* (good), and it may be rendered, as St. Jerome rendereth it, *benefecisti servo tuo* (thou hast done well to thy servant), yet the Seventy Interpreters read, *tub, bonitatem* (goodness), as also in the following verse; and in both places they rendered χρηστότητα, that is *bonitatem* (goodness), or *suavitatem* (sweetness). There followeth afterwards: "Teach me goodness and discipline and knowledge," that is, as thou, O Lord, hast shown goodness, or sweetness toward thy servant, so I ask that thou teach me the same goodness, or sweetness, which I may show to my neighbours, so that I may will to hurt none, to deceive none, to defraud none; but that thou add also, "that thou teach me discipline," that is prudence, that I may beware of deceivers and the fraudulent; and may so have the sweetness and goodness of the dove, that there be not wanting to me the counsel and prudence of the serpent. Now I understand by the word, *disciplinam* (discipline), the virtue of prudence, because this is required by the Hebrew word טעם, which signifieth properly *saporem* (taste) and *consilium* (counsel); nor do the Greek and the Latin word refuse this signification, since they are general terms. Lastly after goodness and prudence, I ask also knowledge, whereby I may know the mysteries of thy law, which knowledge, as without goodness and prudence it puffeth up, so to them that have goodness and prudence is most useful; there followeth: "For I have believed thy commandments," that is, because I have believed the promises of thy commandments, or, I have believed thy commandments to be divine and most worthy, to be most diligently kept. It is to be observed in this place that most men seek knowledge, or prudence, and labour little about goodness, but that the Prophet taught by the Holy Ghost followed the right order, so as to ask first goodness, then prudence, last of all knowledge.
 
 [Margin: Verse 3.]
 
@@ -488,7 +488,7 @@ He declareth the necessity of those three gifts; as though he said: Not without 
 
 <!-- p. 320 (PDF 331) -->
 
-"Therefore have I kept thy word," that is, therefore thenceforward I have more heedfully kept thy law; but thou who "art good," that is, sweet and kind, "in this thy goodness,"[^22] that is, according to this thy meekness, "teach me thy justifications," that I may offend no more.
+"Therefore have I kept thy word," that is, therefore thenceforward I have more heedfully kept thy law; but thou who "art good," that is, sweet and kind, "in this thy goodness,"[^23] that is, according to this thy meekness, "teach me thy justifications," that I may offend no more.
 
 [Margin: Verse 5.]
 
@@ -502,7 +502,7 @@ Here is signified the necessity of the second gift, namely of prudence. "The ini
 
 [Margin: Verse 7.]
 
-**7. IT IS GOOD FOR ME THAT THOU HAST HUMBLED ME, THAT I MAY LEARN THY JUSTIFICATIONS.**[^23]
+**7. IT IS GOOD FOR ME THAT THOU HAST HUMBLED ME, THAT I MAY LEARN THY JUSTIFICATIONS.**[^24]
 
 [Margin: Verse 8.]
 
@@ -512,7 +512,7 @@ Out of the abundance of the first gift, which he had already obtained, he saith:
 
 [Margin: Verse 1.]
 
-**Iod. 1. THY HANDS HAVE MADE ME AND FORMED ME: GIVE ME UNDERSTANDING, AND I WILL LEARN THY COMMANDMENTS.**[^24]
+**Iod. 1. THY HANDS HAVE MADE ME AND FORMED ME: GIVE ME UNDERSTANDING, AND I WILL LEARN THY COMMANDMENTS.**[^25]
 
 In this octonary by many new arguments he asketh the grace of keeping the law, and first from this that, since he is the thing formed by the hands of the Lord, he oweth him the highest obedience. "Thy hands have made me and formed me," that is, thy power and thy wisdom, as it were thy two hands, made me, when I was not, and formed me, ordering my members and powers, when I was at the beginning as it were a lump of clay, or they made me as to the soul, and formed me as to the body. Therefore since I am wholly thine, and owe thee the highest obedience, I ask that thou give me understanding, that I may learn thy commandments, not that I may only know them, but also do them. In the Hebrew for *plasmasti* (thou hast formed), there is had *parasti* (thou hast prepared) or *firmasti* (thou hast made firm), whereby is understood the perfect forming and distinguishing of the members, whence it cometh that man subsisteth. Likewise for *da mihi intellectum* (give me understanding), in the Hebrew and the Greek there is one word only, which signifieth *intelligentem facere* (to make understanding). Therefore those words, *give me understanding,* signify not, *give me the power of understanding,* as though he had been formed without it, but, *give me the divine light,* whereby my mind may perfectly learn thy commandments, and persuade itself that it is best to fulfil them.
 
@@ -574,13 +574,13 @@ In this octonary David bringeth in the person of one desiring to keep the comman
 
 **2. MY EYES HAVE FAILED FOR THY WORD, SAYING: WHEN WILT THOU COMFORT ME?**
 
-A wonderful speech of the Prophet, which giveth to the eyes the office of the ears and of the tongue. But the inward eyes, and the inward ears, and the inward tongue are the same: for the understanding seeth, heareth, speaketh. "My eyes have failed for thy word," that is, my mind in looking for the promised help, while it is longer delayed, faileth for desire, as the bodily eyes fail, when they look too long toward the place, whence the person desired is hoped to come, "saying: When wilt thou comfort me?" that is, the inward eyes have failed for expectation, and they explain their failing, saying: When shall that perfect comfort come, that I may no more fear a fall and the transgression of the holy law? These words might also be explained of the outward eyes, which being fastened on heaven seem as it were to fail, and to say to the Lord: "When shall the help promised from heaven come?" For so St. Jerome in the Epistle *to Eustochium, on the Keeping of Virginity,* speaketh of himself: "After many tears, after eyes fastened upon heaven," etc. It seemeth that the Prophet ought to have said according to the laws of grammar: "When wilt thou comfort us?" But because the eyes are the instruments of the soul, of which it had been said: "My soul hath fainted," therefore through the eyes is sought the comfort not so much of the eyes, as of the soul, which looketh through them. The sense therefore is: When wilt thou comfort my soul, whose eyes fail in looking and awaiting.
+A wonderful speech of the Prophet, which giveth to the eyes the office of the ears and of the tongue. But the inward eyes, and the inward ears, and the inward tongue are the same: for the understanding seeth, heareth, speaketh. "My eyes have failed for thy word," that is, my mind in looking for the promised help, while it is longer delayed, faileth for desire, as the bodily eyes fail, when they look too long toward the place, whence the person desired is hoped to come, "saying: When wilt thou comfort me?" that is, the inward eyes have failed for expectation, and they explain their failing, saying: When shall that perfect comfort come, that I may no more fear a fall and the transgression of the holy law? These words might also be explained of the outward eyes, which being fastened on heaven seem as it were to fail, and to say to the Lord: "When shall the help promised from heaven come?" For so St. Jerome in the Epistle *to Eustochium, on the Keeping of Virginity,* speaketh of himself: "After many tears, after eyes fastened upon heaven," etc. It seemeth that the Prophet ought to have said according to the laws of grammar: *Quando consolaberis nos?* (When wilt thou comfort us?) But because the eyes are the instruments of the soul, of which it had been said: "My soul hath fainted," therefore through the eyes is sought the comfort not so much of the eyes, as of the soul, which looketh through them. The sense therefore is: When wilt thou comfort my soul, whose eyes fail in looking and awaiting.
 
 [Margin: Verse 3.]
 
 **3. FOR I AM BECOME LIKE A BOTTLE IN THE FROST: I HAVE NOT FORGOTTEN THY JUSTIFICATIONS.**
 
-Not without cause do I say: "When wilt thou comfort me?" for through desolation and the straits of temptations, I am become dry and destitute of the moisture of comforting grace, as is a bottle set in the coldest season in the midst of the frost. Like to it is that word in *Ps.* cxlii: "My soul is become as earth without water unto thee."[^25] But although I labour under so great dryness of spirit, yet "thy justifications," that is, thy precepts, "I have not forgotten." St. Ambrose and St. Augustine, by *a bottle in the frost,* understand the flesh mortified and chastised, and sprinkled with heavenly frost, that it may be subject to the spirit, as though the Prophet said: I have chastised the flesh, and I have not forgotten thy law; it is just therefore that thou comfort my soul.
+Not without cause do I say: "When wilt thou comfort me?" for through desolation and the straits of temptations, I am become dry and destitute of the moisture of comforting grace, as is a bottle set in the coldest season in the midst of the frost. Like to it is that word in *Ps.* cxlii: "My soul is become as earth without water unto thee."[^26] But although I labour under so great dryness of spirit, yet "thy justifications," that is, thy precepts, "I have not forgotten." St. Ambrose and St. Augustine, by *a bottle in the frost,* understand the flesh mortified and chastised, and sprinkled with heavenly frost, that it may be subject to the spirit, as though the Prophet said: I have chastised the flesh, and I have not forgotten thy law; it is just therefore that thou comfort my soul.
 
 [Margin: Verse 4.]
 
@@ -596,13 +596,13 @@ wilt thou judge and condemn them that persecute and tempt me, that they being co
 
 **5. THE WICKED HAVE TOLD ME FABLES: BUT NOT AS THY LAW.**
 
-This is the cause, why he most of all desireth to be delivered from the company of the men of iniquity, since the men of iniquity tempting the godly tell of the delights of the world, which are mere fables, that is, delights filthy, fleeting, feigned rather than true; and they have nothing like to the law of the Lord, which being godly kept, bringeth delights stable and solid. *Fabulatio* (the telling of fables) may also be referred to the conversations of heretics, as Ambrose and others refer it. St. Jerome rendereth from the Hebrew, *foderunt mihi superbi foveas* (the proud have dug pits for me); but it is to be known that the word שיחות is ambiguous, and can signify *fabulationes* (fables), from the verb שוח, and *foveas* (pits), from the noun שחה. St. Jerome, that he might render agreeably to the verb *foderunt* (they have dug), translated *foveas* (pits); for *fabulationes* (fables) agree not with the verb *foderunt* (they have dug). But the Seventy Elders, because by the noun *shichoth* they understood *fabulationes* (fables), would not render *foderunt* (they have dug), lest the speech should be too improper and obscure; but following not the words, but the sense, they chose rather to render *narraverunt* (they have told), and they truly expressed the sense: for *fodere* (to dig) in the Hebrew tongue signifieth *emere, acquirere, præparare, eruere* (to buy, to get, to prepare, to dig out); the sense therefore is: *foderunt mihi fabulationes* (they have dug fables for me), that is, they have bought fables, that they might sell them to me; or they have prepared fables, that they might tell them to me; or they have dug and brought fables out of the mine of vanity, that they might offer them to me. St. Augustine readeth, *narraverunt mihi delectationes* (they have told me delights); St. Ambrose, *exercitationes* (exercises), others otherwise. But the Hebrew word signifieth properly a talking together, and a murmuring uttered with a low voice, which can rightly be fitted to the clandestine[^26] conversations of heretics, or of unchaste men. The Greek word ἀδολεσχία is said by Ambrose to be *superflua loquacitas* (superfluous talkativeness); by Augustine, *delectabilis in sermone exercitatio* (a delightful exercise in speech); by Euthymius, *garrulitas* (prating) and *nugacitas* (trifling).
+This is the cause, why he most of all desireth to be delivered from the company of the men of iniquity, since the men of iniquity tempting the godly tell of the delights of the world, which are mere fables, that is, delights filthy, fleeting, feigned rather than true; and they have nothing like to the law of the Lord, which being godly kept, bringeth delights stable and solid. *Fabulatio* (the telling of fables) may also be referred to the conversations of heretics, as Ambrose and others refer it. St. Jerome rendereth from the Hebrew, *foderunt mihi superbi foveas* (the proud have dug pits for me); but it is to be known that the word שיחות is ambiguous, and can signify *fabulationes* (fables), from the verb שוח, and *foveas* (pits), from the noun שחה. St. Jerome, that he might render agreeably to the verb *foderunt* (they have dug), translated *foveas* (pits); for *fabulationes* (fables) agree not with the verb *foderunt* (they have dug). But the Seventy Elders, because by the noun *shichoth* they understood *fabulationes* (fables), would not render *foderunt* (they have dug), lest the speech should be too improper and obscure; but following not the words, but the sense, they chose rather to render *narraverunt* (they have told), and they truly expressed the sense: for *fodere* (to dig) in the Hebrew tongue signifieth *emere, acquirere, præparare, eruere* (to buy, to get, to prepare, to dig out); the sense therefore is: *foderunt mihi fabulationes* (they have dug fables for me), that is, they have bought fables, that they might sell them to me; or they have prepared fables, that they might tell them to me; or they have dug and brought fables out of the mine of vanity, that they might offer them to me. St. Augustine readeth, *narraverunt mihi delectationes* (they have told me delights); St. Ambrose, *exercitationes* (exercises), others otherwise. But the Hebrew word signifieth properly a talking together, and a murmuring uttered with a low voice, which can rightly be fitted to the clandestine[^27] conversations of heretics, or of unchaste men. The Greek word ἀδολεσχία is said by Ambrose to be *superflua loquacitas* (superfluous talkativeness); by Augustine, *delectabilis in sermone exercitatio* (a delightful exercise in speech); by Euthymius, *garrulitas* (prating) and *nugacitas* (trifling).
 
 [Margin: Verse 6.]
 
 **6. ALL THY STATUTES ARE TRUTH: THEY HAVE PERSECUTED ME UNJUSTLY, DO THOU HELP ME.**
 
-Because he had said: "Not as thy law;"[^27] he saith now: "All thy statutes" are the very "truth," that is, they contain most true promises, and thence bring most true delights to them that observe thy law. Therefore the unjust telling their fables have persecuted me unjustly, and do thou, O God, help me against their snares.
+Because he had said: "Not as thy law;"[^28] he saith now: "All thy statutes" are the very "truth," that is, they contain most true promises, and thence bring most true delights to them that observe thy law. Therefore the unjust telling their fables have persecuted me unjustly, and do thou, O God, help me against their snares.
 
 [Margin: Verse 7.]
 
@@ -614,7 +614,7 @@ So grievous was the persecution of those, who strove to overthrow me by sweet wo
 
 **8. QUICKEN THOU ME ACCORDING TO THY MERCY: AND I SHALL KEEP THE TESTIMONIES OF THY MOUTH.**
 
-He returneth to the first petition, and concludeth the octonary, saying: "Quicken thou me according to thy great mercy"[^28] with the blessed and everlasting life, and then at length I shall most perfectly keep thy law; this can also be understood of the life of grace, whereby the commandments of God are kept.
+He returneth to the first petition, and concludeth the octonary, saying: "Quicken thou me according to thy great mercy"[^29] with the blessed and everlasting life, and then at length I shall most perfectly keep thy law; this can also be understood of the life of grace, whereby the commandments of God are kept.
 
 [Margin: Verse 1.]
 
@@ -660,7 +660,7 @@ Not without cause did I say: "Save thou me," since "the wicked" in a place conve
 
 [Margin: Verse 8.]
 
-**8. I HAVE SEEN AN END OF ALL PERFECTION: THY COMMANDMENT IS EXCEEDING BROAD.**[^29]
+**8. I HAVE SEEN AN END OF ALL PERFECTION: THY COMMANDMENT IS EXCEEDING BROAD.**[^30]
 
 [Margin: Consummate perfection, to die for Christ.]
 
@@ -698,7 +698,7 @@ This is the second use of the law: that it begetteth not only prudence, but also
 
 **6. I HAVE NOT DECLINED FROM THY JUDGMENTS, BECAUSE THOU HAST SET ME A LAW.**
 
-This is the third use of the law of the Lord, that it maketh a man avoid many sins. "I have restrained my feet from every evil way,"[^30] that is, I took heed lest I should walk through the ways of the men of iniquity, who have for a law their own lust, which is the law of the flesh and of sin, that is, I took heed lest I should offend in anything: and this, that I might keep thy words, that is thy law, which showed the contrary road. "For from thy judgments,"[^31] that is, from thy most just commandments, "I have not declined, because thou hast set me a law," that is, because thou my Lord hast given me this holy law; or, as St. Augustine expoundeth, because thou hast set the law in my heart, thou hast brought it to pass by thy spirit, that I should love the holy law from my inmost heart.
+This is the third use of the law of the Lord, that it maketh a man avoid many sins. "I have restrained my feet from every evil way,"[^31] that is, I took heed lest I should walk through the ways of the men of iniquity, who have for a law their own lust, which is the law of the flesh and of sin, that is, I took heed lest I should offend in anything: and this, that I might keep thy words, that is thy law, which showed the contrary road. "For from thy judgments,"[^32] that is, from thy most just commandments, "I have not declined, because thou hast set me a law," that is, because thou my Lord hast given me this holy law; or, as St. Augustine expoundeth, because thou hast set the law in my heart, thou hast brought it to pass by thy spirit, that I should love the holy law from my inmost heart.
 
 [Margin: Verse 7.]
 
@@ -718,7 +718,7 @@ He proveth that he hath received great pleasure from the law of the Lord, from t
 
 [Margin: The usefulness of the law of the Lord, like a lamp to them that walk in darkness.]
 
-In this octonary the Prophet praiseth the divine law from a certain singular usefulness; then he promiseth that he will observe it, notwithstanding any tribulation whatsoever. The singular usefulness is, that the law of the Lord is to us in the way of this life like a lamp to them that walk in darkness. For the law of sin, that is, lust, blindeth men, or poureth forth the greatest darkness, so that true goods and true evils are not discerned; and hence they, who follow this law, that is, who suffer themselves to be carried away by the passions of the mind, rush down divers precipices: but the law of the Lord scattereth this darkness, and showeth true goods and true evils; and therefore they who follow it, err not, nor are they dim of sight, but by a straight path make their journey to the heavenly country. He saith therefore: "Thy word is a lamp to my feet," that is, thy law is a lamp to my feet. And repeating and declaring this same thing he addeth: "And a light to my paths." For a lamp, while it lighteth the paths by which one must go, directeth the feet of them that walk: the speech is metaphorical,[^32] but is easily understood.
+In this octonary the Prophet praiseth the divine law from a certain singular usefulness; then he promiseth that he will observe it, notwithstanding any tribulation whatsoever. The singular usefulness is, that the law of the Lord is to us in the way of this life like a lamp to them that walk in darkness. For the law of sin, that is, lust, blindeth men, or poureth forth the greatest darkness, so that true goods and true evils are not discerned; and hence they, who follow this law, that is, who suffer themselves to be carried away by the passions of the mind, rush down divers precipices: but the law of the Lord scattereth this darkness, and showeth true goods and true evils; and therefore they who follow it, err not, nor are they dim of sight, but by a straight path make their journey to the heavenly country. He saith therefore: "Thy word is a lamp to my feet," that is, thy law is a lamp to my feet. And repeating and declaring this same thing he addeth: "And a light to my paths." For a lamp, while it lighteth the paths by which one must go, directeth the feet of them that walk: the speech is metaphorical,[^33] but is easily understood.
 
 [Margin: Verse 2.]
 
@@ -730,7 +730,7 @@ Because the law is light, and accordingly a thing most good and most useful, the
 
 **3. I HAVE BEEN HUMBLED, O LORD, EXCEEDINGLY: QUICKEN THOU ME ACCORDING TO THY WORD.**
 
-"I have been humbled," that is, I have been afflicted and vexed greatly, on occasion of keeping the law: because "all that will live godly, suffer persecution,"[^33] as the Apostle saith II *Tim.* iii; but thou, "O Lord,
+"I have been humbled," that is, I have been afflicted and vexed greatly, on occasion of keeping the law: because "all that will live godly, suffer persecution,"[^34] as the Apostle saith II *Tim.* iii; but thou, "O Lord,
 
 <!-- p. 325 (PDF 336) -->
 
@@ -754,7 +754,7 @@ How earnestly I have sworn to keep thy law, and have offered this sacrifice to t
 
 **6. SINNERS HAVE LAID A SNARE FOR ME: BUT I HAVE NOT ERRED FROM THY PRECEPTS.**
 
-Not without cause did I say: That "my soul" was "continually in my hands," because "sinners have laid a snare for me," that they might take and kill me, and yet "I have not erred from thy precepts," that is, I have not strayed from thy commandments. This was fulfilled, when David was sought by Saul unto death, and yet David himself once and again, when he could easily have killed Saul, and delivered himself from all peril, would not do it, lest he should sin against God, see Book I of *Kings* chap. xxiii, xxvi.
+Not without cause did I say: That "my soul" was "continually in my hands," because "sinners have laid a snare for me," that they might take and kill me, and yet "I have not erred from thy precepts," that is, I have not strayed from thy commandments. This was fulfilled, when David was sought by Saul unto death, and yet David himself once and again, when he could easily have killed Saul, and delivered himself from all peril, would not do it, lest he should sin against God, see Book I of *Kings* chap. xxiii, xxvi.[^35]
 
 [Margin: Verse 7.]
 
@@ -866,7 +866,7 @@ This verse is wont to be expounded in two manners. The holy Fathers Hilary, Ambr
 
 **8. THEREFORE WAS I DIRECTED TO ALL THY COMMANDMENTS: I HAVE HATED ALL WICKED WAYS.**
 
-Because many "have dissipated thy law," and for this I see a most grievous punishment hanging over them: therefore I on the contrary am the more kindled with the love of thy law, and I esteem it more than gold and precious stones; therefore also I not only loved the law, but also was careful to keep it. "*For* I was directed to all thy commandments," that is, I walked rightly through the way of thy commandments, not declining to the right hand, or to the left; yea also "every way of iniquity,"[^34] that is, every law of the flesh and of sin "I have hated," and have declined from it. Now by the word *topazion* (the topaz), which in the Hebrew is פז, is signified a precious stone, which they say is of a golden colour, and very bright: see Strabo Book VI, and Pliny Book XXXVII, chap. viii. We have the same word in *Ps.* xviii, where the Seventy Interpreters and St. Jerome rendered, *lapidem pretiosum* (a precious stone), because they saw that the prophet in one species had understood the very genus of precious stones.
+Because many "have dissipated thy law," and for this I see a most grievous punishment hanging over them: therefore I on the contrary am the more kindled with the love of thy law, and I esteem it more than gold and precious stones; therefore also I not only loved the law, but also was careful to keep it. "*For* I was directed to all thy commandments," that is, I walked rightly through the way of thy commandments, not declining to the right hand, or to the left; yea also "every way of iniquity,"[^36] that is, every law of the flesh and of sin "I have hated," and have declined from it. Now by the word *topazion* (the topaz), which in the Hebrew is פז, is signified a precious stone, which they say is of a golden colour, and very bright: see Strabo Book VI, and Pliny Book XXXVII, chap. viii. We have the same word in *Ps.* xviii, where the Seventy Interpreters and St. Jerome rendered, *lapidem pretiosum* (a precious stone), because they saw that the prophet in one species had understood the very genus of precious stones.
 
 [Margin: Verse 1.]
 
@@ -880,7 +880,7 @@ the Prophet seemeth to signify in this place. Moreover the decalogue, wherein th
 
 [Margin: Verse 2.]
 
-**2. THE DECLARATION OF THY WORDS GIVETH LIGHT: AND GIVETH UNDERSTANDING TO LITTLE ONES.**[^35]
+**2. THE DECLARATION OF THY WORDS GIVETH LIGHT: AND GIVETH UNDERSTANDING TO LITTLE ONES.**[^37]
 
 Because he had said that the divine commandments are wonderful, he now addeth, that if they be declared either by God himself through the infusion of divine light, or by some skilful teacher, they wonderfully enlighten the mind. Now the law is declared, both when the mysteries of the figures are opened, which are contained in the ceremonial law; and when conclusions are drawn from the moral law; and lastly when the decrees of the judicial law are applied to particular facts. From the Hebrew St. Jerome rendereth, *ostium sermonum tuorum* (the door of thy words): but the word פתח signifieth not only *ostium* (a door), but also *apertionem* (an opening), and thereby *declarationem* (a declaration). That which followeth: "And giveth understanding to little ones," signifieth that the declaration of the law is necessary to little ones, that is, to the simple and the ignorant. Perhaps also, as St. Augustine observeth, by little ones we ought to understand the humble; for these more easily learn divine things, according to that of *Matt.* xi: "I confess to thee, O Father, because thou hast hid these things from the wise and prudent, and hast revealed them to little ones," namely to them, who are not wise in their own eyes, nor prudent.
 
@@ -894,7 +894,7 @@ And I, as one of the little ones, opened my mouth inwardly by praying and asking
 
 **4. LOOK THOU UPON ME, AND HAVE MERCY ON ME, ACCORDING TO THE JUDGMENT OF THEM THAT LOVE THY NAME.**
 
-Now in opening my mouth to pray I spoke thus: "Look thou upon me, and have mercy on me," that is, look upon me with the eyes of pity, and have mercy on me labouring under the burden of thy precepts, which by my own strength I cannot fulfil; "have mercy," I say, "on me according to the judgment of them that love thy name," that is, according to the custom which thou usest toward thy friends, who love thee in truth; for the Hebrew word משפת[^36] signifieth *judicium, morem, consuetudinem, modum, habitum* (judgment, manner, custom, way, habit), and other things. But because the Seventy Interpreters rendered κρίμα, and our Interpreter *judicium* (judgment), we ought to expound it in the same sense in this manner: "Have mercy on me according to the judgment," which thou usest in judging thy friends, who love thee.
+Now in opening my mouth to pray I spoke thus: "Look thou upon me, and have mercy on me," that is, look upon me with the eyes of pity, and have mercy on me labouring under the burden of thy precepts, which by my own strength I cannot fulfil; "have mercy," I say, "on me according to the judgment of them that love thy name," that is, according to the custom which thou usest toward thy friends, who love thee in truth; for the Hebrew word משפת[^38] signifieth *judicium, morem, consuetudinem, modum, habitum* (judgment, manner, custom, way, habit), and other things. But because the Seventy Interpreters rendered κρίμα, and our Interpreter *judicium* (judgment), we ought to expound it in the same sense in this manner: "Have mercy on me according to the judgment," which thou usest in judging thy friends, who love thee.
 
 [Margin: Verse 5.]
 
@@ -906,7 +906,7 @@ In this thou wilt have mercy on me "according to the judgment of them that love 
 
 **6. REDEEM ME FROM THE CALUMNIES OF MEN: THAT I MAY KEEP THY COMMANDMENTS.**
 
-Direct my steps then chiefly, when there is danger lest, troubled by calumnies, I decline from the right way; "for calumny troubleth the wise, and destroyeth the strength of his heart,"[^37] as Ecclesiastes saith chap. vii. "Redeem me from the calumnies of men," that is, deliver me from the calumnies of men, that with a quiet mind I may keep thy commandments. No stress is to be laid on the word *redime* (redeem); for among the Hebrews it is taken in many places for *libera* (deliver).
+Direct my steps then chiefly, when there is danger lest, troubled by calumnies, I decline from the right way; "for calumny troubleth the wise, and destroyeth the strength of his heart,"[^39] as Ecclesiastes saith chap. vii. "Redeem me from the calumnies of men," that is, deliver me from the calumnies of men, that with a quiet mind I may keep thy commandments. No stress is to be laid on the word *redime* (redeem); for among the Hebrews it is taken in many places for *libera* (deliver).
 
 [Margin: Verse 7.]
 
@@ -918,7 +918,7 @@ That which he had said above, "look thou upon me," the same he repeateth in othe
 
 **8. MY EYES HAVE SENT FORTH SPRINGS OF WATER: BECAUSE THEY HAVE NOT KEPT THY LAW.**
 
-How vehemently David loved the law of God, he hath shown hitherto by so many prayers so often repeated for the grace of keeping the law: now he showeth it from the great sorrow, which he conceived from the transgression of it; for he saith not that he shed one or two tears, but that he brought forth streams of waters, that is, of tears, from his eyes, as from fountains, "because they have not kept the law of the Lord."[^38] For although
+How vehemently David loved the law of God, he hath shown hitherto by so many prayers so often repeated for the grace of keeping the law: now he showeth it from the great sorrow, which he conceived from the transgression of it; for he saith not that he shed one or two tears, but that he brought forth streams of waters, that is, of tears, from his eyes, as from fountains, "because they have not kept the law of the Lord."[^40] For although
 
 <!-- p. 329 (PDF 340) -->
 
@@ -938,7 +938,7 @@ In this octonary the law of the Lord is praised from its supreme rectitude and j
 
 [Margin: The law of the decalogue indispensable.]
 
-He showeth that the law of God is just[^39] not only because it proceedeth from the just God, but also because it containeth justice itself. "Thou hast commanded," saith he, "justice thy testimonies," that is, thou hast enjoined upon us thy testimonies, which are justice itself; "and thy truth exceedingly," that is, and they are altogether truth itself. St. Thomas I II, *Quest.* c, art. 8, gathereth from this principle that the law of the decalogue is altogether indispensable, because it containeth the very order of justice: as if one should command that none sin, or that no man be unjust, the law would be altogether indispensable, because no case can be given, in which it is lawful to sin, or to be unjust.
+He showeth that the law of God is just[^41] not only because it proceedeth from the just God, but also because it containeth justice itself. "Thou hast commanded," saith he, "justice thy testimonies," that is, thou hast enjoined upon us thy testimonies, which are justice itself; "and thy truth exceedingly," that is, and they are altogether truth itself. St. Thomas I II, *Quest.* c, art. 8, gathereth from this principle that the law of the decalogue is altogether indispensable, because it containeth the very order of justice: as if one should command that none sin, or that no man be unjust, the law would be altogether indispensable, because no case can be given, in which it is lawful to sin, or to be unjust.
 
 [Margin: Verse 3.]
 
@@ -962,7 +962,7 @@ This David referreth to the comparison of his brethren, as if he said: I am the 
 
 [Margin: Verse 6.]
 
-**6. THY JUSTICE IS JUSTICE FOR EVER: AND THY LAW IS THE TRUTH.**[^40]
+**6. THY JUSTICE IS JUSTICE FOR EVER: AND THY LAW IS THE TRUTH.**[^42]
 
 This is a repetition and declaration of the second verse. For the justice of the Lord, that is, the most just law of the Lord is eternal justice, because it is unchangeable and indispensable; and at the same time it is truth, because it containeth nothing false: for its promises and threatenings must altogether be fulfilled.
 
@@ -1006,7 +1006,7 @@ He repeateth the same in other words. "My eyes," saith he, "have prevented" the 
 
 [Margin: Verse 5.]
 
-**5. HEAR THOU MY VOICE, O LORD, ACCORDING TO THY MERCY: AND QUICKEN ME ACCORDING TO THY JUDGMENT.**[^41]
+**5. HEAR THOU MY VOICE, O LORD, ACCORDING TO THY MERCY: AND QUICKEN ME ACCORDING TO THY JUDGMENT.**[^43]
 
 He goeth on in the prayer which he made in the morning, temporal cares being put away, in the great silence of all things, with a most attentive mind. "Hear thou," saith he, "my voice," not according to my merits, but "according to thy *wonted* mercy, and according to thy judgment," whereby thou renderest what thou hast promised; "quicken me," preserving and increasing the spiritual life which thou hast given, and in the world to come perfecting and consummating it, that I may be able to die no more.
 
@@ -1024,7 +1024,7 @@ word is ambiguous, and can be rendered as well *iniquitate* (with iniquity) as *
 
 **7. THOU ART NEAR, O LORD: AND ALL THY WAYS ARE TRUTH.**
 
-Although my persecutors "are gone far off from thy law," yet they could not go far off from thee: because "thou art near" to them by justice, "and all thy ways are truth," that is, all thy laws, all thy judgments are most just. Therefore they could not flee from thy hand punishing their crimes. To me also "thou art near," O Lord, by thy help, and because "all thy ways are truth," thou wilt not suffer that the persecutors should hurt me: for although perchance thou wilt give them[^42] power over my body, thou wilt not give it over my soul, and at length all persecution shall be turned into a crown of glory.
+Although my persecutors "are gone far off from thy law," yet they could not go far off from thee: because "thou art near" to them by justice, "and all thy ways are truth," that is, all thy laws, all thy judgments are most just. Therefore they could not flee from thy hand punishing their crimes. To me also "thou art near," O Lord, by thy help, and because "all thy ways are truth," thou wilt not suffer that the persecutors should hurt me: for although perchance thou wilt give them[^44] power over my body, thou wilt not give it over my soul, and at length all persecution shall be turned into a crown of glory.
 
 [Margin: Verse 8.]
 
@@ -1104,7 +1104,7 @@ Again he repeateth his love toward the divine law, and his hatred toward iniquit
 
 [Margin: Whence did the Church institute the use of the seven canonical hours?]
 
-This also is a sign of charity, to praise God without intermission, because his judgments are most just, and his laws contain in themselves the highest justice. Although by the number seven there is understood in this place most frequent praise, as a frequent fall is understood, when it is said: "Seven times a day the just man falleth,"[^43] *Prov.* xxiv, yet not without cause doth the Church seem to have instituted from this place the use of the seven Canonical hours. For when she willed that after the imitation of so holy a king her children should most frequently praise God, she determined the number seven, to which if there be added the eighth hour, of which it was said above: "I rose at midnight to give praise to thee," it shall come to pass that at every third hour God the Trinity is praised by the faithful, as St. Cyprian noted in sermon 6, which is *Of the Lord's Prayer.*
+This also is a sign of charity, to praise God without intermission, because his judgments are most just, and his laws contain in themselves the highest justice. Although by the number seven there is understood in this place most frequent praise, as a frequent fall is understood, when it is said: "Seven times a day the just man falleth,"[^45] *Prov.* xxiv, yet not without cause doth the Church seem to have instituted from this place the use of the seven Canonical hours. For when she willed that after the imitation of so holy a king her children should most frequently praise God, she determined the number seven, to which if there be added the eighth hour, of which it was said above: "I rose at midnight to give praise to thee," it shall come to pass that at every third hour God the Trinity is praised by the faithful, as St. Cyprian noted in sermon 6, which is *Of the Lord's Prayer.*
 
 [Margin: Verse 5.]
 
@@ -1150,7 +1150,7 @@ He repeateth the same petition in other words; but those words, *deliver thou me
 
 **3. MY LIPS SHALL UTTER A HYMN, WHEN THOU SHALT TEACH ME THY JUSTIFICATIONS.**
 
-He promiseth thanksgiving, if he shall obtain the grace so often implored. "When thou shalt teach me thy justifications," so that, thy grace enlightening and helping, I may perform thy commandments, then out of the fulness of inward gladness, and of the acknowledgment of this great benefit, "my lips shall utter," *eructabunt* (shall belch forth), "a hymn of praise,"[^44] and of thanksgiving: for belching ariseth from fulness, and "out of the abundance of the heart the mouth speaketh."
+He promiseth thanksgiving, if he shall obtain the grace so often implored. "When thou shalt teach me thy justifications," so that, thy grace enlightening and helping, I may perform thy commandments, then out of the fulness of inward gladness, and of the acknowledgment of this great benefit, "my lips shall utter," *eructabunt* (shall belch forth), "a hymn of praise,"[^46] and of thanksgiving: for belching ariseth from fulness, and "out of the abundance of the heart the mouth speaketh."
 
 [Margin: Verse 4.]
 
@@ -1224,52 +1224,56 @@ For I have gone astray, being driven out from my country, and as yet I stray an 
 
 [^19]: Translator's note: Bellarmine has *et si gaudet unum membrum, congaudent omnia membra; et si dolet unum membrum, condolent omnia membra;* the Vulgate has *Et si quid patitur unum membrum, compatiuntur omnia membra: sive gloriatur unum membrum, congaudent omnia membra,* "And if one member suffer any thing, all the members suffer with it; or if one member glory, all the members rejoice with it" (I *Cor.* xii, 26).
 
-[^20]: Translator's note: Bellarmine has *Unde* (Wherefore) within the quotation marks; the Vulgate has *Propter quam causam non confunditur fratres eos vocare,* "For which cause he is not ashamed to call them brethren" (*Heb.* ii, 11).
+[^20]: Translator's note: the print has *ascensionem* (ascent), apparently for *assumptionem* (taking up), in this passage on Christ's sharing our flesh and blood.
 
-[^21]: Translator's note: the Douay-Rheims renders *Bonitatem fecisti cum servo tuo* of the verse heading "Thou hast done well with thy servant"; Bellarmine's comment turns on the noun *bonitatem* (goodness), so the Latin words are given beside the quotation.
+[^21]: Translator's note: Bellarmine has *Unde* (Wherefore) within the quotation marks; the Vulgate has *Propter quam causam non confunditur fratres eos vocare,* "For which cause he is not ashamed to call them brethren" (*Heb.* ii, 11).
 
-[^22]: Translator's note: here Bellarmine has *in hac tua bonitate* (in this thy goodness) within the quotation marks, where the verse heading has *in bonitate tua* (in thy goodness).
+[^22]: Translator's note: the Douay-Rheims renders *Bonitatem fecisti cum servo tuo* of the verse heading "Thou hast done well with thy servant"; Bellarmine's comment turns on the noun *bonitatem* (goodness), so the Latin words are given beside the quotation.
 
-[^23]: Translator's note: the print has *QUA HUMILIASTI ME* in the verse heading, a misprint for *QUIA* (that), which the comment has: *Bonum mihi, quia humiliasti me.*
+[^23]: Translator's note: here Bellarmine has *in hac tua bonitate* (in this thy goodness) within the quotation marks, where the verse heading has *in bonitate tua* (in thy goodness).
 
-[^24]: Translator's note: the print has *FECERUT* in the heading, a misprint for *FECERUNT* (have made).
+[^24]: Translator's note: the print has *QUA HUMILIASTI ME* in the verse heading, a misprint for *QUIA* (that), which the comment has: *Bonum mihi, quia humiliasti me.*
 
-[^25]: Translator's note: Bellarmine has *Anima mea facta est sicut terra sine aqua tibi;* the Vulgate has *anima mea sicut terra sine aqua tibi,* "my soul is as earth without water unto thee" (*Ps.* cxlii, 6).
+[^25]: Translator's note: the print has *FECERUT* in the heading, a misprint for *FECERUNT* (have made).
 
-[^26]: Translator's note: the print has *claudestina,* a misprint for *clandestina* (clandestine).
+[^26]: Translator's note: Bellarmine has *Anima mea facta est sicut terra sine aqua tibi;* the Vulgate has *anima mea sicut terra sine aqua tibi,* "my soul is as earth without water unto thee" (*Ps.* cxlii, 6).
 
-[^27]: Translator's note: here Bellarmine has *Non sicut lex tua* within the quotation marks, where the verse heading has *sed non ut lex tua* (but not as thy law).
+[^27]: Translator's note: the print has *claudestina,* a misprint for *clandestina* (clandestine).
 
-[^28]: Translator's note: here Bellarmine has *Secundum misericordiam tuam magnam* (according to thy great mercy) within the quotation marks, where the verse heading has no *magnam.*
+[^28]: Translator's note: here Bellarmine has *Non sicut lex tua* within the quotation marks, where the verse heading has *sed non ut lex tua* (but not as thy law).
 
-[^29]: Translator's note: the Latin is *Omnis consummationis vidi finem,* and "perfection" answers to *consummationis.* The Douay-Rheims text commonly printed now has "I have seen an end to all persecution" in this verse (*Ps.* cxviii, 96).
+[^29]: Translator's note: here Bellarmine has *Secundum misericordiam tuam magnam* (according to thy great mercy) within the quotation marks, where the verse heading has no *magnam.*
 
-[^30]: Translator's note: the print leaves this quotation without its closing mark.
+[^30]: Translator's note: the Latin is *Omnis consummationis vidi finem,* and "perfection" answers to *consummationis.* The Douay-Rheims text commonly printed now has "I have seen an end to all persecution" in this verse (*Ps.* cxviii, 96).
 
-[^31]: Translator's note: here Bellarmine has *A judiciis enim tuis* (For from thy judgments) within the quotation marks, where the verse heading has no *enim.*
+[^31]: Translator's note: the print leaves this quotation without its closing mark.
 
-[^32]: Translator's note: the print has *mataphoricus,* a misprint for *metaphoricus* (metaphorical).
+[^32]: Translator's note: here Bellarmine has *A judiciis enim tuis* (For from thy judgments) within the quotation marks, where the verse heading has no *enim.*
 
-[^33]: Translator's note: Bellarmine has *omnes qui volunt pie vivere, persecutionem patiuntur;* the Vulgate has *Et omnes, qui pie volunt vivere in Christo Jesu, persecutionem patientur,* "And all that will live godly in Christ Jesus, shall suffer persecution" (II *Tim.* iii, 12).
+[^33]: Translator's note: the print has *mataphoricus,* a misprint for *metaphoricus* (metaphorical).
 
-[^34]: Translator's note: here Bellarmine has *omnem viam iniquitatis* (every way of iniquity) within the quotation marks, where the verse heading has *omnem viam iniquam* (all wicked ways).
+[^34]: Translator's note: Bellarmine has *omnes qui volunt pie vivere, persecutionem patiuntur;* the Vulgate has *Et omnes, qui pie volunt vivere in Christo Jesu, persecutionem patientur,* "And all that will live godly in Christ Jesus, shall suffer persecution" (II *Tim.* iii, 12).
 
-[^35]: Translator's note: the verse heading in the print has *SERMONUM SUORUM* (of his words); the Vulgate has *sermonum tuorum* (of thy words), which St. Jerome's rendering quoted in the comment also has, and the heading is translated so.
+[^35]: Translator's note: the two occasions on which David spared Saul are in I *Kings* xxiv and xxvi; the print has xxiii, xxvi.
 
-[^36]: Translator's note: the Hebrew word is given as the Latin file gives it; the Scribe remarks that the print has a *tau* where a *teth* is expected.
+[^36]: Translator's note: here Bellarmine has *omnem viam iniquitatis* (every way of iniquity) within the quotation marks, where the verse heading has *omnem viam iniquam* (all wicked ways).
 
-[^37]: Translator's note: Bellarmine has *calumnia enim perturbat sapientem, et perdit robur cordis illius;* the Vulgate has *Calumnia conturbat sapientem, et perdet robur cordis illius,* "Oppression troubleth the wise, and shall destroy the strength of his heart" (*Eccles.* vii, 8).
+[^37]: Translator's note: the verse heading in the print has *SERMONUM SUORUM* (of his words); the Vulgate has *sermonum tuorum* (of thy words), which St. Jerome's rendering quoted in the comment also has, and the heading is translated so.
 
-[^38]: Translator's note: here Bellarmine has *legem Domini* (the law of the Lord) within the quotation marks, where the verse heading has *legem tuam* (thy law).
+[^38]: Translator's note: the Hebrew word is given as the Latin file gives it; the Scribe remarks that the print has a *tau* where a *teth* is expected.
 
-[^39]: Translator's note: the print has *justum,* where the feminine *justam* (just), agreeing with *legem,* is expected.
+[^39]: Translator's note: Bellarmine has *calumnia enim perturbat sapientem, et perdit robur cordis illius;* the Vulgate has *Calumnia conturbat sapientem, et perdet robur cordis illius,* "Oppression troubleth the wise, and shall destroy the strength of his heart" (*Eccles.* vii, 8).
 
-[^40]: Translator's note: the print has *EX LEX TUA VERITAS* in the verse heading, a misprint for *ET LEX TUA VERITAS* (and thy law is the truth).
+[^40]: Translator's note: here Bellarmine has *legem Domini* (the law of the Lord) within the quotation marks, where the verse heading has *legem tuam* (thy law).
 
-[^41]: Translator's note: the Latin is *secundum judicium tuum vivifica me.* The Douay-Rheims text commonly printed now has "according to thy mercy" twice in this verse (*Ps.* cxviii, 149).
+[^41]: Translator's note: the print has *justum,* where the feminine *justam* (just), agreeing with *legem,* is expected.
 
-[^42]: Translator's note: the print has *illi* (to him), where the sense requires *illis* (to them), the persecutors.
+[^42]: Translator's note: the print has *EX LEX TUA VERITAS* in the verse heading, a misprint for *ET LEX TUA VERITAS* (and thy law is the truth).
 
-[^43]: Translator's note: Bellarmine has *Septies in die cadit justus;* the Vulgate has *Septies enim cadet justus, et resurget,* "For a just man shall fall seven times and shall rise again" (*Prov.* xxiv, 16).
+[^43]: Translator's note: the Latin is *secundum judicium tuum vivifica me.* The Douay-Rheims text commonly printed now has "according to thy mercy" twice in this verse (*Ps.* cxviii, 149).
 
-[^44]: Translator's note: here Bellarmine has *hymnum laudis* (a hymn of praise) within the quotation marks, where the verse heading has no *laudis.*
+[^44]: Translator's note: the print has *illi* (to him), where the sense requires *illis* (to them), the persecutors.
+
+[^45]: Translator's note: Bellarmine has *Septies in die cadit justus;* the Vulgate has *Septies enim cadet justus, et resurget,* "For a just man shall fall seven times and shall rise again" (*Prov.* xxiv, 16).
+
+[^46]: Translator's note: here Bellarmine has *hymnum laudis* (a hymn of praise) within the quotation marks, where the verse heading has no *laudis.*
