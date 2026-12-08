@@ -172,6 +172,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | inflati vento propriæ existimationis | puffed up with the wind of their own esteem | opinio et existimatio sui ipsorum "the opinion and esteem of themselves"; solidum bonum "solid good" | Ps 122 |
 | rationem reddere de dispensatione (divitiarum) | to render an account of the dispensing (of riches) | onus "burden"; bajulus "a porter" | Ps 122 |
 | anima intelligens | the understanding soul | sensus despectionis "the sense of contempt" | Ps 122 |
+| spiritus fidei | the spirit of faith | II Cor. iv, 13; obedientia fidei "the obedience of faith" | Ps 115 |
+| humana demonstratio | human demonstration | | Ps 115 |
+| humilis ac docilis | humble and teachable | ingenio suo niti "to lean upon his own wit" | Ps 115 |
+| humano affectu loqui | to speak with human affection | spiritu divino afflatus "inspired by the divine spirit" | Ps 115 |
+| obnoxius errori et falsitati / mendacio | liable to error and falsehood / to lying | | Ps 115 |
+| calix patientiæ et passionis | the chalice of patience and of passion | amara potio tribulationis "the bitter draught of tribulation" | Ps 115 |
+| sacrarum reliquiarum cultus; reliquiæ corporum | the veneration of sacred relics; the relics of their bodies | reliquiæ elsewhere "remnants" (Ps 20) | Ps 115 |
+| debitum servitutis | the debt of servitude | servitus bona / mala "a good / an evil servitude" | Ps 115 |
+| servus emptitius / vernaculus | a servant bought / one born in the house | | Ps 115 |
+| Servitus sequitur ventrem | Bondage followeth the womb | maxim of the law | Ps 115 |
+| cui servire, regnare est | whom to serve is to reign | as the Ps 99 row | Ps 115 |
+| fidei corona / pœna perfidiæ | the crown of faith / the punishment of faithlessness | Cyprian; perfidi "faithless" (Ps 73) | Ps 115 |
+| vota gratiarum actionis | the vows of thanksgiving | confessio laudis "the confession of praise" | Ps 115 |
 
 ## Terms of exposition
 
@@ -325,6 +338,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | auget significationem | increaseth the signification | of a Hebrew word stronger than the Latin | Ps 122 |
 | concordare versionem ... cum versione | to make the version ... agree with the version | textus originalis "the original text" (Ps 9 row) | Ps 122 |
 | lib. Sap. | the book of *Wisdom* | title, in italics | Ps 122 |
+| distinctio Septuaginta Seniorum | the division of the Seventy Elders | of the Psalms; elsewhere "the Seventy Interpreters" | Ps 115 |
+| immediate subjungendus | to be joined immediately | | Ps 115 |
+| objectio nomine sophistarum; sophisma | the objection in the name of the sophists; sophism | cessat "ceaseth" | Ps 115 |
+| magno consensu | with great consent | of the Fathers | Ps 115 |
+| ista levia sunt | these things are light | of rejected expositions | Ps 115 |
+| in 2 expositione (Chrysostomi) | in the 2nd *exposition* | title, in italics | Ps 115 |
+| De Unitate Ecclesiæ (Cypriani) | *Of the Unity of the Church* | title, in italics | Ps 115 |
+| calicem salutaris / salutis / salutiferum | kept in Latin with glosses: (the chalice of salvation) / (the chalice of health) / (the health-giving chalice) | word discussed as a word; with a note | Ps 115 |
+| retribuit pro tribuit | *retribuit mihi* (he hath rendered unto me) ... for *tribuit* (he hath given) | kept in Latin with glosses | Ps 115 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3223,3 +3245,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | multum repleta est anima nostra (Ps. cxxii, 4) | our soul is greatly filled | Douay-Rheims; the Hebrew *satiata est* "is sated" | Ps 122 |
 | opprobrium abundantibus, et despectio superbis (Ps. cxxii, 4) | we are a reproach to the rich, and contempt to the proud | Douay-Rheims, with a note; abundantes in the explanation "they that abound" | Ps 122 |
 | in derisum et in similitudinem improperii (Sap. v, 3) | in derision, and for a parable of reproach | Douay-Rheims | Ps 122 |
+| Credidi, propter quod locutus sum; ego autem humiliatus sum nimis (Ps. cxv, 1) | I have believed, therefore have I spoken; but I have been humbled exceedingly | Douay-Rheims cxv, 10; in II Cor. iv, 13 "I believed, for which cause I have spoken" | Ps 115 |
+| Ego dixi in excessu meo: Omnis homo mendax (Ps. cxv, 2) | I said in my excess: Every man is a liar | Douay-Rheims cxv, 11; excessus mentis "excess of mind" (Ps 30) | Ps 115 |
+| Quid retribuam Domino, pro omnibus quæ retribuit mihi (Ps. cxv, 3) | What shall I render to the Lord, for all the things he hath rendered unto me | Douay-Rheims cxv, 12 | Ps 115 |
+| Calicem salutaris accipiam (Ps. cxv, 4) | I will take the chalice of salvation | Douay-Rheims cxv, 13; calix in the Prophets "cup" as the Douay-Rheims there | Ps 115 |
+| Vota mea Domino reddam coram omni populo ejus (Ps. cxv, 5) | I will pay my vows to the Lord before all his people | Douay-Rheims cxv, 14; in conspectu omnis populi ejus "in the sight of all his people" (v. 8) | Ps 115 |
+| Pretiosa in conspectu Domini mors sanctorum ejus (Ps. cxv, 5) | Precious in the sight of the Lord is the death of his saints | Douay-Rheims cxv, 15; magni æstimare "to esteem highly" | Ps 115 |
+| servus tuus, et filius ancillæ tuæ (Ps. cxv, 6) | thy servant, and the son of thy handmaid | Douay-Rheims cxv, 16; ancilla in Gen. xxi, 10 "bondwoman" | Ps 115 |
+| Dirupisti vincula mea: tibi sacrificabo hostiam laudis (Ps. cxv, 7) | Thou hast broken my bonds: I will sacrifice to thee the sacrifice of praise | Douay-Rheims cxv, 16-17 | Ps 115 |
+| in atriis domus Domini, in medio tui, Hierusalem (Ps. cxv, 8) | in the courts of the house of the Lord, in the midst of thee, O Jerusalem | Douay-Rheims cxv, 19 | Ps 115 |
