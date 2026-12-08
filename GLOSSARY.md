@@ -120,6 +120,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sub specie panis; in specie vini | under the species of bread; in the species of wine |  | Ps 109 |
 | sacerdos universalis | a universal priest | of Melchisedech; simplex sacerdos "a simple priest" | Ps 109 |
 | merito humiliationis | by the merit of (this) humiliation | sponte susceptæ "willingly undertaken" | Ps 109 |
+| prima (secunda … postrema) felicitas timentis Deum | the first (second … last) felicity of him that feareth God | nine felicities; felix "happy" beside beatus "blessed" | Ps 111 |
+| probitas | uprightness | of the just man | Ps 111 |
+| bona fortunæ | the goods of fortune | honores et divitiæ "honours and riches" | Ps 111 |
+| pietas cum sufficientia (I Tim. vi, 6) | godliness with contentment | Douay-Rheims, the Latin beside it; in the comment pietas "piety", sibi ipse sufficit "sufficeth for itself" | Ps 111 |
+| sollicitudo temporalium | solicitude for temporal things | | Ps 111 |
+| lætitia spiritualis | spiritual gladness | | Ps 111 |
+| indulgere offensiones; indulgentia offensionum | to pardon offences; the pardon of offences | retinere offensiones "to retain offences" | Ps 111 |
+| eleemosyna spiritualis | spiritual alms | de eleemosyna "of almsgiving" | Ps 111 |
+| prudentia in loquendo / in negotiis | prudence in speaking / in affairs | maturitas judicii "ripeness of judgment" | Ps 111 |
+| divina protectio | the divine protection | fretus "relying on" | Ps 111 |
+| falsi fratres | false brethren | | Ps 111 |
+| gratia bene utendi divitiis | the grace of using riches well | liberalitas "liberality" | Ps 111 |
+| necessaria / superflua | necessaries / superfluities | of almsgiving | Ps 111 |
 
 ## Terms of exposition
 
@@ -221,6 +234,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | cursus rerum humanarum | the course of human things | of the torrent | Ps 109 |
 | communis lectio; textus originales | our common reading; the original texts | in præterito / in futuro "in the past / in the future" | Ps 109 |
 | Dialogus contra Tryphonem; in Marcionem | the *Dialogue against Trypho*; *Against Marcion* | Justin; Tertullian | Ps 109 |
+| propositio quam per totum Psalmum probat | the proposition which he proveth through the whole Psalm | | Ps 111 |
+| addit declarans | he addeth by way of declaration | | Ps 111 |
+| repetendum est (qui) | is to be repeated | of a word understood again | Ps 111 |
+| in summa | in sum | | Ps 111 |
+| ut plurimum | for the most part | | Ps 111 |
+| reddit rationem | he giveth the reason | | Ps 111 |
+| animus dives debet esse, non arca | the mind ought to be rich, not the chest | a saying quoted | Ps 111 |
+| græce significantius | in Greek more expressively | | Ps 111 |
+| vox latina non patitur | the Latin word admitteth it not | pati "to admit" of a sense | Ps 111 |
+| rationes et negotia | accounts and affairs | a sense of sermones | Ps 111 |
+| immediate significat | signifieth immediately | | Ps 111 |
+| De Cura Pastorali; Vita S. Joannis Eleemosynarii; Pratum Spirituale | *Of the Pastoral Care*; *Life of St. John the Almsgiver*; *Spiritual Meadow* | Vitæ Sanctorum "the Lives of the Saints" | Ps 111 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3024,3 +3049,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | judicabit in nationibus, implebit ruinas (Ps. cix, 7) | He shall judge among nations, he shall fill ruins | Douay-Rheims; *implebit foveas* "he shall fill the pits" (St. Jerome) | Ps 109 |
 | conquassabit capita in terra multorum (Ps. cix, 7) | he shall crush the heads in the land of the many | Douay-Rheims; *in terra multa* "in much land" | Ps 109 |
 | de torrente in via bibet, propterea exaltabit caput (Ps. cix, 8) | He shall drink of the torrent in the way: therefore shall he lift up the head | Douay-Rheims | Ps 109 |
+| reversionis Aggæi et Zachariæ | of the returning of Aggeus and Zacharias | title | Ps 111 |
+| in mandatis ejus volet nimis | he shall delight exceedingly in his commandments | *volet nimis* beside it; velle nimis "to will exceedingly" in the comment | Ps 111 |
+| potens in terra | mighty upon earth | robusta "strong" in the comment | Ps 111 |
+| generatio rectorum | the generation of the righteous | rectus "righteous" as Ps 91; recti homines "righteous men" | Ps 111 |
+| gloria et divitiæ | glory and wealth | divitiæ "riches" in the comment | Ps 111 |
+| exortum est in tenebris lumen rectis | to the righteous a light is risen up in darkness | | Ps 111 |
+| misericors, et miserator, et justus | merciful, and compassionate and just | | Ps 111 |
+| jucundus homo qui miseretur, et commodat | acceptable is the man that sheweth mercy and lendeth | note on jucundus | Ps 111 |
+| disponet sermones suos in judicio | he shall order his words with judgment | dispensare "to dispense" | Ps 111 |
+| in memoria æterna | in everlasting remembrance | memoria "memory" in the comment | Ps 111 |
+| ab auditione mala non timebit | he shall not fear the evil hearing | non timebit a "shall not fear from" in the comment | Ps 111 |
+| paratum cor ejus; confirmatum est cor ejus | his heart is ready; his heart is strengthened | | Ps 111 |
+| donec despiciat inimicos suos | until he look over his enemies | despicere "to look down (upon)" in the comment, contemnere "to contemn"; "to slight" at Ps. ix | Ps 111 |
+| dispersit, dedit pauperibus | he hath distributed, he hath given to the poor | sparsit "hath scattered" | Ps 111 |
+| cornu ejus exaltabitur in gloria | his horn shall be exalted in glory | cornu: potentia et robur "power and might" | Ps 111 |
+| peccator videbit, et irascetur | the wicked shall see, and shall be angry | peccator "the wicked" here, Douay-Rheims | Ps 111 |
+| dentibus suis fremet et tabescet | he shall gnash with his teeth and pine away | fremere "to rage" elsewhere | Ps 111 |
+| desiderium peccatorum peribit | the desire of the wicked shall perish | | Ps 111 |
