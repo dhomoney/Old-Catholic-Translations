@@ -166,6 +166,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | liberatio in spe; liberatus in spe | deliverance in hope; delivered in hope | as in spe / in re (Ps 22) | Ps 114 |
 | merces operum bonorum | the reward of good works | with corona justitiæ "the crown of justice" (Ps 102) | Ps 114 |
 | vita beata et sempiterna | the blessed and everlasting life | vera ac sempiterna quies "true and everlasting quiet" | Ps 114 |
+| pressura | distress | in exsilio vel itinere pressuram pati "to suffer distress in exile or on the journey" | Ps 122 |
+| Deus flagellans; per malos nos flagellat | God scourging; scourgeth us by the wicked | flagella "scourges" (Ps 38, Ps 90 rows); plagæ here "stripes" | Ps 122 |
+| tentationes occultæ; timores, angores, tristitiæ | hidden temptations; fears, anguishes, sorrows | | Ps 122 |
+| inflati vento propriæ existimationis | puffed up with the wind of their own esteem | opinio et existimatio sui ipsorum "the opinion and esteem of themselves"; solidum bonum "solid good" | Ps 122 |
+| rationem reddere de dispensatione (divitiarum) | to render an account of the dispensing (of riches) | onus "burden"; bajulus "a porter" | Ps 122 |
+| anima intelligens | the understanding soul | sensus despectionis "the sense of contempt" | Ps 122 |
 
 ## Terms of exposition
 
@@ -314,6 +320,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ex hebraica proprietate | from the propriety of the Hebrew | Vulgatus interpres "the Vulgate interpreter" | Ps 114 |
 | initio *Ethicorum* | in the beginning of the *Ethics* | Aristotle; title in italics | Ps 114 |
 | ad sublimiorem intelligentiam | to a loftier understanding | of the spiritual sense | Ps 114 |
+| applicatio (of a similitude) | the application | respondet applicatio "the application answereth" | Ps 122 |
+| subintelligatur verbum; continuetur | (if) the word be understood; be continued | of a word to be supplied and words to be joined on | Ps 122 |
+| auget significationem | increaseth the signification | of a Hebrew word stronger than the Latin | Ps 122 |
+| concordare versionem ... cum versione | to make the version ... agree with the version | textus originalis "the original text" (Ps 9 row) | Ps 122 |
+| lib. Sap. | the book of *Wisdom* | title, in italics | Ps 122 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3204,3 +3215,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | convertere in requiem tuam; benefecit tibi (Ps. cxiv, 7) | turn into thy rest; hath been bountiful to thee | Douay-Rheims; retribuit super te "hath rendered upon thee" | Ps 114 |
 | a lapsu (Ps. cxiv, 8) | from falling | Douay-Rheims; excidere "to fall from" | Ps 114 |
 | in regione vivorum (Ps. cxiv, 9) | in the land of the living | Douay-Rheims; in terris viventium "in the lands of the living" | Ps 114 |
+| Ad te levavi oculos meos, qui habitas in cœlis (Ps. cxxii, 1) | To thee have I lifted up my eyes, who dwellest in heaven | Douay-Rheims | Ps 122 |
+| sicut oculi servorum in manibus dominorum suorum (Ps. cxxii, 2) | as the eyes of servants are on the hands of their masters | Douay-Rheims; the Hebrew *ad manus* "unto the hands" | Ps 122 |
+| sicut oculi ancillæ in manibus dominæ suæ (Ps. cxxii, 2) | as the eyes of the handmaid are on the hands of her mistress | Douay-Rheims | Ps 122 |
+| donec misereatur nostri (Ps. cxxii, 2) | until he have mercy on us | Douay-Rheims | Ps 122 |
+| multum repleti sumus despectione (Ps. cxxii, 3) | we are greatly filled with contempt | Douay-Rheims; despicere "to despise"; contemptus beside despectio is "scorn" | Ps 122 |
+| multum repleta est anima nostra (Ps. cxxii, 4) | our soul is greatly filled | Douay-Rheims; the Hebrew *satiata est* "is sated" | Ps 122 |
+| opprobrium abundantibus, et despectio superbis (Ps. cxxii, 4) | we are a reproach to the rich, and contempt to the proud | Douay-Rheims, with a note; abundantes in the explanation "they that abound" | Ps 122 |
+| in derisum et in similitudinem improperii (Sap. v, 3) | in derision, and for a parable of reproach | Douay-Rheims | Ps 122 |
