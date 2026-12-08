@@ -106,7 +106,7 @@ IX. He therefore that dwelleth in the aid of the most well-grounded probabilism,
 
 [Left column]
 
-Christian piety; but Thomistic, which St. Thomas held in his affections, who teacheth two hundred and more opinions favouring liberty in his books of the Sentences; but Christian, which was most familiar to Christ the Lord.
+Christian piety; but Thomistic, which St. Thomas held in his affections, who teacheth two hundred and more opinions favouring liberty in his books of the *Sentences*; but Christian, which was most familiar to Christ the Lord.
 
 For the crown. Our probabilism standing for liberty is notably more probable than probabiliorism itself standing for the law.
 
