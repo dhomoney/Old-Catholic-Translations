@@ -157,6 +157,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | imaginum veneratio | the veneration of images | imagines Sanctorum "the images of the Saints" | Ps 113 |
 | mortui morte peccati; in morte peccati confirmati | dead by the death of sin; confirmed in the death of sin | vita gratiæ / vita naturæ "the life of grace / of nature" | Ps 113 |
 | cœlestis patriæ cives | citizens of the heavenly country | | Ps 113 |
+| ratio boni / ratio mali | reason of good / reason of evil | in solo Deo omnis ratio boni; summum bonum "the highest good" | Ps 114 |
+| absolute dicere / amare | to say / to love absolutely | without naming the object; as oratio absoluta (Ps 68) | Ps 114 |
+| internæ vocationes | inward callings | desiderium orandi cœlitus inspiratum "the desire of praying inspired from heaven" | Ps 114 |
+| tentationes mortiferæ | deadly temptations | as peccatum mortiferum (Ps 31) | Ps 114 |
+| pœnitentia salutaris | saving penance | tribulatio et dolor pœnitentiæ "the trouble and sorrow of penance" | Ps 114 |
+| miseratio paterna | fatherly compassion | miseratio as Ps 24; of the Hebrew *merachem* | Ps 114 |
+| liberatio in spe; liberatus in spe | deliverance in hope; delivered in hope | as in spe / in re (Ps 22) | Ps 114 |
+| merces operum bonorum | the reward of good works | with corona justitiæ "the crown of justice" (Ps 102) | Ps 114 |
+| vita beata et sempiterna | the blessed and everlasting life | vera ac sempiterna quies "true and everlasting quiet" | Ps 114 |
 
 ## Terms of exposition
 
@@ -299,6 +308,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sensus accommodatus Hebræis / Christianis | the sense fitted to the Hebrews / to Christians | altiore sensu "in a higher sense" | Ps 113 |
 | expositionem persequi | to follow out an exposition | | Ps 113 |
 | exultare (Ps. cxiii, 4, as a word) | *exultare* (to skip, to exult) | the verse keeps the Douay-Rheims "skipped"; elsewhere "to rejoice" (Ps 2); gestire "to leap for joy" (Ps 34) | Ps 113 |
+| particula vocantis / obsecrantis | a particle of one calling / of one beseeching | of the Hebrew *ana* | Ps 114 |
+| supple *est* | supply *est* (is) | the Latin word kept | Ps 114 |
+| vox ambigua (in hebræo) | an ambiguous word | funes, laquei, dolores kept in Latin with glosses | Ps 114 |
+| ex hebraica proprietate | from the propriety of the Hebrew | Vulgatus interpres "the Vulgate interpreter" | Ps 114 |
+| initio *Ethicorum* | in the beginning of the *Ethics* | Aristotle; title in italics | Ps 114 |
+| ad sublimiorem intelligentiam | to a loftier understanding | of the spiritual sense | Ps 114 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3180,3 +3195,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | adjiciat Dominus super vos (Ps. cxiii, 23) | May the Lord add blessings upon you | Douay-Rheims, with a note; "add upon you" where Bellarmine supplies the blessing | Ps 113 |
 | cœlum cœli Domino (Ps. cxiii, 25) | the heaven of heaven is the Lord's | Douay-Rheims; cœlum aereum "the airy heaven" | Ps 113 |
 | ros cœli et pinguedo terræ | the dew of heaven and the fatness of the earth | as Gen. xxvii, 28 in the Douay-Rheims | Ps 113 |
+| Dilexi, quoniam exaudiet Dominus vocem orationis meæ (Ps. cxiv, 1) | I have loved, because the Lord will hear the voice of my prayer | Douay-Rheims | Ps 114 |
+| inclinavit aurem suam mihi; in diebus meis invocabo (Ps. cxiv, 2) | he hath inclined his ear unto me; in my days I will call upon him | Douay-Rheims; his requotation *ad me aures suas* with a note | Ps 114 |
+| dolores mortis; pericula inferni (Ps. cxiv, 3) | the sorrows of death; the perils of hell | Douay-Rheims; angustiæ inferni "the straits of hell"; laquei mortis "the snares of death" | Ps 114 |
+| tribulationem et dolorem inveni (Ps. cxiv, 3-4) | I met with trouble and sorrow | Douay-Rheims, with a note; "I found" in the explanation | Ps 114 |
+| misericors Dominus et justus, et Deus noster miseretur (Ps. cxiv, 5) | The Lord is merciful and just, and our God sheweth mercy | Douay-Rheims | Ps 114 |
+| custodiens parvulos Dominus; humiliatus sum (Ps. cxiv, 6) | The Lord is the keeper of little ones; I was little | Douay-Rheims, with a note on humiliatus sum | Ps 114 |
+| convertere in requiem tuam; benefecit tibi (Ps. cxiv, 7) | turn into thy rest; hath been bountiful to thee | Douay-Rheims; retribuit super te "hath rendered upon thee" | Ps 114 |
+| a lapsu (Ps. cxiv, 8) | from falling | Douay-Rheims; excidere "to fall from" | Ps 114 |
+| in regione vivorum (Ps. cxiv, 9) | in the land of the living | Douay-Rheims; in terris viventium "in the lands of the living" | Ps 114 |
