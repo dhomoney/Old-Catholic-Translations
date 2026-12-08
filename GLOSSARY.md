@@ -185,6 +185,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | cui servire, regnare est | whom to serve is to reign | as the Ps 99 row | Ps 115 |
 | fidei corona / pœna perfidiæ | the crown of faith / the punishment of faithlessness | Cyprian; perfidi "faithless" (Ps 73) | Ps 115 |
 | vota gratiarum actionis | the vows of thanksgiving | confessio laudis "the confession of praise" | Ps 115 |
+| minister circumcisionis; promissiones patrum | minister of the circumcision; the promises of the fathers | Rom. xv, 8, Douay-Rheims; super misericordia "for his mercy" | Ps 116 |
+| ex mera misericordia | from mere mercy | non ex meritis "not from merits" | Ps 116 |
 
 ## Terms of exposition
 
@@ -347,6 +349,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | De Unitate Ecclesiæ (Cypriani) | *Of the Unity of the Church* | title, in italics | Ps 115 |
 | calicem salutaris / salutis / salutiferum | kept in Latin with glosses: (the chalice of salvation) / (the chalice of health) / (the health-giving chalice) | word discussed as a word; with a note | Ps 115 |
 | retribuit pro tribuit | *retribuit mihi* (he hath rendered unto me) ... for *tribuit* (he hath given) | kept in Latin with glosses | Ps 115 |
+| gentilitas conversa ad fidem | the Gentile world converted to the faith | as gentilitas "the Gentile world" (Ps 88) | Ps 116 |
+| populi, sive tribus Judæorum | the peoples, or tribes of the Jews | *populi* (people) and *gentes* (the Gentiles) kept in Latin where he saith what each word meaneth | Ps 116 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3254,3 +3258,5 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | servus tuus, et filius ancillæ tuæ (Ps. cxv, 6) | thy servant, and the son of thy handmaid | Douay-Rheims cxv, 16; ancilla in Gen. xxi, 10 "bondwoman" | Ps 115 |
 | Dirupisti vincula mea: tibi sacrificabo hostiam laudis (Ps. cxv, 7) | Thou hast broken my bonds: I will sacrifice to thee the sacrifice of praise | Douay-Rheims cxv, 16-17 | Ps 115 |
 | in atriis domus Domini, in medio tui, Hierusalem (Ps. cxv, 8) | in the courts of the house of the Lord, in the midst of thee, O Jerusalem | Douay-Rheims cxv, 19 | Ps 115 |
+| Laudate Dominum, omnes gentes; laudate eum, omnes populi (Ps. cxvi, 1) | O praise the Lord, all ye nations: praise him, all ye people | Douay-Rheims; in Rom. xv, 11 "Praise the Lord, all ye Gentiles; and magnify him, all ye people" | Ps 116 |
+| confirmata est super nos misericordia ejus; veritas Domini manet in æternum (Ps. cxvi, 2) | his mercy is confirmed upon us; the truth of the Lord remaineth for ever | Douay-Rheims; stabilita "established" in his own requotation, with a note | Ps 116 |
