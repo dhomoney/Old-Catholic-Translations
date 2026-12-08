@@ -187,6 +187,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | vota gratiarum actionis | the vows of thanksgiving | confessio laudis "the confession of praise" | Ps 115 |
 | minister circumcisionis; promissiones patrum | minister of the circumcision; the promises of the fathers | Rom. xv, 8, Douay-Rheims; super misericordia "for his mercy" | Ps 116 |
 | ex mera misericordia | from mere mercy | non ex meritis "not from merits" | Ps 116 |
+| viaticum / præmium | the provision for the way / the reward | of God as hope here and salvation hereafter | Ps 117 |
+| porta gloriæ justitia est | the gate of glory is justice | portæ justitiæ "the gates of justice" (verse) | Ps 117 |
+| ut Pater, non ut hostis; paterno flagello | as a Father, not as an enemy; with a fatherly scourge | ad purgationem "for cleansing" | Ps 117 |
+| principalis architectus | the principal architect | of God; ædificantes "the builders" (verse) | Ps 117 |
+| lapis vivus, pretiosus, electus | a living stone, precious, elect | summus, electus, probatus "chief, elect, approved" (Isa. xxviii) | Ps 117 |
+| sol justitiæ | the sun of justice | as Mal. iv, 2 in the Douay-Rheims | Ps 117 |
 
 ## Terms of exposition
 
@@ -351,6 +357,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | retribuit pro tribuit | *retribuit mihi* (he hath rendered unto me) ... for *tribuit* (he hath given) | kept in Latin with glosses | Ps 115 |
 | gentilitas conversa ad fidem | the Gentile world converted to the faith | as gentilitas "the Gentile world" (Ps 88) | Ps 116 |
 | populi, sive tribus Judæorum | the peoples, or tribes of the Jews | *populi* (people) and *gentes* (the Gentiles) kept in Latin where he saith what each word meaneth | Ps 116 |
+| ad Primam; per octavam Paschæ; cum jubilo | at Prime; through the octave of Easter; with jubilation | Dominica die "on the Lord's day" | Ps 117 |
+| dies Palmarum | Palm Sunday | utraque dies, et Palmarum et Resurrectionis "both days, of the Palms and of the Resurrection" | Ps 117 |
+| angustia / latitudo | a strait, straits / largeness, a large place | *in angustia* (in a strait) and *in latitudine* kept beside the English, with a note | Ps 117 |
+| conjugatio *piel* et *poal*; significatio activa / passiva | the conjugation *piel* and *poal*; an active / passive signification | Hebrew grammar; names as printed | Ps 117 |
+| exstinctæ, vel consumptæ sunt; consumere cupierunt | they were quenched, or consumed; they desired to consume | readings of the Hebrew, kept in Latin with the English in brackets | Ps 117 |
+| phrasis hebraica / latina | the Hebrew / Latin phrase | as Ps 43 | Ps 117 |
+| præoccupare triumphum | to forestall the triumph | as præoccupare "to forestall" (Ps 78) | Ps 117 |
+| cum Davidis persona communicare (Scripturam) | to share (a Scripture) with the person of David | decantata "so often sung" | Ps 117 |
+| in Commentario ad cap. XXIII Matth. (Hieronymus) | in the *Commentary* on chap. xxiii of *Matthew* | title in italics; the chapter as printed, with a note | Ps 117 |
+| militantes | soldiers in the field | tabernacula peregrinorum, vel militantium "the tabernacles of pilgrims, or of soldiers in the field" | Ps 117 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3260,3 +3276,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | in atriis domus Domini, in medio tui, Hierusalem (Ps. cxv, 8) | in the courts of the house of the Lord, in the midst of thee, O Jerusalem | Douay-Rheims cxv, 19 | Ps 115 |
 | Laudate Dominum, omnes gentes; laudate eum, omnes populi (Ps. cxvi, 1) | O praise the Lord, all ye nations: praise him, all ye people | Douay-Rheims; in Rom. xv, 11 "Praise the Lord, all ye Gentiles; and magnify him, all ye people" | Ps 116 |
 | confirmata est super nos misericordia ejus; veritas Domini manet in æternum (Ps. cxvi, 2) | his mercy is confirmed upon us; the truth of the Lord remaineth for ever | Douay-Rheims; stabilita "established" in his own requotation, with a note | Ps 116 |
+| Confitemini Domino, quoniam bonus (Ps. cxvii, 1, 29) | Give praise to the Lord, for he is good (v. 1); O praise ye the Lord, for he is good (v. 29) | Douay-Rheims, each as it stands there | Ps 117 |
+| exaudivit me in latitudine Dominus (Ps. cxvii, 5) | the Lord heard me, and enlarged me | Douay-Rheims, with a note; word for word "heard me in largeness" | Ps 117 |
+| Dominus mihi adjutor; despiciam inimicos meos (Ps. cxvii, 6-7) | The Lord is my helper; I will look over my enemies | Douay-Rheims; supple *est* "supply *est* (is)", with a note | Ps 117 |
+| Bonum est confidere / sperare in Domino, quam ... (Ps. cxvii, 8-9) | It is good to confide / to trust in the Lord, rather than ... | Douay-Rheims, with a note on the bare *quam*; magis quam "more than" | Ps 117 |
+| circuierunt me; circumdantes circumdederunt me; ultus sum in eos (Ps. cxvii, 10-12) | compassed me about; surrounding me they compassed me about; I have been revenged on them | Douay-Rheims, with a note on *quia*; "I was revenged" in v. 12 | Ps 117 |
+| exarserunt sicut ignis in spinis (Ps. cxvii, 12) | they burned like fire among thorns | Douay-Rheims; exardescere "to burn up" | Ps 117 |
+| impulsus eversus sum ut caderem; suscepit me (Ps. cxvii, 13) | being pushed I was overturned that I might fall; supported me | Douay-Rheims; sustentavit "upheld" in his requotation | Ps 117 |
+| vox exultationis et salutis; dextera Domini fecit virtutem (Ps. cxvii, 15-16) | the voice of rejoicing and of salvation; the right hand of the Lord hath wrought strength | Douay-Rheims | Ps 117 |
+| castigans castigavit me; morti non tradidit me (Ps. cxvii, 18) | chastising hath chastised me; hath not delivered me over to death | Douay-Rheims | Ps 117 |
+| ingressus in eas confitebor Domino; Confitebor tibi, quoniam exaudisti me (Ps. cxvii, 19-20, 28) | I will go into them, and give praise to the Lord; I will give glory to thee (v. 20) / I will praise thee (v. 28) because thou hast heard me | Douay-Rheims, each as it stands there, with a note | Ps 117 |
+| lapidem quem reprobaverunt ædificantes, hic factus est in caput anguli; a Domino factum est istud (Ps. cxvii, 21-22) | the stone which the builders rejected; the same is become the head of the corner; this is the Lord's doing | Douay-Rheims | Ps 117 |
+| o Domine, salvum me fac; o Domine, bene prosperare (Ps. cxvii, 24) | O Lord, save me: O Lord, give good success | Douay-Rheims; *hosanna,* *salva obsecro* (save, I beseech thee) | Ps 117 |
+| constituite diem solemnem in condensis, usque ad cornu altaris (Ps. cxvii, 26) | appoint a solemn day, with shady boughs, even to the horn of the altar | Douay-Rheims; densos virides ramos "thick green boughs" | Ps 117 |
