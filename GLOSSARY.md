@@ -477,6 +477,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | civitas regia; metropolis | the royal city; the mother city | supremum tribunal "the supreme tribunal" | Ps 121 |
 | caritas et inopia | dearness and want | caritas here of the dearness of provisions, not charity | Ps 121 |
 | imprecatio pacis | a wishing of peace | bene precari "to wish" | Ps 121 |
+| expugnare / oppugnare | to fight against | kept in Latin with glosses, verse 1 comment | Ps 128 |
+| incus | anvil |  | Ps 128 |
+| sulcus | furrow | Jerome's reading, kept in Latin with gloss | Ps 128 |
+| propitiatio | propitiation | the verse keeps the Douay-Rheims 'merciful forgiveness' | Ps 129 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3588,3 +3592,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Rogate quæ ad pacem sunt Jerusalem (Ps. cxxi, 6) | Pray ye for the things that are for the peace of Jerusalem | Douay-Rheims | Ps 121 |
 | Fiat pax in virtute tua, et abundantia in turribus tuis (Ps. cxxi, 7) | Let peace be in thy strength: and abundance in thy towers | Douay-Rheims; muri "walls", palatia "palaces" (Jerome) | Ps 121 |
 | loquebar pacem de te; quæsivi bona tibi (Ps. cxxi, 8-9) | I spoke peace of thee; I have sought good things for thee | Douay-Rheims | Ps 121 |
+| fœnum tectorum | grass on the tops of houses | verse | Ps 128 |
+| custodia matutina | the morning watch | vigilia matutina "the morning vigil" | Ps 129 |
+| de profundis | out of the depths | verse | Ps 129 |
+| copiosa redemptio | plentiful redemption | verse | Ps 129 |
