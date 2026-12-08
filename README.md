@@ -28,7 +28,7 @@ Site: <https://dhomoney.github.io/Old-Catholic-Translations/>. Each unit is publ
 | St. Alphonsus Liguori, *Homo apostolicus* | Introduction and the author's end (*Finis auctoris*); Latin from OCR text only, not proofed against a scan | [PDF](https://dhomoney.github.io/Old-Catholic-Translations/liguori-homo-apostolicus.pdf) · [EPUB](https://dhomoney.github.io/Old-Catholic-Translations/liguori-homo-apostolicus.epub) |
 | Francisco Suárez, *De gratia* (tome VII) | Prolegomenon I, chapter 1 (parts 1 and 2), chapter 2, nn. 1–15 (parts 3–5), chapter 3, nn. 1–16 (parts 6–8), chapter 4, nn. 1–22 (file parts 1–3 of chapter 4), chapter 5, nn. 1–28 (file parts 1–5 of chapter 5), and chapter 6, nn. 1–23 (file parts 1–3 of chapter 6); Latin from OCR text: parts 1–3 not proofed word by word against a scan (in parts 2 and 3, some doubtful places were checked on page images), the rest proofed word by word against page images | [PDF](https://dhomoney.github.io/Old-Catholic-Translations/suarez-de-gratia.pdf) · [EPUB](https://dhomoney.github.io/Old-Catholic-Translations/suarez-de-gratia.epub) |
 
-The Psalms are published first and in order. Work on the other four continues unit by unit, and the table above is kept up to date as units pass review.
+The Psalms are complete. Current work is on Bellarmine's *Controversiae*, in order; the Liguori and Suárez works are paused, and their published units stay. The table above is kept up to date as units pass review.
 
 - **Register:** traditional English (thee/thou), in the manner of the Douay-Rheims.
 - **Scripture:** quoted in Douay-Rheims wording.
