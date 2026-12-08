@@ -133,6 +133,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | falsi fratres | false brethren | | Ps 111 |
 | gratia bene utendi divitiis | the grace of using riches well | liberalitas "liberality" | Ps 111 |
 | necessaria / superflua | necessaries / superfluities | of almsgiving | Ps 111 |
+| cultores Dei | the worshippers of God | qui eum pure colunt "who worship him purely"; cultores legis is another row | Ps 112 |
+| benignitas (Dei); sublimitas | goodness; loftiness | benignitas as Ps 51; clementia "clemency" | Ps 112 |
+| per excellentiam naturæ | by the excellence of his nature | naturæ excellentissimæ et sublimissimæ "of a nature most excellent and most lofty" | Ps 112 |
+| superbi et tumidi; humiles et mites | the proud and the puffed up; the humble and the meek | mitibus et corde humilibus "meek and humble of heart" | Ps 112 |
+| genus humanum humiliter abjectum | mankind lying humbly cast down | genus humanum "mankind" | Ps 112 |
+| exaltatio (a statu peccati ad statum gloriæ) | exaltation | exaltare "to exalt"; evehere "to raise" | Ps 112 |
+| grex pusillus electorum | the little flock of the elect | Luke xii, 32 | Ps 112 |
+| stercus peccati originalis et consequentium miseriarum | the dunghill of original sin and of the miseries that follow it | | Ps 112 |
+| opes caducæ, ad dispensandum traditæ | riches perishable, delivered to be dispensed | cum obligatione reddendæ rationis "with the obligation of rendering an account" | Ps 112 |
+| æqualitas angelorum; beata immortalitas | equality with the angels; blessed immortality | consortium "fellowship" (Ps 1) | Ps 112 |
+| sterilitas; fecunditas | barrenness; fruitfulness | infelicitas "unhappiness" | Ps 112 |
+| Ecclesia ex gentibus congregata | the Church gathered out of the Gentiles | | Ps 112 |
 
 ## Terms of exposition
 
@@ -246,6 +258,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | rationes et negotia | accounts and affairs | a sense of sermones | Ps 111 |
 | immediate significat | signifieth immediately | | Ps 111 |
 | De Cura Pastorali; Vita S. Joannis Eleemosynarii; Pratum Spirituale | *Of the Pastoral Care*; *Life of St. John the Almsgiver*; *Spiritual Meadow* | Vitæ Sanctorum "the Lives of the Saints" | Ps 111 |
+| affinitas (servis cum parvulis) | affinity | margin: inter servos et pueros | Ps 112 |
+| communes ad … significandos (voces) | common to signify both … | of παῖδες and *pueri* | Ps 112 |
+| in casu gignendi | in the genitive case | as the Ps 54 row for the other cases | Ps 112 |
+| sine tergiversatione | without shifting | ad nutum "at the beck" (Ps 104) | Ps 112 |
+| materia laudis Dei | the matter of (matter for) the praise of God | as materia, Ps 110 | Ps 112 |
+| amplitudo / altitudo (mundi) | breadth / height | | Ps 112 |
+| artifex (of God) | the workman | | Ps 112 |
+| duo participia contraria | two contrary participles | exaltans se ad sedendum, humilians se ad respiciendum: Latin kept, English in brackets | Ps 112 |
+| juxta distinctionem hebraicam | according to the Hebrew division | as distinctio, Ps 9 | Ps 112 |
+| hac phrasi | by this phrase | modus loquendi Scripturæ "the manner of speaking of Scripture" | Ps 112 |
+| altiore et prophetico sensu | in a higher and prophetical sense | as Ps 75 | Ps 112 |
+| singulis hominibus applicari | to be applied to single men | singulas feminas "single women" | Ps 112 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3067,3 +3091,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | peccator videbit, et irascetur | the wicked shall see, and shall be angry | peccator "the wicked" here, Douay-Rheims | Ps 111 |
 | dentibus suis fremet et tabescet | he shall gnash with his teeth and pine away | fremere "to rage" elsewhere | Ps 111 |
 | desiderium peccatorum peribit | the desire of the wicked shall perish | | Ps 111 |
+| laudate, pueri, Dominum | praise the Lord, ye children | Douay-Rheims; *pueri* beside it where he sheweth that servants are meant, with a note | Ps 112 |
+| ex hoc nunc et usque in sæculum | from henceforth now and for ever | his ex nunc … usque in æternum "from now … even unto eternity", with a note | Ps 112 |
+| a solis ortu usque ad occasum | from the rising of the sun unto the going down of the same | | Ps 112 |
+| laudabile nomen Domini | the name of the Lord is worthy of praise | laudabilem reddunt "render worthy of praise" | Ps 112 |
+| excelsus super omnes gentes Dominus | the Lord is high above all nations | | Ps 112 |
+| qui in altis habitat, et humilia respicit | who dwelleth on high, and looketh down on the low things | his verse 5 = Douay-Rheims 5 and 6 | Ps 112 |
+| suscitans a terra inopem, et de stercore erigens pauperem | raising up the needy from the earth, and lifting up the poor out of the dunghill | | Ps 112 |
+| ut collocet eum cum principibus | that he may place him with princes | | Ps 112 |
+| qui habitare facit sterilem in domo | who maketh a barren woman to dwell in a house | domus "a family" in the comment | Ps 112 |
+| matrem filiorum lætantem | the joyful mother of children | mœsta "sorrowful" | Ps 112 |
+| nigra sum, sed formosa … sicut pelles Salomonis (Cant. i, 4) | I am black but beautiful … as the curtains of Solomon | Douay-Rheims; his filiæ Sion kept, with a note | Ps 112 |
