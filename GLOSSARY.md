@@ -193,6 +193,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | principalis architectus | the principal architect | of God; ædificantes "the builders" (verse) | Ps 117 |
 | lapis vivus, pretiosus, electus | a living stone, precious, elect | summus, electus, probatus "chief, elect, approved" (Isa. xxviii) | Ps 117 |
 | sol justitiæ | the sun of justice | as Mal. iv, 2 in the Douay-Rheims | Ps 117 |
+| custodia Dei; custos (of God the Father) | the keeping of God; keeper | custodire "to keep" throughout this Psalm | Ps 120 |
+| peregrinus umbraticus / verus | the shadowy / the true pilgrim | of the Jew going up to the earthly Jerusalem and the elect going up to the heavenly | Ps 120 |
+| labi in peccatum | to slip into sin | commoveri pedes "for the feet to be moved"; nutare "to totter" | Ps 120 |
+| tempus prosperitatis / adversitatis | the time of prosperity / of adversity | dies prosperitatis, nox adversitatis | Ps 120 |
+| per fidem / per speciem videre | to see by faith / by sight | Israel interpreted *seeing God* | Ps 120 |
 
 ## Terms of exposition
 
@@ -367,6 +372,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | cum Davidis persona communicare (Scripturam) | to share (a Scripture) with the person of David | decantata "so often sung" | Ps 117 |
 | in Commentario ad cap. XXIII Matth. (Hieronymus) | in the *Commentary* on chap. xxiii of *Matthew* | title in italics; the chapter as printed, with a note | Ps 117 |
 | militantes | soldiers in the field | tabernacula peregrinorum, vel militantium "the tabernacles of pilgrims, or of soldiers in the field" | Ps 117 |
+| sæpe variantur tempora apud Hebræos; tempus unum ponitur pro alio | the tenses are often varied among the Hebrews; one tense is put for another | tempus futurum "the future tense"; participium "a participle"; continuatio "continuance" | Ps 120 |
+| umbraculum | shade | kept in Latin with the gloss where he weighs the Hebrew word; umbra "shadow" | Ps 120 |
+| ministerio dexteræ manus | by the ministry of the right hand | | Ps 120 |
+| humana consuetudo; conversari | human conversation; to converse | of living among men, as Acts i | Ps 120 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3289,3 +3298,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | lapidem quem reprobaverunt ædificantes, hic factus est in caput anguli; a Domino factum est istud (Ps. cxvii, 21-22) | the stone which the builders rejected; the same is become the head of the corner; this is the Lord's doing | Douay-Rheims | Ps 117 |
 | o Domine, salvum me fac; o Domine, bene prosperare (Ps. cxvii, 24) | O Lord, save me: O Lord, give good success | Douay-Rheims; *hosanna,* *salva obsecro* (save, I beseech thee) | Ps 117 |
 | constituite diem solemnem in condensis, usque ad cornu altaris (Ps. cxvii, 26) | appoint a solemn day, with shady boughs, even to the horn of the altar | Douay-Rheims; densos virides ramos "thick green boughs" | Ps 117 |
+| Levavi oculos meos in montes, unde veniet auxilium mihi (Ps. cxx, 1) | I have lifted up my eyes to the mountains, from whence help shall come to me | Douay-Rheims | Ps 120 |
+| Non det in commotionem pedem tuum, neque dormitet qui custodit te (Ps. cxx, 3) | May he not suffer thy foot to be moved: neither let him slumber that keepeth thee | Douay-Rheims; dormitare "to slumber", dormire "to sleep" | Ps 120 |
+| protectio tua super manum dexteram tuam (Ps. cxx, 5) | thy protection upon thy right hand | Douay-Rheims | Ps 120 |
+| Per diem sol non uret te (Ps. cxx, 6) | The sun shall not burn thee by day | Douay-Rheims | Ps 120 |
+| introitum tuum et exitum tuum; ex hoc nunc et usque in sæculum (Ps. cxx, 8) | thy coming in and thy going out; from henceforth now and for ever | Douay-Rheims; nunc et semper "now and always" | Ps 120 |
