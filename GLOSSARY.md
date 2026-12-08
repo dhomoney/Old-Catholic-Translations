@@ -145,6 +145,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | æqualitas angelorum; beata immortalitas | equality with the angels; blessed immortality | consortium "fellowship" (Ps 1) | Ps 112 |
 | sterilitas; fecunditas | barrenness; fruitfulness | infelicitas "unhappiness" | Ps 112 |
 | Ecclesia ex gentibus congregata | the Church gathered out of the Gentiles | | Ps 112 |
+| peregrinus; exsul; peregrinatio (of this life) | pilgrim; exile; pilgrimage | peregrinari a Domino "to be absent from the Lord" (II Cor. v) | Ps 119 |
+| viator (of Christ) | a wayfarer | secundum carnis passibilis conditionem "according to the condition of passible flesh" | Ps 119 |
+| ascensio electorum per gradus virtutum | the ascent of the elect by the steps of the virtues | vallis lacrymarum "the vale of tears" | Ps 119 |
+| detractiones, convicia, calumniæ, falsa testimonia | detractions, revilings, calumnies, false testimonies | conviciari "to revile" | Ps 119 |
+| verba adulatoria, simulatoria, fraudulenta | words flattering, feigning, fraudulent | verba deceptionis "words of deceiving" | Ps 119 |
 
 ## Terms of exposition
 
@@ -270,6 +275,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | hac phrasi | by this phrase | modus loquendi Scripturæ "the manner of speaking of Scripture" | Ps 112 |
 | altiore et prophetico sensu | in a higher and prophetical sense | as Ps 75 | Ps 112 |
 | singulis hominibus applicari | to be applied to single men | singulas feminas "single women" | Ps 112 |
+| Canticum graduum (title of Ps. cxix-cxxxiii) | A gradual canticle (title, Douay-Rheims); "a canticle of the steps" where the words are explained | gradus "step"; canticum ascensionis "the canticle of ascent"; cantica ascensionum "canticles of ascents" | Ps 119 |
+| otiosum; otiose additur; redundans | idle; is added idly; redundant | of a pronoun added after the Hebrew manner | Ps 119 |
+| ex phrasi hebraica | from the Hebrew manner of speaking | | Ps 119 |
+| legi active / passive; si mutentur puncta | to be read actively / passively; if the points be changed | | Ps 119 |
+| interpunctio | pointing | punctum "a stop" | Ps 119 |
+| dialogismus | a dialogue | | Ps 119 |
+| amplificatio | amplification | | Ps 119 |
+| tract. in Psalmum postremum (Augustine) | the treatise *On the* last *Psalm* | title, in italics | Ps 119 |
+| Nicolaus Lyranus; Euthymius | Nicholas of Lyra; Euthymius | recentiores "later writers" | Ps 119 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3129,3 +3143,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | qui habitare facit sterilem in domo | who maketh a barren woman to dwell in a house | domus "a family" in the comment | Ps 112 |
 | matrem filiorum lætantem | the joyful mother of children | mœsta "sorrowful" | Ps 112 |
 | nigra sum, sed formosa … sicut pelles Salomonis (Cant. i, 4) | I am black but beautiful … as the curtains of Solomon | Douay-Rheims; his filiæ Sion kept, with a note | Ps 112 |
+| Ad Dominum cum tribularer clamavi (Ps. cxix, 1) | In my trouble I cried to the Lord | Douay-Rheims | Ps 119 |
+| a labiis iniquis et a lingua dolosa (Ps. cxix, 2) | from wicked lips, and a deceitful tongue | Douay-Rheims; labia injusta "unjust lips" in his own prose | Ps 119 |
+| Quid detur tibi, aut quid apponatur tibi ad linguam dolosam (Ps. cxix, 3) | What shall be given to thee, or what shall be added to thee, to a deceitful tongue | Douay-Rheims | Ps 119 |
+| Sagittæ potentis acutæ cum carbonibus desolatoriis (Ps. cxix, 4) | The sharp arrows of the mighty, with coals that lay waste | Douay-Rheims; juniperorum "of junipers" | Ps 119 |
+| incolatus meus prolongatus est; multum incola fuit anima mea (Ps. cxix, 5) | my sojourning is prolonged; my soul hath been long a sojourner | Douay-Rheims; his verse 5 is its verses 5 and 6 | Ps 119 |
+| habitantes Cedar; tabernacula Cedar | the inhabitants of Cedar; the tents of Cedar | Douay-Rheims (Ps. cxix, 5; Cant. i, 4); pelles Salomonis "the curtains of Solomon" | Ps 119 |
+| Cum his qui oderunt pacem eram pacificus; impugnabant me gratis (Ps. cxix, 6) | With them that hated peace I was peaceable; they fought against me without cause | Douay-Rheims, its verse 7 | Ps 119 |
+| tela nequissimi ignea (Ephes. vi, 16) | the fiery darts of the most wicked one | Douay-Rheims | Ps 119 |
