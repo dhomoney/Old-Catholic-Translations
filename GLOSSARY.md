@@ -198,6 +198,52 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | labi in peccatum | to slip into sin | commoveri pedes "for the feet to be moved"; nutare "to totter" | Ps 120 |
 | tempus prosperitatis / adversitatis | the time of prosperity / of adversity | dies prosperitatis, nox adversitatis | Ps 120 |
 | per fidem / per speciem videre | to see by faith / by sight | Israel interpreted *seeing God* | Ps 120 |
+| ultimus finis hominis | the last end of man | beatitudo "beatitude"; felicitas æterna / temporalis "eternal / temporal felicity" | Ps 118 |
+| scientia moralis / naturalis; prima principia | moral / natural science; first principles |  | Ps 118 |
+| iniquitas lethalis / venialis; contrariam viam / præter viam | mortal / venial iniquity; a way contrary to / beside the way | as præter / contra (Ps 1) | Ps 118 |
+| prima justificatio | the first justification | justiores facit "maketh them more just" | Ps 118 |
+| subtractio gratiæ (print: substractionem) | the withdrawing of grace |  | Ps 118 |
+| lex membrorum; lex carnis; lex peccati | the law of the members; the law of the flesh; the law of sin | Rom. vii | Ps 118 |
+| peccatum originis; naturalis depravatio | the sin of origin; natural depravity | natura corrupta "corrupt nature" | Ps 118 |
+| impedimentum (legis custodiendæ) | hindrance | mors animæ, passiones, peregrinatio, imperfectio, superbia | Ps 118 |
+| transfigurare personas peccatorum in se | to transfigure the persons of sinners into himself | as I Cor. iv, 6 | Ps 118 |
+| concupiscentia desiderii; potentia concupiscens | the coveting of a longing; the coveting power | concupiscere "to covet", desiderare "to long" in Ghimel 4; inappetentia cibi "want of appetite for food" | Ps 118 |
+| voluntas rationalis | the rational will |  | Ps 118 |
+| homo animalis | a sensual man | as I Cor. ii, 14, Douay-Rheims | Ps 118 |
+| deificari (anima) | to be deified | quodam modo "in a certain manner" | Ps 118 |
+| acedia; tædium | *acedia* (sloth); heaviness (verse), weariness (his prose) | tristitia de bono opere faciendo "sorrow concerning the doing of a good work" | Ps 118 |
+| gratia perseverantiæ; instabilitas | the grace of perseverance; instability |  | Ps 118 |
+| deserere gratia sua; destituere gratia / auxilio | to forsake with his grace; to leave destitute of grace / help |  | Ps 118 |
+| æterna retributio; repromittere | the eternal recompense; to promise |  | Ps 118 |
+| in angustiis timoris / in latitudine dilectionis | in the straits of fear / in the largeness of love | as Ps 117 | Ps 118 |
+| offensio divina | the offence of God |  | Ps 118 |
+| cooperari auxilio Dei | to work together with the help of God | Deum orare non sufficit | Ps 118 |
+| glutinum charitatis | the glue of charity | charitas facit omnia communia "charity maketh all things common" | Ps 118 |
+| tria dona: bonitas, disciplina (prudentia), scientia | three gifts: goodness, discipline (prudence), knowledge | suavitas "sweetness", benignitas "kindness", mansuetudo "meekness" in Teth | Ps 118 |
+| delinquere ex ignorantia; ex inadvertentia | to offend from ignorance; from inadvertence | scienter et studiose "knowingly and of set purpose" | Ps 118 |
+| gratia servandæ / custodiendæ legis | the grace of keeping the law | gratia consolans "comforting grace"; copiosa gratia "plentiful grace" | Ps 118 |
+| ædificatio proximorum; confusio iniquorum | the edification of neighbours; the confusion of the men of iniquity |  | Ps 118 |
+| ariditas spiritus; desolatio | dryness of spirit; desolation | humor gratiæ "the moisture of grace" | Ps 118 |
+| vita gratiæ; vita gloriæ | the life of grace; the life of glory |  | Ps 118 |
+| consummata perfectio; finis consummationis | consummate perfection; the end of the consummation | consummatis meritis "merits being consummated"; præceptum dilectionis "the precept of love" | Ps 118 |
+| voluntarium sacrificium oris; sacrificia votiva; spontaneum juramentum | the free sacrifice of the mouth; votive sacrifices; the spontaneous oath | voluntaria "free offerings" (verse) | Ps 118 |
+| stipendium legis | the wages of the law | merces copiosissima "most plentiful reward" | Ps 118 |
+| iniquos odisse ratione iniquitatis, non naturæ | to hate the men of iniquity by reason of their iniquity, not of their nature | iniquos "the unjust" in the verse (Douay-Rheims) | Ps 118 |
+| adjutor et susceptor; suscipere | helper and protector; to uphold (verse), to take up (his prose) | susceptio "upholding" | Ps 118 |
+| lex naturalis scripta in cordibus; lex scripta | the natural law written in their hearts; the written law | lex in universum "law in general"; prævaricari legem "to prevaricate against the law" | Ps 118 |
+| confirmatio in timore Dei | to be confirmed in the fear of God | cupiditates carnales "carnal lusts" | Ps 118 |
+| leges morales, judiciales, ceremoniales | laws moral, judicial, ceremonial | decalogus "the decalogue"; conclusiones, determinationes "conclusions, determinations" | Ps 118 |
+| virtute continere | to contain in virtue | of seeds and of the decalogue | Ps 118 |
+| infusio luminis divini | the infusion of divine light | declarare "to declare"; illustrare "to enlighten" | Ps 118 |
+| indispensabilis (lex decalogi); ordo justitiæ | indispensable; the order of justice | as Ps 110; intentio legislatoris "the intention of the lawgiver" | Ps 118 |
+| salus in spe / in re; salus inchoata | salvation in hope / in reality; salvation begun |  | Ps 118 |
+| mortificare (of persecutors) | to put to death | against vivificare "to quicken" | Ps 118 |
+| judiciaria sententia | judicial sentence |  | Ps 118 |
+| horæ Canonicæ; Trinitas Deus | the Canonical hours; God the Trinity | numerus septenarius "the number seven" | Ps 118 |
+| scandalum activum / passivum; scandalum pusillorum / Pharisæorum | active / passive scandal; that of the little ones / of the Pharisees | scandalizare "to scandalize" | Ps 118 |
+| persona perfectorum | the person of the perfect | perfecti in charitate "perfect in charity" | Ps 118 |
+| perseverantia in oratione | perseverance in prayer | ad impetrandum "for obtaining" | Ps 118 |
+| prætendere salutem | to put forward a claim to salvation |  | Ps 118 |
 
 ## Terms of exposition
 
@@ -376,6 +422,46 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | umbraculum | shade | kept in Latin with the gloss where he weighs the Hebrew word; umbra "shadow" | Ps 120 |
 | ministerio dexteræ manus | by the ministry of the right hand | | Ps 120 |
 | humana consuetudo; conversari | human conversation; to converse | of living among men, as Acts i | Ps 120 |
+| octonarius | octonary | each set of eight verses under one Hebrew letter | Ps 118 |
+| artificium alphabeticum | alphabetical artifice | Psalmi graduales "the gradual Psalms" | Ps 118 |
+| Illud, *beati,* significat | That word, *blessed,* signifieth | words of the verse explained are in English italics; readings and forms stay in Latin (STYLE 4) | Ps 118 |
+| verba nostræ editionis; textus originalis | the words of our edition; the original text |  | Ps 118 |
+| Latinus (the Vulgate translator); latinus Interpres | the Latin interpreter; the Latin Interpreter | noster Interpres "our Interpreter" (Ps 19) | Ps 118 |
+| in hebræo et græco habetur in futuro | the Hebrew and the Greek have it in the future | præteritum imperfectum "the past imperfect"; tempora "tenses" | Ps 118 |
+| vox hebræa est ambigua | the Hebrew word is ambiguous | *vestigium* (a footstep) / *finis* (the end) | Ps 118 |
+| conjunctiva particula *et* | the conjunctive particle *et* | nihil continuat "continueth nothing" | Ps 118 |
+| genus femininum pro neutro | the feminine gender for the neuter | *hæc* / *hoc* kept in Latin | Ps 118 |
+| per figuram sermonis humani | by a figure of human speech | of God forgetting | Ps 118 |
+| imprecationes / prædictiones per modum imprecationis | imprecations / predictions after the manner of an imprecation | per modum imprecationis as Ps 108 | Ps 118 |
+| argumentum a contrario sensu | an argument from the contrary sense |  | Ps 118 |
+| tract. 4 in epist. B. Joannis; lib. XIV De Civit. Dei | tract 4 *on the Epistle of Blessed John*; Book XIV *Of the City of God* | titles in italics | Ps 118 |
+| judicium (print) for indicium | a token | with a note; to be confirmed with the Scribe | Ps 118 |
+| in hebræo ponitur distinctio post vocabulum | in the Hebrew a distinction is placed after the word | subintelligitur *tu es* "there is understood *tu es* (thou art)" | Ps 118 |
+| magis litteralis (expositio) | more literal | as expositio maxime litteralis (Ps 108) | Ps 118 |
+| quodam quasi proœmio | a certain proem as it were | proœmium "proem" (Controversiae 005) | Ps 118 |
+| eædem litteræ mutatis punctis | the same letters with the points changed | *chalab* / *cheleb* | Ps 118 |
+| sine addito | without addition | of the name *life* | Ps 118 |
+| antiqua lectio | the ancient reading | verior lectio "the truer reading" | Ps 118 |
+| secundum leges grammaticæ | according to the laws of grammar |  | Ps 118 |
+| verbum numeri multitudinis cum nomine numeri singularis | a verb of the plural number with a noun of the singular number | as numerus multitudinis (Ps 1) | Ps 118 |
+| sermo metaphoricus (print: mataphoricus) | the speech is metaphorical |  | Ps 118 |
+| epist. ad Eustochium, de Servanda virginitate | the Epistle *to Eustochium, on the Keeping of Virginity* | title in italics | Ps 118 |
+| auctores, qui de divinis Officiis scripserunt | the authors, who have written of the divine Offices | not a title | Ps 118 |
+| in Commentario Psalmorum | in the *Commentary on the Psalms* | of Hilary and Jerome | Ps 118 |
+| sciolus aliquis | some smatterer | of one who changed the text | Ps 118 |
+| claudestina (print) for clandestina | clandestine | with a note | Ps 118 |
+| litteræ permutabiles | interchangeable letters | *iod* and *vau* | Ps 118 |
+| verbum præteriti temporis, et modi indicativi; imperativus | a verb of the past tense, and of the indicative mood; the imperative | eædem litteræ mutatis punctis as in part B | Ps 118 |
+| magis mystica / magis litteralis (expositio) | more mystical / more literal |  | Ps 118 |
+| editio nostra Vulgata | our Vulgate edition |  | Ps 118 |
+| non est facienda vis in verbo | no stress is to be laid on the word |  | Ps 118 |
+| verbum ambiguum (*maturare*) | the verb is ambiguous | *perficere* (to bring to perfection), *accelerare* (to hasten), *festinare* (to make haste) | Ps 118 |
+| Poeta, lib. I Æneid. | the Poet, Book I of the *Æneid* | verse kept in Latin with gloss | Ps 118 |
+| verbum substantivum | the substantive verb | *sit* (let it be) | Ps 118 |
+| S. Thomas I II, Quæst. C, art. 8; II II, Quæst. XLIII | St. Thomas I II, *Quest.* c, art. 8; II II, *Quest.* xliii | as Ps 111 | Ps 118 |
+| serm. 6, qui est de Oratione Dominica (Cyprian) | sermon 6, which is *Of the Lord's Prayer* | title in italics | Ps 118 |
+| græci, Theodoretus et Euthymius | the Greeks, Theodoret and Euthymius | recentiores "the more recent writers" | Ps 118 |
+| nimis humilis sensus | the sense seemeth too low | alienus "foreign" | Ps 118 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3303,3 +3389,179 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | protectio tua super manum dexteram tuam (Ps. cxx, 5) | thy protection upon thy right hand | Douay-Rheims | Ps 120 |
 | Per diem sol non uret te (Ps. cxx, 6) | The sun shall not burn thee by day | Douay-Rheims | Ps 120 |
 | introitum tuum et exitum tuum; ex hoc nunc et usque in sæculum (Ps. cxx, 8) | thy coming in and thy going out; from henceforth now and for ever | Douay-Rheims; nunc et semper "now and always" | Ps 120 |
+| Beati immaculati in via, qui ambulant in lege Domini (Ps. cxviii, 1) | Blessed are the undefiled in the way, who walk in the law of the Lord | Douay-Rheims | Ps 118 |
+| Beati qui scrutantur testimonia ejus, in toto corde exquirunt eum (Ps. cxviii, 2) | Blessed are they who search his testimonies: that seek him with their whole heart | Douay-Rheims | Ps 118 |
+| Non enim qui operantur iniquitatem, in viis ejus ambulaverunt (Ps. cxviii, 3) | For they that work iniquity, have not walked in his ways | Douay-Rheims | Ps 118 |
+| Tu mandasti mandata tua custodiri nimis (Ps. cxviii, 4) | Thou hast commanded thy commandments to be kept most diligently | Douay-Rheims; nimis "most diligently" | Ps 118 |
+| Utinam dirigantur viæ meæ, ad custodiendas justificationes tuas (Ps. cxviii, 5) | O! that my ways may be directed to keep thy justifications | Douay-Rheims | Ps 118 |
+| Tunc non confundar, cum perspexero in omnibus mandatis tuis (Ps. cxviii, 6) | Then shall I not be confounded, when I shall look into all thy commandments | Douay-Rheims | Ps 118 |
+| Confitebor tibi in directione cordis, in eo quod didici judicia justitiæ tuæ (Ps. cxviii, 7) | I will praise thee with uprightness of heart, when I shall have learned the judgments of thy justice | Douay-Rheims; *in eo quod didici* kept beside the English: "because I have learned" | Ps 118 |
+| Justificationes tuas custodiam, non me derelinquas usquequaque (Ps. cxviii, 8) | I will keep thy justifications: O! do not thou utterly forsake me | Douay-Rheims; usquequaque "utterly"; Hebrew *usque nimis* (even exceedingly) | Ps 118 |
+| In quo corrigit adolescentior viam suam? in custodiendo sermones tuos (Ps. cxviii, 9) | By what doth a young man correct his way? by observing thy words | Douay-Rheims | Ps 118 |
+| In toto corde meo exquisivi te: ne repellas me a mandatis tuis (Ps. cxviii, 10) | With my whole heart have I sought after thee: let me not stray from thy commandments | Douay-Rheims; *ne repellas me* (cast me not off) kept beside the English | Ps 118 |
+| In corde meo abscondi eloquia tua, ut non peccem tibi (Ps. cxviii, 11) | Thy words have I hidden in my heart, that I may not sin against thee | Douay-Rheims | Ps 118 |
+| Benedictus es, Domine, doce me justificationes tuas (Ps. cxviii, 12) | Blessed art thou, O Lord: teach me thy justifications | Douay-Rheims | Ps 118 |
+| In labiis meis pronuntiavi omnia judicia oris tui (Ps. cxviii, 13) | With my lips I have pronounced all the judgments of thy mouth | Douay-Rheims | Ps 118 |
+| In via testimoniorum tuorum delectatus sum, sicut in omnibus divitiis (Ps. cxviii, 14) | I have been delighted in the way of thy testimonies, as in all riches | Douay-Rheims | Ps 118 |
+| In mandatis tuis exercebor, et considerabo vias tuas (Ps. cxviii, 15) | I will meditate on thy commandments: and I will consider thy ways | Douay-Rheims; *exercebor* (I will be exercised) where the word is discussed | Ps 118 |
+| In justificationibus tuis meditabor, non obliviscar sermones tuos (Ps. cxviii, 16) | I will think of thy justifications: I will not forget thy words | Douay-Rheims; *meditabor* (I will think) where the word is discussed | Ps 118 |
+| Retribue servo tuo, vivifica me, et custodiam sermones tuos (Ps. cxviii, 17) | Give bountifully to thy servant, enliven me: and I shall keep thy words | Douay-Rheims; *retribue*, *vivifica me* (enliven me) kept where discussed; elsewhere vivificare "to quicken" | Ps 118 |
+| Revela oculos meos et considerabo mirabilia de lege tua (Ps. cxviii, 18) | Open thou my eyes: and I will consider the wondrous things of thy law | Douay-Rheims | Ps 118 |
+| Incola ego sum in terra, non abscondas a me mandata tua (Ps. cxviii, 19) | I am a sojourner on the earth: hide not thy commandments from me | Douay-Rheims; incola "sojourner"; *advena* (a stranger), *peregrinus* (a pilgrim) for the Hebrew | Ps 118 |
+| Concupivit anima mea desiderare justificationes tuas in omni tempore (Ps. cxviii, 20) | My soul hath coveted to long for thy justifications, at all times | Douay-Rheims; concupiscentia desiderii "the coveting of a longing" | Ps 118 |
+| Increpasti superbos: maledicti, qui declinant a mandatis tuis (Ps. cxviii, 21) | Thou hast rebuked the proud: they are cursed who decline from thy commandments | Douay-Rheims | Ps 118 |
+| Aufer a me opprobrium et contemptum, quia testimonia tua exquisivi (Ps. cxviii, 22) | Remove from me reproach and contempt: because I have sought after thy testimonies | Douay-Rheims | Ps 118 |
+| Etenim sederunt principes, et adversum me loquebantur: servus autem tuus exercebatur in justificationibus tuis (Ps. cxviii, 23) | For princes sat, and spoke against me: but thy servant was employed in thy justifications | Douay-Rheims; exercebatur "was employed" | Ps 118 |
+| Nam et testimonia tua meditatio mea est, et consilium meum justificationes tuæ (Ps. cxviii, 24) | For thy testimonies are my meditation: and thy justifications my counsel | Douay-Rheims | Ps 118 |
+| Adhæsit pavimento anima mea: vivifica me secundum verbum tuum (Ps. cxviii, 25) | My soul hath cleaved to the pavement: quicken thou me according to thy word | Douay-Rheims | Ps 118 |
+| Vias meas enuntiavi, et exaudisti me: doce me justificationes tuas (Ps. cxviii, 26) | I have declared my ways, and thou hast heard me: teach me thy justifications | Douay-Rheims | Ps 118 |
+| Viam justificationum tuarum instrue me, et exercebor in mirabilibus tuis (Ps. cxviii, 27) | Make me to understand the way of thy justifications: and I shall be exercised in thy wondrous works | Douay-Rheims | Ps 118 |
+| Dormitavit anima mea præ tædio, confirma me in verbis tuis (Ps. cxviii, 28) | My soul hath slumbered through heaviness: strengthen thou me in thy words | Douay-Rheims; tædium "heaviness" in the verse, "weariness" in his own prose; *distillavit* (hath dropped away) | Ps 118 |
+| Viam iniquitatis amove a me, et de lege tua miserere mei (Ps. cxviii, 29) | Remove from me the way of iniquity: and out of thy law have mercy on me | Douay-Rheims | Ps 118 |
+| Viam veritatis elegi, judicia tua non sum oblitus (Ps. cxviii, 30) | I have chosen the way of truth: thy judgments I have not forgotten | Douay-Rheims | Ps 118 |
+| Adhæsi testimoniis tuis, Domine, noli me confundere (Ps. cxviii, 31) | I have stuck to thy testimonies, O Lord: put me not to shame | Douay-Rheims; adhæsi "I have stuck" here, "cleaved" in v. 25 | Ps 118 |
+| Viam mandatorum tuorum cucurri, cum dilatasti cor meum (Ps. cxviii, 32) | I have run the way of thy commandments, when thou didst enlarge my heart | Douay-Rheims | Ps 118 |
+| Legem pone mihi, Domine, viam justificationum tuarum, et exquiram eam semper (Ps. cxviii, 33) | Set before me for a law the way of thy justifications, O Lord: and I will always seek after it | Douay-Rheims; *legem pone* (set a law) where discussed | Ps 118 |
+| Da mihi intellectum, et scrutabor legem tuam, et custodiam illam in toto corde meo (Ps. cxviii, 34) | Give me understanding, and I will search thy law; and I will keep it with my whole heart | Douay-Rheims | Ps 118 |
+| Deduc me, Domine, in semitam mandatorum tuorum, quia ipsam volui (Ps. cxviii, 35) | Lead me, O Lord, into the path of thy commandments; for this same I have desired | Douay-Rheims; heading has *Domine* (O Lord), with a note | Ps 118 |
+| Inclina cor meum in testimonia tua, et non in avaritiam (Ps. cxviii, 36) | Incline my heart into thy testimonies and not to covetousness | Douay-Rheims; avaritia "covetousness" in this verse | Ps 118 |
+| Averte oculos meos ne videant vanitatem, in via tua vivifica me (Ps. cxviii, 37) | Turn away my eyes that they may not behold vanity: quicken me in thy way | Douay-Rheims | Ps 118 |
+| Statue servo tuo eloquium tuum, in timore tuo (Ps. cxviii, 38) | Establish thy word to thy servant, in thy fear | Douay-Rheims | Ps 118 |
+| Amputa opprobrium meum, quod suspicatus sum, quia judicia tua jucunda (Ps. cxviii, 39) | Turn away my reproach, which I have apprehended: for thy judgments are delightful | Douay-Rheims; suspicatus sum "I have apprehended" | Ps 118 |
+| Ecce concupivi mandata tua, in æquitate tua vivifica me (Ps. cxviii, 40) | Behold I have longed after thy precepts: quicken me in thy justice | Douay-Rheims | Ps 118 |
+| Et veniat super me misericordia tua, Domine, salutare tuum secundum eloquium tuum (Ps. cxviii, 41) | Let thy mercy also come upon me, O Lord: thy salvation according to thy word | Douay-Rheims; *et* (and) kept where the particle is discussed | Ps 118 |
+| Et respondebo exprobrantibus mihi verbum, quia speravi in sermonibus tuis (Ps. cxviii, 42) | So shall I answer them that reproach me in any thing; that I have trusted in thy words | Douay-Rheims; *respondebo ... verbum verum* "I shall answer them a true word", with a note | Ps 118 |
+| Et ne auferas de ore meo verbum veritatis usquequaque, quia in judiciis tuis supersperavi (Ps. cxviii, 43) | And take not thou the word of truth utterly out of my mouth: for in thy words have I hoped exceedingly | Douay-Rheims; *in judiciis tuis* (in thy judgments) kept beside the English | Ps 118 |
+| Et custodiam legem tuam semper, in sæculum et in sæculum sæculi (Ps. cxviii, 44) | So shall I always keep thy law, for ever and ever | Douay-Rheims | Ps 118 |
+| Et ambulabam in latitudine, quia mandata tua exquisivi (Ps. cxviii, 45) | And I walked at large: because I have sought after thy commandments | Douay-Rheims; *in latitudine* beside the English; latitudo "largeness" (Ps 117) | Ps 118 |
+| Et loquebar de testimoniis tuis in conspectu regum, et non confundebar (Ps. cxviii, 46) | And I spoke of thy testimonies before kings: and I was not ashamed | Douay-Rheims | Ps 118 |
+| Et meditabar in mandatis tuis, quæ dilexi (Ps. cxviii, 47) | I meditated also on thy commandments, which I loved | Douay-Rheims | Ps 118 |
+| Et levavi manus meas ad mandata tua, quæ dilexi, et exercebar in justificationibus tuis (Ps. cxviii, 48) | And I lifted up my hands to thy commandments, which I loved: and I was exercised in thy justifications | Douay-Rheims | Ps 118 |
+| Memor esto verbi tui servo tuo, in quo mihi spem dedisti (Ps. cxviii, 49) | Be thou mindful of thy word to thy servant, in which thou hast given me hope | Douay-Rheims | Ps 118 |
+| Hæc me consolata est in humilitate mea, quia eloquium tuum vivificavit me (Ps. cxviii, 50) | This hath comforted me in my humiliation: because thy word hath enlivened me | Douay-Rheims; humilitas "humiliation"; *hæc* (this, in the feminine) | Ps 118 |
+| Superbi inique agebant usquequaque: a lege autem tua non declinavi (Ps. cxviii, 51) | The proud did iniquitously altogether: but I declined not from thy law | Douay-Rheims; *inique agebant* / *irridebant me* (scoffed at me) | Ps 118 |
+| Memor fui judiciorum tuorum a sæculo, Domine, et consolatus sum (Ps. cxviii, 52) | I remembered, O Lord, thy judgments of old: and I was comforted | Douay-Rheims | Ps 118 |
+| Defectio tenuit me pro peccatoribus derelinquentibus legem tuam (Ps. cxviii, 53) | A fainting hath taken hold of me, because of the wicked that forsake thy law | Douay-Rheims; *defectio* (a fainting) | Ps 118 |
+| Cantabiles mihi erant justificationes tuæ in loco peregrinationis meæ (Ps. cxviii, 54) | Thy justifications were the subject of my song, in the place of my pilgrimage | Douay-Rheims; *cantabiles* (the subject of song) | Ps 118 |
+| Memor fui nocte nominis tui, Domine, et custodivi legem tuam (Ps. cxviii, 55) | In the night I have remembered thy name, O Lord: and have kept thy law | Douay-Rheims | Ps 118 |
+| Hæc facta est mihi, quia justificationes tuas exquisivi (Ps. cxviii, 56) | This happened to me: because I sought after thy justifications | Douay-Rheims; *hæc* / *hoc* (this, in the feminine / neuter) | Ps 118 |
+| Portio mea, Domine, dixi custodire legem tuam (Ps. cxviii, 57) | O Lord, my portion, I have said, I would keep thy law | Douay-Rheims; in the comment "My portion, O Lord," with *tu es* (thou art) understood | Ps 118 |
+| Deprecatus sum faciem tuam in toto corde meo, miserere mei secundum eloquium tuum (Ps. cxviii, 58) | I entreated thy face with all my heart: have mercy on me according to thy word | Douay-Rheims | Ps 118 |
+| Cogitavi vias meas, et converti pedes meos in testimonia tua (Ps. cxviii, 59) | I have thought on my ways: and turned my feet unto thy testimonies | Douay-Rheims | Ps 118 |
+| Paratus sum, et non sum turbatus, ut custodiam mandata tua (Ps. cxviii, 60) | I am ready, and am not troubled: that I may keep thy commandments | Douay-Rheims; Hebrew *festinavi, et non tardavi* (I made haste, and delayed not) | Ps 118 |
+| Funes peccatorum circumplexi sunt me, et legem tuam non sum oblitus (Ps. cxviii, 61) | The cords of the wicked have encompassed me: but I have not forgotten thy law | Douay-Rheims | Ps 118 |
+| Media nocte surgebam ad confitendum tibi, super judicia justificationis tuæ (Ps. cxviii, 62) | I rose at midnight to give praise to thee; for the judgments of thy justification | Douay-Rheims | Ps 118 |
+| Particeps ego sum omnium timentium te, et custodientium mandata tua (Ps. cxviii, 63) | I am a partaker with all them that fear thee, and that keep thy commandments | Douay-Rheims | Ps 118 |
+| Misericordia tua, Domine, plena est terra: justificationes tuas doce me (Ps. cxviii, 64) | The earth, O Lord, is full of thy mercy: teach me thy justifications | Douay-Rheims | Ps 118 |
+| Bonitatem fecisti cum servo tuo, Domine, secundum verbum tuum (Ps. cxviii, 65) | Thou hast done well with thy servant, O Lord, according to thy word | Douay-Rheims; *bonitatem fecisti* (thou hast wrought goodness) beside the English, with a note | Ps 118 |
+| Bonitatem, et disciplinam, et scientiam doce me, quia mandatis tuis credidi (Ps. cxviii, 66) | Teach me goodness and discipline and knowledge; for I have believed thy commandments | Douay-Rheims | Ps 118 |
+| Priusquam humiliarer, ego deliqui: propterea eloquium tuum custodivi (Ps. cxviii, 67) | Before I was humbled I offended; therefore have I kept thy word | Douay-Rheims; delinquere "to offend" | Ps 118 |
+| Bonus es tu, et in bonitate tua doce me justificationes tuas (Ps. cxviii, 68) | Thou art good; and in thy goodness teach me thy justifications | Douay-Rheims | Ps 118 |
+| Multiplicata est super me iniquitas superborum: ego autem in toto corde meo scrutabor mandata tua (Ps. cxviii, 69) | The iniquity of the proud hath been multiplied over me: but I will seek thy commandments with my whole heart | Douay-Rheims; Hebrew *mendacium* (a lie) | Ps 118 |
+| Coagulatum est sicut lac cor eorum: ego vero legem tuam meditatus sum (Ps. cxviii, 70) | Their heart is curdled like milk: but I have meditated on thy law | Douay-Rheims; *adeps* (fat) for *lacte* (milk) | Ps 118 |
+| Bonum mihi quia humiliasti me, ut discam justificationes tuas (Ps. cxviii, 71) | It is good for me that thou hast humbled me, that I may learn thy justifications | Douay-Rheims; heading misprinted QUA, with a note | Ps 118 |
+| Bonum mihi lex oris tui super millia auri et argenti (Ps. cxviii, 72) | The law of thy mouth is good to me, above thousands of gold and silver | Douay-Rheims | Ps 118 |
+| Manus tuæ fecerunt me et plasmaverunt me; da mihi intellectum, ut discam mandata tua (Ps. cxviii, 73) | Thy hands have made me and formed me: give me understanding, and I will learn thy commandments | Douay-Rheims; *plasmasti* (thou hast formed), *parasti*, *firmasti* kept in Latin | Ps 118 |
+| Qui timent te, videbunt me, et lætabuntur, quia in verba tua supersperavi (Ps. cxviii, 74) | They that fear thee shall see me, and shall be glad: because I have greatly hoped in thy words | Douay-Rheims | Ps 118 |
+| Cognovi, Domine, quia æquitas judicia tua, et in veritate tua humiliasti me (Ps. cxviii, 75) | I know, O Lord, that thy judgments are equity: and in thy truth thou hast humbled me | Douay-Rheims | Ps 118 |
+| Fiat misericordia tua, ut consoletur me, secundum eloquium tuum servo tuo (Ps. cxviii, 76) | O! let thy mercy be for my comfort, according to thy word unto thy servant | Douay-Rheims; consolatio "comfort" | Ps 118 |
+| Veniant mihi miserationes tuæ, et vivam, quia lex tua meditatio mea est (Ps. cxviii, 77) | Let thy tender mercies come unto me, and I shall live: for thy law is my meditation | Douay-Rheims | Ps 118 |
+| Confundantur superbi, quia injuste iniquitatem fecerunt in me; ego autem exercebor in mandatis tuis (Ps. cxviii, 78) | Let the proud be ashamed, because they have done unjustly towards me: but I will be employed in thy commandments | Douay-Rheims | Ps 118 |
+| Convertantur mihi timentes te, et qui noverunt testimonia tua (Ps. cxviii, 79) | Let them that fear thee turn to me and they that know thy testimonies | Douay-Rheims; *convertant me* (let them turn me), *revertantur ad me* (let them return to me) | Ps 118 |
+| Fiat cor meum immaculatum in justificationibus tuis, ut non confundar (Ps. cxviii, 80) | Let my heart be undefiled in thy justifications, that I may not be confounded | Douay-Rheims | Ps 118 |
+| Defecit in salutare tuum anima mea, et in verbum tuum supersperavi (Ps. cxviii, 81) | My soul hath fainted after thy salvation: and in thy word I have very much hoped | Douay-Rheims; deficere in salutare "to faint after salvation" | Ps 118 |
+| Defecerunt oculi mei in eloquium tuum, dicentes: Quando consolaberis me? (Ps. cxviii, 82) | My eyes have failed for thy word, saying: When wilt thou comfort me? | Douay-Rheims; deficere of the eyes "to fail" | Ps 118 |
+| Quia factus sum sicut uter in pruina, justificationes tuas non sum oblitus (Ps. cxviii, 83) | For I am become like a bottle in the frost: I have not forgotten thy justifications | Douay-Rheims | Ps 118 |
+| Quot sunt dies servi tui? quando facies de persequentibus me judicium? (Ps. cxviii, 84) | How many are the days of thy servant: when wilt thou execute judgment on them that persecute me? | Douay-Rheims | Ps 118 |
+| Narraverunt mihi iniqui fabulationes, sed non ut lex tua (Ps. cxviii, 85) | The wicked have told me fables: but not as thy law | Douay-Rheims; *fabulationes* (fables), *foveas* (pits), *foderunt* (they have dug) kept in Latin; iniqui in the comment "men of iniquity" | Ps 118 |
+| Omnia mandata tua veritas; inique persecuti sunt me, adjuva me (Ps. cxviii, 86) | All thy statutes are truth: they have persecuted me unjustly, do thou help me | Douay-Rheims; mandata "statutes" in this verse only | Ps 118 |
+| Paulo minus consummaverunt me in terra, ego autem non dereliqui mandata tua (Ps. cxviii, 87) | They had almost made an end of me upon earth: but I have not forsaken thy commandments | Douay-Rheims | Ps 118 |
+| Secundum misericordiam tuam vivifica me, et custodiam testimonia oris tui (Ps. cxviii, 88) | Quicken thou me according to thy mercy: and I shall keep the testimonies of thy mouth | Douay-Rheims; *magnam* added in the comment, with a note | Ps 118 |
+| In æternum, Domine, verbum tuum permanet in cœlo (Ps. cxviii, 89) | For ever, O Lord, thy word standeth firm in heaven | Douay-Rheims; permanet "standeth firm" here, "continueth" in v. 90 | Ps 118 |
+| In generationem et generationem veritas tua; fundasti terram, et permanet (Ps. cxviii, 90) | Thy truth unto all generations: thou hast founded the earth, and it continueth | Douay-Rheims; supple *permanet* "supply *permanet* (continueth)" | Ps 118 |
+| Ordinatione tua perseverat dies, quoniam omnia serviunt tibi (Ps. cxviii, 91) | By thy ordinance the day goeth on: for all things serve thee | Douay-Rheims; Hebrew *Perseverant hic dies* (They continue, this day) | Ps 118 |
+| Nisi quod lex tua meditatio mea est, tunc forte periissem in humilitate mea (Ps. cxviii, 92) | Unless thy law had been my meditation, I had then perhaps perished in my abjection | Douay-Rheims; *humilitatem* (abjection), *pressura* (distress) | Ps 118 |
+| In æternum non obliviscar justificationes tuas, quia in ipsis vivificasti me (Ps. cxviii, 93) | Thy justifications I will never forget: for by them thou hast given me life | Douay-Rheims | Ps 118 |
+| Tuus sum ego, salvum me fac, quoniam justificationes tuas exquisivi (Ps. cxviii, 94) | I am thine, save thou me: for I have sought thy justifications | Douay-Rheims | Ps 118 |
+| Me exspectaverunt peccatores, ut perderent me: testimonia tua intellexi (Ps. cxviii, 95) | The wicked have waited for me to destroy me: but I have understood thy testimonies | Douay-Rheims | Ps 118 |
+| Omnis consummationis vidi finem, latum mandatum tuum nimis (Ps. cxviii, 96) | I have seen an end of all perfection: thy commandment is exceeding broad | Douay-Rheims (drbo.org prints "an end to all persecution"; to be settled at the join); *finem omnis consummationis* (the end of all consummation) where the words are discussed | Ps 118 |
+| Quomodo dilexi legem tuam, Domine: tota die meditatio mea est (Ps. cxviii, 97) | O how have I loved thy law, O Lord! it is my meditation all the day | Douay-Rheims | Ps 118 |
+| Super inimicos meos prudentem me fecisti mandato tuo, quia in æternum mihi est (Ps. cxviii, 98) | Through thy commandment, thou hast made me wiser than my enemies: for it is ever with me | Douay-Rheims; *prudentem me fecisti* (thou hast made me prudent) beside the English | Ps 118 |
+| Super omnes docentes me intellexi, quia testimonia tua meditatio mea est (Ps. cxviii, 99) | I have understood more than all my teachers: because thy testimonies are my meditation | Douay-Rheims | Ps 118 |
+| Super senes intellexi, quia mandata tua quæsivi (Ps. cxviii, 100) | I have had understanding above ancients: because I have sought thy commandments | Douay-Rheims; senes "ancients" | Ps 118 |
+| Ab omni via mala prohibui pedes meos, ut custodiam verba tua (Ps. cxviii, 101) | I have restrained my feet from every evil way: that I may keep thy words | Douay-Rheims | Ps 118 |
+| A judiciis tuis non declinavi, quia tu legem posuisti mihi (Ps. cxviii, 102) | I have not declined from thy judgments, because thou hast set me a law | Douay-Rheims | Ps 118 |
+| Quam dulcia faucibus meis eloquia tua, super mel ori meo! (Ps. cxviii, 103) | How sweet are thy words to my palate! more than honey to my mouth | Douay-Rheims | Ps 118 |
+| A mandatis tuis intellexi, propterea odivi omnem viam iniquitatis (Ps. cxviii, 104) | By thy commandments I have had understanding: therefore have I hated every way of iniquity | Douay-Rheims | Ps 118 |
+| Lucerna pedibus meis verbum tuum, et lumen semitis meis (Ps. cxviii, 105) | Thy word is a lamp to my feet, and a light to my paths | Douay-Rheims | Ps 118 |
+| Juravi, et statui custodire judicia justitiæ tuæ (Ps. cxviii, 106) | I have sworn and am determined to keep the judgments of thy justice | Douay-Rheims | Ps 118 |
+| Humiliatus sum usquequaque, Domine: vivifica me secundum verbum tuum (Ps. cxviii, 107) | I have been humbled, O Lord, exceedingly: quicken thou me according to thy word | Douay-Rheims; usquequaque "exceedingly" here | Ps 118 |
+| Voluntaria oris mei beneplacita fac, Domine, et judicia tua doce me (Ps. cxviii, 108) | The free offerings of my mouth make acceptable, O Lord: and teach me thy judgments | Douay-Rheims | Ps 118 |
+| Anima mea in manibus meis semper, et legem tuam non sum oblitus (Ps. cxviii, 109) | My soul is continually in my hands: and I have not forgotten thy law | Douay-Rheims; *in manibus tuis* / *meis* kept in Latin; Judges xii, 3 and I Kings xix, 5 "life" with *animam* beside | Ps 118 |
+| Posuerunt peccatores laqueum mihi, et de mandatis tuis non erravi (Ps. cxviii, 110) | Sinners have laid a snare for me: but I have not erred from thy precepts | Douay-Rheims; mandata "precepts" in this verse | Ps 118 |
+| Hæreditate acquisivi testimonia tua in æternum, quia exultatio cordis mei sunt (Ps. cxviii, 111) | I have purchased thy testimonies for an inheritance for ever: because they are a joy to my heart | Douay-Rheims | Ps 118 |
+| Inclinavi cor meum, ad faciendas justificationes tuas in æternum propter retributionem (Ps. cxviii, 112) | I have inclined my heart to do thy justifications for ever, for the reward | Douay-Rheims; Jerome *propter æternam retributionem* (for the eternal reward) | Ps 118 |
+| Iniquos odio habui, et legem tuam dilexi (Ps. cxviii, 113) | I have hated the unjust: and have loved thy law | Douay-Rheims | Ps 118 |
+| Adjutor et susceptor meus es tu, et in verbum tuum supersperavi (Ps. cxviii, 114) | Thou art my helper and my protector: and in thy word I have greatly hoped | Douay-Rheims | Ps 118 |
+| Declinate a me, maligni, et scrutabor mandata Dei mei (Ps. cxviii, 115) | Depart from me, ye malignant: and I will search the commandments of my God | Douay-Rheims | Ps 118 |
+| Suscipe me secundum eloquium tuum, et vivam; et non confundas me ab exspectatione mea (Ps. cxviii, 116) | Uphold me according to thy word, and I shall live: and let me not be confounded in my expectation | Douay-Rheims | Ps 118 |
+| Adjuva me, et salvus ero; et meditabor in justificationibus tuis semper (Ps. cxviii, 117) | Help me, and I shall be saved: and I will meditate always on thy justifications | Douay-Rheims | Ps 118 |
+| Sprevisti omnes discedentes a judiciis tuis, quia injusta cogitatio eorum (Ps. cxviii, 118) | Thou hast despised all them that fall off from thy judgments; for their thought is unjust | Douay-Rheims | Ps 118 |
+| Prævaricantes reputavi omnes peccatores terræ: ideo dilexi testimonia tua (Ps. cxviii, 119) | I have accounted all the sinners of the earth prevaricators: therefore have I loved thy testimonies | Douay-Rheims; prævaricantes "prevaricators"; Jerome *quasi scoriam reputasti* (thou hast accounted as dross) | Ps 118 |
+| Confige timore tuo carnes meas, a judiciis enim tuis timui (Ps. cxviii, 120) | Pierce thou my flesh with thy fear: for I am afraid of thy judgments | Douay-Rheims; Jerome *horripilavit caro mea* (my flesh hath bristled with dread) | Ps 118 |
+| Feci judicium et justitiam, non tradas me calumniantibus me (Ps. cxviii, 121) | I have done judgment and justice: give me not up to them that slander me | Douay-Rheims; calumniantes "them that slander"; calumniatores "slanderers" in his prose | Ps 118 |
+| Suscipe servum tuum in bonum, non calumnientur me superbi (Ps. cxviii, 122) | Uphold thy servant unto good: let not the proud calumniate me | Douay-Rheims; suscipe "uphold"; calumnientur "calumniate" | Ps 118 |
+| Oculi mei defecerunt in salutare tuum, et in eloquium justitiæ tuæ (Ps. cxviii, 123) | My eyes have fainted after thy salvation: and for the word of thy justice | Douay-Rheims | Ps 118 |
+| Fac cum servo tuo secundum misericordiam tuam, et justificationes tuas doce me (Ps. cxviii, 124) | Deal with thy servant according to thy mercy: and teach me thy justifications | Douay-Rheims | Ps 118 |
+| Servus tuus sum ego, da mihi intellectum, ut sciam testimonia tua (Ps. cxviii, 125) | I am thy servant: give me understanding that I may know thy testimonies | Douay-Rheims | Ps 118 |
+| Tempus faciendi, Domine, dissipaverunt legem tuam (Ps. cxviii, 126) | It is time, O Lord, to do: they have dissipated thy law | Douay-Rheims; readings *Domino* (for the Lord) / *Domine* (O Lord) kept in Latin | Ps 118 |
+| Ideo dilexi mandata tua super aurum et topazion (Ps. cxviii, 127) | Therefore have I loved thy commandments above gold and the topaz | Douay-Rheims | Ps 118 |
+| Propterea ad omnia mandata tua dirigebar: omnem viam iniquam odio habui (Ps. cxviii, 128) | Therefore was I directed to all thy commandments: I have hated all wicked ways | Douay-Rheims; his requotation *omnem viam iniquitatis* "every way of iniquity", with a note | Ps 118 |
+| Mirabilia testimonia tua, ideo scrutata est ea anima mea (Ps. cxviii, 129) | Thy testimonies are wonderful: therefore my soul hath sought them | Douay-Rheims | Ps 118 |
+| Declaratio sermonum suorum illuminat, et intellectum dat parvulis (Ps. cxviii, 130) | The declaration of thy words giveth light: and giveth understanding to little ones | Douay-Rheims; print SUORUM, with a note; Jerome *ostium* (the door) | Ps 118 |
+| Os meum aperui, et attraxi spiritum, quia mandata tua desiderabam (Ps. cxviii, 131) | I opened my mouth and panted: because I longed for thy commandments | Douay-Rheims; *attraxi spiritum* (I drew in the spirit) beside the quotation | Ps 118 |
+| Aspice in me, et miserere mei secundum judicium diligentium nomen tuum (Ps. cxviii, 132) | Look thou upon me, and have mercy on me, according to the judgment of them that love thy name | Douay-Rheims; judicium "judgment"; Hebrew word glossed *morem, consuetudinem* (manner, custom) | Ps 118 |
+| Gressus meos dirige secundum eloquium tuum, et non Dominetur mei omnis injustitia (Ps. cxviii, 133) | Direct my steps according to thy word: and let no iniquity have dominion over me | Douay-Rheims | Ps 118 |
+| Redime me a calumniis hominum, ut custodiam mandata tua (Ps. cxviii, 134) | Redeem me from the calumnies of men: that I may keep thy commandments | Douay-Rheims; *redime* (redeem) for *libera* (deliver) | Ps 118 |
+| Faciem tuam illumina super servum tuum, et doce me justificationes tuas (Ps. cxviii, 135) | Make thy face to shine upon thy servant: and teach me thy justifications | Douay-Rheims | Ps 118 |
+| Exitus aquarum deduxerunt oculi mei, quia non custodierunt legem tuam (Ps. cxviii, 136) | My eyes have sent forth springs of water: because they have not kept thy law | Douay-Rheims | Ps 118 |
+| Justus es, Domine, et rectum judicium tuum (Ps. cxviii, 137) | Thou art just, O Lord: and thy judgment is right | Douay-Rheims | Ps 118 |
+| Mandasti justitiam testimonia tua, et veritatem tuam nimis (Ps. cxviii, 138) | Thou hast commanded justice thy testimonies: and thy truth exceedingly | Douay-Rheims | Ps 118 |
+| Tabescere me fecit zelus meus, quia obliti sunt verba tua inimici mei (Ps. cxviii, 139) | My zeal hath made me pine away: because my enemies forgot thy words | Douay-Rheims | Ps 118 |
+| Ignitum eloquium tuum vehementer, et servus tuus dilexit illud (Ps. cxviii, 140) | Thy word is exceedingly refined: and thy servant hath loved it | Douay-Rheims; *ignitum* (fired); *probatum, examinatum igne* (proved, tried by fire) | Ps 118 |
+| Adolescentulus sum ego, et contemptus: justificationes tuas non sum oblitus (Ps. cxviii, 141) | I am very young and despised; but I forgot not thy justifications | Douay-Rheims | Ps 118 |
+| Justitia tua justitia in æternum, ex lex tua veritas (Ps. cxviii, 142) | Thy justice is justice for ever: and thy law is the truth | Douay-Rheims; print EX LEX, with a note | Ps 118 |
+| Tribulatio et angustia invenerunt me, mandata tua meditatio mea est (Ps. cxviii, 143) | Trouble and anguish have found me: thy commandments are my meditation | Douay-Rheims | Ps 118 |
+| Æquitas testimonia tua in æternum, intellectum da mihi, et vivam (Ps. cxviii, 144) | Thy testimonies are justice for ever: give me understanding, and I shall live | Douay-Rheims; *æquitas* (equity) taken for *justitia* (justice) | Ps 118 |
+| Clamavi in toto corde meo; exaudi me, Domine, justificationes tuas requiram (Ps. cxviii, 145) | I cried with my whole heart, hear me, O Lord: I will seek thy justifications | Douay-Rheims | Ps 118 |
+| Clamavi ad te, salvum me fac, ut custodiam mandata tua (Ps. cxviii, 146) | I cried unto thee, save me: that I may keep thy commandments | Douay-Rheims | Ps 118 |
+| Præveni in maturitate, et clamavi: quia in verba tua supersperavi (Ps. cxviii, 147) | I prevented the dawning of the day, and cried: because in thy words I very much hoped | Douay-Rheims; *in maturitate* / *in immaturitate* kept in Latin; ἐν ἀωρίᾳ | Ps 118 |
+| Prævenerunt oculi mei ad te diluculo: ut meditarer eloquia tua (Ps. cxviii, 148) | My eyes to thee have prevented the morning: that I might meditate on thy words | Douay-Rheims; *diluculo* (in the morning) | Ps 118 |
+| Vocem meam audi secundum misericordiam tuam, Domine; et secundum judicium tuum vivifica me (Ps. cxviii, 149) | Hear thou my voice, O Lord, according to thy mercy: and quicken me according to thy judgment | Douay-Rheims; drbo.org prints "mercy" twice, the Vulgate has judicium | Ps 118 |
+| Appropinquaverunt persequentes me iniquitati; a lege autem tua longe facti sunt (Ps. cxviii, 150) | They that persecute me have drawn nigh to iniquity; but they are gone far off from thy law | Douay-Rheims; readings *iniquitate* / *iniquitati* kept in Latin | Ps 118 |
+| Prope es tu, Domine: et omnes viæ tuæ veritas (Ps. cxviii, 151) | Thou art near, O Lord: and all thy ways are truth | Douay-Rheims | Ps 118 |
+| Initio cognovi de testimoniis tuis, quia in æternum fundasti ea (Ps. cxviii, 152) | I have known from the beginning concerning thy testimonies: that thou hast founded them for ever | Douay-Rheims | Ps 118 |
+| Vide humilitatem meam, et eripe me, quia legem tuam non sum oblitus (Ps. cxviii, 153) | See my humiliation and deliver me: for I have not forgotten thy law | Douay-Rheims | Ps 118 |
+| Judica judicium meum, et redime me; propter eloquium tuum vivifica me (Ps. cxviii, 154) | Judge my judgment and redeem me: quicken thou me for thy word's sake | Douay-Rheims | Ps 118 |
+| Longe a peccatoribus salus, quia justificationes tuas non exquisierunt (Ps. cxviii, 155) | Salvation is far from sinners; because they have not sought thy justifications | Douay-Rheims | Ps 118 |
+| Misericordiæ tuæ multæ, Domine: secundum judicium tuum vivifica me (Ps. cxviii, 156) | Many, O Lord, are thy mercies: quicken me according to thy judgment | Douay-Rheims | Ps 118 |
+| Multi qui persequuntur me, et tribulant me; a testimoniis tuis non declinavi (Ps. cxviii, 157) | Many are they that persecute me, and afflict me; but I have not declined from thy testimonies | Douay-Rheims | Ps 118 |
+| Vidi prævaricantes, et tabescebam: quia eloquia tua non custodierunt (Ps. cxviii, 158) | I beheld the transgressors, and I pined away; because they kept not thy word | Douay-Rheims | Ps 118 |
+| Vide quoniam mandata tua dilexi, Domine; in misericordia tua vivifica me (Ps. cxviii, 159) | Behold I have loved thy commandments, O Lord; quicken me thou in thy mercy | Douay-Rheims | Ps 118 |
+| Principium verborum tuorum veritas, in æternum omnia judicia justitiæ tuæ (Ps. cxviii, 160) | The beginning of thy words is truth: all the judgments of thy justice are for ever | Douay-Rheims | Ps 118 |
+| Principes persecuti sunt me gratis, et a verbis tuis formidavit cor meum (Ps. cxviii, 161) | Princes have persecuted me without cause: and my heart hath been in awe of thy words | Douay-Rheims | Ps 118 |
+| Lætabor ego super eloquia tua, sicut qui invenit spolia multa (Ps. cxviii, 162) | I will rejoice at thy words, as one that hath found great spoil | Douay-Rheims | Ps 118 |
+| Iniquitatem odio habui, et abominatus sum; legem autem tuam dilexi (Ps. cxviii, 163) | I have hated and abhorred iniquity; but I have loved thy law | Douay-Rheims | Ps 118 |
+| Septies in die laudem dixi tibi, super judicia justitiæ tuæ (Ps. cxviii, 164) | Seven times a day I have given praise to thee, for the judgments of thy justice | Douay-Rheims | Ps 118 |
+| Pax multa diligentibus legem tuam, et non est illis scandalum (Ps. cxviii, 165) | Much peace have they that love thy law, and to them there is no stumbling block | Douay-Rheims; scandalum "stumbling block" in the verse, "scandal" in his prose | Ps 118 |
+| Expectabam salutare tuum, Domine, et mandata tua dilexi (Ps. cxviii, 166) | I looked to thy salvation, O Lord: and I loved thy commandments | Douay-Rheims | Ps 118 |
+| Custodivit anima mea testimonia tua, et dilexit ea vehementer (Ps. cxviii, 167) | My soul hath kept thy testimonies: and hath loved them exceedingly | Douay-Rheims | Ps 118 |
+| Servavi mandata tua et testimonia tua, quia omnes viæ meæ in conspectu tuo (Ps. cxviii, 168) | I have kept thy commandments and thy testimonies: because all my ways are in thy sight | Douay-Rheims | Ps 118 |
+| Appropinquet deprecatio mea in conspectu tuo, Domine: juxta eloquium tuum da mihi intellectum (Ps. cxviii, 169) | Let my supplication, O Lord, come near in thy sight: give me understanding according to thy word | Douay-Rheims | Ps 118 |
+| Intret postulatio mea in conspectu tuo, secundum eloquium tuum eripe me (Ps. cxviii, 170) | Let my request come in before thee; deliver thou me according to thy word | Douay-Rheims | Ps 118 |
+| Eructabunt labia mea hymnum, cum docueris me justificationes tuas (Ps. cxviii, 171) | My lips shall utter a hymn, when thou shalt teach me thy justifications | Douay-Rheims; *eructabunt* (shall belch forth) beside the quotation | Ps 118 |
+| Pronuntiabit lingua mea eloquium tuum, quia omnia mandata tua æquitas (Ps. cxviii, 172) | My tongue shall pronounce thy word: because all thy commandments are justice | Douay-Rheims; *æquitas* (equity) beside the quotation | Ps 118 |
+| Fiat manus tua, ut salvet me: quoniam mandata tua elegi (Ps. cxviii, 173) | Let thy hand be with me to save me; for I have chosen thy precepts | Douay-Rheims; *fiat* (let it be made) for *sit* (let it be) | Ps 118 |
+| Concupivi salutare tuum, Domine, et lex tua meditatio mea est (Ps. cxviii, 174) | I have longed for thy salvation, O Lord; and thy law is my meditation | Douay-Rheims | Ps 118 |
+| Vivet anima mea, et laudabit te; et judicia tua adjuvabunt me (Ps. cxviii, 175) | My soul shall live and shall praise thee: and thy judgments shall help me | Douay-Rheims | Ps 118 |
+| Erravi sicut ovis, quæ periit; quære servum tuum, quia mandata tua non sum oblitus (Ps. cxviii, 176) | I have gone astray like a sheep that is lost: seek thy servant, because I have not forgotten thy commandments | Douay-Rheims; ζήτησον *quære* (seek) / ζῆσον *vivifica* (quicken) | Ps 118 |
