@@ -150,12 +150,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ascensio electorum per gradus virtutum | the ascent of the elect by the steps of the virtues | vallis lacrymarum "the vale of tears" | Ps 119 |
 | detractiones, convicia, calumniæ, falsa testimonia | detractions, revilings, calumnies, false testimonies | conviciari "to revile" | Ps 119 |
 | verba adulatoria, simulatoria, fraudulenta | words flattering, feigning, fraudulent | verba deceptionis "words of deceiving" | Ps 119 |
-| pressura | distress | in exsilio vel itinere pressuram pati "to suffer distress in exile or on the journey" | Ps 122 |
-| Deus flagellans; per malos nos flagellat | God scourging; scourgeth us by the wicked | flagella "scourges" (Ps 38, Ps 90 rows); plagæ here "stripes" | Ps 122 |
-| tentationes occultæ; timores, angores, tristitiæ | hidden temptations; fears, anguishes, sorrows | | Ps 122 |
-| inflati vento propriæ existimationis | puffed up with the wind of their own esteem | opinio et existimatio sui ipsorum "the opinion and esteem of themselves"; solidum bonum "solid good" | Ps 122 |
-| rationem reddere de dispensatione (divitiarum) | to render an account of the dispensing (of riches) | onus "burden"; bajulus "a porter" | Ps 122 |
-| anima intelligens | the understanding soul | sensus despectionis "the sense of contempt" | Ps 122 |
 | populus peculiariter Deo subjectus; populus peculiaris | a people peculiarly subject to God; a peculiar people | peculiaris portio Domini "the peculiar portion of the Lord" | Ps 113 |
 | singularis providentia | a singular providence | memoria Dei "the memory of God" | Ps 113 |
 | forma reipublicæ; summus magistratus | the form of a commonwealth; the chief magistracy | Dei vicarius et interpres "the vicar and interpreter of God" (of Moses) | Ps 113 |
@@ -172,6 +166,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | liberatio in spe; liberatus in spe | deliverance in hope; delivered in hope | as in spe / in re (Ps 22) | Ps 114 |
 | merces operum bonorum | the reward of good works | with corona justitiæ "the crown of justice" (Ps 102) | Ps 114 |
 | vita beata et sempiterna | the blessed and everlasting life | vera ac sempiterna quies "true and everlasting quiet" | Ps 114 |
+| pressura | distress | in exsilio vel itinere pressuram pati "to suffer distress in exile or on the journey" | Ps 122 |
+| Deus flagellans; per malos nos flagellat | God scourging; scourgeth us by the wicked | flagella "scourges" (Ps 38, Ps 90 rows); plagæ here "stripes" | Ps 122 |
+| tentationes occultæ; timores, angores, tristitiæ | hidden temptations; fears, anguishes, sorrows | | Ps 122 |
+| inflati vento propriæ existimationis | puffed up with the wind of their own esteem | opinio et existimatio sui ipsorum "the opinion and esteem of themselves"; solidum bonum "solid good" | Ps 122 |
+| rationem reddere de dispensatione (divitiarum) | to render an account of the dispensing (of riches) | onus "burden"; bajulus "a porter" | Ps 122 |
+| anima intelligens | the understanding soul | sensus despectionis "the sense of contempt" | Ps 122 |
 | spiritus fidei | the spirit of faith | II Cor. iv, 13; obedientia fidei "the obedience of faith" | Ps 115 |
 | humana demonstratio | human demonstration | | Ps 115 |
 | humilis ac docilis | humble and teachable | ingenio suo niti "to lean upon his own wit" | Ps 115 |
@@ -198,13 +198,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | labi in peccatum | to slip into sin | commoveri pedes "for the feet to be moved"; nutare "to totter" | Ps 120 |
 | tempus prosperitatis / adversitatis | the time of prosperity / of adversity | dies prosperitatis, nox adversitatis | Ps 120 |
 | per fidem / per speciem videre | to see by faith / by sight | Israel interpreted *seeing God* | Ps 120 |
-| cœlestis patria; Jerusalem quæ sursum est | the heavenly country; the Jerusalem which is above | terrena Jerusalem "the earthly Jerusalem"; typus "type" | Ps 121 |
-| paradisus terrestris / cœlestis; status innocentiæ / gloriæ | the earthly / heavenly paradise; the state of innocence / of glory | vestibulum "porch", atrium "court" | Ps 121 |
-| civis Sanctorum et domesticus Dei | a fellow citizen with the Saints and a domestic of God | as Ephes. ii, 19 in the Douay-Rheims; hospes et advena "a stranger and a foreigner" | Ps 121 |
-| lapides vivi; cœlestis ædificatio | living stones; the heavenly building | expoliti et conquadrati "polished and squared"; domos spirituales (I Pet. ii) "spiritual houses" | Ps 121 |
-| carcer damnatorum | the prison of the damned | | Ps 121 |
-| potestas regia et judiciaria (Sanctorum) | the royal and judicial power (of the Saints) | sedes sapientiæ "the seat of wisdom" | Ps 121 |
-| regularia instituta | the regular institutes | of the religious orders; in suo vigore "in their vigour" | Ps 121 |
 | ultimus finis hominis | the last end of man | beatitudo "beatitude"; felicitas æterna / temporalis "eternal / temporal felicity" | Ps 118 |
 | scientia moralis / naturalis; prima principia | moral / natural science; first principles |  | Ps 118 |
 | iniquitas lethalis / venialis; contrariam viam / præter viam | mortal / venial iniquity; a way contrary to / beside the way | as præter / contra (Ps 1) | Ps 118 |
@@ -251,6 +244,48 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | persona perfectorum | the person of the perfect | perfecti in charitate "perfect in charity" | Ps 118 |
 | perseverantia in oratione | perseverance in prayer | ad impetrandum "for obtaining" | Ps 118 |
 | prætendere salutem | to put forward a claim to salvation |  | Ps 118 |
+| cœlestis patria; Jerusalem quæ sursum est | the heavenly country; the Jerusalem which is above | terrena Jerusalem "the earthly Jerusalem"; typus "type" | Ps 121 |
+| paradisus terrestris / cœlestis; status innocentiæ / gloriæ | the earthly / heavenly paradise; the state of innocence / of glory | vestibulum "porch", atrium "court" | Ps 121 |
+| civis Sanctorum et domesticus Dei | a fellow citizen with the Saints and a domestic of God | as Ephes. ii, 19 in the Douay-Rheims; hospes et advena "a stranger and a foreigner" | Ps 121 |
+| lapides vivi; cœlestis ædificatio | living stones; the heavenly building | expoliti et conquadrati "polished and squared"; domos spirituales (I Pet. ii) "spiritual houses" | Ps 121 |
+| carcer damnatorum | the prison of the damned | | Ps 121 |
+| potestas regia et judiciaria (Sanctorum) | the royal and judicial power (of the Saints) | sedes sapientiæ "the seat of wisdom" | Ps 121 |
+| regularia instituta | the regular institutes | of the religious orders; in suo vigore "in their vigour" | Ps 121 |
+| ratio humana, qualis remansit in natura per peccatum corrupta | human reason, such as it remaineth in nature corrupted by sin | carnalem esse / hominem esse "to be carnal / to be a man" (I Cor. iii) | Ps 123 |
+| auxilium gratiæ protegentis | the help of protecting grace |  | Ps 123 |
+| sancti eremitæ; Christi confessores | the holy hermits; confessors of Christ | sancti martyres "the holy martyrs" | Ps 123 |
+| sustinentia | patience | perdere sustinentiam "to lose patience" | Ps 124 |
+| rectitudo cordis / tortuositas | uprightness of heart / crookedness | obliquitas "crookedness", pravitas "perversity" (Jerome) | Ps 124 |
+| scandalum pati | to take scandal | of the just at the power of the wicked | Ps 124 |
+| ad probationem, exercitationem, correctionem (justorum) | for their trial, exercise or correction |  | Ps 124 |
+| meritorius de congruo / de condigno | meritorious by congruity / by condignity | ut scholæ loquuntur "as the Schools speak"; ex condigno "condignly" (Ps 23) | Ps 125 |
+| divino instinctu | by divine instigation | of Cyrus | Ps 125 |
+| captivitas diaboli; servitus corruptionis | the captivity of the devil; the servitude of corruption | perfecta libertas filiorum Dei "the perfect liberty of the children of God" (Rom. viii) | Ps 125 |
+| sementis cum eleemosyna comparatio | the comparison of sowing with alms | eleemosyna "alms" (Ps 102) | Ps 125 |
+| primarius ædificator (Deus) | the chief builder | principalis architectus "the principal architect" (Ps 117) | Ps 126 |
+| præpositi Ecclesiæ / privati fideles | the rulers of the Church / the faithful in their private station |  | Ps 126 |
+| verus Salomon, id est pacificus | the true Solomon, that is, the peaceable | Christus, pax nostra "Christ, our peace"; visio pacis "the vision of peace" | Ps 126 |
+| somnus beatæ mortis | the sleep of a blessed death | somnus mortis temporalis "the sleep of temporal death" | Ps 126 |
+| purgamenta hujus mundi; omnium peripsema (I Cor. iv, 13) | the refuse of this world; the offscouring of all | Douay-Rheims; "refuse and offscourings" in the comment | Ps 126 |
+| per regenerationem et renovationem | through regeneration and renewal | of the elect made young | Ps 126 |
+| virtus humilitatis; summa humilitas ac modestia singularis | the virtue of humility; exceeding humility and singular modesty | superbia et ambitio "pride and ambition" | Ps 130 |
+| juramentum execratorium | an oath of imprecation |  | Ps 130 |
+| dulcedo consolationis divinæ; lac divini amoris | the sweetness of divine consolation; the milk of divine love |  | Ps 130 |
+| pseudoapostoli | the false apostles | II Cor. x | Ps 130 |
+| Deus orari vult per merita hominum justorum | God willeth to be prayed to through the merits of just men |  | Ps 131 |
+| mansuetudo soror zeli honoris Dei | meekness is the sister of zeal for God's honour | mansuetudo "meekness" (Ps 75) | Ps 131 |
+| respectus pius Dei ad nos / noster ad Deum | God's loving regard towards us / our loving regard towards God | respectus Dei "the regard of God" (Ps 101) | Ps 131 |
+| pœnitentia in Deum cadere non potest | repentance cannot befall God | promissio sine pœnitentia "a promise without repentance"; immutabile consilium "immutable counsel" | Ps 131 |
+| testator (Christus) | the testator | Heb. ix; testamentum "testament", pactum "pact", fœdus "league" in the comment; "covenant" in the verse | Ps 131 |
+| arca testamenti | the ark of the testament | arca sanctificationis / fortitudinis "the ark of sanctification / of strength" | Ps 131 |
+| firmissimum atque æternum decretum | a most firm and eternal decree | of the election of the Church | Ps 131 |
+| hospes (Dominus in arca) | a guest | stabilis domus "an abiding house" | Ps 131 |
+| concordia et communio | concord and communion | distinctio vel schisma "division or schism" | Ps 132 |
+| regularis observantia | regular observance | in monasteriis; regularia instituta "the regular institutes" (Ps 121) | Ps 132 |
+| bonum utile / jucundum; utilitas / jucunditas | the useful / the pleasant good; usefulness / pleasantness |  | Ps 132 |
+| (gratia et gloria) non eadem numero, sed alia similis et minor | numerically distinct, but like and less | of the grace and glory Christ communicateth to us | Ps 132 |
+| Christus caput; dona cœlestia a capite defluentia | Christ the head; the heavenly gifts flowing down from the head | barba "the beard, that is, the prelates" | Ps 132 |
+| Sancta Sanctorum | the Holy of Holies | propitiatorium "the propitiatory"; sanctuarium verum "the true sanctuary" | Ps 133 |
 
 ## Terms of exposition
 
@@ -385,11 +420,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | amplificatio | amplification | | Ps 119 |
 | tract. in Psalmum postremum (Augustine) | the treatise *On the* last *Psalm* | title, in italics | Ps 119 |
 | Nicolaus Lyranus; Euthymius | Nicholas of Lyra; Euthymius | recentiores "later writers" | Ps 119 |
-| applicatio (of a similitude) | the application | respondet applicatio "the application answereth" | Ps 122 |
-| subintelligatur verbum; continuetur | (if) the word be understood; be continued | of a word to be supplied and words to be joined on | Ps 122 |
-| auget significationem | increaseth the signification | of a Hebrew word stronger than the Latin | Ps 122 |
-| concordare versionem ... cum versione | to make the version ... agree with the version | textus originalis "the original text" (Ps 9 row) | Ps 122 |
-| lib. Sap. | the book of *Wisdom* | title, in italics | Ps 122 |
 | poetica venustate | with poetical grace | more poetico "after the manner of poets" (Ps 103) | Ps 113 |
 | pulcherrima antithesis; per antithesim | a most beautiful antithesis; by antithesis | | Ps 113 |
 | distinctio antiqua (Psalmorum) | the ancient distinction | of the division of the Psalms by the Seventy Elders | Ps 113 |
@@ -404,6 +434,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ex hebraica proprietate | from the propriety of the Hebrew | Vulgatus interpres "the Vulgate interpreter" | Ps 114 |
 | initio *Ethicorum* | in the beginning of the *Ethics* | Aristotle; title in italics | Ps 114 |
 | ad sublimiorem intelligentiam | to a loftier understanding | of the spiritual sense | Ps 114 |
+| applicatio (of a similitude) | the application | respondet applicatio "the application answereth" | Ps 122 |
+| subintelligatur verbum; continuetur | (if) the word be understood; be continued | of a word to be supplied and words to be joined on | Ps 122 |
+| auget significationem | increaseth the signification | of a Hebrew word stronger than the Latin | Ps 122 |
+| concordare versionem ... cum versione | to make the version ... agree with the version | textus originalis "the original text" (Ps 9 row) | Ps 122 |
+| lib. Sap. | the book of *Wisdom* | title, in italics | Ps 122 |
 | distinctio Septuaginta Seniorum | the division of the Seventy Elders | of the Psalms; elsewhere "the Seventy Interpreters" | Ps 115 |
 | immediate subjungendus | to be joined immediately | | Ps 115 |
 | objectio nomine sophistarum; sophisma | the objection in the name of the sophists; sophism | cessat "ceaseth" | Ps 115 |
@@ -429,14 +464,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | umbraculum | shade | kept in Latin with the gloss where he weighs the Hebrew word; umbra "shadow" | Ps 120 |
 | ministerio dexteræ manus | by the ministry of the right hand | | Ps 120 |
 | humana consuetudo; conversari | human conversation; to converse | of living among men, as Acts i | Ps 120 |
-| nuntius (reversionis) | messenger; tidings, message | the person "messenger", the thing "tidings" or "message" | Ps 121 |
-| primaria intentio Spiritus Sancti; sensus posterior | the chief intention of the Holy Ghost; the latter sense | magis intentum "more intended" | Ps 121 |
-| hebraismus (tribus tribus) | a Hebraism | *tribus tribus* (tribes tribes) for *multæ tribus* (many tribes); kept in Latin with glosses | Ps 121 |
-| particula causalis | causal particle | *quia* (because) | Ps 121 |
-| periphrasis pacis | a periphrasis of peace | | Ps 121 |
-| civitas regia; metropolis | the royal city; the mother city | supremum tribunal "the supreme tribunal" | Ps 121 |
-| caritas et inopia | dearness and want | caritas here of the dearness of provisions, not charity | Ps 121 |
-| imprecatio pacis | a wishing of peace | bene precari "to wish" | Ps 121 |
 | octonarius | octonary | each set of eight verses under one Hebrew letter | Ps 118 |
 | artificium alphabeticum | alphabetical artifice | Psalmi graduales "the gradual Psalms" | Ps 118 |
 | Illud, *beati,* significat | That word, *blessed,* signifieth | words of the verse explained are in English italics; readings and forms stay in Latin (STYLE 4) | Ps 118 |
@@ -477,6 +504,29 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | serm. 6, qui est de Oratione Dominica (Cyprian) | sermon 6, which is *Of the Lord's Prayer* | title in italics | Ps 118 |
 | græci, Theodoretus et Euthymius | the Greeks, Theodoret and Euthymius | recentiores "the more recent writers" | Ps 118 |
 | nimis humilis sensus | the sense seemeth too low | alienus "foreign" | Ps 118 |
+| nuntius (reversionis) | messenger; tidings, message | the person "messenger", the thing "tidings" or "message" | Ps 121 |
+| primaria intentio Spiritus Sancti; sensus posterior | the chief intention of the Holy Ghost; the latter sense | magis intentum "more intended" | Ps 121 |
+| hebraismus (tribus tribus) | a Hebraism | *tribus tribus* (tribes tribes) for *multæ tribus* (many tribes); kept in Latin with glosses | Ps 121 |
+| particula causalis | causal particle | *quia* (because) | Ps 121 |
+| periphrasis pacis | a periphrasis of peace | | Ps 121 |
+| civitas regia; metropolis | the royal city; the mother city | supremum tribunal "the supreme tribunal" | Ps 121 |
+| caritas et inopia | dearness and want | caritas here of the dearness of provisions, not charity | Ps 121 |
+| imprecatio pacis | a wishing of peace | bene precari "to wish" | Ps 121 |
+| expugnare / oppugnare | to fight against | kept in Latin with glosses, verse 1 comment | Ps 128 |
+| incus | anvil |  | Ps 128 |
+| sulcus | furrow | Jerome's reading, kept in Latin with gloss | Ps 128 |
+| propitiatio | propitiation | the verse keeps the Douay-Rheims 'merciful forgiveness'; in the phrase propitiatio et vindicta peccati "the forgiveness and the vengeance of sin" (Ps 98) | Ps 129 |
+| particula affirmativa | an affirmative particle | *certe, utique, sane* (certainly, assuredly, surely) against *forte, forsitan* (perhaps) | Ps 123 |
+| ἀνυπόστατον: sine substantia, sine hypostasi | without substance, without hypostasis | of *aquam intolerabilem*; sine fundo "without a bottom" | Ps 123 |
+| obligationes (Ps. cxxiv, 5) | bonds | kept in Latin with the gloss in the discussion; "knots and twistings", not obligations to do something | Ps 124 |
+| minus latine loqui | to speak less idiomatically in Latin | of the Latin Interpreter rendering the Greek word for word | Ps 125 |
+| Auster; australis plaga | the south wind, the south; the southern quarter | νότος; *negheb* | Ps 125 |
+| tempus futurum pro præterito | the future tense for the past | a Hebraism | Ps 125 |
+| fabulæ Rabbinorum | the fables of the Rabbins | dictionaria Rabbinorum "the dictionaries of the Rabbins" | Ps 131 |
+| presbyter lusciosus; lusciosus sacerdos | a dim-sighted priest | Calvin's jibe at *viduam* | Ps 131 |
+| veneranda antiquitas | venerable antiquity | of the Latin reading | Ps 131 |
+| descriptio (partium templi) | plans | atria, porticus, cœnacula, exedræ "courts, porches, upper chambers, recesses" | Ps 131 |
+| moraliter; in sensu præcipue intento | in the moral sense; in the sense chiefly intended | magis intentum "more intended" (Ps 121) | Ps 133 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
@@ -3344,14 +3394,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | habitantes Cedar; tabernacula Cedar | the inhabitants of Cedar; the tents of Cedar | Douay-Rheims (Ps. cxix, 5; Cant. i, 4); pelles Salomonis "the curtains of Solomon" | Ps 119 |
 | Cum his qui oderunt pacem eram pacificus; impugnabant me gratis (Ps. cxix, 6) | With them that hated peace I was peaceable; they fought against me without cause | Douay-Rheims, its verse 7 | Ps 119 |
 | tela nequissimi ignea (Ephes. vi, 16) | the fiery darts of the most wicked one | Douay-Rheims | Ps 119 |
-| Ad te levavi oculos meos, qui habitas in cœlis (Ps. cxxii, 1) | To thee have I lifted up my eyes, who dwellest in heaven | Douay-Rheims | Ps 122 |
-| sicut oculi servorum in manibus dominorum suorum (Ps. cxxii, 2) | as the eyes of servants are on the hands of their masters | Douay-Rheims; the Hebrew *ad manus* "unto the hands" | Ps 122 |
-| sicut oculi ancillæ in manibus dominæ suæ (Ps. cxxii, 2) | as the eyes of the handmaid are on the hands of her mistress | Douay-Rheims | Ps 122 |
-| donec misereatur nostri (Ps. cxxii, 2) | until he have mercy on us | Douay-Rheims | Ps 122 |
-| multum repleti sumus despectione (Ps. cxxii, 3) | we are greatly filled with contempt | Douay-Rheims; despicere "to despise"; contemptus beside despectio is "scorn" | Ps 122 |
-| multum repleta est anima nostra (Ps. cxxii, 4) | our soul is greatly filled | Douay-Rheims; the Hebrew *satiata est* "is sated" | Ps 122 |
-| opprobrium abundantibus, et despectio superbis (Ps. cxxii, 4) | we are a reproach to the rich, and contempt to the proud | Douay-Rheims, with a note; abundantes in the explanation "they that abound" | Ps 122 |
-| in derisum et in similitudinem improperii (Sap. v, 3) | in derision, and for a parable of reproach | Douay-Rheims | Ps 122 |
 | de populo barbaro (Ps. cxiii, 1) | from a barbarous people | Douay-Rheims; barbarus "a barbarian" | Ps 113 |
 | facta est Judæa sanctificatio ejus, Israel potestas ejus (Ps. cxiii, 2) | Judea was made his sanctuary, Israel his dominion | Douay-Rheims, with the Latin beside it and a note; in the comment "sanctification", "power" | Ps 113 |
 | montes exultaverunt ut arietes, et colles sicut agni ovium (Ps. cxiii, 4) | the mountains skipped like rams, and the hills like the lambs of the flock | Douay-Rheims | Ps 113 |
@@ -3375,6 +3417,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | convertere in requiem tuam; benefecit tibi (Ps. cxiv, 7) | turn into thy rest; hath been bountiful to thee | Douay-Rheims; retribuit super te "hath rendered upon thee" | Ps 114 |
 | a lapsu (Ps. cxiv, 8) | from falling | Douay-Rheims; excidere "to fall from" | Ps 114 |
 | in regione vivorum (Ps. cxiv, 9) | in the land of the living | Douay-Rheims; in terris viventium "in the lands of the living" | Ps 114 |
+| Ad te levavi oculos meos, qui habitas in cœlis (Ps. cxxii, 1) | To thee have I lifted up my eyes, who dwellest in heaven | Douay-Rheims | Ps 122 |
+| sicut oculi servorum in manibus dominorum suorum (Ps. cxxii, 2) | as the eyes of servants are on the hands of their masters | Douay-Rheims; the Hebrew *ad manus* "unto the hands" | Ps 122 |
+| sicut oculi ancillæ in manibus dominæ suæ (Ps. cxxii, 2) | as the eyes of the handmaid are on the hands of her mistress | Douay-Rheims | Ps 122 |
+| donec misereatur nostri (Ps. cxxii, 2) | until he have mercy on us | Douay-Rheims | Ps 122 |
+| multum repleti sumus despectione (Ps. cxxii, 3) | we are greatly filled with contempt | Douay-Rheims; despicere "to despise"; contemptus beside despectio is "scorn" | Ps 122 |
+| multum repleta est anima nostra (Ps. cxxii, 4) | our soul is greatly filled | Douay-Rheims; the Hebrew *satiata est* "is sated" | Ps 122 |
+| opprobrium abundantibus, et despectio superbis (Ps. cxxii, 4) | we are a reproach to the rich, and contempt to the proud | Douay-Rheims, with a note; abundantes in the explanation "they that abound" | Ps 122 |
+| in derisum et in similitudinem improperii (Sap. v, 3) | in derision, and for a parable of reproach | Douay-Rheims | Ps 122 |
 | Credidi, propter quod locutus sum; ego autem humiliatus sum nimis (Ps. cxv, 1) | I have believed, therefore have I spoken; but I have been humbled exceedingly | Douay-Rheims cxv, 10; in II Cor. iv, 13 "I believed, for which cause I have spoken" | Ps 115 |
 | Ego dixi in excessu meo: Omnis homo mendax (Ps. cxv, 2) | I said in my excess: Every man is a liar | Douay-Rheims cxv, 11; excessus mentis "excess of mind" (Ps 30) | Ps 115 |
 | Quid retribuam Domino, pro omnibus quæ retribuit mihi (Ps. cxv, 3) | What shall I render to the Lord, for all the things he hath rendered unto me | Douay-Rheims cxv, 12 | Ps 115 |
@@ -3404,14 +3454,6 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | protectio tua super manum dexteram tuam (Ps. cxx, 5) | thy protection upon thy right hand | Douay-Rheims | Ps 120 |
 | Per diem sol non uret te (Ps. cxx, 6) | The sun shall not burn thee by day | Douay-Rheims | Ps 120 |
 | introitum tuum et exitum tuum; ex hoc nunc et usque in sæculum (Ps. cxx, 8) | thy coming in and thy going out; from henceforth now and for ever | Douay-Rheims; nunc et semper "now and always" | Ps 120 |
-| Lætatus sum in his quæ dicta sunt mihi: In domum Domini ibimus (Ps. cxxi, 1) | I rejoiced at the things that were said to me: We shall go into the house of the Lord | Douay-Rheims; in dicentibus mihi (Hebrew, Greek) "at them that say to me" | Ps 121 |
-| Stantes erant pedes nostri in atriis tuis (Ps. cxxi, 2) | Our feet were standing in thy courts | Douay-Rheims; portæ "gates", plateæ "streets", fora "market places" | Ps 121 |
-| cujus participatio ejus in idipsum (Ps. cxxi, 3) | which is compact together (verse); "partaking together" in the comment | Douay-Rheims, with a note; in idipsum "in the selfsame" (Ps 4) | Ps 121 |
-| testimonium Israel ad confitendum nomini Domini (Ps. cxxi, 4) | the testimony of Israel, to praise the name of the Lord | Douay-Rheims; testimonium "testimony", that is, law or precept | Ps 121 |
-| illic sederunt sedes in judicio (Ps. cxxi, 5) | their seats have sat in judgment (verse); "there seats have sat" in the comment | Douay-Rheims, with a note on *illic* | Ps 121 |
-| Rogate quæ ad pacem sunt Jerusalem (Ps. cxxi, 6) | Pray ye for the things that are for the peace of Jerusalem | Douay-Rheims | Ps 121 |
-| Fiat pax in virtute tua, et abundantia in turribus tuis (Ps. cxxi, 7) | Let peace be in thy strength: and abundance in thy towers | Douay-Rheims; muri "walls", palatia "palaces" (Jerome) | Ps 121 |
-| loquebar pacem de te; quæsivi bona tibi (Ps. cxxi, 8-9) | I spoke peace of thee; I have sought good things for thee | Douay-Rheims | Ps 121 |
 | Beati immaculati in via, qui ambulant in lege Domini (Ps. cxviii, 1) | Blessed are the undefiled in the way, who walk in the law of the Lord | Douay-Rheims | Ps 118 |
 | Beati qui scrutantur testimonia ejus, in toto corde exquirunt eum (Ps. cxviii, 2) | Blessed are they who search his testimonies: that seek him with their whole heart | Douay-Rheims | Ps 118 |
 | Non enim qui operantur iniquitatem, in viis ejus ambulaverunt (Ps. cxviii, 3) | For they that work iniquity, have not walked in his ways | Douay-Rheims | Ps 118 |
@@ -3588,3 +3630,62 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Concupivi salutare tuum, Domine, et lex tua meditatio mea est (Ps. cxviii, 174) | I have longed for thy salvation, O Lord; and thy law is my meditation | Douay-Rheims | Ps 118 |
 | Vivet anima mea, et laudabit te; et judicia tua adjuvabunt me (Ps. cxviii, 175) | My soul shall live and shall praise thee: and thy judgments shall help me | Douay-Rheims | Ps 118 |
 | Erravi sicut ovis, quæ periit; quære servum tuum, quia mandata tua non sum oblitus (Ps. cxviii, 176) | I have gone astray like a sheep that is lost: seek thy servant, because I have not forgotten thy commandments | Douay-Rheims; ζήτησον *quære* (seek) / ζῆσον *vivifica* (quicken) | Ps 118 |
+| Lætatus sum in his quæ dicta sunt mihi: In domum Domini ibimus (Ps. cxxi, 1) | I rejoiced at the things that were said to me: We shall go into the house of the Lord | Douay-Rheims; in dicentibus mihi (Hebrew, Greek) "at them that say to me" | Ps 121 |
+| Stantes erant pedes nostri in atriis tuis (Ps. cxxi, 2) | Our feet were standing in thy courts | Douay-Rheims; portæ "gates", plateæ "streets", fora "market places" | Ps 121 |
+| cujus participatio ejus in idipsum (Ps. cxxi, 3) | which is compact together (verse); "partaking together" in the comment | Douay-Rheims, with a note; in idipsum "in the selfsame" (Ps 4) | Ps 121 |
+| testimonium Israel ad confitendum nomini Domini (Ps. cxxi, 4) | the testimony of Israel, to praise the name of the Lord | Douay-Rheims; testimonium "testimony", that is, law or precept | Ps 121 |
+| illic sederunt sedes in judicio (Ps. cxxi, 5) | their seats have sat in judgment (verse); "there seats have sat" in the comment | Douay-Rheims, with a note on *illic* | Ps 121 |
+| Rogate quæ ad pacem sunt Jerusalem (Ps. cxxi, 6) | Pray ye for the things that are for the peace of Jerusalem | Douay-Rheims | Ps 121 |
+| Fiat pax in virtute tua, et abundantia in turribus tuis (Ps. cxxi, 7) | Let peace be in thy strength: and abundance in thy towers | Douay-Rheims; muri "walls", palatia "palaces" (Jerome) | Ps 121 |
+| loquebar pacem de te; quæsivi bona tibi (Ps. cxxi, 8-9) | I spoke peace of thee; I have sought good things for thee | Douay-Rheims | Ps 121 |
+| fœnum tectorum | grass on the tops of houses | verse | Ps 128 |
+| custodia matutina | the morning watch | vigilia matutina "the morning vigil" | Ps 129 |
+| de profundis | out of the depths | verse | Ps 129 |
+| copiosa redemptio | plentiful redemption | verse | Ps 129 |
+| Nisi quia Dominus erat in nobis, dicat nunc Israel, nisi quia Dominus erat in nobis (Ps. cxxiii, 1-2) | If it had not been that the Lord was with us, let Israel now say: if it had not been that the Lord was with us | Douay-Rheims | Ps 123 |
+| Cum exsurgerent homines in nos, forte vivos deglutissent nos (Ps. cxxiii, 2-3) | When men rose up against us, perhaps they had swallowed us up alive | Douay-Rheims; *forte* (perhaps) kept in Latin where the particle is discussed | Ps 123 |
+| Torrentem pertransivit anima nostra, forsitan pertransisset anima nostra aquam intolerabilem (Ps. cxxiii, 5) | Our soul hath passed through a torrent: perhaps our soul had passed through a water insupportable | Douay-Rheims; pertransisset "had entered, had begun to pass through" | Ps 123 |
+| Benedictus Dominus, qui non dedit nos in captionem dentibus eorum (Ps. cxxiii, 6) | Blessed be the Lord, who hath not given us to be a prey to their teeth | Douay-Rheims | Ps 123 |
+| Anima nostra sicut passer erepta est de laqueo venantium : laqueus contritus est, et nos liberati sumus (Ps. cxxiii, 7) | Our soul hath been delivered as a sparrow out of the snare of the fowlers. The snare is broken, and we are delivered | Douay-Rheims; passer "a sparrow or any other bird" | Ps 123 |
+| Adjutorium nostrum in nomine Domini, qui fecit cœlum et terram (Ps. cxxiii, 8) | Our help is in the name of the Lord, who made heaven and earth | Douay-Rheims | Ps 123 |
+| Qui confidunt in Domino, sicut mons Sion; non commovebitur in æternum, qui habitat in Jerusalem (Ps. cxxiv, 1-2) | They that trust in the Lord shall be as mount Sion: he shall not be moved for ever that dwelleth in Jerusalem | Douay-Rheims | Ps 124 |
+| Quia non relinquet Dominus virgam peccatorum super sortem justorum, ut non extendant justi ad iniquitatem manus suas (Ps. cxxiv, 3) | For the Lord will not leave the rod of sinners upon the lot of the just: that the just may not stretch forth their hands to iniquity | Douay-Rheims; virga "the rod, that is, the sceptre"; sors "lot" | Ps 124 |
+| Benefac, Domine, bonis et rectis corde (Ps. cxxiv, 4) | Do good, O Lord, to those that are good, and to the upright of heart | Douay-Rheims | Ps 124 |
+| Declinantes autem in obligationes, adducet Dominus cum operantibus iniquitatem : pax super Israel (Ps. cxxiv, 5) | But such as turn aside into bonds, the Lord shall lead out with the workers of iniquity: peace upon Israel | Douay-Rheims | Ps 124 |
+| In convertendo Dominus captivitatem Sion, facti sumus sicut consolati (Ps. cxxv, 1) | When the Lord brought back the captivity of Sion, we became like men comforted | Douay-Rheims; sicut somniantes (Jerome) "like men dreaming" | Ps 125 |
+| Tunc repletum est gaudio os nostrum, et lingua nostra exultatione (Ps. cxxv, 2) | Then was our mouth filled with gladness, and our tongue with joy | Douay-Rheims | Ps 125 |
+| Tunc dicent inter gentes : magnificavit Dominus facere cum eis (Ps. cxxv, 2) | Then shall they say among the gentiles: the Lord hath done great things for them | Douay-Rheims | Ps 125 |
+| Converte, Domine, captivitatem nostram, sicut torrens in Austro (Ps. cxxv, 4) | Turn again our captivity, O Lord, as a stream in the south | Douay-Rheims; torrens "a torrent" in the comment | Ps 125 |
+| Qui seminant in lacrymis, in exultatione metent (Ps. cxxv, 5) | They that sow in tears shall reap in joy | Douay-Rheims | Ps 125 |
+| Euntes ibant et flebant, mittentes semina sua. Venientes autem venient cum exultatione, portantes manipulos suos (Ps. cxxv, 6-7) | Going they went and wept, casting their seeds. But coming they shall come with joyfulness, carrying their sheaves | Douay-Rheims | Ps 125 |
+| Nisi Dominus ædificaverit domum, in vanum laboraverunt qui ædificant eam. Nisi Dominus custodierit civitatem, frustra vigilat, qui custodit eam (Ps. cxxvi, 1) | Unless the Lord build the house, they labour in vain that build it. Unless the Lord keep the city, he watcheth in vain that keepeth it | Douay-Rheims | Ps 126 |
+| Vanum est vobis ante lucem surgere : surgite postquam sederitis, qui manducatis panem doloris (Ps. cxxvi, 2) | It is vain for you to rise before light: rise ye after you have sitten, you that eat the bread of sorrow | Douay-Rheims | Ps 126 |
+| Cum dederit dilectis suis somnum, ecce hæreditas Domini, filii merces, fructus ventris (Ps. cxxvi, 2-3) | When he shall give sleep to his beloved, behold the inheritance of the Lord are children: the reward, the fruit of the womb | Douay-Rheims; dilecto suo / dilectis suis kept in Latin where the Hebrew number is discussed | Ps 126 |
+| Sicut sagittæ in manu potentis, ita filii excussorum (Ps. cxxvi, 4) | As arrows in the hand of the mighty, so the children of them that have been shaken | Douay-Rheims; filii juventutis (Jerome) "children of youth"; excussor "one who shaketh out" | Ps 126 |
+| Beatus vir, qui implevit desiderium suum ex ipsis : non confundetur, cum loquetur inimicis suis in porta (Ps. cxxvi, 5) | Blessed is the man that hath filled the desire with them: he shall not be confounded when he shall speak to his enemies in the gate | Douay-Rheims; pharetra (Hebrew) "quiver"; in porta "in the last judgment" | Ps 126 |
+| Domine, non est exaltatum cor meum, neque elati sunt oculi mei (Ps. cxxx, 1) | Lord, my heart is not exalted: nor are my eyes lofty | Douay-Rheims | Ps 130 |
+| Neque ambulavi in magnis, neque in mirabilibus super me (Ps. cxxx, 1) | Neither have I walked in great matters, nor in wonderful things above me | Douay-Rheims | Ps 130 |
+| Si non humiliter sentiebam, sed exaltavi animam meam (Ps. cxxx, 2) | If I was not humbly minded, but exalted my soul | Douay-Rheims | Ps 130 |
+| Sicut ablactatus est super matre sua : ita retributio in anima mea (Ps. cxxx, 2) | As a child that is weaned is towards his mother, so reward in my soul | Douay-Rheims; ablactatus "weaned", retributio "reward" (*gamul* / *gemul*) | Ps 130 |
+| Speret Israel in Domino ex hoc nunc et usque in sæculum (Ps. cxxx, 3) | Let Israel hope in the Lord, from henceforth now and for ever | Douay-Rheims | Ps 130 |
+| Memento, Domine, David, et omnis mansuetudinis ejus (Ps. cxxxi, 1) | O Lord, remember David, and all his meekness | Douay-Rheims; afflictionis ejus (Jerome) "his affliction" | Ps 131 |
+| Si introiero in tabernaculum domus meæ, si ascendero in lectum strati mei (Ps. cxxxi, 3) | If I shall enter into the tabernacle of my house: if I shall go up into the bed wherein I lie | Douay-Rheims | Ps 131 |
+| Et requiem temporibus meis, donec inveniam locum Domino, tabernaculum Deo Jacob (Ps. cxxxi, 5) | Or rest to my temples: until I find out a place for the Lord, a tabernacle for the God of Jacob | Douay-Rheims | Ps 131 |
+| Ecce audivimus eam in Ephrata, invenimus eam in campis sylvæ (Ps. cxxxi, 6) | Behold we have heard of it in Ephrata: we have found it in the fields of the wood | Douay-Rheims; *eam* / *eum* kept in Latin with glosses | Ps 131 |
+| Introibimus in tabernaculum ejus, adorabimus in loco, ubi steterunt pedes ejus (Ps. cxxxi, 7) | We will go into his tabernacle: we will adore in the place where his feet stood | Douay-Rheims; adorare scabellum "to adore the footstool" | Ps 131 |
+| Surge, Domine, in requiem tuam, tu et arca sanctificationis tuæ (Ps. cxxxi, 8) | Arise, O Lord, into thy resting place: thou and the ark, which thou hast sanctified | Douay-Rheims; "the ark of thy sanctification" in the comment, with a note | Ps 131 |
+| Propter David servum tuum, non avertas faciem Christi tui (Ps. cxxxi, 10) | For thy servant David's sake, turn not away the face of thy anointed | Douay-Rheims | Ps 131 |
+| Juravit Dominus David veritatem, et non frustrabitur eum : de fructu ventris tui ponam super sedem tuam (Ps. cxxxi, 11) | The Lord hath sworn truth to David, and he will not make it void: of the fruit of thy womb I will set upon thy throne | Douay-Rheims; frustrabitur eam / eum "make it void / disappoint him" | Ps 131 |
+| Si custodierint filii tui testamentum meum, et testimonia mea hæc, quæ docebo eos (Ps. cxxxi, 12) | If thy children will keep my covenant, and these my testimonies which I shall teach them | printed Douay-Rheims "my covenant" for testamentum meum | Ps 131 |
+| Viduam ejus benedicens benedicam, pauperes ejus saturabo panibus (Ps. cxxxi, 15) | Blessing, I will bless her widow: I will satisfy her poor with bread | Douay-Rheims; vidua / victus kept in Latin (the Calvin passage) | Ps 131 |
+| Sacerdotes ejus induam salutari, et sancti ejus exultatione exultabunt (Ps. cxxxi, 16) | I will clothe her priests with salvation: and her saints shall rejoice with exceeding great joy | Douay-Rheims | Ps 131 |
+| Illuc producam cornu David, paravi lucernam Christo meo (Ps. cxxxi, 17) | There will I bring forth a horn to David: I have prepared a lamp for my anointed | Douay-Rheims; *illuc* (thither) for *illic* (there); lucerna "lamp" | Ps 131 |
+| Inimicos ejus induam confusione, super ipsum autem efflorebit sanctificatio mea (Ps. cxxxi, 18) | His enemies I will clothe with confusion: but upon him will my sanctification flourish | Douay-Rheims; diadema "diadem"; nazarei "Nazarites" | Ps 131 |
+| Ecce quam bonum et quam jucundum habitare fratres in unum! (Ps. cxxxii, 1) | Behold how good and how pleasant it is for brethren to dwell in unity! | Douay-Rheims | Ps 132 |
+| Sicut unguentum in capite, quod descendit in barbam, barbam Aaron (Ps. cxxxii, 2) | Like the precious ointment on the head, that ran down upon the beard, the beard of Aaron | Douay-Rheims | Ps 132 |
+| Quod descendit in oram vestimenti ejus; sicut ros Hermon, qui descendit in montem Sion (Ps. cxxxii, 2-3) | Which ran down to the skirt of his garment: as the dew of Hermon, which descendeth upon mount Sion | Douay-Rheims; ora "the skirt, that is, the top of the garment" | Ps 132 |
+| Quoniam illic mandavit Dominus benedictionem, et vitam usque in sæculum (Ps. cxxxii, 3) | For there the Lord hath commanded blessing, and life for evermore | Douay-Rheims | Ps 132 |
+| Ecce nunc benedicite Dominum, omnes servi Domini (Ps. cxxxiii, 1) | Behold now bless ye the Lord, all ye servants of the Lord | Douay-Rheims | Ps 133 |
+| Qui statis in domo Domini, in atriis domus Dei nostri (Ps. cxxxiii, 1) | Who stand in the house of the Lord, in the courts of the house of our God | Douay-Rheims | Ps 133 |
+| In noctibus extollite manus vestras in sancta, et benedicite Dominum (Ps. cxxxiii, 2) | In the nights lift up your hands to the holy places, and bless ye the Lord | Douay-Rheims; in sancta "towards the Holy of Holies" | Ps 133 |
+| Benedicat te Dominus ex Sion, qui fecit cœlum et terram (Ps. cxxxiii, 3) | May the Lord out of Sion bless thee, he that made heaven and earth | Douay-Rheims | Ps 133 |
