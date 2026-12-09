@@ -304,6 +304,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | passibile corpus; anima sentiens | a passible body; a soul that felt | of Christ; pavere et tædere "to fear and to be heavy" (Mark xiv, 33) | Controversiae, De verbo Dei I, 16 |
 | sudor sanguineus; angelica apparitio et consolatio | the bloody sweat; the angelical apparition and consolation | Luke xxii | Controversiae, De verbo Dei I, 16 |
 | Dominica in Albis; Sabbatum post Dominicam III Quadragesimæ | the Sunday *in Albis*; the Saturday after the III Sunday of Lent | dies celeberrimi "the most solemn days" | Controversiae, De verbo Dei I, 16 |
+| Testamentum / pactum / fœdus (Heb. ix; Exod. xxiv) | Testament / pact / league; "covenant" in the verse of Exodus (Douay-Rheims), with *fœderis* beside it | row Ps 131; dispositio de hæreditate "a disposition concerning an inheritance"; rata "ratified"; conditionatum "conditional" | Controversiae, De verbo Dei I, 17 |
+| peccata irremissibilia; peccare in Spiritum sanctum; ex malitia / ex ignorantia vel infirmitate | irremissible sins; to sin against the Holy Ghost; of malice / of ignorance or infirmity | voluntarie "wilfully" (Heb. x, 26) | Controversiae, De verbo Dei I, 17 |
+| renovatio ad pœnitentiam; reconciliatio | the renewing unto penance; reconciliation | per Baptismum renovamur, per reconciliationem curamur | Controversiae, De verbo Dei I, 17 |
+| illuminatio (Baptismus) | illumination | illuminati "illuminated" (Heb. vi, 4, Douay-Rheims; row Ps 33) | Controversiae, De verbo Dei I, 17 |
+| locus pœnitentiæ (Heb. xii, 17) | place of repentance (Douay-Rheims, with the Latin); pœnitentiam agere "to do penance" | | Controversiae, De verbo Dei I, 17 |
+| Fidei desertores; apostasia | the forsakers of the Faith; apostasy | | Controversiae, De verbo Dei I, 17 |
+| typum Christi gerere; figura Christi | to bear the type of Christ; a figure of Christ | of Solomon; row Ps 108 | Controversiae, De verbo Dei I, 17 |
+| ad litteram; litteralis sensus | according to the letter; the literal sense | solide argumentari "to argue solidly" | Controversiae, De verbo Dei I, 17 |
 
 ## Terms of exposition
 
@@ -597,6 +605,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Evangelicus (locus, historia) | belonging to the Gospel | | Controversiae, De verbo Dei I, 16 |
 | annotatio (Erasmi) | annotation | Annotationes as a title, the *Annotations* (I, 17) | Controversiae, De verbo Dei I, 16 |
 | ad Hedibiam; contra Pelagianos; De Trin.; ad Theophilum; Monotessaron Evangelicum; de adulterinis conjugiis; de simplicitate Prælatorum; adversus Varimundum; de Persecutione Wandalica | epistle to Hedibia; *Against the Pelagians*; *Of the Trinity*; *To Theophilus*; the *Gospel Monotessaron*; *Of Adulterous Marriages*; *Of the Simplicity of Prelates*; *Against Varimundus*; *Of the Vandal Persecution* | titles, in italics; Ammonius of Alexandria, Studius, Idacius, Eugenius of Carthage, Papias | Controversiae, De verbo Dei I, 16 |
+| Vetustas | Antiquity | capital as the Latin | Controversiae, De verbo Dei I, 17 |
+| quæstio sopita | a question laid to rest | | Controversiae, De verbo Dei I, 17 |
+| Apostolicus vir | an Apostolical man | | Controversiae, De verbo Dei I, 17 |
+| stylus; oratio gravior, copiosior, ornatior; disertus | style; speech more grave, more copious, more adorned; eloquent | | Controversiae, De verbo Dei I, 17 |
+| interpres et Scriba; interpretari | interpreter and Scribe; to interpret | versio LXX "the version of the Seventy"; vertere "to render" | Controversiae, De verbo Dei I, 17 |
+| etymologia et vis nominis | the etymology and force of the name | | Controversiae, De verbo Dei I, 17 |
+| Hebraica veritas | the Hebrew truth | | Controversiae, De verbo Dei I, 17 |
+| quæstio de re / de nomine | a question of the thing / of the name | | Controversiae, De verbo Dei I, 17 |
+| detorquere (locum) | to wrest | | Controversiae, De verbo Dei I, 17 |
+| Arausicanum II; Laodicenum; Ephesinum I; Chalcedonense | the II of Orange; that of Laodicea; the I of Ephesus; that of Chalcedon | Councils | Controversiae, De verbo Dei I, 17 |
+| de canone Scripturæ (carmen); de Cain; de Terra promissionis; in Symbolum; Catalogus hæresum; expositio inchoata in epist. ad Roman.; Ecclesiast. hierarch.; De unit. Ecclesiæ | the poem *Of the Canon of Scripture*; *Of Cain*; *Of the Land of Promise*; *on the Creed*; the *Catalogue of Heresies*; the *Unfinished Exposition of the Epistle to the Romans*; the *Ecclesiastical Hierarchy*; *Of the Unity of the Church* | titles, in italics; Philastrius, Caius, Œcumenius, Theophylact, Sedulius, Damascene | Controversiae, De verbo Dei I, 17 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
