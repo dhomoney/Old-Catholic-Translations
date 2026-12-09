@@ -319,6 +319,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | memoria (Apostoli in Ecclesia) | memory | memoriam fieri "memory is made" | Controversiae, De verbo Dei I, 18 |
 | Joannes senior | John the ancient | II John 1, Douay-Rheims "The ancient" | Controversiae, De verbo Dei I, 18 |
 | coronari (de Petro et Paulo) | to be crowned | | Controversiae, De verbo Dei I, 18 |
+| Joannes Theologus | John the Theologian | cognomen "surname" | Controversiae, De verbo Dei I, 19 |
+| arcana et mystica visio | the secret and mystical vision | of the Apocalypse (Dionysius) | Controversiae, De verbo Dei I, 19 |
+| Pseudoprophetæ | false Prophets | | Controversiae, De verbo Dei I, 19 |
 
 ## Terms of exposition
 
@@ -634,6 +637,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Centuriatores | the Centuriators | = the Magdeburgians | Controversiae, De verbo Dei I, 18 |
 | Concilium Milevitanum; Florentinum | the Council of Milevis; that of Florence | | Controversiae, De verbo Dei I, 18 |
 | de divin. nom.; ad Novatianum; de habitu muliebri; Catalogus Script.; sententiæ Concilii Carthaginiensis; Cœlest. hierarch.; advers. Helvidium; de Fide et Operibus; De nat. et gratia; De continentia; de Civitate Dei; Etymolog. | *Of the Divine Names*; *To Novatian*; *Of the Dress of Women*; the *Catalogue of Writers*; the *Sentences of the Council of Carthage*; *Celestial Hierarchy*; *Against Helvidius*; *Of Faith and Works*; *Of Nature and Grace*; *Of Continence*; *Of the City of God*; the *Etymologies* | titles, in italics; Hyginus, Bede, Isidore, Aratus, Menander, Epimenides | Controversiae, De verbo Dei I, 18 |
+| verus fœtus (Joannis) | the true offspring | | Controversiae, De verbo Dei I, 19 |
+| subdubitare | to doubt somewhat | | Controversiae, De verbo Dei I, 19 |
+| desiderare (aliquid in libro) | to find wanting | | Controversiae, De verbo Dei I, 19 |
+| argumentum et scopus libri | the argument and scope of the book | | Controversiae, De verbo Dei I, 19 |
+| syngraphum | a bond | | Controversiae, De verbo Dei I, 19 |
+| nomen inculcare | to press in his name | | Controversiae, De verbo Dei I, 19 |
+| sanctio (Conciliorum) | decree | | Controversiae, De verbo Dei I, 19 |
+| Marcionistæ; Alogiani; Theodotiani | the Marcionists; the Alogians; the Theodotians | | Controversiae, De verbo Dei I, 19 |
+| Ancyranum; Toletanum IV | the Council of Ancyra; the IV of Toledo | | Controversiae, De verbo Dei I, 19 |
+| Dialogus cum Triphone; Pædagog.; Chronicon; de exhortat. martyr.; sac. hist. | the *Dialogue with Trypho*; the *Pedagogue*; the *Chronicle*; *Of the Exhortation to Martyrdom*; the *Sacred History* | titles, in italics; Melito of Sardis, Theophilus of Antioch, Sulpicius | Controversiae, De verbo Dei I, 19 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
