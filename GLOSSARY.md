@@ -294,6 +294,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | communis sensus et quasi gustus populi Christiani | the common sense, and as it were taste, of the Christian people | | Controversiae, De verbo Dei I, 10 |
 | facere librum canonicum de non canonico / declarare | to make a book canonical of not canonical / to declare | definire "to define"; decernere "to decree"; statuere "to determine" | Controversiae, De verbo Dei I, 10 |
 | summus Sacerdos, Sacerdos magnus / Pontifex | the high Priest / Pontiff | of the Jews; præcipui sacerdotes "the chief priests" | Controversiae, De verbo Dei I, 12 |
+| idolum; simulacrum; statua; figmenta (Sap. xiv) | idol; image; statue; "statues" (Wis. xiv, 16, Douay-Rheims) | *statuam*, *simulacrum* kept in Latin where set against the Hebrew; imago "image" | Controversiae, De verbo Dei I, 13 |
+| invalescente prava consuetudine; tyrannorum imperio (Sap. xiv, 16) | wicked custom prevailing; by the commandment of tyrants | Douay-Rheims | Controversiae, De verbo Dei I, 13 |
+| cum veneratione divinæ auctoritatis | with the veneration of divine authority | Augustine | Controversiae, De verbo Dei I, 13 |
 
 ## Terms of exposition
 
@@ -557,6 +560,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | exercere ingenia | to exercise the wits | | Controversiae, De verbo Dei I, 12 |
 | solo æquare | to level with the ground | evertere "to overthrow"; devastare "to lay waste" | Controversiae, De verbo Dei I, 12 |
 | ad nutum | at the beck | | Controversiae, De verbo Dei I, 12 |
+| truncate citare | to cite in a maimed manner | of Chemnitz | Controversiae, De verbo Dei I, 13 |
+| de gradu Lectorum; tam longa annositate | from the step of the Readers; for so long a course of years | Augustine | Controversiae, De verbo Dei I, 13 |
+| Tractatores | Expositors | capital as the Latin; row Ps 57 | Controversiae, De verbo Dei I, 13 |
+| nomen multitudinis; numerus singularis | a noun of multitude; the singular number | of the Hebrew word | Controversiae, De verbo Dei I, 13 |
+| sententiæ (Salomonis); complecti; in schedulis | sentences; to comprise; in little scrolls | parabolæ "parables" (Prov. xxv, 1) | Controversiae, De verbo Dei I, 13 |
+| mendacii coarguere | to charge with lying | as arguere mendacii (I, 10) | Controversiae, De verbo Dei I, 13 |
+| assumere falsum | to assume what is false | colligere "to gather"; deducere "to deduce" | Controversiae, De verbo Dei I, 13 |
+| Concilium Sardicense; Toletanum II; Belus; Ninus | the Council of Sardica; the II Council of Toledo; Belus; Ninus | | Controversiae, De verbo Dei I, 13 |
+| divina nomina; De habitu virginum; de prædest.; de præscript.; serm. de mortalitate; Retract.; de Idolorum vanitate | the *Divine Names*; *Of the Dress of Virgins*; *Of Predestination*; *Of Prescription*; Sermon *Of the Mortality*; the *Retractations*; *Of the Vanity of Idols* | titles, in italics | Controversiae, De verbo Dei I, 13 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
