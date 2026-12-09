@@ -312,6 +312,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Fidei desertores; apostasia | the forsakers of the Faith; apostasy | | Controversiae, De verbo Dei I, 17 |
 | typum Christi gerere; figura Christi | to bear the type of Christ; a figure of Christ | of Solomon; row Ps 108 | Controversiae, De verbo Dei I, 17 |
 | ad litteram; litteralis sensus | according to the letter; the literal sense | solide argumentari "to argue solidly" | Controversiae, De verbo Dei I, 17 |
+| prima / secunda justificatio | the first / the second justification | ex injusto justus "of unjust made just"; ex justo justior "of just made more just"; augere justitiam "to increase justice" | Controversiae, De verbo Dei I, 18 |
+| solis viribus liberi arbitrii | by the sole strength of free will | auxilium gratiæ "the help of grace" | Controversiae, De verbo Dei I, 18 |
+| Lex libertatis / Lex servitutis; Lex timoris | the Law of liberty / the Law of bondage; the Law of fear | James i, 25; ii, 12; Gal. iv; row Ps 118 | Controversiae, De verbo Dei I, 18 |
+| præcepta Decalogi | the precepts of the Decalogue | | Controversiae, De verbo Dei I, 18 |
+| memoria (Apostoli in Ecclesia) | memory | memoriam fieri "memory is made" | Controversiae, De verbo Dei I, 18 |
+| Joannes senior | John the ancient | II John 1, Douay-Rheims "The ancient" | Controversiae, De verbo Dei I, 18 |
+| coronari (de Petro et Paulo) | to be crowned | | Controversiae, De verbo Dei I, 18 |
 
 ## Terms of exposition
 
@@ -616,6 +623,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | detorquere (locum) | to wrest | | Controversiae, De verbo Dei I, 17 |
 | Arausicanum II; Laodicenum; Ephesinum I; Chalcedonense | the II of Orange; that of Laodicea; the I of Ephesus; that of Chalcedon | Councils | Controversiae, De verbo Dei I, 17 |
 | de canone Scripturæ (carmen); de Cain; de Terra promissionis; in Symbolum; Catalogus hæresum; expositio inchoata in epist. ad Roman.; Ecclesiast. hierarch.; De unit. Ecclesiæ | the poem *Of the Canon of Scripture*; *Of Cain*; *Of the Land of Promise*; *on the Creed*; the *Catalogue of Heresies*; the *Unfinished Exposition of the Epistle to the Romans*; the *Ecclesiastical Hierarchy*; *Of the Unity of the Church* | titles, in italics; Philastrius, Caius, Œcumenius, Theophylact, Sedulius, Damascene | Controversiae, De verbo Dei I, 17 |
+| analogia doctrinæ apostolicæ | the analogy of the apostolical doctrine | aberrare "to stray" | Controversiae, De verbo Dei I, 18 |
+| adulterinus (epistola, liber) | spurious | | Controversiae, De verbo Dei I, 18 |
+| profana salutatio | a profane salutation | | Controversiae, De verbo Dei I, 18 |
+| ratiuncula | a petty reason | | Controversiae, De verbo Dei I, 18 |
+| inferioris notæ | of lower mark | | Controversiae, De verbo Dei I, 18 |
+| ad marginem annotari; e regione | to be noted in the margin; over against | | Controversiae, De verbo Dei I, 18 |
+| de industria | of set purpose | totum esse in "to be wholly taken up in" | Controversiae, De verbo Dei I, 18 |
+| incerta et fabulosa | uncertain and fabulous things | of the book of Henoch | Controversiae, De verbo Dei I, 18 |
+| Centuriatores | the Centuriators | = the Magdeburgians | Controversiae, De verbo Dei I, 18 |
+| Concilium Milevitanum; Florentinum | the Council of Milevis; that of Florence | | Controversiae, De verbo Dei I, 18 |
+| de divin. nom.; ad Novatianum; de habitu muliebri; Catalogus Script.; sententiæ Concilii Carthaginiensis; Cœlest. hierarch.; advers. Helvidium; de Fide et Operibus; De nat. et gratia; De continentia; de Civitate Dei; Etymolog. | *Of the Divine Names*; *To Novatian*; *Of the Dress of Women*; the *Catalogue of Writers*; the *Sentences of the Council of Carthage*; *Celestial Hierarchy*; *Against Helvidius*; *Of Faith and Works*; *Of Nature and Grace*; *Of Continence*; *Of the City of God*; the *Etymologies* | titles, in italics; Hyginus, Bede, Isidore, Aratus, Menander, Epimenides | Controversiae, De verbo Dei I, 18 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
