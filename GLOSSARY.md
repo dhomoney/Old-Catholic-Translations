@@ -301,6 +301,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | assistere; assistentia (Dei scriptoribus) | to assist; assistance | revelare "to reveal"; excitare "to stir up" | Controversiae, De verbo Dei I, 15 |
 | in cœlo, vel in gehenna | in heaven, or in hell | | Controversiae, De verbo Dei I, 15 |
 | mystice intelligere | to understand mystically | | Controversiae, De verbo Dei I, 15 |
+| passibile corpus; anima sentiens | a passible body; a soul that felt | of Christ; pavere et tædere "to fear and to be heavy" (Mark xiv, 33) | Controversiae, De verbo Dei I, 16 |
+| sudor sanguineus; angelica apparitio et consolatio | the bloody sweat; the angelical apparition and consolation | Luke xxii | Controversiae, De verbo Dei I, 16 |
+| Dominica in Albis; Sabbatum post Dominicam III Quadragesimæ | the Sunday *in Albis*; the Saturday after the III Sunday of Lent | dies celeberrimi "the most solemn days" | Controversiae, De verbo Dei I, 16 |
 
 ## Terms of exposition
 
@@ -587,6 +590,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | abominandum idolum desolationis (I Mach. i, 57) | the abominable idol of desolation | Douay-Rheims | Controversiae, De verbo Dei I, 15 |
 | Antiochus illustris; Epiphanes; magnus; Triphon seu Griphus; Joannes Hircanus; Ptolomæus Philometor; Razias | Antiochus the Illustrious; Epiphanes; the great; Tryphon, or Gryphus; John Hyrcanus; Ptolemy Philometor; Razias | Joachim as printed, with a note | Controversiae, De verbo Dei I, 15 |
 | de exhort. martyr.; de Jacob.; contra epistolas Gaudentii; de moribus Ecclesiæ; de cura pro mortuis; De victoria verbi; vita Hieremiæ | *Of the Exhortation to Martyrdom*; *Of Jacob*; *Against the Epistles of Gaudentius*; *Of the Morals of the Church*; *Of the Care for the Dead*; *Of the Victory of the Word*; the *Life of Jeremias* | titles, in italics; Rupert; Melchior Cano; Cardinal Hugh | Controversiae, De verbo Dei I, 15 |
+| verba apocrypha; Manichæismum redolere | apocryphal words; to savour of Manicheism | inserta "inserted" | Controversiae, De verbo Dei I, 16 |
+| mutilus et truncus | maimed and cut short | of a Gospel; truncate "in a maimed manner" (I, 13) | Controversiae, De verbo Dei I, 16 |
+| in dubium revocare | to call in doubt | certæ fidei "of certain credit" | Controversiae, De verbo Dei I, 16 |
+| abradere / eradere (e codicibus) | to erase | codices "copies" | Controversiae, De verbo Dei I, 16 |
+| Evangelicus (locus, historia) | belonging to the Gospel | | Controversiae, De verbo Dei I, 16 |
+| annotatio (Erasmi) | annotation | Annotationes as a title, the *Annotations* (I, 17) | Controversiae, De verbo Dei I, 16 |
+| ad Hedibiam; contra Pelagianos; De Trin.; ad Theophilum; Monotessaron Evangelicum; de adulterinis conjugiis; de simplicitate Prælatorum; adversus Varimundum; de Persecutione Wandalica | epistle to Hedibia; *Against the Pelagians*; *Of the Trinity*; *To Theophilus*; the *Gospel Monotessaron*; *Of Adulterous Marriages*; *Of the Simplicity of Prelates*; *Against Varimundus*; *Of the Vandal Persecution* | titles, in italics; Ammonius of Alexandria, Studius, Idacius, Eugenius of Carthage, Papias | Controversiae, De verbo Dei I, 16 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
