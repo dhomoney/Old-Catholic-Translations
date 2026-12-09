@@ -293,6 +293,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prima Ecclesia / posterior, sequens Ecclesia / prisca Ecclesia | the first Church / the later, the following Church / the Church of old | Ecclesia Apostolica "the Apostolical Church" | Controversiae, De verbo Dei I, 10 |
 | communis sensus et quasi gustus populi Christiani | the common sense, and as it were taste, of the Christian people | | Controversiae, De verbo Dei I, 10 |
 | facere librum canonicum de non canonico / declarare | to make a book canonical of not canonical / to declare | definire "to define"; decernere "to decree"; statuere "to determine" | Controversiae, De verbo Dei I, 10 |
+| summus Sacerdos, Sacerdos magnus / Pontifex | the high Priest / Pontiff | of the Jews; præcipui sacerdotes "the chief priests" | Controversiae, De verbo Dei I, 12 |
 
 ## Terms of exposition
 
@@ -547,6 +548,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | secum ipse pugnare | to be at strife with itself | of a book | Controversiae, De verbo Dei I, 11 |
 | De Tobia (Ambrosii); Oratio de avaritia; Speculum; De recta in Deum Fide | *Of Tobias*; the Oration *Of Avarice*; the *Mirror*; *Of the Right Faith in God* | titles, in italics; Michael Medina; Pope Callixtus I | Controversiae, De verbo Dei I, 11 |
 | Tobias junior | the younger Tobias | Gabelus, Rages a city of the Medes (Douay-Rheims) | Controversiae, De verbo Dei I, 11 |
+| De part. div. Leg.; De Ecclesiast. Script. et dogmatib.; Annotat. marginal. | *Of the Parts of the Divine Law*; *Of the Ecclesiastical Scriptures and Dogmas*; the marginal *Annotations* | titles, in italics; Julius Africanus as printed, with a note | Controversiae, De verbo Dei I, 12 |
+| Arphaxat; Assar Addon; Ammon; Saraja; Jesus Josedech; Jonathas; Hierusalem, Hierosolyma | Arphaxad; Asarhaddon; Amon; Saraias; Jesus the son of Josedec; Jonathan; Jerusalem | Douay-Rheims forms; Eliachim as in Judith; Merodach Baladan as *Isa.* xxxix | Controversiae, De verbo Dei I, 12 |
+| Diocles V, Rex Medorum; Ciaxares; Arbaces; Ptolomæus Lagi; Artaxerxes Ochus | Diocles, the fifth King of the Medes; Cyaxares; Arbaces; Ptolemy the son of Lagus; Artaxerxes Ochus | | Controversiae, De verbo Dei I, 12 |
+| puella (Judith xii) | maid | Douay-Rheims; Latin kept where he argues from the word; vetula "an old woman"; juvenculæ "young" | Controversiae, De verbo Dei I, 12 |
+| qui perturbaret Israel (Judith xvi, 30) | that troubled Israel | Douay-Rheims; vexare "to vex" | Controversiae, De verbo Dei I, 12 |
+| ex dispersione qua dispersi fuerant (Judith v, 23) | from the different places wherein they were scattered | Douay-Rheims, the Latin beside it; dispersio in his own words "scattering" | Controversiae, De verbo Dei I, 12 |
+| exercere ingenia | to exercise the wits | | Controversiae, De verbo Dei I, 12 |
+| solo æquare | to level with the ground | evertere "to overthrow"; devastare "to lay waste" | Controversiae, De verbo Dei I, 12 |
+| ad nutum | at the beck | | Controversiae, De verbo Dei I, 12 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
