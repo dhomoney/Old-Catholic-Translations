@@ -286,6 +286,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | (gratia et gloria) non eadem numero, sed alia similis et minor | numerically distinct, but like and less | of the grace and glory Christ communicateth to us | Ps 132 |
 | Christus caput; dona cœlestia a capite defluentia | Christ the head; the heavenly gifts flowing down from the head | barba "the beard, that is, the prelates" | Ps 132 |
 | Sancta Sanctorum | the Holy of Holies | propitiatorium "the propitiatory"; sanctuarium verum "the true sanctuary" | Ps 133 |
+| infallibilis veritatis (liber) | of infallible truth | esse canonicum "to be canonical"; divinus "divine" | Controversiae, De verbo Dei I, 10 |
+| norma et regula | the norm and rule | of the canonical books (Augustine) | Controversiae, De verbo Dei I, 10 |
+| sine labe hæresos | without the stain of heresy | | Controversiae, De verbo Dei I, 10 |
+| Hagiographa (intra Arcam / extra Arcam) | the Hagiographa (within the Ark / without the Ark) | Lex, Prophetæ "the Law, the Prophets" | Controversiae, De verbo Dei I, 10 |
+| prima Ecclesia / posterior, sequens Ecclesia / prisca Ecclesia | the first Church / the later, the following Church / the Church of old | Ecclesia Apostolica "the Apostolical Church" | Controversiae, De verbo Dei I, 10 |
+| communis sensus et quasi gustus populi Christiani | the common sense, and as it were taste, of the Christian people | | Controversiae, De verbo Dei I, 10 |
+| facere librum canonicum de non canonico / declarare | to make a book canonical of not canonical / to declare | definire "to define"; decernere "to decree"; statuere "to determine" | Controversiae, De verbo Dei I, 10 |
 
 ## Terms of exposition
 
@@ -527,6 +534,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | veneranda antiquitas | venerable antiquity | of the Latin reading | Ps 131 |
 | descriptio (partium templi) | plans | atria, porticus, cœnacula, exedræ "courts, porches, upper chambers, recesses" | Ps 131 |
 | moraliter; in sensu præcipue intento | in the moral sense; in the sense chiefly intended | magis intentum "more intended" (Ps 121) | Ps 133 |
+| Magdeburgenses | the Magdeburgians | Centuriatores "the Centuriators" (Preface) | Controversiae, De verbo Dei I, 10 |
+| Joannes Brentius, Confessio Würtembergensis; Pissiacum | John Brentius, the *Würtemberg Confession*; Poissy | cap. de Scriptura sacra "chap. *Of the sacred Scripture*" | Controversiae, De verbo Dei I, 10 |
+| Assert. (Lutheri); decretum de libris sacris et Ecclesiasticis; Divinæ lectiones; De Institut. Clericorum | the *Assertion*; the decree *Of the Sacred and Ecclesiastical Books*; the *Divine Lessons*; *Of the Instruction of Clerics* | titles, in italics; Raban as printed | Controversiae, De verbo Dei I, 10 |
+| Contra Cresconium; De Bapt.; de mensuris et ponderibus; de vir. illustr.; Commentaria Esther | *Against Cresconius*; *Of Baptism*; *Of Measures and Weights*; *Of Illustrious Men*; the *Commentaries on Esther* | titles, in italics | Controversiae, De verbo Dei I, 10 |
+| fide digni | worthy of credit | as fides "credit" (I, 6) | Controversiae, De verbo Dei I, 10 |
+| reprobare (libros) | to reprobate | rejicere, repudiare "to reject" | Controversiae, De verbo Dei I, 10 |
+| arguere mendacii | to charge with lying | mendacia "lies" | Controversiae, De verbo Dei I, 10 |
+| pro suo arbitratu / temere | at her own pleasure / rashly | | Controversiae, De verbo Dei I, 10 |
+| eludere (testimonia) | to elude | | Controversiae, De verbo Dei I, 10 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
