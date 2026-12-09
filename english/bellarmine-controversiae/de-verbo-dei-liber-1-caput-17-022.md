@@ -72,7 +72,7 @@ I answer first: that Blessed Paul saith these things, not of himself, but of the
 
 The fifth argument: the author of this epistle is at strife with the doctrine of the Lord; for the Lord saith, *Matt.* xi: *Come to me, all* (5): but this man shutteth out those who have once sinned; for thus he speaketh, chap. vi: *It is impossible for those who were once illuminated, to be renewed again to penance* (6). And in chap. x he affirmeth that there is left no sacrifice for sins to those who sin wilfully after having the knowledge of the truth. And in chap. xii, that Esau found no place of repentance (*pœnitentiæ*).
 
-I answer: that these places are no more at strife with that saying, *Come to me, all,* than are the words of the Lord, Matthew xi,[^10] where he saith that Blasphemy against the Holy Ghost is not forgiven, neither in this world, nor in the world to come. For the Apostle speaketh not of any sinner whatsoever, but of him who sinneth against the Holy Ghost, that is, who wilfully assaileth the known and assured truth.
+I answer: that these places are no more at strife with that saying, *Come to me, all,* than are the words of the Lord, *Matt.* xi,[^10] where he saith that Blasphemy against the Holy Ghost is not forgiven, neither in this world, nor in the world to come. For the Apostle speaketh not of any sinner whatsoever, but of him who sinneth against the Holy Ghost, that is, who wilfully assaileth the known and assured truth.
 
 Now such sins are called irremissible for three causes. First, because for the most part such men are not converted, nor are such sins forgiven, although absolutely the contrary can happen, and sometimes
 
