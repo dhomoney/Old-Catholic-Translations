@@ -322,6 +322,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Joannes Theologus | John the Theologian | cognomen "surname" | Controversiae, De verbo Dei I, 19 |
 | arcana et mystica visio | the secret and mystical vision | of the Apocalypse (Dionysius) | Controversiae, De verbo Dei I, 19 |
 | Pseudoprophetæ | false Prophets | | Controversiae, De verbo Dei I, 19 |
+| Oratio Regis Manasse; Psal. 151; appendix libri Job; præfatiuncula Threnorum | the Prayer of King Manasses; Psalm 151; the appendix of the book of Job; the little preface of the Lamentations | apocryphal pieces | Controversiae, De verbo Dei I, 20 |
+| liber Hermetis, Pastor | the book of Hermas, *The Shepherd* | in Hermete "under Hermas" | Controversiae, De verbo Dei I, 20 |
+| canones Apostolorum; constitutiones Apostolicæ | the canons of the Apostles; the Apostolical constitutions | of Clement | Controversiae, De verbo Dei I, 20 |
+| de sanguine et suffocato non comedendo | of not eating blood and that which is strangled | Acts xv | Controversiae, De verbo Dei I, 20 |
+| Ecclesiasticum officium | the Ecclesiastical office | | Controversiae, De verbo Dei I, 20 |
+| reprobare (Concilium) | to reprobate | set against approbare "to approve" | Controversiae, De verbo Dei I, 20 |
 
 ## Terms of exposition
 
@@ -647,6 +653,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Marcionistæ; Alogiani; Theodotiani | the Marcionists; the Alogians; the Theodotians | | Controversiae, De verbo Dei I, 19 |
 | Ancyranum; Toletanum IV | the Council of Ancyra; the IV of Toledo | | Controversiae, De verbo Dei I, 19 |
 | Dialogus cum Triphone; Pædagog.; Chronicon; de exhortat. martyr.; sac. hist. | the *Dialogue with Trypho*; the *Pedagogue*; the *Chronicle*; *Of the Exhortation to Martyrdom*; the *Sacred History* | titles, in italics; Melito of Sardis, Theophilus of Antioch, Sulpicius | Controversiae, De verbo Dei I, 19 |
+| Apocryphus (vox) | *Apocryphus* (Apocryphal), the Latin kept as a word discussed | res occulta ac recondita "a thing hidden and laid up out of sight"; celare "to hide"; latibulum "a hiding place" | Controversiae, De verbo Dei I, 20 |
+| errores admixti | errors mingled | of apocryphal books | Controversiae, De verbo Dei I, 20 |
+| auctores suspecti | suspected authors | | Controversiae, De verbo Dei I, 20 |
+| usus loquendi Ecclesiæ | the Church's use of speaking | abhorrere ab "to be abhorrent from" | Controversiae, De verbo Dei I, 20 |
+| nominatim in canone ponere; in canonem referre; a canone rejicere | to place by name in the canon; to put into the canon; to reject from the canon | row I, 8 | Controversiae, De verbo Dei I, 20 |
+| somnia Rabbinorum Thalmudistarum | the dreams of the Talmudist Rabbins | fabulosa "fabulous things" | Controversiae, De verbo Dei I, 20 |
+| Glossa | the Gloss | on the can. *Sancta Romana,* dist. 15 | Controversiae, De verbo Dei I, 20 |
+| litteris commendare | to commit to writing | | Controversiae, De verbo Dei I, 20 |
+| tempori inservire | to serve the time | of laws now abrogated | Controversiae, De verbo Dei I, 20 |
+| VI Synodus; Concilium Romanum LXX Episcoporum | the VI Synod; the Roman Council of LXX Bishops | | Controversiae, De verbo Dei I, 20 |
+| de institut. fil.; decretum de libris Ecclesiasticis; quæst. in Genes.; de oratione; De Decret. Nicænæ Synodi; De Scriptorib. Ecclesiast.; de bono mortis; Chronologia; opus imperfectum; cont. Nicetam; de sex ætat. | *Of the Education of a Daughter*; the decree *Of Ecclesiastical Books*; the *Questions on Genesis*; *Of Prayer*; *Of the Decrees of the Nicene Synod*; *Of Ecclesiastical Writers*; *Of the Good of Death*; the *Chronology*; the *Unfinished Work*; *Against Nicetas*; *Of the Six Ages* | titles, in italics; Genebrard, Humbert, Zephyrinus, Sergius, Rupert, Horatianus, Pompeius | Controversiae, De verbo Dei I, 20 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
