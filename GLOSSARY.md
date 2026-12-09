@@ -297,6 +297,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | idolum; simulacrum; statua; figmenta (Sap. xiv) | idol; image; statue; "statues" (Wis. xiv, 16, Douay-Rheims) | *statuam*, *simulacrum* kept in Latin where set against the Hebrew; imago "image" | Controversiae, De verbo Dei I, 13 |
 | invalescente prava consuetudine; tyrannorum imperio (Sap. xiv, 16) | wicked custom prevailing; by the commandment of tyrants | Douay-Rheims | Controversiae, De verbo Dei I, 13 |
 | cum veneratione divinæ auctoritatis | with the veneration of divine authority | Augustine | Controversiae, De verbo Dei I, 13 |
+| lethali crimine obligati | bound by a mortal crime | | Controversiae, De verbo Dei I, 15 |
+| assistere; assistentia (Dei scriptoribus) | to assist; assistance | revelare "to reveal"; excitare "to stir up" | Controversiae, De verbo Dei I, 15 |
+| in cœlo, vel in gehenna | in heaven, or in hell | | Controversiae, De verbo Dei I, 15 |
+| mystice intelligere | to understand mystically | | Controversiae, De verbo Dei I, 15 |
 
 ## Terms of exposition
 
@@ -573,6 +577,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | fæcem haurire | to draw the dregs | Calvin | Controversiae, De verbo Dei I, 14 |
 | Altiora te ne quæsieris (Ecclus. iii, 22) | Seek not the things that are too high for thee | Douay-Rheims | Controversiae, De verbo Dei I, 14 |
 | in unum volumen redigere | to bring into one volume | | Controversiae, De verbo Dei I, 14 |
+| præposterus zelus | preposterous zeal | Calvin | Controversiae, De verbo Dei I, 15 |
+| humano more | after the manner of men | | Controversiae, De verbo Dei I, 15 |
+| repurgatio / profanatio (Templi) | cleansing / profanation | purgare "to cleanse" | Controversiae, De verbo Dei I, 15 |
+| repugnare; repugnantia | to be repugnant; repugnance | pugnare cum "to be at strife with" (I, 11) | Controversiae, De verbo Dei I, 15 |
+| membratim cæsus; cecidit in templo Nanneæ | hewn in pieces; fell in the temple of Nanea | II Mach. i, 13 and 16 (Douay-Rheims) | Controversiae, De verbo Dei I, 15 |
+| supputare; supputatio; computare | to reckon; reckoning; to compute | numerare "to number" | Controversiae, De verbo Dei I, 15 |
+| distinctio (in codicibus) | distinction | of the pointing of the Greek copies | Controversiae, De verbo Dei I, 15 |
+| abominandum idolum desolationis (I Mach. i, 57) | the abominable idol of desolation | Douay-Rheims | Controversiae, De verbo Dei I, 15 |
+| Antiochus illustris; Epiphanes; magnus; Triphon seu Griphus; Joannes Hircanus; Ptolomæus Philometor; Razias | Antiochus the Illustrious; Epiphanes; the great; Tryphon, or Gryphus; John Hyrcanus; Ptolemy Philometor; Razias | Joachim as printed, with a note | Controversiae, De verbo Dei I, 15 |
+| de exhort. martyr.; de Jacob.; contra epistolas Gaudentii; de moribus Ecclesiæ; de cura pro mortuis; De victoria verbi; vita Hieremiæ | *Of the Exhortation to Martyrdom*; *Of Jacob*; *Against the Epistles of Gaudentius*; *Of the Morals of the Church*; *Of the Care for the Dead*; *Of the Victory of the Word*; the *Life of Jeremias* | titles, in italics; Rupert; Melchior Cano; Cardinal Hugh | Controversiae, De verbo Dei I, 15 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
