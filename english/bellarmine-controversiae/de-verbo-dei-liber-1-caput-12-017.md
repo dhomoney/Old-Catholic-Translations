@@ -98,11 +98,11 @@ But thou wilt object again: that it is gathered from the fifth chapter of the bo
 
 I answer: that this place is not to be understood of the Babylonian captivity, but of divers afflictions going before. For if the speech were of the Babylonian captivity, the Jews would not be said to have been destroyed by many nations, but by one, that is, that of the Chaldeans: nor would very many be said to have been led away captive, but all; for the Babylonian captivity was general, since very few remained, left by Nabuchodonosor, and those same a little after fled into Egypt, IV *Kings* xxv. So the scattering and desolation was most full.
 
-Therefore the Scripture speaketh of the divers afflic-
+Therefore the Scripture speaketh of the divers
 
 [Right column]
 
-tions of the people of the Jews, which it suffered at divers times from divers nations, but chiefly of that last, which had happened when Manasses was taken: for then the whole country was laid waste, and the King himself with many others taken, and led into Babylon, and many also scattered, and put to flight into divers places. And that which is added: *But of late returning from the different places wherein they were scattered* (*ex dispersione*), etc., is either understood of the return of King Manasses with his own from Babylon, or (if this war was waged in the King's absence) it may be understood of the return from those places to which they had come in fleeing, when the King of Assyria was wasting their country.
+afflictions of the people of the Jews, which it suffered at divers times from divers nations, but chiefly of that last, which had happened when Manasses was taken: for then the whole country was laid waste, and the King himself with many others taken, and led into Babylon, and many also scattered, and put to flight into divers places. And that which is added: *But of late returning from the different places wherein they were scattered* (*ex dispersione*), etc., is either understood of the return of King Manasses with his own from Babylon, or (if this war was waged in the King's absence) it may be understood of the return from those places to which they had come in fleeing, when the King of Assyria was wasting their country.
 
 Nor indeed ought it to move any one that in the Greek text it is added that the Temple also was levelled with the ground when the Jews were scattered. For those words seem supposititious,[^7] seeing that St. Jerome, who most faithfully translated this book out of the Chaldee tongue into Latin, set down nothing of the overthrow of the Temple in his edition. And perhaps this addition of the Greek text was the cause why so many most grave authors, Eusebius, Augustine, Sulpitius, Bede, were deceived in placing this history in its time.
 
