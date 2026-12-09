@@ -569,6 +569,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | assumere falsum | to assume what is false | colligere "to gather"; deducere "to deduce" | Controversiae, De verbo Dei I, 13 |
 | Concilium Sardicense; Toletanum II; Belus; Ninus | the Council of Sardica; the II Council of Toledo; Belus; Ninus | | Controversiae, De verbo Dei I, 13 |
 | divina nomina; De habitu virginum; de prædest.; de præscript.; serm. de mortalitate; Retract.; de Idolorum vanitate | the *Divine Names*; *Of the Dress of Virgins*; *Of Predestination*; *Of Prescription*; Sermon *Of the Mortality*; the *Retractations*; *Of the Vanity of Idols* | titles, in italics | Controversiae, De verbo Dei I, 13 |
+| Stromata; ad Orosium contra Priscillianistas; Moralia | the *Stromata*; *To Orosius against the Priscillianists*; the *Morals* | titles, in italics; Sixtus II, Gratus, Damasus | Controversiae, De verbo Dei I, 14 |
+| fæcem haurire | to draw the dregs | Calvin | Controversiae, De verbo Dei I, 14 |
+| Altiora te ne quæsieris (Ecclus. iii, 22) | Seek not the things that are too high for thee | Douay-Rheims | Controversiae, De verbo Dei I, 14 |
+| in unum volumen redigere | to bring into one volume | | Controversiae, De verbo Dei I, 14 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
