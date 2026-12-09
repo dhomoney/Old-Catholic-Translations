@@ -543,6 +543,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | arguere mendacii | to charge with lying | mendacia "lies" | Controversiae, De verbo Dei I, 10 |
 | pro suo arbitratu / temere | at her own pleasure / rashly | | Controversiae, De verbo Dei I, 10 |
 | eludere (testimonia) | to elude | | Controversiae, De verbo Dei I, 10 |
+| communire (libros argumentis) | to fortify | diluere "to dissolve" (I, 7) | Controversiae, De verbo Dei I, 11 |
+| secum ipse pugnare | to be at strife with itself | of a book | Controversiae, De verbo Dei I, 11 |
+| De Tobia (Ambrosii); Oratio de avaritia; Speculum; De recta in Deum Fide | *Of Tobias*; the Oration *Of Avarice*; the *Mirror*; *Of the Right Faith in God* | titles, in italics; Michael Medina; Pope Callixtus I | Controversiae, De verbo Dei I, 11 |
+| Tobias junior | the younger Tobias | Gabelus, Rages a city of the Medes (Douay-Rheims) | Controversiae, De verbo Dei I, 11 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
