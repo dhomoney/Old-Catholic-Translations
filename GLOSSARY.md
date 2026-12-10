@@ -348,6 +348,8 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | testimonium Trinitatis | the testimony of the Trinity | I John | Controversiae, De verbo Dei II, 7 |
 | Apostolicus vir | an Apostolic man |  | Controversiae, De verbo Dei II, 7 |
 | emendatio novi Testamenti | the amendment of the new Testament | Jerome's; "Græcæ fidei reddidi" "I have restored to the Greek fidelity" | Controversiae, De verbo Dei II, 8 |
+| judicio posteritatis, vel potius ipsius Ecclesiæ | by the judgment of posterity, or rather of the Church herself | of readings kept in the vulgate edition | Controversiae, De verbo Dei II, 9 |
+| libri apocryphi | apocryphal books | Jerome's judgment of Wisdom, Ecclesiasticus, Machabees | Controversiae, De verbo Dei II, 9 |
 
 ## Terms of exposition
 
@@ -754,6 +756,20 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | De doctrina Christiana; Moralia; Contra Rufinum | *Of Christian Doctrine*; the *Morals*; *Against Rufinus* | titles, in italics | Controversiae, De verbo Dei II, 8 |
 | Latinos facere | to make Latin | of books translated | Controversiae, De verbo Dei II, 8 |
 | recentiores | the later men | of translators | Controversiae, De verbo Dei II, 8 |
+| auctor vulgatæ editionis | the author of the vulgate edition |  | Controversiae, De verbo Dei II, 9 |
+| propositio | proposition | four, in quotation marks as the print has them | Controversiae, De verbo Dei II, 9 |
+| Psalterium | the Psalter | "commune et pervulgatum" "common and widely published" | Controversiae, De verbo Dei II, 9 |
+| hexapla Origenis | the hexapla of Origen | row II, 5 | Controversiae, De verbo Dei II, 9 |
+| editio communis et vulgata | the common and vulgate edition | of the Greek | Controversiae, De verbo Dei II, 9 |
+| Hebraica veritas | the Hebrew truth |  | Controversiae, De verbo Dei II, 9 |
+| præfatiunculæ; annotatiunculæ | little prefaces; little annotations | Jerome's | Controversiae, De verbo Dei II, 9 |
+| asterisci et obelisci | asterisks and obelisks |  | Controversiae, De verbo Dei II, 9 |
+| incuria Librariorum | the carelessness of the Scribes | row II, 2 | Controversiae, De verbo Dei II, 9 |
+| non tam verba, quam sensum exprimere | to express not so much the words as the sense |  | Controversiae, De verbo Dei II, 9 |
+| varia significatio vocabulorum | the divers signification of words |  | Controversiae, De verbo Dei II, 9 |
+| mixta ex vetere et nova | mixed of the old and the new | of the vulgate edition | Controversiae, De verbo Dei II, 9 |
+| De die Passionis Domini; Bibliotheca Sancta; De exhortatione martyrii | *Of the Day of the Lord's Passion*; the *Holy Library*; *Of the Exhortation to Martyrdom* | titles, in italics | Controversiae, De verbo Dei II, 9 |
+| Paulus Foro Sempronii Episcopus; Augustinus Eugubinus; Joannes Picus Mirandulanus | Paul, Bishop of Fossombrone; Augustine of Gubbio; John Picus of Mirandula |  | Controversiae, De verbo Dei II, 9 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
