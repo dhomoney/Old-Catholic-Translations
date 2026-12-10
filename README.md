@@ -55,6 +55,8 @@ A unit is one natural piece of a work: a Psalm, a chapter, a part of a chapter. 
 - Fixed renderings are recorded in [`GLOSSARY.md`](GLOSSARY.md): one Latin term, one English rendering, kept across the whole work (for example *justitia* is always "justice", never "righteousness", and *charitas* is always "charity", never "love"). The glossary has grown with each unit.
 - **The English mirrors the Latin block for block.** Every heading, margin note, verse and paragraph in the English matches the Latin in the same order, and the page markers sit in the same places, so the two can be read side by side. The publishing build warns on any mismatch, and the reviewers check it too.
 
+- **Titles and grouping on the site.** Each unit is listed by its own chapter title. The H1 of a file is the unit's title; if every file of a work repeats the same H1, the build uses the first chapter heading (`#### CHAPTER ...`) instead, and tells units of one chapter apart by their paragraph numbers (nn. 14–23). Units are grouped in the listing and the books by file name (front matter, book, tract, prolegomenon); the rules are in `GROUP_RULES` in `scripts/build.py`.
+
 ### 3. Two independent critics
 
 - Every version of a translation goes to **two independent AI reviewers made by different companies,** so that one reviewer's habits and blind spots are not shared by the other. They work separately.

@@ -8,7 +8,7 @@ a:visited{color:var(--visited)}
 a:hover{text-decoration-thickness:2px}
 a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
 .skip{position:absolute;left:-999rem}.skip:focus{left:8px;top:8px;background:var(--bg);padding:.4rem .8rem;z-index:2}
-h1,h2{font-family:var(--head);line-height:1.25;text-wrap:balance}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.25;text-wrap:balance}
 h1{font-size:clamp(1.55rem,5vw,2.2rem);margin:.4rem 0 0}
 .sub{color:var(--mute);margin-top:.4rem}
 ul{list-style:none;padding:0}
@@ -75,3 +75,6 @@ footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:v
 .pager a:hover{border-color:var(--link)}
 .pair{font-family:Charter,"Bitstream Charter","Source Serif Pro",Georgia,serif;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 1rem}
 .cols{background:var(--card);font-family:var(--head)}
+
+.work h3.grp{margin:1.6rem 0 .4rem;font-size:1.05rem;font-weight:600;color:var(--mute)}
+.work h3.grp:first-of-type{margin-top:1rem}
