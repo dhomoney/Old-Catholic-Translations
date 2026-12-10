@@ -5,6 +5,14 @@ Usage: scripts/build.py [--src DIR] [--out DIR]
   --src  folder holding latin/ and english/ (default: repo root)
   --out  output folder (default: _build; never committed)
 Needs: pandoc. PDF: xelatex, else weasyprint. Reviews are never published.
+
+Heading rule (units of a multi-chapter work). The listing, page title and book chapter title of a
+unit are its H1. If several units of one work share the same H1 (the work or section title repeated
+in every file), the unit's own chapter heading is used instead: the first heading of level 4 or
+deeper that comes before the body text ("#### CHAPTER VI. ..."), which is then not repeated in the
+body. A "(continued)" heading borrows the full chapter title from the unit before it. Units that still
+share a title are told apart by the printed paragraph numbers ("nn. 14-23") or else "part N".
+Grouping in the listing and the books comes from the file name (GROUP_RULES below).
 """
 import argparse, html, re, shutil, subprocess, sys
 from pathlib import Path
@@ -29,6 +37,45 @@ WORKS = {
                              source="Francisci Suarez e Societate Jesu Opera omnia, ed. Carolus Berton, tomus septimus (Paris, Vivès), from the archive.org OCR text only; no page scan, so the Latin is not proofed against an image"),
 }
 PSALMS = "bellarmine-psalms"
+
+
+def roman(n):
+    out = ""
+    for v, r in ((10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")):
+        while n >= v:
+            out, n = out + r, n - v
+    return out
+
+
+FRONT = "Front matter"
+# Grouping by file name: work slug -> [(regex on the file stem, label or function of the match)].
+# A unit that matches no rule is listed without a group heading. First match wins.
+GROUP_RULES = {
+    "bellarmine-controversiae": [
+        (r"^(epistola|ad-lectorem|admonitio|praefatio)", FRONT),
+        (r"^de-verbo-dei-liber-(\d+)-",
+         lambda m: f"Of the Word of God, Book {roman(int(m[1]))}"),
+    ],
+    "liguori-theologia-moralis": [
+        (r"^(monitum|dedicatio)", FRONT),
+        (r"^tractatus-(\d+)-",
+         lambda m: {1: "Book I, Tract I: Of conscience"}.get(int(m[1]), f"Tract {roman(int(m[1]))}")),
+        (r"^dissertatio", "Dissertation on the moderate use of the probable opinion"),
+    ],
+    "suarez-de-gratia": [
+        (r"^prolegomenon-(\d+)-",
+         lambda m: {1: "The First Prolegomenon: Of the things required for formal liberty and free use"}
+         .get(int(m[1]), f"Prolegomenon {roman(int(m[1]))}")),
+    ],
+}
+
+
+def group_of(work, stem):
+    for rx, lab in GROUP_RULES.get(work, []):
+        m = re.match(rx, stem)
+        if m:
+            return lab(m) if callable(lab) else lab
+    return None
 
 
 def work_meta(slug):
@@ -56,7 +103,7 @@ def editor_split(text):
 
 def parse(path):
     """Return (title, blocks). A block is (kind, text); kinds:
-    page (<!-- p. N ... --> marker), heading (## ), margin ([Margin: ...]),
+    page (<!-- p. N ... --> marker), heading (## ; "heading3".."heading6" for ### to ######), margin ([Margin: ...]),
     verse (starts with **), para. Other <!-- comments --> are dropped."""
     text = path.read_text(encoding="utf-8").strip()
     title = None
@@ -83,8 +130,9 @@ def parse(path):
             blocks.append(("note", (fn.group(1), fn.group(2).strip())))
         elif EDITOR.match(raw):
             blocks.append(("editor", raw))
-        elif raw.startswith("## "):
-            blocks.append(("heading", raw[3:].strip()))
+        elif re.match(r"#{2,6} ", raw):
+            lvl = len(raw) - len(raw.lstrip("#"))
+            blocks.append(("heading" if lvl == 2 else f"heading{lvl}", raw[lvl:].strip()))
         elif raw.startswith("[Margin:"):
             blocks.append(("margin", re.sub(r"^\[Margin:\s*|\]$", "", raw).strip()))
         elif raw.startswith("**"):
@@ -163,8 +211,88 @@ def collect_works(src):
                 u["label"] = u["etitle"]
                 units.append(u)
         if units:
+            derive_titles(units)
+            for u in units:
+                u["group"] = group_of(d.name, u["slug"])
             works.append((d.name, units))
     return works
+
+
+CONT = re.compile(r"\s*\((continued|continuatio)\)\s*$", re.I)
+KEY = re.compile(r"^(CHAPTER|CHAP\.|CAPUT|CAP\.)\s+[IVXLC\d]+\.?$", re.I)
+NUM = re.compile(r"^\**(\d{1,3})\.\**\s")
+
+
+def _first_chapter_heading(blocks):
+    """Index of the first heading of level 4 or deeper before the body text, else None."""
+    for i, (k, _) in enumerate(blocks):
+        if k in ("para", "verse", "margin", "note", "editor"):
+            return None
+        if k.startswith("heading") and int(k[7:] or 2) >= 4:
+            return i
+    return None
+
+
+def _numbers(u):
+    ns = [int(m.group(1)) for k, t in u["eng"] if k in ("para", "verse") and (m := NUM.match(t))]
+    if not ns:
+        return None
+    a, b = min(ns), max(ns)
+    return f"n. {a}" if a == b else f"nn. {a}\u2013{b}"
+
+
+def derive_titles(units):
+    """Give every unit of one work its own listing/page/book title (see the heading rule above)."""
+    for lang, tkey, bkey in (("en", "etitle", "eng"), ("la", "ltitle", "lat")):
+        # 1. a title shared by several units is replaced by the unit's own chapter heading
+        counts = {}
+        for u in units:
+            counts[u[tkey].casefold()] = counts.get(u[tkey].casefold(), 0) + 1
+        for u in units:
+            i = _first_chapter_heading(u[bkey]) if counts[u[tkey].casefold()] > 1 else None
+            if i is not None:
+                u["_" + tkey] = u[bkey][i][1]
+                u["_cut" + lang] = i
+            else:
+                u["_" + tkey] = u[tkey]
+        # 2. "(continued)" -> a bare chapter key borrows the full title; the rest drop the marker
+        seen = []
+        for u in units:
+            t = CONT.sub("", u["_" + tkey]).strip()
+            if KEY.match(t):
+                full = [b for b in seen if b.upper().startswith(t.rstrip(".").upper() + ".") and len(b) > len(t)]
+                t = full[-1] if full else t
+            u["_b" + tkey] = t
+            seen.append(t)
+        # 3. a continuation of a longer opening title ("X, OR Y" ... "X (continued)") shares one base
+        bases = {u["_b" + tkey] for u in units}
+        for u in units:
+            b = u["_b" + tkey]
+            short = [x for x in bases if len(x) >= 10 and len(x) < len(b) and b.startswith(x)
+                     and not b[len(x)].isalnum()]
+            if short:
+                u["_b" + tkey] = max(short, key=len)
+    # 4. units still sharing a base get the printed paragraph numbers, else "part N"
+    count = {}
+    for u in units:
+        count[u["_betitle"].casefold()] = count.get(u["_betitle"].casefold(), 0) + 1
+    ordinal = {}
+    for u in units:
+        key = u["_betitle"].casefold()
+        ordinal[key] = ordinal.get(key, 0) + 1
+        suffix = ""
+        if count[key] > 1:
+            suffix = _numbers(u) or f"part {ordinal[key]}"
+        for tkey in ("etitle", "ltitle"):
+            if suffix:
+                u[tkey] = f"{u['_b' + tkey].rstrip('.')} ({suffix})"
+            else:  # unique: keep the title as printed, "(continued)" included
+                u[tkey] = u["_" + tkey]
+        u["label"] = u["etitle"]
+        # 5. a chapter heading that became the title is not repeated in the body
+        ie, il = u.pop("_cuten", None), u.pop("_cutla", None)
+        if u["paired"] and ie is not None and ie == il:
+            del u["eng"][ie], u["lat"][il]
 
 
 def block_html(kind, text):
@@ -173,7 +301,10 @@ def block_html(kind, text):
         return (f'<p class="editor"><span class="lbl">{md_inline(label)}</span> '
                 f'{md_inline(body)}</p>')
     t = md_inline(text)
-    return {"heading": f"<h2>{t}</h2>", "margin": f'<p class="margin">{t}</p>',
+    if kind.startswith("heading"):
+        n = int(kind[7:] or 2)
+        return f"<h{n}>{t}</h{n}>"
+    return {"margin": f'<p class="margin">{t}</p>',
             "verse": f'<p class="verse">{t}</p>'}.get(kind, f"<p>{t}</p>")
 
 
@@ -223,12 +354,14 @@ def _unique_notes(p, n):
     return q
 
 
-def md_block(kind, text, latin):
-    """Stacked-book Markdown for one block; Latin is set as a block quote."""
+def md_block(kind, text, latin, shift=0):
+    """Stacked-book Markdown for one block; Latin is set as a block quote.
+    shift pushes headings down when the unit sits under a group heading."""
     if kind == "page":
         return f"*— {text} —*" if latin else ""
-    if kind == "heading":
-        return f"## {text}" if not latin else f"*{text}*"
+    if kind.startswith("heading"):
+        n = min(int(kind[7:] or 2) + shift, 6)
+        return "#" * n + " " + text if not latin else f"*{text}*"
     if kind == "margin":
         return f"*[{text}]*"
     if kind == "editor":
@@ -245,14 +378,20 @@ def book_md(units, work=PSALMS):
     units = [_unique_notes(p, n) for n, p in enumerate(units, 1)]
     parts = [f"---\ntitle: {meta['title']}\nsubtitle: Latin and English\n"
              f"author: {meta['author']}\nlang: en\n---\n\n{credit_md(work)}\n"]
+    group = None
     for p in units:
-        parts.append(f"\n# {p['etitle']}\n")
+        shift = 1 if p.get("group") else 0  # a unit under a group heading sits one level lower
+        if p.get("group") != group:
+            group = p.get("group")
+            if group:
+                parts.append(f"\n# {group}\n")
+        parts.append(f"\n{'#' * (1 + shift)} {p['etitle']}\n")
         if p["paired"]:  # stacked Latin-then-English; long blocks may break across pages
             for (k, l), (_, e) in zip(p["lat"], p["eng"]):
                 if k == "page":
                     parts.append(md_block(k, l, True) + "\n")
-                elif k == "heading":
-                    parts.append(md_block(k, e, False) + "\n\n" + md_block(k, l, True) + "\n")
+                elif k.startswith("heading"):
+                    parts.append(md_block(k, e, False, shift) + "\n\n" + md_block(k, l, True) + "\n")
                 else:
                     parts.append(md_block(k, l, True) + "\n\n" + md_block(k, e, False) + "\n")
         else:
@@ -299,10 +438,17 @@ def main():
             (d / f"{u['slug']}.html").write_text(
                 unit_html(u, units[i-1] if i else None,
                           units[i+1] if i + 1 < len(units) else None), encoding="utf-8")
-        links = "".join(
-            f'<li><a href="{(work + "/") if u["depth"] else ""}{u["slug"]}.html">{html.escape(u["label"])}</a></li>'
-            for u in units)
         kind = "psalms" if work == PSALMS else "units"
+        links, group, open_ul = "", object(), False
+        for u in units:  # a new group heading (and list) whenever the unit's group changes
+            if u.get("group") != group:
+                group = u.get("group")
+                links += "</ul>" if open_ul else ""
+                links += (f'<h3 class="grp">{html.escape(group)}</h3>' if group else "") + f'<ul class="idx {kind}">'
+                open_ul = True
+            links += (f'<li><a href="{(work + "/") if u["depth"] else ""}{u["slug"]}.html">'
+                      f'{html.escape(u["label"])}</a></li>')
+        links += "</ul>" if open_ul else ""
         title = html.escape(meta["title"])
         toc += f'<li><a href="#{work}">{title}</a></li>'
         downloads = "".join(
@@ -311,7 +457,7 @@ def main():
             for ext, name in (("pdf", "PDF"), ("epub", "EPUB")))
         sections += (f'<section class="work" id="{work}"><h2>{title}</h2>'
                      f'<p class="dl"><span>Download the whole work:</span> {downloads}</p>'
-                     f'<ul class="idx {kind}">{links}</ul>'
+                     f'{links}'
                      f'<p class="top"><a href="#main">Back to top</a></p></section>')
     if toc:
         toc = f'<nav class="toc" aria-label="Works"><p>Works</p><ul>{toc}</ul></nav>'
