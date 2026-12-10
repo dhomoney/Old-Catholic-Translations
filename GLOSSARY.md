@@ -329,6 +329,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Ecclesiasticum officium | the Ecclesiastical office | | Controversiae, De verbo Dei I, 20 |
 | reprobare (Concilium) | to reprobate | set against approbare "to approve" | Controversiae, De verbo Dei I, 20 |
 | veneratio crucis; preces pro defunctis; vigiliæ; memoria Sanctorum | the veneration of the cross; prayers for the dead; vigils; the memory of the Saints | named in the titles of the Syriac edition; jejunia "fasts" | Controversiae, De verbo Dei II, 4 |
+| librorum sanctorum instaurator | the restorer of the holy books | of Esdras; "non omnia iterum dictando, sed colligendo et ordinando" "not by dictating all things again, but by gathering and ordering" | Controversiae, De verbo Dei II, 1 |
+| liber apocryphus | an apocryphal book | of IV Esdras | Controversiae, De verbo Dei II, 1 |
+| Neophyti | the Neophytes | Jews become Christians; "in odium Neophytorum" "in hatred of the Neophytes" | Controversiae, De verbo Dei II, 3 |
+| Dii alieni | strange Gods | Douay-Rheims | Controversiae, De verbo Dei II, 3 |
+| hæreticus Marcionista; Ebionita | a Marcionist heretic; an Ebionite | of Theodotion and Symmachus | Controversiae, De verbo Dei II, 5 |
+| proselytus Judæorum | a proselyte of the Jews |  | Controversiae, De verbo Dei II, 5 |
+| Presbyter et Martyr | Priest and Martyr | of St. Lucian | Controversiae, De verbo Dei II, 5 |
+| non Vates, sed Interpretes | not Seers, but Interpreters | Jerome, of the Seventy | Controversiae, De verbo Dei II, 6 |
+| Spiritus sanctus dictabat | the Holy Ghost dictated |  | Controversiae, De verbo Dei II, 6 |
+| miraculum; summa consensio in eamdem sententiam | a miracle; the highest agreement in the same sense | of the Seventy | Controversiae, De verbo Dei II, 6 |
 
 ## Terms of exposition
 
@@ -673,6 +683,37 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | De nom. Hebr. | *Of Hebrew Names* | title, in italics; prologus Proverbiorum "the prologue of the Proverbs" | Controversiae, De verbo Dei II, 4 |
 | postremum caput | the last head | of a division of the matter | Controversiae, De verbo Dei II, 4 |
 | mendacii convincere | to convict of a lie | | Controversiae, De verbo Dei II, 4 |
+| De variis editionibus | Of the divers editions | title of Book II | Controversiae, De verbo Dei II, 1 |
+| editio Hebraica | the Hebrew edition | editiones vulgares, see II, 4 | Controversiae, De verbo Dei II, 1 |
+| captivitas Babylonica | the Babylonian captivity |  | Controversiae, De verbo Dei II, 1 |
+| prologus Galeatus | the *Helmeted Prologue* | title, in italics | Controversiae, De verbo Dei II, 1 |
+| exempla (librorum) | copies | of manuscripts; "apud privatos homines" "with private men" | Controversiae, De verbo Dei II, 1 |
+| lingua Chaldæa; voces Chaldaicæ; purum Hebraicum idioma | the Chaldee tongue; Chaldee words; the pure Hebrew idiom |  | Controversiae, De verbo Dei II, 1 |
+| virago; vir; mulier | *virago*; *vir*; *mulier* | kept in Latin, English in brackets (STYLE 4) | Controversiae, De verbo Dei II, 1 |
+| duplex sententia | a twofold opinion | "improbabilis" "improbable" | Controversiae, De verbo Dei II, 1 |
+| editio Chaldaica | the Chaldee edition |  | Controversiae, De verbo Dei II, 3 |
+| paraphrasis Chaldæa; paraphrastice; paraphrasticæ translationes | the Chaldee paraphrase; by way of paraphrase; paraphrastical translations |  | Controversiae, De verbo Dei II, 3 |
+| detorquere ad | to wrest to | of a text turned to another sense | Controversiae, De verbo Dei II, 3 |
+| textus Hebræus; concordat Græcus | the Hebrew text; the Greek agreeth |  | Controversiae, De verbo Dei II, 3 |
+| argumentum firmum ducere | to draw a firm argument |  | Controversiae, De verbo Dei II, 3 |
+| fabula de puteo | the fable of the well | "fingunt Hebræi" "the Hebrews feign" | Controversiae, De verbo Dei II, 3 |
+| editiones Græcæ | the Greek editions | nine numbered; "prima ... nona ac postrema" "the first ... the ninth and last" | Controversiae, De verbo Dei II, 5 |
+| septuaginta Seniores; LXX Seniores | the seventy Elders; the LXX Elders | the numeral kept where the print has it | Controversiae, De verbo Dei II, 5 |
+| Aquila Ponticus; Theodotio; Symmachus; Hesychius | Aquila of Pontus; Theodotion; Symmachus; Hesychius |  | Controversiae, De verbo Dei II, 5 |
+| Ptolomæus Philadelphus | Ptolemy Philadelphus | the print's spelling 'Ptolomæus' not kept | Controversiae, De verbo Dei II, 5 |
+| in doliis | in jars | of the fifth and sixth editions | Controversiae, De verbo Dei II, 5 |
+| Stromata; De mensuris et ponderibus | the *Stromata*; *Of Measures and Weights* | titles, in italics | Controversiae, De verbo Dei II, 5 |
+| emendare; vitia obrepserunt | to amend; faults crept in | of editions | Controversiae, De verbo Dei II, 5 |
+| interpretatio LXX Seniorum; versio LXX; LXX Interpretes | the interpretation of the LXX Elders; the version of the LXX; the LXX Interpreters |  | Controversiae, De verbo Dei II, 6 |
+| cellulæ | the cells | of the story of the seventy cells | Controversiae, De verbo Dei II, 6 |
+| Aristæus | Aristeas |  | Controversiae, De verbo Dei II, 6 |
+| Præparatio Evangelica; Quæstiones Hebraicæ; De optimo genere interpretandi; Dialogus cum Tryphone; Oratio exhortatoria ad Gentes | the *Evangelical Preparation*; the *Hebrew Questions*; *Of the Best Kind of Interpreting*; the *Dialogue with Trypho*; the *Exhortatory Oration to the Gentiles* | titles, in italics | Controversiae, De verbo Dei II, 6 |
+| prologus Apologeticus pro editione vulgata | the *Apologetic Prologue for the Vulgate Edition* | Titelmann | Controversiae, De verbo Dei II, 6 |
+| ad verbum transferre | to translate word for word |  | Controversiae, De verbo Dei II, 6 |
+| rerum et verborum consonantia | consonance of things and words |  | Controversiae, De verbo Dei II, 6 |
+| nodum solvere | to loose the knot |  | Controversiae, De verbo Dei II, 6 |
+| supputatio annorum | the reckoning of the years | of Mathusala | Controversiae, De verbo Dei II, 6 |
+| vitiata; corrupta | vitiated; corrupted | of the version of the LXX | Controversiae, De verbo Dei II, 6 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
