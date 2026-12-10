@@ -339,6 +339,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | non Vates, sed Interpretes | not Seers, but Interpreters | Jerome, of the Seventy | Controversiae, De verbo Dei II, 6 |
 | Spiritus sanctus dictabat | the Holy Ghost dictated |  | Controversiae, De verbo Dei II, 6 |
 | miraculum; summa consensio in eamdem sententiam | a miracle; the highest agreement in the same sense | of the Seventy | Controversiae, De verbo Dei II, 6 |
+| providentia qua Deus Ecclesiæ suæ semper prospicit | the providence by which God always provideth for his Church |  | Controversiae, De verbo Dei II, 2 |
+| versio authentica | the authentic version | of the vulgate edition, delivered by the Church | Controversiae, De verbo Dei II, 2 |
+| quæ ad Fidem et bonos mores pertinent | those things which pertain to Faith and good manners |  | Controversiae, De verbo Dei II, 2 |
+| religio erga sacros libros | religion toward the sacred books | of the Jews; "superstitio" "superstition" | Controversiae, De verbo Dei II, 2 |
+| editio Apostolica | the Apostolic edition | of the Greek new Testament; "summæ auctoritatis" "of the highest authority" | Controversiae, De verbo Dei II, 7 |
+| oratio Dominica | the Lord's Prayer |  | Controversiae, De verbo Dei II, 7 |
+| testimonium Trinitatis | the testimony of the Trinity | I John | Controversiae, De verbo Dei II, 7 |
+| Apostolicus vir | an Apostolic man |  | Controversiae, De verbo Dei II, 7 |
+| emendatio novi Testamenti | the amendment of the new Testament | Jerome's; "Græcæ fidei reddidi" "I have restored to the Greek fidelity" | Controversiae, De verbo Dei II, 8 |
 
 ## Terms of exposition
 
@@ -714,6 +723,37 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | nodum solvere | to loose the knot |  | Controversiae, De verbo Dei II, 6 |
 | supputatio annorum | the reckoning of the years | of Mathusala | Controversiae, De verbo Dei II, 6 |
 | vitiata; corrupta | vitiated; corrupted | of the version of the LXX | Controversiae, De verbo Dei II, 6 |
+| purissimus fons; fons Hebraicus | the most pure fountain; the Hebrew fountain |  | Controversiae, De verbo Dei II, 2 |
+| integra an corrupta et vitiata | entire, or corrupted and vitiated | of an edition | Controversiae, De verbo Dei II, 2 |
+| depravare; falsare; depravatio | to deprave; to falsify; depravation |  | Controversiae, De verbo Dei II, 2 |
+| correctio Scribarum; Tikun Sophrim | the correction of the Scribes; Tikun Sophrim | the Hebrew name left as printed | Controversiae, De verbo Dei II, 2 |
+| magna synagoga | the great synagogue | the Council held after the captivity | Controversiae, De verbo Dei II, 2 |
+| Massoreth; Thalmud; Rabbini | the Massoreth; the Talmud; the Rabbins |  | Controversiae, De verbo Dei II, 2 |
+| puncta; notatio punctorum | the points; the marking of the points | row II, 4 | Controversiae, De verbo Dei II, 2 |
+| Librarii; Scribæ; typographi | the Scribes; the Scribes; the printers | copyists | Controversiae, De verbo Dei II, 2 |
+| variæ lectiones | various readings |  | Controversiae, De verbo Dei II, 2 |
+| Biblia Lovaniensia; codex Anglicanus | the Louvain Bible; the English copy |  | Controversiae, De verbo Dei II, 2 |
+| versiculi addititii | verses added | "manifeste addititios" "manifestly added" | Controversiae, De verbo Dei II, 2 |
+| Antidotum Concilii Tridentini; Examen ejusdem Concilii | the *Antidote to the Council of Trent*; the *Examination* of the same Council | Calvin; Chemnitz | Controversiae, De verbo Dei II, 2 |
+| objiciunt; Respondeo; instant | they object; I answer; they press on |  | Controversiae, De verbo Dei II, 2 |
+| lectiones collatæ (vocabitur / vocabit etc.) | kept in Latin, in italics, with the English in round brackets | STYLE 4 | Controversiae, De verbo Dei II, 2 |
+| editio Græca Testamenti novi | the Greek edition of the new Testament |  | Controversiae, De verbo Dei II, 7 |
+| auctoritas et integritas | authority and integrity | of an edition | Controversiae, De verbo Dei II, 7 |
+| fontes purissimi | most pure fountains | row II, 2 | Controversiae, De verbo Dei II, 7 |
+| codices Græci | the Greek copies |  | Controversiae, De verbo Dei II, 7 |
+| corruptelæ; depravatio; vitio scriptorum | corruptions; depravation; by the fault of the scribes |  | Controversiae, De verbo Dei II, 7 |
+| Latina ad Græca corrigere | to correct the Latin by the Greek |  | Controversiae, De verbo Dei II, 7 |
+| historia adulteræ | the history of the adulteress | *John* viii | Controversiae, De verbo Dei II, 7 |
+| Flagellum Judæorum; Pontificale Damasi | the *Scourge of the Jews*; the *Pontifical* of Damasus | titles, in italics | Controversiae, De verbo Dei II, 7 |
+| promptuaria | storehouses | of the Jews | Controversiae, De verbo Dei II, 7 |
+| non esse de textu | not of the text | of words added | Controversiae, De verbo Dei II, 7 |
+| editiones Latinæ | the Latin editions |  | Controversiae, De verbo Dei II, 8 |
+| vetus et vulgata editio | the old and vulgate edition | "quæ nunc Vulgata dicitur" "which is now called the Vulgate" | Controversiae, De verbo Dei II, 8 |
+| Itala interpretatio | the Italic interpretation | Augustine; "verborum tenacior cum perspicacitate sententiæ" "keepeth closer to the words, with clearness of sense" | Controversiae, De verbo Dei II, 8 |
+| exemplaria; codices | exemplars; copies | where the two stand together (Jerome on Josue) | Controversiae, De verbo Dei II, 8 |
+| De doctrina Christiana; Moralia; Contra Rufinum | *Of Christian Doctrine*; the *Morals*; *Against Rufinus* | titles, in italics | Controversiae, De verbo Dei II, 8 |
+| Latinos facere | to make Latin | of books translated | Controversiae, De verbo Dei II, 8 |
+| recentiores | the later men | of translators | Controversiae, De verbo Dei II, 8 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
