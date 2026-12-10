@@ -40,12 +40,12 @@ Lastly it is certain that in very many Greek copies many parts of the true Scrip
 
 (1) *John* iv, 24. — (2) I *Cor.* xv, 47. — (3) I *Cor.* vii, 33. — (4) *Rom.* xii, 11.
 
-[^1]: Translator's note: so the print; the sentence is broken. Its second part, "written by Paul himself in Greek, or at least translated by some Apostolic man out of the Hebrew speech into the Greek," belongeth to the epistle to the Hebrews, the third of the books excepted above; the words that named that epistle appear to have fallen out after "in Latin."
+[^1]: Translator's note: so the print; the sentence is broken. Its second part, "written by Paul himself in Greek, or at least translated by some Apostolic man out of the Hebrew speech into the Greek," belongs to the epistle to the Hebrews, the third of the books excepted above; the words that named that epistle appear to have fallen out after "in Latin."
 
 [^2]: Translator's note: the print has *terreaus* for *terrenus,* and no stops within the verse.
 
 [^3]: Translator's note: the Greek here and below is given as it is printed: ανθρωπος without breathing or accent, μεμέρισθαι for μεμέρισται, and Κυριῳ and κυριῳ without accent.
 
-[^4]: Translator's note: the print has *tam* for *tum,* which answereth to the *tum* before "from Jerome."
+[^4]: Translator's note: the print has *tam* for *tum,* which answers to the *tum* before "from Jerome."
 
-[^5]: Translator's note: the print has *contineant,* which giveth no fit sense here; it is translated as *continuent.*
+[^5]: Translator's note: the print has *contineant,* which gives no fit sense here; it is translated as *continuent.*
