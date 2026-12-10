@@ -357,6 +357,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sedes Petri | the see of Peter |  | Controversiae, De verbo Dei II, 10 |
 | dogmata Pontificia | the Pontifical dogmas | Chemnitz's phrase; "Pontificii" "Papists" in the title of Heshusius | Controversiae, De verbo Dei II, 10 |
 | index librorum prohibitorum | the index of prohibited books | of Paul IV | Controversiae, De verbo Dei II, 10 |
+| fontes; rivi versionum | the fountains; the streams of the versions | "fontes turbidi" "the fountains flow troubled"; row II, 2 | Controversiae, De verbo Dei II, 11 |
+| recurrere ad fontes | to have recourse to the fountains | "revocare ad fontes" "to call back to the fountains" | Controversiae, De verbo Dei II, 11 |
+| canonizare (auctores) | to canonize (authors) | "approbare versionem" "to approve the version" | Controversiae, De verbo Dei II, 11 |
+| errores Librariorum; errores interpretum | errors of the Scribes; errors of the interpreters | "vitio Librariorum" "by the fault of the Scribes" | Controversiae, De verbo Dei II, 11 |
+| fides et mores | Faith and manners |  | Controversiae, De verbo Dei II, 11 |
+| jus Pontificium | the Pontifical law | dist. 9, can. *Ut veterum* | Controversiae, De verbo Dei II, 11 |
 
 ## Terms of exposition
 
@@ -787,6 +793,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | editio Tigurina; decretum Lipsiense; Concilium Ariminense | the Zurich edition; a decree of Leipsic; the Council of Rimini |  | Controversiae, De verbo Dei II, 10 |
 | De sexcentis erroribus Pontificiorum; Etymologiæ; De officiis divinis; De institutione Clericorum | *Of the Six Hundred Errors of the Papists*; the *Etymologies*; *Of the Divine Offices*; *Of the Instruction of Clerics* | titles, in italics | Controversiae, De verbo Dei II, 10 |
 | figmenta | figments |  | Controversiae, De verbo Dei II, 10 |
+| peculiare lumen Spiritus sancti | a peculiar light of the Holy Ghost |  | Controversiae, De verbo Dei II, 11 |
+| labi | to slip | of interpreters | Controversiae, De verbo Dei II, 11 |
+| hæreditas Patrum; patrimonium | the inheritance of the Fathers; the patrimony | Jerome to Damasus | Controversiae, De verbo Dei II, 11 |
+| emendatio; emendare | amendment; to amend | of the Latin copies; "corrigere" "to correct" | Controversiae, De verbo Dei II, 11 |
+| vera lectio vulgata | the true vulgate reading |  | Controversiae, De verbo Dei II, 11 |
+| vis et proprietas vocabulorum | the force and propriety of the words |  | Controversiae, De verbo Dei II, 11 |
+| Hebraismus; phrasis Hebraica | a Hebraism; the Hebrew phrase |  | Controversiae, De verbo Dei II, 11 |
+| Biblia Lovaniensia | the Louvain Bible |  | Controversiae, De verbo Dei II, 11 |
+| fossa | a trench | "Διώρυξ"; "fluvii Diorix" "a channel of a river" | Controversiae, De verbo Dei II, 11 |
+| Contra Helvidium; Quæstiones Hebraicæ; Moralia | *Against Helvidius*; the *Hebrew Questions*; the *Morals* | titles, in italics | Controversiae, De verbo Dei II, 11 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
