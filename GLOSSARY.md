@@ -328,6 +328,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | de sanguine et suffocato non comedendo | of not eating blood and that which is strangled | Acts xv | Controversiae, De verbo Dei I, 20 |
 | Ecclesiasticum officium | the Ecclesiastical office | | Controversiae, De verbo Dei I, 20 |
 | reprobare (Concilium) | to reprobate | set against approbare "to approve" | Controversiae, De verbo Dei I, 20 |
+| veneratio crucis; preces pro defunctis; vigiliæ; memoria Sanctorum | the veneration of the cross; prayers for the dead; vigils; the memory of the Saints | named in the titles of the Syriac edition; jejunia "fasts" | Controversiae, De verbo Dei II, 4 |
 
 ## Terms of exposition
 
@@ -664,6 +665,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tempori inservire | to serve the time | of laws now abrogated | Controversiae, De verbo Dei I, 20 |
 | VI Synodus; Concilium Romanum LXX Episcoporum | the VI Synod; the Roman Council of LXX Bishops | | Controversiae, De verbo Dei I, 20 |
 | de institut. fil.; decretum de libris Ecclesiasticis; quæst. in Genes.; de oratione; De Decret. Nicænæ Synodi; De Scriptorib. Ecclesiast.; de bono mortis; Chronologia; opus imperfectum; cont. Nicetam; de sex ætat. | *Of the Education of a Daughter*; the decree *Of Ecclesiastical Books*; the *Questions on Genesis*; *Of Prayer*; *Of the Decrees of the Nicene Synod*; *Of Ecclesiastical Writers*; *Of the Good of Death*; the *Chronology*; the *Unfinished Work*; *Against Nicetas*; *Of the Six Ages* | titles, in italics; Genebrard, Humbert, Zephyrinus, Sergius, Rupert, Horatianus, Pompeius | Controversiae, De verbo Dei I, 20 |
+| editio Syriaca; lingua Syriaca | the Syriac edition; the Syriac tongue | lingua Hierosolymitana "the tongue of Jerusalem"; Babylonica "the Babylonian" | Controversiae, De verbo Dei II, 4 |
+| lingua vulgaris ac materna | the vulgar and mother tongue | row II, 1 (editiones vulgares) | Controversiae, De verbo Dei II, 4 |
+| characteres; conjugationes verborum; affixa; punctorum notatio; sonus vocalium; idiotismi; propriæ dictiones | the characters; the conjugations of the verbs; the affixes; the marking of the points; the sound of the vowels; the idioms; words proper to each | of the Syriac and the Chaldee | Controversiae, De verbo Dei II, 4 |
+| a primo auctore scriptus | written by its first author | | Controversiae, De verbo Dei II, 4 |
+| regia Biblia | the royal Bible | Guido Fabritius "Guy Fabricius"; Albertus Widmestadius "Albert Widmanstadt" | Controversiae, De verbo Dei II, 4 |
+| De nom. Hebr. | *Of Hebrew Names* | title, in italics; prologus Proverbiorum "the prologue of the Proverbs" | Controversiae, De verbo Dei II, 4 |
+| postremum caput | the last head | of a division of the matter | Controversiae, De verbo Dei II, 4 |
+| mendacii convincere | to convict of a lie | | Controversiae, De verbo Dei II, 4 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
