@@ -350,6 +350,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | emendatio novi Testamenti | the amendment of the new Testament | Jerome's; "Græcæ fidei reddidi" "I have restored to the Greek fidelity" | Controversiae, De verbo Dei II, 8 |
 | judicio posteritatis, vel potius ipsius Ecclesiæ | by the judgment of posterity, or rather of the Church herself | of readings kept in the vulgate edition | Controversiae, De verbo Dei II, 9 |
 | libri apocryphi | apocryphal books | Jerome's judgment of Wisdom, Ecclesiasticus, Machabees | Controversiae, De verbo Dei II, 9 |
+| editio authentica; pro authentica habenda | the authentic edition; to be held for authentic | the Council of Trent, sess. IV; row II, 2 | Controversiae, De verbo Dei II, 10 |
+| columna et firmamentum veritatis | the pillar and ground of the truth | I *Tim.* iii, 15, Douay-Rheims | Controversiae, De verbo Dei II, 10 |
+| substantialia Sacramentorum | the substantials of the Sacraments | "modum et ordinem statuere" "to appoint the manner and order" | Controversiae, De verbo Dei II, 10 |
+| dispensare in; dispensare Sacramenta | to dispense in; to dispense the Sacraments | *dispensator* kept in Latin where the word is discussed (STYLE 4) | Controversiae, De verbo Dei II, 10 |
+| sedes Petri | the see of Peter |  | Controversiae, De verbo Dei II, 10 |
+| dogmata Pontificia | the Pontifical dogmas | Chemnitz's phrase; "Pontificii" "Papists" in the title of Heshusius | Controversiae, De verbo Dei II, 10 |
+| index librorum prohibitorum | the index of prohibited books | of Paul IV | Controversiae, De verbo Dei II, 10 |
 
 ## Terms of exposition
 
@@ -770,6 +777,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | mixta ex vetere et nova | mixed of the old and the new | of the vulgate edition | Controversiae, De verbo Dei II, 9 |
 | De die Passionis Domini; Bibliotheca Sancta; De exhortatione martyrii | *Of the Day of the Lord's Passion*; the *Holy Library*; *Of the Exhortation to Martyrdom* | titles, in italics | Controversiae, De verbo Dei II, 9 |
 | Paulus Foro Sempronii Episcopus; Augustinus Eugubinus; Joannes Picus Mirandulanus | Paul, Bishop of Fossombrone; Augustine of Gubbio; John Picus of Mirandula |  | Controversiae, De verbo Dei II, 9 |
+| Lutherani; Zwingliani; Anabaptistæ; Calvinistæ | the Lutherans; the Zwinglians; the Anabaptists; the Calvinists |  | Controversiae, De verbo Dei II, 10 |
+| Concionatores | Preachers |  | Controversiae, De verbo Dei II, 10 |
+| Veteres | the Ancients |  | Controversiae, De verbo Dei II, 10 |
+| eloquium Latinum | the Latin speech | "transfudit" "poured over" | Controversiae, De verbo Dei II, 10 |
+| mendacium | a lie | "crassissimum" "most gross" | Controversiae, De verbo Dei II, 10 |
+| vetus Interpres | the old Interpreter | of the vulgate edition | Controversiae, De verbo Dei II, 10 |
+| germana interpretatio | the genuine interpretation |  | Controversiae, De verbo Dei II, 10 |
+| editio Tigurina; decretum Lipsiense; Concilium Ariminense | the Zurich edition; a decree of Leipsic; the Council of Rimini |  | Controversiae, De verbo Dei II, 10 |
+| De sexcentis erroribus Pontificiorum; Etymologiæ; De officiis divinis; De institutione Clericorum | *Of the Six Hundred Errors of the Papists*; the *Etymologies*; *Of the Divine Offices*; *Of the Instruction of Clerics* | titles, in italics | Controversiae, De verbo Dei II, 10 |
+| figmenta | figments |  | Controversiae, De verbo Dei II, 10 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
