@@ -347,6 +347,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | oratio Dominica | the Lord's Prayer |  | Controversiae, De verbo Dei II, 7 |
 | testimonium Trinitatis | the testimony of the Trinity | I John | Controversiae, De verbo Dei II, 7 |
 | Apostolicus vir | an Apostolic man |  | Controversiae, De verbo Dei II, 7 |
+| emendatio novi Testamenti | the amendment of the new Testament | Jerome's; "Græcæ fidei reddidi" "I have restored to the Greek fidelity" | Controversiae, De verbo Dei II, 8 |
 
 ## Terms of exposition
 
@@ -746,6 +747,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Flagellum Judæorum; Pontificale Damasi | the *Scourge of the Jews*; the *Pontifical* of Damasus | titles, in italics | Controversiae, De verbo Dei II, 7 |
 | promptuaria | storehouses | of the Jews | Controversiae, De verbo Dei II, 7 |
 | non esse de textu | not of the text | of words added | Controversiae, De verbo Dei II, 7 |
+| editiones Latinæ | the Latin editions |  | Controversiae, De verbo Dei II, 8 |
+| vetus et vulgata editio | the old and vulgate edition | "quæ nunc Vulgata dicitur" "which is now called the Vulgate" | Controversiae, De verbo Dei II, 8 |
+| Itala interpretatio | the Italic interpretation | Augustine; "verborum tenacior cum perspicacitate sententiæ" "keepeth closer to the words, with clearness of sense" | Controversiae, De verbo Dei II, 8 |
+| exemplaria; codices | exemplars; copies | where the two stand together (Jerome on Josue) | Controversiae, De verbo Dei II, 8 |
+| De doctrina Christiana; Moralia; Contra Rufinum | *Of Christian Doctrine*; the *Morals*; *Against Rufinus* | titles, in italics | Controversiae, De verbo Dei II, 8 |
+| Latinos facere | to make Latin | of books translated | Controversiae, De verbo Dei II, 8 |
+| recentiores | the later men | of translators | Controversiae, De verbo Dei II, 8 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
