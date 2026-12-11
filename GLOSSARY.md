@@ -404,6 +404,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Novatores | the Innovators | of this time | Controversiae, De verbo Dei II, 15 |
 | sacra mysteria; secreta | the sacred mysteries; secret |  | Controversiae, De verbo Dei II, 15 |
 | obsessus (a dæmone) | possessed (by a devil) |  | Controversiae, De verbo Dei II, 15 |
+| exhortatio spiritualis; collatio | spiritual exhortation; conference | "collationes Patrum apud Cassianum" "the conferences of the Fathers in Cassian" | Controversiae, De verbo Dei II, 16 |
+| donum linguarum; dona gratis data | the gift of tongues; gifts freely given | I *Cor.* xiv | Controversiae, De verbo Dei II, 16 |
+| cantica spiritualia | spiritual canticles | Douay-Rheims, *Ephes.* v, 19 | Controversiae, De verbo Dei II, 16 |
+| idiota | the unlearned | Douay-Rheims, I *Cor.* xiv, 16; *idiota* kept in Latin where the word is weighed (STYLE 4) | Controversiae, De verbo Dei II, 16 |
+| spiritus; mens; affectus; intellectus | spirit; understanding; affection; intellect | I *Cor.* xiv, 14: "mens sine fructu" "the understanding is without fruit" | Controversiae, De verbo Dei II, 16 |
+| cultus Dei; cultus Deo debitus | the worship of God; the worship due to God | the chief end of the divine offices | Controversiae, De verbo Dei II, 16 |
+| sacrificium laudis | the sacrifice of praise | Douay-Rheims, *Ps.* xlix, 14 | Controversiae, De verbo Dei II, 16 |
+| sacra; sacra facere; sacra celebrare | the sacred rites; to perform, to celebrate the sacred rites |  | Controversiae, De verbo Dei II, 16 |
+| Antistes; Clerici; laicus | the Prelate; the Clerics; the layman | Justin: "concio ab Antistite" | Controversiae, De verbo Dei II, 16 |
+| Agape | the Agape | "publica cœna" "the public supper" | Controversiae, De verbo Dei II, 16 |
+| verificationes (figurarum) | the verifications | Augustine, of the figures and ceremonies of the Jews | Controversiae, De verbo Dei II, 16 |
+| actus religiosus (jurare) | a religious act | to swear in a just and necessary matter | Controversiae, De verbo Dei II, 16 |
+| Apostolica Sedes; summus Pontifex; Pontifex Maximus | the Apostolic See; the supreme Pontiff; the Supreme Pontiff | "temporale dominium" "temporal dominion" | Controversiae, De verbo Dei II, 16 |
 
 ## Terms of exposition
 
@@ -890,6 +903,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Anthropomorphitæ; Thaboritæ; Orebitæ; David Georgius; Batavi; Basileenses | the Anthropomorphites; the Taborites; the Orebites; David George; the Hollanders; the men of Basle |  | Controversiae, De verbo Dei II, 15 |
 | Hosius Cardinalis Varmiensis; Jacobus Ledesma; Adrianus Finus; Petrus Antonius Beuter; Thomas Waldensis; Albinus Alcuinus; Amalarius Trevirensis; Rabanus Episcopus Moguntinus; Rupertus Tuitiensis; Radevicus; Jo. Cochlæus | Hosius, Cardinal of Warmia; James Ledesma; Adrian Finus; Peter Antony Beuter; Thomas Waldensis; Albinus Alcuin; Amalarius of Treves; Raban, Bishop of Mentz; Rupert of Deutz; Radevicus; John Cochlæus | names; 'Beurter' in the print | Controversiae, De verbo Dei II, 15 |
 | Confessio Wittembergensis, cap. de horis Canonicis; Dialogus de sacro vernacule legendo; Flagellum contra Judæos; quæstiones Evangeliorum; De jejunio Pentecostes; De verbis Domini; De officiis Ecclesiasticis; de sacramentalibus; De rebus gestis Friderici; pro Archia Poeta; De Synodis; Ars Poetica; De Spiritu sancto; Dialogi; De studio Scripturarum; De vita et actis Lutheri | the *Wittenberg Confession,* chapter *Of the Canonical Hours*; the Dialogue *Of Reading the Sacred Text in the Vulgar Tongue*; the *Scourge against the Jews*; the *Questions on the Gospels*; *Of the Fast of Pentecost*; *Of the Words of the Lord*; *Of the Ecclesiastical Offices*; *Of Sacramentals*; *Of the Deeds of Frederick*; *for Archias the Poet*; *Of Synods*; the *Art of Poetry*; *Of the Holy Ghost*; the *Dialogues*; *Of the Study of the Scriptures*; *Of the Life and Acts of Luther* | titles, in italics | Controversiae, De verbo Dei II, 15 |
+| lingua vernacula | the mother tongue | as "materna" (II, 15) | Controversiae, De verbo Dei II, 16 |
+| lingua erudita; popularis | the learned tongue; the popular |  | Controversiae, De verbo Dei II, 16 |
+| peregrina lingua; extranea | a strange tongue; strange |  | Controversiae, De verbo Dei II, 16 |
+| negare consequentiam; propositio; assumptio | to deny the consequence; the proposition; the assumption | of an argument | Controversiae, De verbo Dei II, 16 |
+| hyperbolica locutio; amplificationes | a hyperbolical way of speaking; amplifications | of Chrysostom | Controversiae, De verbo Dei II, 16 |
+| præcantationes; carmen | enchantments; song | Origen | Controversiae, De verbo Dei II, 16 |
+| nodum expedire | to loose the knot |  | Controversiae, De verbo Dei II, 16 |
+| Moravi; Rutheni; Maronitæ | the Moravians; the Ruthenians; the Maronites |  | Controversiae, De verbo Dei II, 16 |
+| Brentius; Sixtus (Senensis); Primasius; Petrus Lombardus; Hierotheus; Æneas Sylvius | Brentius; Sixtus; Primasius; Peter Lombard; Hierotheus; Æneas Sylvius | names | Controversiae, De verbo Dei II, 16 |
+| Apologia II; De hæreticis rebaptizandis; De Baptismo contra Donatistas; quæstiones breviter explicatæ; Bibliotheca sancta; De oratione Dominica; Apologeticus; de Lazaro; De nominibus Hebraicis; De origine Bohemorum; cap. Quoniam in plerisque, tit. de officio judicis ordinarii | the II *Apology*; *Of Rebaptizing Heretics*; *Of Baptism against the Donatists*; the *Questions Briefly Explained*; the *Bibliotheca Sancta*; *Of the Lord's Prayer*; the *Apologetic*; *on Lazarus*; *Of Hebrew Names*; *Of the Origin of the Bohemians*; chap. *Quoniam in plerisque,* title *De officio judicis ordinarii* | titles, in italics | Controversiae, De verbo Dei II, 16 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
