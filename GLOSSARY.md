@@ -372,6 +372,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | merita bonorum operum; nomen meriti | the merits of good works; the name of merit |  | Controversiae, De verbo Dei II, 12 |
 | dispensare in lege divina | to dispense in the divine law | "dispensari" "to be dispensed in"; row II, 10 | Controversiae, De verbo Dei II, 12 |
 | hæres; hæreditates | an heir; the inheritances | of the daughters, *Num.* xxxvi | Controversiae, De verbo Dei II, 12 |
+| Fides et doctrina (Filii) | the Faith and doctrine (of the Son) | "eruditio" "instruction" | Controversiae, De verbo Dei II, 13 |
+| imago cœlestis | the heavenly image | set against "vitium proprium" "their own fault" | Controversiae, De verbo Dei II, 13 |
+| pruritus ac ardor libidinis | the itching and burning of lust | "illusiones" "illusions", Ps. xxxvii, 8 | Controversiae, De verbo Dei II, 13 |
+| hæretici et schismatici | heretics and schismatics | "vel ipsi exeunt, vel ejiciuntur" "either go out themselves, or are cast out" | Controversiae, De verbo Dei II, 13 |
+| cœlestis contemplatio; actio | heavenly contemplation; action |  | Controversiae, De verbo Dei II, 13 |
+| prædicatores Evangelii; Pastores Ecclesiæ | the preachers of the Gospel; the Pastors of the Church |  | Controversiae, De verbo Dei II, 13 |
+| Ecclesiasticus usus | Ecclesiastical use | of the Psalter | Controversiae, De verbo Dei II, 13 |
+| sacrificulus lusciosus | a blear-eyed mass-priest | Calvin's taunt | Controversiae, De verbo Dei II, 13 |
 
 ## Terms of exposition
 
@@ -825,6 +833,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | cum interrogatione; negative | with an interrogation; negatively |  | Controversiae, De verbo Dei II, 12 |
 | Abulensis; Canus; Liranus; Strabus; Osiander; Cornelius Jansenius | Abulensis; Cano; Lyra; Strabo; Osiander; Cornelius Jansenius | names | Controversiae, De verbo Dei II, 12 |
 | De Genesi contra Manichæos; De Genesi ad litteram; De fuga seculi; super Missus est; Demonstratio Evangelica; De Sacramentis; De locis; Annot. ad Harmon. Evang. | *Of Genesis against the Manichees*; *Of Genesis according to the Letter*; *Of Flight from the World*; on *Missus est*; the *Evangelical Demonstration*; *Of the Sacraments*; *Of the Places*; the *Annotations* on the *Harmony of the Gospels* | titles, in italics | Controversiae, De verbo Dei II, 12 |
+| male reddita; depravatum vitio interpretis | ill rendered; depraved by the fault of the interpreter |  | Controversiae, De verbo Dei II, 13 |
+| litterarum similitudo | likeness of the letters |  | Controversiae, De verbo Dei II, 13 |
+| participium passivum; nomen verbale | the passive participle; a verbal noun |  | Controversiae, De verbo Dei II, 13 |
+| effectum pro causa ponere | to put the effect for the cause |  | Controversiae, De verbo Dei II, 13 |
+| translato vocabulo | the word being transferred |  | Controversiae, De verbo Dei II, 13 |
+| dualis numerus; dativus casus | the dual number; the dative case |  | Controversiae, De verbo Dei II, 13 |
+| Hebraica veritas | the Hebrew verity |  | Controversiae, De verbo Dei II, 13 |
+| libido contradicendi | the lust of contradicting |  | Controversiae, De verbo Dei II, 13 |
+| ænigmata; Œdipus | riddles; Œdipus | "involvisse" "wrapped up" | Controversiae, De verbo Dei II, 13 |
+| varietas | variety | of readings | Controversiae, De verbo Dei II, 13 |
+| prophetalis spiritus | a prophetical spirit | Pellican of the interpreter of the Psalter | Controversiae, De verbo Dei II, 13 |
+| Gulielmus Lindanus; Campensis; R. David; Cajetanus; Titelmanus; Conradus Bellicanus | William Lindanus; Campensis; R. David; Cajetan; Titelmann; Conrad Pellican | names; 'Bellicani' in the print | Controversiae, De verbo Dei II, 13 |
+| De optimo genere interpretandi; contra Ruffinum; Psalterium ad Sophronium; quæst. in Genes. | *Of the Best Kind of Interpreting*; *Against Rufinus*; the Psalter to Sophronius; the *Questions on Genesis* | titles, in italics | Controversiae, De verbo Dei II, 13 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
