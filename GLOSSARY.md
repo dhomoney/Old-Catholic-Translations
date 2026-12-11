@@ -363,6 +363,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | errores Librariorum; errores interpretum | errors of the Scribes; errors of the interpreters | "vitio Librariorum" "by the fault of the Scribes" | Controversiae, De verbo Dei II, 11 |
 | fides et mores | Faith and manners |  | Controversiae, De verbo Dei II, 11 |
 | jus Pontificium | the Pontifical law | dist. 9, can. *Ut veterum* | Controversiae, De verbo Dei II, 11 |
+| intercessio et patrocinium Mariæ | the intercession and patronage of Mary |  | Controversiae, De verbo Dei II, 12 |
+| peccatum originale | original sin | "ad extenuandum" "to extenuate" | Controversiae, De verbo Dei II, 12 |
+| sacrificium Missæ; sub specie panis et vini | the sacrifice of the Mass; under the species of bread and wine | "gessisse figuram" "bore the figure" | Controversiae, De verbo Dei II, 12 |
+| invocatio Sanctorum | the invocation of the Saints |  | Controversiae, De verbo Dei II, 12 |
+| dubitatio Fidei de remissione peccatorum; incertitudo remissionis | the doubting of Faith concerning the remission of sins; the uncertainty of the remission | "securus de venia" "secure of pardon" | Controversiae, De verbo Dei II, 12 |
+| propitiatio; propitiatus peccati | propitiation; the propitiation of sin | *Ecclus.* v, 5 "sin forgiven", Douay-Rheims | Controversiae, De verbo Dei II, 12 |
+| merita bonorum operum; nomen meriti | the merits of good works; the name of merit |  | Controversiae, De verbo Dei II, 12 |
+| dispensare in lege divina | to dispense in the divine law | "dispensari" "to be dispensed in"; row II, 10 | Controversiae, De verbo Dei II, 12 |
+| hæres; hæreditates | an heir; the inheritances | of the daughters, *Num.* xxxvi | Controversiae, De verbo Dei II, 12 |
 
 ## Terms of exposition
 
@@ -803,6 +812,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Biblia Lovaniensia | the Louvain Bible |  | Controversiae, De verbo Dei II, 11 |
 | fossa | a trench | "Διώρυξ"; "fluvii Diorix" "a channel of a river" | Controversiae, De verbo Dei II, 11 |
 | Contra Helvidium; Quæstiones Hebraicæ; Moralia | *Against Helvidius*; the *Hebrew Questions*; the *Morals* | titles, in italics | Controversiae, De verbo Dei II, 11 |
+| loca depravata; depravatio | places corrupted, depraved; a depravation | "corruptum" "corrupted", "mutilatum" "mutilated" | Controversiae, De verbo Dei II, 12 |
+| conjunctio rationalis; particula rationalis | the causal conjunction; the causal particle | as Ps 88 | Controversiae, De verbo Dei II, 12 |
+| verbum offerendi | the word of offering | *obtulit* against *protulit* | Controversiae, De verbo Dei II, 12 |
+| figmentum cordis | the figment of the heart | "fingitur et formatur" "is feigned and formed" | Controversiae, De verbo Dei II, 12 |
+| hyperbole Scripturæ | a hyperbole of Scripture |  | Controversiae, De verbo Dei II, 12 |
+| remotis punctis | the points being removed | of the Hebrew | Controversiae, De verbo Dei II, 12 |
+| genus masculinum, femininum, neutrum | the masculine, feminine, neuter gender |  | Controversiae, De verbo Dei II, 12 |
+| variæ lectiones | various readings |  | Controversiae, De verbo Dei II, 12 |
+| ad verbum | word for word |  | Controversiae, De verbo Dei II, 12 |
+| verbum expressum | an express word |  | Controversiae, De verbo Dei II, 12 |
+| cum interrogatione; negative | with an interrogation; negatively |  | Controversiae, De verbo Dei II, 12 |
+| Abulensis; Canus; Liranus; Strabus; Osiander; Cornelius Jansenius | Abulensis; Cano; Lyra; Strabo; Osiander; Cornelius Jansenius | names | Controversiae, De verbo Dei II, 12 |
+| De Genesi contra Manichæos; De Genesi ad litteram; De fuga seculi; super Missus est; Demonstratio Evangelica; De Sacramentis; De locis; Annot. ad Harmon. Evang. | *Of Genesis against the Manichees*; *Of Genesis according to the Letter*; *Of Flight from the World*; on *Missus est*; the *Evangelical Demonstration*; *Of the Sacraments*; *Of the Places*; the *Annotations* on the *Harmony of the Gospels* | titles, in italics | Controversiae, De verbo Dei II, 12 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
