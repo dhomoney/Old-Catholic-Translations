@@ -1,0 +1,13 @@
+# Latin scan proof: Controversiae 041
+
+Latin commit: `909bfd9`, branch `agent/worker-scribe-ctv-040`.
+
+Result: CHANGES — remove one later editorial note. No definite transcription correction found in the author’s text.
+
+Independently compared the whole chapter word by word against all seven displayed PDF pages 182–188 / printed 159–165: Chapter XVI heading after the end of Chapter XV through “hactenus.” at the end of Liber II. Checked both columns, all ten printed footnotes, page boundaries and the divided ex-/plicationem and Thea-/tris joins. No omitted line or definite letter correction found. Greek and Hebrew were also checked in enlarged 600 dpi crops; their doubtful marks remain expressly uncertain, as disclosed in the source header, rather than certified as correct Greek or deciphered Hebrew.
+
+1. **Scope correction, p. 164, note (1).** The note beginning `Hac de questione consulantur opera J. B. Malou, episcopi Brugensis` and ending `Rev. D. A. C. Peltier` recommends later books, including Perrone’s *Le Protestantisme et la règle de foi* in Peltier’s French translation. It is later editorial apparatus, not Bellarmine’s own note. [The digitised Perrone volume is dated 1854](https://play.google.com/store/books/details/Giovanni_Perrone_Le_protestantisme_et_la_r%C3%A8gle_de?id=ucAHAAAAQAAJ). The standing decisions on scope and editor’s notes require omission of later apparatus unless expressly named as a reading key; this note is not a named exception. Remove this note and its call after `lingua vulgari` in the left column. Retain printed note (2), `Psal. XXI, 1.`, with its original number. Update the header’s description and counts to distinguish the omitted editorial note: nine retained author’s reference notes. No decision from god is needed under the standing rule.
+
+Printed anomalies confirmed, not transcription corrections: ψαλα; the doubtful accent/breathing forms of the other Greek strings; Rom. XV with footnote I. Cor. XV, 4.; Isai. LXII with footnote Isai. XLII, 6.; Ptolomæo; the damaged Hebrew consonants as represented; Hil, hil, lemana sebactani; lingue. The etc. on p. 161 has broken sorts and the final Ac on p. 165 has a closed, blotted c; the disclosed sense-based readings are acceptable under the standing wrong-sort rule. The malformed words questione and Perroe belong to the editorial note being removed.
+
+Proof images: `/tmp/jo-c041-182.png` through `/tmp/jo-c041-188.png`; enlarged crops `/tmp/jo-c041-crop-{182,183,187,188}-*.png` and `/tmp/jo-c041-etc.png`. Source: `source-material/bellermine-de-controversiis-fidei-1.pdf`. This is a Latin proof record, not an English verdict.
