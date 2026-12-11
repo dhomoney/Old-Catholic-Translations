@@ -391,6 +391,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | cognitio theoretica; practica | theoretical knowledge; practical |  | Controversiae, De verbo Dei II, 14 |
 | simplex consensus; imperium; incitatio ad malum | simple consent; command; incitement to evil |  | Controversiae, De verbo Dei II, 14 |
 | Philosophi ethnici; falsa numina | the heathen Philosophers; false deities |  | Controversiae, De verbo Dei II, 14 |
+| lingua vulgaris; lingua materna; lingua propria | the vulgar tongue; the mother tongue; the proper tongue | "vernacula" "mother tongue" (II, 16) | Controversiae, De verbo Dei II, 15 |
+| editiones vulgares; vulgares translationes | the vulgar editions; vulgar translations | in the tongues of the people; not the vulgate Latin edition | Controversiae, De verbo Dei II, 15 |
+| divina officia; sacra officia; officia Ecclesiastica | the divine offices; the sacred offices; the Ecclesiastical offices |  | Controversiae, De verbo Dei II, 15 |
+| publicus et communis usus Scripturarum | the public and common use of the Scriptures |  | Controversiae, De verbo Dei II, 15 |
+| facultas ab ordinario | faculty from the ordinary | Index of Pius IV, Rule 4 | Controversiae, De verbo Dei II, 15 |
+| titulus crucis | the title of his cross | the three tongues, *John* xix | Controversiae, De verbo Dei II, 15 |
+| Apostolica traditio | Apostolic tradition | "si non possit assignari ejus initium" | Controversiae, De verbo Dei II, 15 |
+| communicatio Ecclesiarum; unitas Ecclesiæ | the communication of the Churches; the unity of the Church |  | Controversiae, De verbo Dei II, 15 |
+| generalia Concilia | general Councils |  | Controversiae, De verbo Dei II, 15 |
+| ordo Romanus divinorum officiorum | the Roman order of the divine offices | "quoad substantiam" "as to substance" | Controversiae, De verbo Dei II, 15 |
+| Novatores | the Innovators | of this time | Controversiae, De verbo Dei II, 15 |
+| sacra mysteria; secreta | the sacred mysteries; secret |  | Controversiae, De verbo Dei II, 15 |
+| obsessus (a dæmone) | possessed (by a devil) |  | Controversiae, De verbo Dei II, 15 |
 
 ## Terms of exposition
 
@@ -867,6 +880,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | explanatores | expounders |  | Controversiae, De verbo Dei II, 14 |
 | Valla; Jacobus Faber; Œcumenius; Theophylactus; Haymo; Hesychius; Symmachus Papa | Valla; James Faber; Œcumenius; Theophylact; Haymo; Hesychius; Pope Symmachus | names | Controversiae, De verbo Dei II, 14 |
 | De divinis nominibus; contra Valent.; De Trinitate; De prædestinatione; Contra Praxeam; De bono perseverantiæ; Apologeticus contra Anastasium Imperatorem; Annotationes (Erasmi) | *Of the Divine Names*; *Against the Valentinians*; *Of the Trinity*; *Of Predestination*; *Against Praxeas*; *Of the Good of Perseverance*; the *Apologetic against the Emperor Anastasius*; the *Annotations* | titles, in italics | Controversiae, De verbo Dei II, 14 |
+| lingua communissima | the most common tongue | of Greek, then Latin | Controversiae, De verbo Dei II, 15 |
+| ratio a priori | the reason *a priori* |  | Controversiae, De verbo Dei II, 15 |
+| sine delectu; sine discrimine; passim | without choice; without distinction; everywhere |  | Controversiae, De verbo Dei II, 15 |
+| imperitia; indocilitas; arrogantia | unskilfulness; indocility; arrogance |  | Controversiae, De verbo Dei II, 15 |
+| apparentes contradictiones | seeming contradictions |  | Controversiae, De verbo Dei II, 15 |
+| pharmacopolæ; sutores; opifices | apothecaries; cobblers; craftsmen |  | Controversiae, De verbo Dei II, 15 |
+| Præfectus culinæ; pulmenta | the Master of the kitchen; pottages | Theodoret of Basil | Controversiae, De verbo Dei II, 15 |
+| Anthropomorphitæ; Thaboritæ; Orebitæ; David Georgius; Batavi; Basileenses | the Anthropomorphites; the Taborites; the Orebites; David George; the Hollanders; the men of Basle |  | Controversiae, De verbo Dei II, 15 |
+| Hosius Cardinalis Varmiensis; Jacobus Ledesma; Adrianus Finus; Petrus Antonius Beuter; Thomas Waldensis; Albinus Alcuinus; Amalarius Trevirensis; Rabanus Episcopus Moguntinus; Rupertus Tuitiensis; Radevicus; Jo. Cochlæus | Hosius, Cardinal of Warmia; James Ledesma; Adrian Finus; Peter Antony Beuter; Thomas Waldensis; Albinus Alcuin; Amalarius of Treves; Raban, Bishop of Mentz; Rupert of Deutz; Radevicus; John Cochlæus | names; 'Beurter' in the print | Controversiae, De verbo Dei II, 15 |
+| Confessio Wittembergensis, cap. de horis Canonicis; Dialogus de sacro vernacule legendo; Flagellum contra Judæos; quæstiones Evangeliorum; De jejunio Pentecostes; De verbis Domini; De officiis Ecclesiasticis; de sacramentalibus; De rebus gestis Friderici; pro Archia Poeta; De Synodis; Ars Poetica; De Spiritu sancto; Dialogi; De studio Scripturarum; De vita et actis Lutheri | the *Wittenberg Confession,* chapter *Of the Canonical Hours*; the Dialogue *Of Reading the Sacred Text in the Vulgar Tongue*; the *Scourge against the Jews*; the *Questions on the Gospels*; *Of the Fast of Pentecost*; *Of the Words of the Lord*; *Of the Ecclesiastical Offices*; *Of Sacramentals*; *Of the Deeds of Frederick*; *for Archias the Poet*; *Of Synods*; the *Art of Poetry*; *Of the Holy Ghost*; the *Dialogues*; *Of the Study of the Scriptures*; *Of the Life and Acts of Luther* | titles, in italics | Controversiae, De verbo Dei II, 15 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
