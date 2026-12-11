@@ -1,0 +1,11 @@
+PASS
+
+English commit: **64b8258** (agent/clark-translator--mwp7htk2). Latin commit: **3999540** (unchanged from independent Latin scan proof).
+
+Compared the whole chapter independently, line by line, against the Latin, STYLE.md and all twenty-one glossary rows for II, 14. Prior independent word-by-word scan proof against displayed PDF173–176 / printed150–153 applies; see latin-scan-proof-3999540.md. No definite Latin transcription correction found; Greek uncertainty remains as disclosed in the source header.
+
+Layout agrees: 45 corresponding blocks, four page markers, seven column labels, all twelve author’s reference notes and both divided column joins. All seventeen Greek strings agree exactly. All six translator’s note calls match their definitions in order. The printed errors, including the defective Extreme Unction enumeration, are retained or translated by sense with accurate disclosure. The argument about the Word’s predestination concerns the Incarnation, as in the Latin; the distinction between simple consent and command/incitement is preserved.
+
+Verified the Scripture glosses against the Douay-Rheims, including [John xiv, 26](https://www.drbo.org/chapter/50014.htm), [Romans i](https://www.drbo.org/chapter/52001.htm), [James v](https://www.drbo.org/chapter/66005.htm) and [I John v, 13](https://www.drbo.org/chapter/69005.htm). The departures identified in the header are abridgments or omissions, rather than changed substantive readings requiring further variant notes. Acts ii, iv, xvii correctly treats Act. II, 4. 17. as chapters, consistent with the passages bearing on divine determination. Finding 1 is nonblocking and does not affect meaning.
+
+1. **Nonblocking — STYLE.md §4 / GLOSSARY.md, p. 152, seventh place.** Latin: `idem esse Mysterium Græcis, et Latinis Sacramentum`. Current English: “that *Mysterium* is the same to the Greeks as *Sacramentum* to the Latins”. Problem: Mysterium is retained as the word under discussion without its first-use English gloss; the unit glossary gives “mystery”. Suggested fix: “that *Mysterium* (mystery) is the same to the Greeks as *Sacramentum* to the Latins”. Sacramentum has already been glossed in the opening quotation.

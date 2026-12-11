@@ -1,0 +1,11 @@
+PASS
+
+English commit: **ed2f877**. Latin commit: **129de0d**.
+
+Independently compared the whole chapter line by line against the Latin, STYLE.md and all 23 glossary rows for II, 15. The independent word-by-word proof against all seven displayed PDF176–182 / printed153–159, including Hebrew and five author’s reference notes, is recorded in latin-scan-proof-129de0d.md and its prior record. No definite Latin correction remains. The Hebrew retains the expressly disclosed uncertainty.
+
+Alignment agrees: 72 corresponding blocks apart from the top file title, seven page markers, twelve column labels, five reference notes and all six Hebrew runs. All six translator’s note calls match definitions. Checked the Scripture against the Douay-Rheims, including [Acts ii](https://www.drbo.org/chapter/51002.htm), [John vii](https://www.drbo.org/chapter/50007.htm), [Canticles ii](https://www.drbo.org/chapter/24002.htm) and [Osee i](https://www.drbo.org/chapter/33001.htm), allowing Bellarmine’s abridgments. No meaning-affecting error found.
+
+All five requested source checks match the displayed print: Marci IV. Talitha cumi (p.154); in epist. I. et V. Augustinus (p.155); de sacramenta lib. tit. 3. et 4. (p.156); libro Sacramentorum ad ipso edito (p.157); and the p.155 calls (1), (2) against footnote labels (2), (3). Notes 1, 4, 5 and 6 disclose the treatments rather than conceal them. The V is attached to Augustinus, not a second epistle number.
+
+1. **Nonblocking — STYLE.md §4, p.154, words under discussion.** Latin: Abba; Hacheldema; Colgotha; Pascha. Current English retains Abba and Hacheldema in italics without English glosses, and gives Golgotha and Pascha in roman type without glosses. Problem: this paragraph weighs the forms as words in different languages, so the retained readings need consistent italics and first-use English glosses; the printed Colgotha should remain as the reading being discussed. Suggested fixes: *Abba* (Father), *Hacheldema* (the field of blood), *Colgotha* (Calvary), *Pascha* (the pasch). Retain the Hebrew and the rest of the explanation. These glosses do not alter the argument; compare [Mark xiv, 36](https://www.drbo.org/chapter/48014.htm), [Acts i, 19](https://www.drbo.org/chapter/51001.htm), [Mark xv, 22](https://www.drbo.org/chapter/48015.htm), and [Luke xxii, 1](https://www.drbo.org/chapter/49022.htm).
