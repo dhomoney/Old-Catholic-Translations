@@ -380,6 +380,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prædicatores Evangelii; Pastores Ecclesiæ | the preachers of the Gospel; the Pastors of the Church |  | Controversiae, De verbo Dei II, 13 |
 | Ecclesiasticus usus | Ecclesiastical use | of the Psalter | Controversiae, De verbo Dei II, 13 |
 | sacrificulus lusciosus | a blear-eyed mass-priest | Calvin's taunt | Controversiae, De verbo Dei II, 13 |
+| prædestinatus; destinatio æterna | predestinated; an eternal destination | *Rom.* i, 4; "destinatum" "destinated", "definitus" "determined" | Controversiae, De verbo Dei II, 14 |
+| ordinatio et definitio Dei | the ordination and determination of God | "non temporalis sed æterna" | Controversiae, De verbo Dei II, 14 |
+| oracula Spiritus sancti | oracles of the Holy Ghost | of the definitions of Councils | Controversiae, De verbo Dei II, 14 |
+| opera Legis; opera facta viribus propriis | the works of the Law; works done by a man's own strength | *Rom.* iv | Controversiae, De verbo Dei II, 14 |
+| Sacramentum; mysterium | Sacrament; mystery | *Ephes.* v, 32; "Matrimonium" "Matrimony" | Controversiae, De verbo Dei II, 14 |
+| Sacramentum Extremæ unctionis; effectus | the Sacrament of Extreme Unction; the effects | "in articulo mortis" "in the article of death" | Controversiae, De verbo Dei II, 14 |
+| hostiæ; promereri | sacrifices; (God's favour) is obtained | *Heb.* xiii, 16, Douay-Rheims; "bene mereri de" "to deserve well of" | Controversiae, De verbo Dei II, 14 |
+| exhaurire peccata | to exhaust sins | *Heb.* ix, 28, Douay-Rheims | Controversiae, De verbo Dei II, 14 |
+| cognitio theoretica; practica | theoretical knowledge; practical |  | Controversiae, De verbo Dei II, 14 |
+| simplex consensus; imperium; incitatio ad malum | simple consent; command; incitement to evil |  | Controversiae, De verbo Dei II, 14 |
+| Philosophi ethnici; falsa numina | the heathen Philosophers; false deities |  | Controversiae, De verbo Dei II, 14 |
 
 ## Terms of exposition
 
@@ -846,6 +857,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | prophetalis spiritus | a prophetical spirit | Pellican of the interpreter of the Psalter | Controversiae, De verbo Dei II, 13 |
 | Gulielmus Lindanus; Campensis; R. David; Cajetanus; Titelmanus; Conradus Bellicanus | William Lindanus; Campensis; R. David; Cajetan; Titelmann; Conrad Pellican | names; 'Bellicani' in the print | Controversiae, De verbo Dei II, 13 |
 | De optimo genere interpretandi; contra Ruffinum; Psalterium ad Sophronium; quæst. in Genes. | *Of the Best Kind of Interpreting*; *Against Rufinus*; the Psalter to Sophronius; the *Questions on Genesis* | titles, in italics | Controversiae, De verbo Dei II, 13 |
+| particula | particle | of *Ad pœnitentiam* | Controversiae, De verbo Dei II, 14 |
+| superfluus; redundans; mutilus | superfluous; redundant; mutilated | of a reading or a copy | Controversiae, De verbo Dei II, 14 |
+| proprium Theologiæ | proper to Theology | of a word; "peculiaris significatio" "a peculiar signification" | Controversiae, De verbo Dei II, 14 |
+| profani auctores | profane authors |  | Controversiae, De verbo Dei II, 14 |
+| ratiuncula | a petty reason | Calvin's | Controversiae, De verbo Dei II, 14 |
+| codex Græcus manuscriptus | a Greek manuscript copy |  | Controversiae, De verbo Dei II, 14 |
+| in passiva significatione | in a passive signification |  | Controversiae, De verbo Dei II, 14 |
+| explanatores | expounders |  | Controversiae, De verbo Dei II, 14 |
+| Valla; Jacobus Faber; Œcumenius; Theophylactus; Haymo; Hesychius; Symmachus Papa | Valla; James Faber; Œcumenius; Theophylact; Haymo; Hesychius; Pope Symmachus | names | Controversiae, De verbo Dei II, 14 |
+| De divinis nominibus; contra Valent.; De Trinitate; De prædestinatione; Contra Praxeam; De bono perseverantiæ; Apologeticus contra Anastasium Imperatorem; Annotationes (Erasmi) | *Of the Divine Names*; *Against the Valentinians*; *Of the Trinity*; *Of Predestination*; *Against Praxeas*; *Of the Good of Perseverance*; the *Apologetic against the Emperor Anastasius*; the *Annotations* | titles, in italics | Controversiae, De verbo Dei II, 14 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
