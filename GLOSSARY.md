@@ -422,6 +422,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | donum interpretationis; donum sanationum | the gift of interpretation; the gift of healings |  | Controversiae, De verbo Dei III, 1 |
 | pravus affectus | depraved affection | superbi et infideles "the proud and unbelievers" | Controversiae, De verbo Dei III, 1 |
 | impii et increduli / pii credentes | the impious and unbelieving / the pious who believe | Brentius's words | Controversiae, De verbo Dei III, 1 |
+| facilitas intelligendi Scripturas / implendi mandata Decalogi | the easiness of understanding the Scriptures / of fulfilling the commandments of the Decalogue | facilitas cognitionis "the easiness of knowing" | Controversiae, De verbo Dei III, 2 |
+| impossibilia Dei mandata | the commandments of God are impossible | the Lutherans' teaching | Controversiae, De verbo Dei III, 2 |
+| velamen figurarum et umbrarum; revelata facie | the veil of figures and shadows; with open face | II Cor. iii, 18, Douay-Rheims | Controversiae, De verbo Dei III, 2 |
+| Deus hujus seculi (II Cor. iv, 4) | the God of this world | Douay-Rheims; of the Devil, Deus infidelium "the God of unbelievers" | Controversiae, De verbo Dei III, 2 |
+| summa totius Scripturæ (præcepta Decalogi, Symbolum, Oratio Dominica, Sacramenta) | the sum of the whole Scripture (the precepts of the Decalogue, the Creed, the Lord's Prayer, the Sacraments) |  | Controversiae, De verbo Dei III, 2 |
+| mysteria redemptionis | the mysteries of the redemption | etiam rustici et mulieres "even rustics and women" | Controversiae, De verbo Dei III, 2 |
 
 ## Terms of exposition
 
@@ -928,6 +934,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | velint nolint | will they nill they |  | Controversiae, De verbo Dei III, 1 |
 | Philippus (Melanchthon); Zwinglius; Œcolampadius; Didymus; Algasia | Philip; Zwingli; Œcolampadius; Didymus; Algasia | names | Controversiae, De verbo Dei III, 1 |
 | Thronus ejus sicut dies cæli (Ps. lxxxviii, 30); Anima mea in manibus meis semper (Ps. cxviii, 109) | His throne as the days of heaven; My soul is continually in my hands | Douay-Rheims | Controversiae, De verbo Dei III, 1 |
+| lucidum; lucerna; lux | lightsome; a lamp; a light | Ps. xviii, 9; cxviii, 105; Prov. vi, 23, Douay-Rheims; II Pet. i, 19 lucerna "a light" in the verse | Controversiae, De verbo Dei III, 2 |
+| negatur consequentia et antecedens | the consequence and the antecedent are denied | certo certius "more certain than certain" | Controversiae, De verbo Dei III, 2 |
+| notius / minus notum; notitia verborum / veritatis rei | better known / less known; the knowledge of the words / of the truth of the thing | sententia propria / figurata "a proper / a figurative sentence" | Controversiae, De verbo Dei III, 2 |
+| Sophistam agere | to play the Sophist |  | Controversiae, De verbo Dei III, 2 |
+| Commentaria viva | living Commentaries | the Apostles and their disciples | Controversiae, De verbo Dei III, 2 |
+| concionator; concio | preacher; sermon | delicatuli auditores "delicate hearers" | Controversiae, De verbo Dei III, 2 |
+| adjicere glossam | to add a gloss | *Omnes* kept in Latin with the English in brackets | Controversiae, De verbo Dei III, 2 |
+| De perfec. justit.; hom. de Lazaro; ad Paulinum de instit. Monac.; de vir. illustr. | *Of the Perfection of Justice*; homily *on Lazarus*; to Paulinus *Of the Institution of a Monk*; *Of Illustrious Men* | titles, in italics | Controversiae, De verbo Dei III, 2 |
+| Panthenus; Papias; Œcumenius; Zwingliani | Pantænus; Papias; Œcumenius; the Zwinglians | names | Controversiae, De verbo Dei III, 2 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
