@@ -428,6 +428,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Deus hujus seculi (II Cor. iv, 4) | the God of this world | Douay-Rheims; of the Devil, Deus infidelium "the God of unbelievers" | Controversiae, De verbo Dei III, 2 |
 | summa totius Scripturæ (præcepta Decalogi, Symbolum, Oratio Dominica, Sacramenta) | the sum of the whole Scripture (the precepts of the Decalogue, the Creed, the Lord's Prayer, the Sacraments) |  | Controversiae, De verbo Dei III, 2 |
 | mysteria redemptionis | the mysteries of the redemption | etiam rustici et mulieres "even rustics and women" | Controversiae, De verbo Dei III, 2 |
+| judex controversiarum; visibilis et communis judex | the judge of controversies; a visible and common judge | judex veri sensus Scripturæ "the judge of the true sense of Scripture" | Controversiae, De verbo Dei III, 3 |
+| sensus litteralis sive historicus / spiritualis sive mysticus | the literal, or historical, sense / the spiritual, or mystical | as Ps 2, Ps 94 | Controversiae, De verbo Dei III, 3 |
+| litteralis simplex / figuratus; proprietas verborum | the simple / the figurative literal sense; the propriety of the words | simpliciter, proprie "simply, properly" | Controversiae, De verbo Dei III, 3 |
+| sensus allegoricus, tropologicus, anagogicus | the allegorical, tropological, anagogical sense | allegorisare "to allegorize" | Controversiae, De verbo Dei III, 3 |
+| argumenta efficacia | effectual arguments | from the literal sense alone | Controversiae, De verbo Dei III, 3 |
+| a Spiritu sancto intentus | intended by the Holy Ghost | dictamen Spiritus sancti "the dictate of the Holy Ghost" | Controversiae, De verbo Dei III, 3 |
+| Concilium Episcoporum confirmatum a summo Pastore; Pontifex cum Concilio | a Council of Bishops confirmed by the supreme Pastor; the Pontiff with a Council | rem definire "to define a matter" | Controversiae, De verbo Dei III, 3 |
+| privati homines; privatus / Princeps | private men; the private man / the Prince | potestas judicandi et decidendi "power of judging and deciding" | Controversiae, De verbo Dei III, 3 |
+| propria interpretatione (II Pet. i, 20) | by private interpretation | Douay-Rheims; ex proprio ingenio "from one's own wit" | Controversiae, De verbo Dei III, 3 |
 
 ## Terms of exposition
 
@@ -943,6 +952,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | adjicere glossam | to add a gloss | *Omnes* kept in Latin with the English in brackets | Controversiae, De verbo Dei III, 2 |
 | De perfec. justit.; hom. de Lazaro; ad Paulinum de instit. Monac.; de vir. illustr. | *Of the Perfection of Justice*; homily *on Lazarus*; to Paulinus *Of the Institution of a Monk*; *Of Illustrious Men* | titles, in italics | Controversiae, De verbo Dei III, 2 |
 | Panthenus; Papias; Œcumenius; Zwingliani | Pantænus; Papias; Œcumenius; the Zwinglians | names | Controversiae, De verbo Dei III, 2 |
+| prænotanda | to be noted beforehand |  | Controversiae, De verbo Dei III, 3 |
+| partitio | partition | of the senses | Controversiae, De verbo Dei III, 3 |
+| accommodare (spiritualiter) | to accommodate (spiritually) |  | Controversiae, De verbo Dei III, 3 |
+| figura Metonymia | the figure Metonymy |  | Controversiae, De verbo Dei III, 3 |
+| ad amussim Scripturarum examinari | to be examined by the rule of the Scriptures | Calvin | Controversiae, De verbo Dei III, 3 |
+| Loci (Philippi), cap. de Eccles.; locus de notis Ecclesiæ | the *Places,* chap. *Of the Church*; the place *Of the Marks of the Church* | Melanchthon's; titles, in italics | Controversiae, De verbo Dei III, 3 |
+| De Eccles. dogmat.; De Tradition.; De loc. Theolog.; De utilit. cred.; de error. Jo. Hierosol. | *Of the Ecclesiastical Dogmas*; *Of Traditions*; *Of Theological Places*; *Of the Profit of Believing*; *Of the Errors of John of Jerusalem* | titles, in italics; Philo's 'de vita Theot. supplic.' left abbreviated | Controversiae, De verbo Dei III, 3 |
+| Cardinalis Warmiensis; Petrus de Soto; Martinus Peresius; Michael Medina; Melchior Canus; Nemesius; Pammachius; Vincentius | the Cardinal of Warmia; Peter de Soto; Martin Peresius; Michael Medina; Melchior Cano; Nemesius; Pammachius; Vincentius | names; Hosius | Controversiae, De verbo Dei III, 3 |
+| Bibite ex hoc omnes (Matt. xxvi, 27) | Drink ye all of this | Douay-Rheims; kept in Latin with the English in brackets where *omnes* is weighed | Controversiae, De verbo Dei III, 3 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
