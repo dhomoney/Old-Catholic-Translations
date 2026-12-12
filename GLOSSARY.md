@@ -417,6 +417,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | verificationes (figurarum) | the verifications | Augustine, of the figures and ceremonies of the Jews | Controversiae, De verbo Dei II, 16 |
 | actus religiosus (jurare) | a religious act | to swear in a just and necessary matter | Controversiae, De verbo Dei II, 16 |
 | Apostolica Sedes; summus Pontifex; Pontifex Maximus | the Apostolic See; the supreme Pontiff; the Supreme Pontiff | "temporale dominium" "temporal dominion" | Controversiae, De verbo Dei II, 16 |
+| Scriptura per se certissima, facillima, apertissima; sui ipsius interpres | Scripture of itself most certain, most easy, most open; interpreter of its own self | Luther's thesis | Controversiae, De verbo Dei III, 1 |
+| difficilia intellectu (II Pet. iii, 16); quæ indocti et instabiles depravant | hard to be understood; which the unlearned and unstable wrest | Douay-Rheims | Controversiae, De verbo Dei III, 1 |
+| donum interpretationis; donum sanationum | the gift of interpretation; the gift of healings |  | Controversiae, De verbo Dei III, 1 |
+| pravus affectus | depraved affection | superbi et infideles "the proud and unbelievers" | Controversiae, De verbo Dei III, 1 |
+| impii et increduli / pii credentes | the impious and unbelieving / the pious who believe | Brentius's words | Controversiae, De verbo Dei III, 1 |
 
 ## Terms of exposition
 
@@ -913,6 +918,16 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Moravi; Rutheni; Maronitæ | the Moravians; the Ruthenians; the Maronites |  | Controversiae, De verbo Dei II, 16 |
 | Brentius; Sixtus (Senensis); Primasius; Petrus Lombardus; Hierotheus; Æneas Sylvius | Brentius; Sixtus; Primasius; Peter Lombard; Hierotheus; Æneas Sylvius | names | Controversiae, De verbo Dei II, 16 |
 | Apologia II; De hæreticis rebaptizandis; De Baptismo contra Donatistas; quæstiones breviter explicatæ; Bibliotheca sancta; De oratione Dominica; Apologeticus; de Lazaro; De nominibus Hebraicis; De origine Bohemorum; cap. Quoniam in plerisque, tit. de officio judicis ordinarii | the II *Apology*; *Of Rebaptizing Heretics*; *Of Baptism against the Donatists*; the *Questions Briefly Explained*; the *Bibliotheca Sancta*; *Of the Lord's Prayer*; the *Apologetic*; *on Lazarus*; *Of Hebrew Names*; *Of the Origin of the Bohemians*; chap. *Quoniam in plerisque,* title *De officio judicis ordinarii* | titles, in italics | Controversiae, De verbo Dei II, 16 |
+| effugium | escape | as Ps 96; of Luther's and Brentius's evasions | Controversiae, De verbo Dei III, 1 |
+| præfat. assert. artic. a Leone Pontif. damnat.; De servo arbitrio; lib. de Concil. | the preface of the *Assertion* of the articles condemned by Pope Leo; *Of the Enslaved Will*; the book *On the Councils* | Luther's; titles, in italics | Controversiae, De verbo Dei III, 1 |
+| Proleg. contra Petrum a Soto | the *Prolegomena* against Peter a Soto | Brentius's | Controversiae, De verbo Dei III, 1 |
+| res quæ dicuntur / modus quo dicuntur | the things which are said / the manner in which they are said | modus dicendi "the manner of speaking" | Controversiae, De verbo Dei III, 1 |
+| verba et orationes ambiguæ; orationes imperfectæ, præposteræ, figuratæ | ambiguous words and speeches; imperfect speeches, speeches out of order, figurative speeches | verbum principale "principal verb"; periodus "period" | Controversiae, De verbo Dei III, 1 |
+| Principium, qui et loquor vobis (John viii, 25) | The beginning, who also speak unto you | Douay-Rheims; kept in Latin with the English in brackets, as weighed | Controversiae, De verbo Dei III, 1 |
+| Tropi, Metaphoræ, Allegoriæ, Hyperbata, Ironiæ | Tropes, Metaphors, Allegories, Hyperbata, Ironies |  | Controversiae, De verbo Dei III, 1 |
+| velint nolint | will they nill they |  | Controversiae, De verbo Dei III, 1 |
+| Philippus (Melanchthon); Zwinglius; Œcolampadius; Didymus; Algasia | Philip; Zwingli; Œcolampadius; Didymus; Algasia | names | Controversiae, De verbo Dei III, 1 |
+| Thronus ejus sicut dies cæli (Ps. lxxxviii, 30); Anima mea in manibus meis semper (Ps. cxviii, 109) | His throne as the days of heaven; My soul is continually in my hands | Douay-Rheims | Controversiae, De verbo Dei III, 1 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
