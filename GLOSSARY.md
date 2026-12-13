@@ -459,6 +459,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | causæ graviores; judicium Sedis Apostolicæ | the graver causes; the judgment of the Apostolic See |  | Controversiae, De verbo Dei III, 7 |
 | judex supremus Christianarum causarum | the supreme judge of Christian causes | of the Roman Bishop | Controversiae, De verbo Dei III, 7 |
 | qui in sorte plebis sum; laici qui absolute conversamini | who am in the lot of the people; laymen who live without any (dignity) |  | Controversiae, De verbo Dei III, 7 |
+| potentior principalitas; convenire (Irenæus) | more powerful principality; to resort |  | Controversiae, De verbo Dei III, 8 |
+| definitio Pontificum; vitium hæresis | the definition of the Pontiffs; the fault of heresy | utramvis partem tenere "to hold either part" | Controversiae, De verbo Dei III, 8 |
+| persuasio privata; spiritus privatus; suasio / imperium | private persuasion; private spirit; persuasion / command | against Calvin on Augustine | Controversiae, De verbo Dei III, 8 |
+| norma sensus Catholici; Ecclesiastica intelligentia | the rule of the Catholic sense; the Ecclesiastical understanding | Vincent of Lerins | Controversiae, De verbo Dei III, 8 |
 
 ## Terms of exposition
 
@@ -1002,6 +1006,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | comes strenuorum domesticorum | Count of the valiant Domestics | Candidian | Controversiae, De verbo Dei III, 7 |
 | Martianus; Melchiades; Paulus Samosatenus; Theodoricus | Marcian; Melchiades; Paul of Samosata; Theodoric | names | Controversiae, De verbo Dei III, 7 |
 | experiri / expediri (Gratian) | kept in Latin, glossed "be tried" / "be despatched" | STYLE 4 | Controversiae, De verbo Dei III, 7 |
+| Præses | Governor | in Nazianzen | Controversiae, De verbo Dei III, 8 |
+| circumscriptiones | frauds | Ambrose, epistle 32 | Controversiae, De verbo Dei III, 8 |
+| frigida solutio | this solution is cold |  | Controversiae, De verbo Dei III, 8 |
+| ὁμοούσιον | Greek kept, glossed "(consubstantial)" | STYLE 4 | Controversiae, De verbo Dei III, 8 |
+| ad solitariam vitam agentes; contra Collatorem; de præscriptione hæreticorum | *To them that lead the solitary life*; *Against the Collator*; *Of the prescription of heretics* | titles | Controversiae, De verbo Dei III, 8 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
