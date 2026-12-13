@@ -423,6 +423,24 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Deus hujus seculi (II Cor. iv, 4) | the God of this world | Douay-Rheims; of the Devil, Deus infidelium "the God of unbelievers" | Controversiae, De verbo Dei III, 2 |
 | summa totius Scripturæ (præcepta Decalogi, Symbolum, Oratio Dominica, Sacramenta) | the sum of the whole Scripture (the precepts of the Decalogue, the Creed, the Lord's Prayer, the Sacraments) |  | Controversiae, De verbo Dei III, 2 |
 | mysteria redemptionis | the mysteries of the redemption | etiam rustici et mulieres "even rustics and women" | Controversiae, De verbo Dei III, 2 |
+| forma Ecclesiasticæ Reipublicæ; commune tribunal | the form of an Ecclesiastical Commonwealth; common tribunal | simpliciter acquiescere "simply to acquiesce" | Controversiae, De verbo Dei III, 4 |
+| Pontifex summus; summus Sacerdos; Princeps Sacerdotum | the supreme Pontiff; the high Priest; the Prince of the Priests | Sacerdos et Pontifex vester "the Priest your high Priest" (II Par. xix, 11, Douay-Rheims) | Controversiae, De verbo Dei III, 4 |
+| Pontifex ordinarius cui succederetur / extraordinarius | an ordinary Pontiff, to whom there should be succession / an extraordinary one | of Moses and the Apostles beside Aaron and Peter | Controversiae, De verbo Dei III, 4 |
+| Princeps politicus | a political Prince | dubia religionis / politica "doubts of religion / political ones" | Controversiae, De verbo Dei III, 4 |
+| sententia definitiva / executio in contumaces | the definitive sentence / the execution upon the contumacious |  | Controversiae, De verbo Dei III, 4 |
+| præceptum conditionale; conditio / assertio sive promissio | a conditional precept; a condition / an assertion, or promise | sonare "to sound" | Controversiae, De verbo Dei III, 4 |
+| claves regni cœlorum; potestas solvendi | the keys of the kingdom of heaven; the power of loosing | nodi legum, peccatorum et pœnarum, dogmatum et controversiarum "knots of laws, of sins and punishments, of dogmas and controversies" | Controversiae, De verbo Dei III, 5 |
+| ultimum judicium (Pastorum) | the last judgment | of the Pastors, in controversies | Controversiae, De verbo Dei III, 5 |
+| cathedra Moysi / Petri; ex cathedra docens | the chair of Moses / of Peter; teaching from the chair | Romanum Pontificem ex cathedra docentem non posse errare | Controversiae, De verbo Dei III, 5 |
+| singulare officium docendi totam Ecclesiam; constituere ac decernere | the singular office of teaching the whole Church; to appoint and decree |  | Controversiae, De verbo Dei III, 5 |
+| spiritus interpretandi; gratia gratis data | the spirit of interpreting; a grace freely given | as dona gratis data, II, 16 | Controversiae, De verbo Dei III, 5 |
+| privatus spiritus; spiritus vertiginis et mendacii | a private spirit; the spirit of giddiness and of lying | probare spiritus "to try the spirits" (I John iv, 1, Douay-Rheims) | Controversiae, De verbo Dei III, 5 |
+| columna et firmamentum veritatis (I Tim. iii, 15) | the pillar and ground of the truth | Douay-Rheims | Controversiae, De verbo Dei III, 5 |
+| praxis Ecclesiæ; consuetudo Ecclesiæ | the practice of the Church; the custom of the Church |  | Controversiae, De verbo Dei III, 6 |
+| ordinaria successio (Episcoporum) | the ordinary succession | qui tunc erant "who then were" | Controversiae, De verbo Dei III, 6 |
+| Concilium celebrare; præesse; præsidere; subscriptio | to celebrate a Council; to preside over; to preside; subscription | consentiendo / judicando vel definiendo "by consenting / by judging or defining" | Controversiae, De verbo Dei III, 6 |
+| Legati Romanæ Sedis; confirmatio | the Legates of the Roman See; confirmation | Romanus Præsul "the Roman Prelate" | Controversiae, De verbo Dei III, 6 |
+| Anabaptismus; rebaptizare | Anabaptism; to rebaptize | of the third-age question | Controversiae, De verbo Dei III, 6 |
 
 ## Terms of exposition
 
@@ -928,6 +946,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | adjicere glossam | to add a gloss | *Omnes* kept in Latin with the English in brackets | Controversiae, De verbo Dei III, 2 |
 | De perfec. justit.; hom. de Lazaro; ad Paulinum de instit. Monac.; de vir. illustr. | *Of the Perfection of Justice*; homily *on Lazarus*; to Paulinus *Of the Institution of a Monk*; *Of Illustrious Men* | titles, in italics | Controversiae, De verbo Dei III, 2 |
 | Panthenus; Papias; Œcumenius; Zwingliani | Pantænus; Papias; Œcumenius; the Zwinglians | names | Controversiae, De verbo Dei III, 2 |
+| vir primarius | a chief man | of Moses and Samuel | Controversiae, De verbo Dei III, 4 |
+| filii David Sacerdotes erant (II Kings viii, 18) | the sons of David were Priests | word for word; the Douay-Rheims has "the princes"; translator's note | Controversiae, De verbo Dei III, 4 |
+| Et docuerint te (Deut. xvii, 10); Ascende ad Sacerdotes et ad judicem | and what they shall teach thee; Go up to the Priests and to the judge | kept in Latin with the English in brackets, as readings weighed | Controversiae, De verbo Dei III, 4 |
+| Angelus, id est, nuntius Dei | the Angel, that is, the messenger of God | Mal. ii, 7 | Controversiae, De verbo Dei III, 4 |
+| de simplicit. Prælat.; de vita Mosis; Eccl. hierarc. | *Of the Simplicity of Prelates*; *Of the Life of Moses*; the *Ecclesiastical Hierarchy* | titles, in italics | Controversiae, De verbo Dei III, 4 |
+| a majori; a fortiori | from the greater; *a fortiori* | a fortiori left in Latin, italic | Controversiae, De verbo Dei III, 5 |
+| Quemcumque / Quodcumque solveris; pasce; oves; Hoc significat corpus meum | Whomsoever / Whatsoever thou shalt loose; feed; sheep; This signifieth my body | kept in Latin with the English in brackets, as words weighed | Controversiae, De verbo Dei III, 5 |
+| traditor; præpositi mali | traitor; evil rulers | Augustine, epistle 165 | Controversiae, De verbo Dei III, 5 |
+| I. lib. de sum. Pontif.; De potest. Papæ; de assumpt. sua ad pontific.; cap. Majores de Baptismo et ejus effectu | Book I *Of the Supreme Pontiff*; *Of the Power of the Pope*; *Of his Assumption to the Pontificate*; chap. *Majores,* *Of Baptism and its Effect* | titles, in italics; Jerome's 'de nom. Hypost.' left abbreviated | Controversiae, De verbo Dei III, 5 |
+| Abbas Urspergensis; Swencfeldius; Lucius I; Felix I; Marcus; Agatho; Paschalis II | the Abbot of Ursperg; Swenckfeld; Lucius I; Felix I; Mark; Agatho; Paschal II | names | Controversiae, De verbo Dei III, 5 |
+| sæculum (primum, secundum ...) | age (the first, the second ...) | of the centuries of the Church | Controversiae, De verbo Dei III, 6 |
+| Quartodecimani; Novatiani; Monothelitæ; Iconomachi; Begardi | the Quartodecimans; the Novatians; the Monothelites; the Iconomachi; the Beghards | names | Controversiae, De verbo Dei III, 6 |
+| Vincentius Lirinensis, Commonitorium; Breviarium Liberati; Photius, De septem Synodis; Tomi Conciliorum | Vincent of Lerins, the *Commonitory*; the *Breviary* of Liberatus; Photius, *Of the Seven Synods*; the Tomes of the Councils | titles, in italics | Controversiae, De verbo Dei III, 6 |
+| cap. Fideli, de summa Trinit. et Fide catholica, in sexto; cap. Ad nostrum, in Clementin. de hæreticis | chap. *Fideli,* *Of the Supreme Trinity and the Catholic Faith,* in the Sext; chap. *Ad nostrum,* in the Clementines, *Of Heretics* | canon law | Controversiae, De verbo Dei III, 6 |
+| Petrus Abailardus; Gilbertus Porretanus; Joachimus Abbas; Joannes Wicleff; Berengarius; Lanfrancus; Guitmundus | Peter Abailard; Gilbert Porretanus; the Abbot Joachim; John Wiclef; Berengarius; Lanfranc; Guitmund | names | Controversiae, De verbo Dei III, 6 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
