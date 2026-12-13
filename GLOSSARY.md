@@ -437,6 +437,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Concilium Episcoporum confirmatum a summo Pastore; Pontifex cum Concilio | a Council of Bishops confirmed by the supreme Pastor; the Pontiff with a Council | rem definire "to define a matter" | Controversiae, De verbo Dei III, 3 |
 | privati homines; privatus / Princeps | private men; the private man / the Prince | potestas judicandi et decidendi "power of judging and deciding" | Controversiae, De verbo Dei III, 3 |
 | propria interpretatione (II Pet. i, 20) | by private interpretation | Douay-Rheims; ex proprio ingenio "from one's own wit" | Controversiae, De verbo Dei III, 3 |
+| forma Ecclesiasticæ Reipublicæ; commune tribunal | the form of an Ecclesiastical Commonwealth; common tribunal | simpliciter acquiescere "simply to acquiesce" | Controversiae, De verbo Dei III, 4 |
+| Pontifex summus; summus Sacerdos; Princeps Sacerdotum | the supreme Pontiff; the high Priest; the Prince of the Priests | Sacerdos et Pontifex vester "the Priest your high Priest" (II Par. xix, 11, Douay-Rheims) | Controversiae, De verbo Dei III, 4 |
+| Pontifex ordinarius cui succederetur / extraordinarius | an ordinary Pontiff, to whom there should be succession / an extraordinary one | of Moses and the Apostles beside Aaron and Peter | Controversiae, De verbo Dei III, 4 |
+| Princeps politicus | a political Prince | dubia religionis / politica "doubts of religion / political ones" | Controversiae, De verbo Dei III, 4 |
+| sententia definitiva / executio in contumaces | the definitive sentence / the execution upon the contumacious |  | Controversiae, De verbo Dei III, 4 |
+| præceptum conditionale; conditio / assertio sive promissio | a conditional precept; a condition / an assertion, or promise | sonare "to sound" | Controversiae, De verbo Dei III, 4 |
 
 ## Terms of exposition
 
@@ -961,6 +967,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | De Eccles. dogmat.; De Tradition.; De loc. Theolog.; De utilit. cred.; de error. Jo. Hierosol. | *Of the Ecclesiastical Dogmas*; *Of Traditions*; *Of Theological Places*; *Of the Profit of Believing*; *Of the Errors of John of Jerusalem* | titles, in italics; Philo's 'de vita Theot. supplic.' left abbreviated | Controversiae, De verbo Dei III, 3 |
 | Cardinalis Warmiensis; Petrus de Soto; Martinus Peresius; Michael Medina; Melchior Canus; Nemesius; Pammachius; Vincentius | the Cardinal of Warmia; Peter de Soto; Martin Peresius; Michael Medina; Melchior Cano; Nemesius; Pammachius; Vincentius | names; Hosius | Controversiae, De verbo Dei III, 3 |
 | Bibite ex hoc omnes (Matt. xxvi, 27) | Drink ye all of this | Douay-Rheims; kept in Latin with the English in brackets where *omnes* is weighed | Controversiae, De verbo Dei III, 3 |
+| vir primarius | a chief man | of Moses and Samuel | Controversiae, De verbo Dei III, 4 |
+| filii David Sacerdotes erant (II Kings viii, 18) | the sons of David were Priests | word for word; the Douay-Rheims has "the princes"; translator's note | Controversiae, De verbo Dei III, 4 |
+| Et docuerint te (Deut. xvii, 10); Ascende ad Sacerdotes et ad judicem | and what they shall teach thee; Go up to the Priests and to the judge | kept in Latin with the English in brackets, as readings weighed | Controversiae, De verbo Dei III, 4 |
+| Angelus, id est, nuntius Dei | the Angel, that is, the messenger of God | Mal. ii, 7 | Controversiae, De verbo Dei III, 4 |
+| de simplicit. Prælat.; de vita Mosis; Eccl. hierarc. | *Of the Simplicity of Prelates*; *Of the Life of Moses*; the *Ecclesiastical Hierarchy* | titles, in italics | Controversiae, De verbo Dei III, 4 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
