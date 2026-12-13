@@ -455,6 +455,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Concilium celebrare; præesse; præsidere; subscriptio | to celebrate a Council; to preside over; to preside; subscription | consentiendo / judicando vel definiendo "by consenting / by judging or defining" | Controversiae, De verbo Dei III, 6 |
 | Legati Romanæ Sedis; confirmatio | the Legates of the Roman See; confirmation | Romanus Præsul "the Roman Prelate" | Controversiae, De verbo Dei III, 6 |
 | Anabaptismus; rebaptizare | Anabaptism; to rebaptize | of the third-age question | Controversiae, De verbo Dei III, 6 |
+| auctores utriusque Juris | the authors of both Laws | Pontiffs and Emperors | Controversiae, De verbo Dei III, 7 |
+| causæ graviores; judicium Sedis Apostolicæ | the graver causes; the judgment of the Apostolic See |  | Controversiae, De verbo Dei III, 7 |
+| judex supremus Christianarum causarum | the supreme judge of Christian causes | of the Roman Bishop | Controversiae, De verbo Dei III, 7 |
+| qui in sorte plebis sum; laici qui absolute conversamini | who am in the lot of the people; laymen who live without any (dignity) |  | Controversiae, De verbo Dei III, 7 |
 
 ## Terms of exposition
 
@@ -994,6 +998,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Vincentius Lirinensis, Commonitorium; Breviarium Liberati; Photius, De septem Synodis; Tomi Conciliorum | Vincent of Lerins, the *Commonitory*; the *Breviary* of Liberatus; Photius, *Of the Seven Synods*; the Tomes of the Councils | titles, in italics | Controversiae, De verbo Dei III, 6 |
 | cap. Fideli, de summa Trinit. et Fide catholica, in sexto; cap. Ad nostrum, in Clementin. de hæreticis | chap. *Fideli,* *Of the Supreme Trinity and the Catholic Faith,* in the Sext; chap. *Ad nostrum,* in the Clementines, *Of Heretics* | canon law | Controversiae, De verbo Dei III, 6 |
 | Petrus Abailardus; Gilbertus Porretanus; Joachimus Abbas; Joannes Wicleff; Berengarius; Lanfrancus; Guitmundus | Peter Abailard; Gilbert Porretanus; the Abbot Joachim; John Wiclef; Berengarius; Lanfranc; Guitmund | names | Controversiae, De verbo Dei III, 6 |
+| l. Nemo C. de summa Trinitate et Fide catholica | the law *Nemo,* Code, *Of the most high Trinity and the Catholic Faith* | print "I. Nemo", noted | Controversiae, De verbo Dei III, 7 |
+| comes strenuorum domesticorum | Count of the valiant Domestics | Candidian | Controversiae, De verbo Dei III, 7 |
+| Martianus; Melchiades; Paulus Samosatenus; Theodoricus | Marcian; Melchiades; Paul of Samosata; Theodoric | names | Controversiae, De verbo Dei III, 7 |
+| experiri / expediri (Gratian) | kept in Latin, glossed "be tried" / "be despatched" | STYLE 4 | Controversiae, De verbo Dei III, 7 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
