@@ -450,6 +450,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | spiritus interpretandi; gratia gratis data | the spirit of interpreting; a grace freely given | as dona gratis data, II, 16 | Controversiae, De verbo Dei III, 5 |
 | privatus spiritus; spiritus vertiginis et mendacii | a private spirit; the spirit of giddiness and of lying | probare spiritus "to try the spirits" (I John iv, 1, Douay-Rheims) | Controversiae, De verbo Dei III, 5 |
 | columna et firmamentum veritatis (I Tim. iii, 15) | the pillar and ground of the truth | Douay-Rheims | Controversiae, De verbo Dei III, 5 |
+| praxis Ecclesiæ; consuetudo Ecclesiæ | the practice of the Church; the custom of the Church |  | Controversiae, De verbo Dei III, 6 |
+| ordinaria successio (Episcoporum) | the ordinary succession | qui tunc erant "who then were" | Controversiae, De verbo Dei III, 6 |
+| Concilium celebrare; præesse; præsidere; subscriptio | to celebrate a Council; to preside over; to preside; subscription | consentiendo / judicando vel definiendo "by consenting / by judging or defining" | Controversiae, De verbo Dei III, 6 |
+| Legati Romanæ Sedis; confirmatio | the Legates of the Roman See; confirmation | Romanus Præsul "the Roman Prelate" | Controversiae, De verbo Dei III, 6 |
+| Anabaptismus; rebaptizare | Anabaptism; to rebaptize | of the third-age question | Controversiae, De verbo Dei III, 6 |
 
 ## Terms of exposition
 
@@ -984,6 +989,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | traditor; præpositi mali | traitor; evil rulers | Augustine, epistle 165 | Controversiae, De verbo Dei III, 5 |
 | I. lib. de sum. Pontif.; De potest. Papæ; de assumpt. sua ad pontific.; cap. Majores de Baptismo et ejus effectu | Book I *Of the Supreme Pontiff*; *Of the Power of the Pope*; *Of his Assumption to the Pontificate*; chap. *Majores,* *Of Baptism and its Effect* | titles, in italics; Jerome's 'de nom. Hypost.' left abbreviated | Controversiae, De verbo Dei III, 5 |
 | Abbas Urspergensis; Swencfeldius; Lucius I; Felix I; Marcus; Agatho; Paschalis II | the Abbot of Ursperg; Swenckfeld; Lucius I; Felix I; Mark; Agatho; Paschal II | names | Controversiae, De verbo Dei III, 5 |
+| sæculum (primum, secundum ...) | age (the first, the second ...) | of the centuries of the Church | Controversiae, De verbo Dei III, 6 |
+| Quartodecimani; Novatiani; Monothelitæ; Iconomachi; Begardi | the Quartodecimans; the Novatians; the Monothelites; the Iconomachi; the Beghards | names | Controversiae, De verbo Dei III, 6 |
+| Vincentius Lirinensis, Commonitorium; Breviarium Liberati; Photius, De septem Synodis; Tomi Conciliorum | Vincent of Lerins, the *Commonitory*; the *Breviary* of Liberatus; Photius, *Of the Seven Synods*; the Tomes of the Councils | titles, in italics | Controversiae, De verbo Dei III, 6 |
+| cap. Fideli, de summa Trinit. et Fide catholica, in sexto; cap. Ad nostrum, in Clementin. de hæreticis | chap. *Fideli,* *Of the Supreme Trinity and the Catholic Faith,* in the Sext; chap. *Ad nostrum,* in the Clementines, *Of Heretics* | canon law | Controversiae, De verbo Dei III, 6 |
+| Petrus Abailardus; Gilbertus Porretanus; Joachimus Abbas; Joannes Wicleff; Berengarius; Lanfrancus; Guitmundus | Peter Abailard; Gilbert Porretanus; the Abbot Joachim; John Wiclef; Berengarius; Lanfranc; Guitmund | names | Controversiae, De verbo Dei III, 6 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
