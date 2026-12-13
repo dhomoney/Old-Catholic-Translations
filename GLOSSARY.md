@@ -441,6 +441,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Concilium celebrare; præesse; præsidere; subscriptio | to celebrate a Council; to preside over; to preside; subscription | consentiendo / judicando vel definiendo "by consenting / by judging or defining" | Controversiae, De verbo Dei III, 6 |
 | Legati Romanæ Sedis; confirmatio | the Legates of the Roman See; confirmation | Romanus Præsul "the Roman Prelate" | Controversiae, De verbo Dei III, 6 |
 | Anabaptismus; rebaptizare | Anabaptism; to rebaptize | of the third-age question | Controversiae, De verbo Dei III, 6 |
+| Scriptura per se certissima, facillima, apertissima; sui ipsius interpres | Scripture of itself most certain, most easy, most open; interpreter of its own self | Luther's thesis | Controversiae, De verbo Dei III, 1 |
+| difficilia intellectu (II Pet. iii, 16); quæ indocti et instabiles depravant | hard to be understood; which the unlearned and unstable wrest | Douay-Rheims | Controversiae, De verbo Dei III, 1 |
+| donum interpretationis; donum sanationum | the gift of interpretation; the gift of healings |  | Controversiae, De verbo Dei III, 1 |
+| pravus affectus | depraved affection | superbi et infideles "the proud and unbelievers" | Controversiae, De verbo Dei III, 1 |
+| impii et increduli / pii credentes | the impious and unbelieving / the pious who believe | Brentius's words | Controversiae, De verbo Dei III, 1 |
+| judex controversiarum; visibilis et communis judex | the judge of controversies; a visible and common judge | judex veri sensus Scripturæ "the judge of the true sense of Scripture" | Controversiae, De verbo Dei III, 3 |
+| sensus litteralis sive historicus / spiritualis sive mysticus | the literal, or historical, sense / the spiritual, or mystical | as Ps 2, Ps 94 | Controversiae, De verbo Dei III, 3 |
+| litteralis simplex / figuratus; proprietas verborum | the simple / the figurative literal sense; the propriety of the words | simpliciter, proprie "simply, properly" | Controversiae, De verbo Dei III, 3 |
+| sensus allegoricus, tropologicus, anagogicus | the allegorical, tropological, anagogical sense | allegorisare "to allegorize" | Controversiae, De verbo Dei III, 3 |
+| argumenta efficacia | effectual arguments | from the literal sense alone | Controversiae, De verbo Dei III, 3 |
+| a Spiritu sancto intentus | intended by the Holy Ghost | dictamen Spiritus sancti "the dictate of the Holy Ghost" | Controversiae, De verbo Dei III, 3 |
+| Concilium Episcoporum confirmatum a summo Pastore; Pontifex cum Concilio | a Council of Bishops confirmed by the supreme Pastor; the Pontiff with a Council | rem definire "to define a matter" | Controversiae, De verbo Dei III, 3 |
+| privati homines; privatus / Princeps | private men; the private man / the Prince | potestas judicandi et decidendi "power of judging and deciding" | Controversiae, De verbo Dei III, 3 |
+| propria interpretatione (II Pet. i, 20) | by private interpretation | Douay-Rheims; ex proprio ingenio "from one's own wit" | Controversiae, De verbo Dei III, 3 |
+| auctores utriusque Juris | the authors of both Laws | Pontiffs and Emperors | Controversiae, De verbo Dei III, 7 |
+| causæ graviores; judicium Sedis Apostolicæ | the graver causes; the judgment of the Apostolic See |  | Controversiae, De verbo Dei III, 7 |
+| judex supremus Christianarum causarum | the supreme judge of Christian causes | of the Roman Bishop | Controversiae, De verbo Dei III, 7 |
+| qui in sorte plebis sum; laici qui absolute conversamini | who am in the lot of the people; laymen who live without any (dignity) |  | Controversiae, De verbo Dei III, 7 |
+| potentior principalitas; convenire (Irenæus) | more powerful principality; to resort |  | Controversiae, De verbo Dei III, 8 |
+| definitio Pontificum; vitium hæresis | the definition of the Pontiffs; the fault of heresy | utramvis partem tenere "to hold either part" | Controversiae, De verbo Dei III, 8 |
+| persuasio privata; spiritus privatus; suasio / imperium | private persuasion; private spirit; persuasion / command | against Calvin on Augustine | Controversiae, De verbo Dei III, 8 |
+| norma sensus Catholici; Ecclesiastica intelligentia | the rule of the Catholic sense; the Ecclesiastical understanding | Vincent of Lerins | Controversiae, De verbo Dei III, 8 |
 
 ## Terms of exposition
 
@@ -961,6 +983,35 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Vincentius Lirinensis, Commonitorium; Breviarium Liberati; Photius, De septem Synodis; Tomi Conciliorum | Vincent of Lerins, the *Commonitory*; the *Breviary* of Liberatus; Photius, *Of the Seven Synods*; the Tomes of the Councils | titles, in italics | Controversiae, De verbo Dei III, 6 |
 | cap. Fideli, de summa Trinit. et Fide catholica, in sexto; cap. Ad nostrum, in Clementin. de hæreticis | chap. *Fideli,* *Of the Supreme Trinity and the Catholic Faith,* in the Sext; chap. *Ad nostrum,* in the Clementines, *Of Heretics* | canon law | Controversiae, De verbo Dei III, 6 |
 | Petrus Abailardus; Gilbertus Porretanus; Joachimus Abbas; Joannes Wicleff; Berengarius; Lanfrancus; Guitmundus | Peter Abailard; Gilbert Porretanus; the Abbot Joachim; John Wiclef; Berengarius; Lanfranc; Guitmund | names | Controversiae, De verbo Dei III, 6 |
+| effugium | escape | as Ps 96; of Luther's and Brentius's evasions | Controversiae, De verbo Dei III, 1 |
+| præfat. assert. artic. a Leone Pontif. damnat.; De servo arbitrio; lib. de Concil. | the preface of the *Assertion* of the articles condemned by Pope Leo; *Of the Enslaved Will*; the book *On the Councils* | Luther's; titles, in italics | Controversiae, De verbo Dei III, 1 |
+| Proleg. contra Petrum a Soto | the *Prolegomena* against Peter a Soto | Brentius's | Controversiae, De verbo Dei III, 1 |
+| res quæ dicuntur / modus quo dicuntur | the things which are said / the manner in which they are said | modus dicendi "the manner of speaking" | Controversiae, De verbo Dei III, 1 |
+| verba et orationes ambiguæ; orationes imperfectæ, præposteræ, figuratæ | ambiguous words and speeches; imperfect speeches, speeches out of order, figurative speeches | verbum principale "principal verb"; periodus "period" | Controversiae, De verbo Dei III, 1 |
+| Principium, qui et loquor vobis (John viii, 25) | The beginning, who also speak unto you | Douay-Rheims; kept in Latin with the English in brackets, as weighed | Controversiae, De verbo Dei III, 1 |
+| Tropi, Metaphoræ, Allegoriæ, Hyperbata, Ironiæ | Tropes, Metaphors, Allegories, Hyperbata, Ironies |  | Controversiae, De verbo Dei III, 1 |
+| velint nolint | will they nill they |  | Controversiae, De verbo Dei III, 1 |
+| Philippus (Melanchthon); Zwinglius; Œcolampadius; Didymus; Algasia | Philip; Zwingli; Œcolampadius; Didymus; Algasia | names | Controversiae, De verbo Dei III, 1 |
+| Thronus ejus sicut dies cæli (Ps. lxxxviii, 30); Anima mea in manibus meis semper (Ps. cxviii, 109) | His throne as the days of heaven; My soul is continually in my hands | Douay-Rheims | Controversiae, De verbo Dei III, 1 |
+| prænotanda | to be noted beforehand |  | Controversiae, De verbo Dei III, 3 |
+| partitio | partition | of the senses | Controversiae, De verbo Dei III, 3 |
+| accommodare (spiritualiter) | to accommodate (spiritually) |  | Controversiae, De verbo Dei III, 3 |
+| figura Metonymia | the figure Metonymy |  | Controversiae, De verbo Dei III, 3 |
+| ad amussim Scripturarum examinari | to be examined by the rule of the Scriptures | Calvin | Controversiae, De verbo Dei III, 3 |
+| Loci (Philippi), cap. de Eccles.; locus de notis Ecclesiæ | the *Places,* chap. *Of the Church*; the place *Of the Marks of the Church* | Melanchthon's; titles, in italics | Controversiae, De verbo Dei III, 3 |
+| De Eccles. dogmat.; De Tradition.; De loc. Theolog.; De utilit. cred.; de error. Jo. Hierosol. | *Of the Ecclesiastical Dogmas*; *Of Traditions*; *Of Theological Places*; *Of the Profit of Believing*; *Of the Errors of John of Jerusalem* | titles, in italics; Philo's 'de vita Theot. supplic.' left abbreviated | Controversiae, De verbo Dei III, 3 |
+| Cardinalis Warmiensis; Petrus de Soto; Martinus Peresius; Michael Medina; Melchior Canus; Nemesius; Pammachius; Vincentius | the Cardinal of Warmia; Peter de Soto; Martin Peresius; Michael Medina; Melchior Cano; Nemesius; Pammachius; Vincentius | names; Hosius | Controversiae, De verbo Dei III, 3 |
+| Bibite ex hoc omnes (Matt. xxvi, 27) | Drink ye all of this | Douay-Rheims; kept in Latin with the English in brackets where *omnes* is weighed | Controversiae, De verbo Dei III, 3 |
+| l. Nemo C. de summa Trinitate et Fide catholica | the law *Nemo,* Code, *Of the most high Trinity and the Catholic Faith* | print "I. Nemo", noted | Controversiae, De verbo Dei III, 7 |
+| comes strenuorum domesticorum | Count of the valiant Domestics | Candidian | Controversiae, De verbo Dei III, 7 |
+| Martianus; Melchiades; Paulus Samosatenus; Theodoricus | Marcian; Melchiades; Paul of Samosata; Theodoric | names | Controversiae, De verbo Dei III, 7 |
+| experiri / expediri (Gratian) | kept in Latin, glossed "be tried" / "be despatched" | STYLE 4 | Controversiae, De verbo Dei III, 7 |
+| Præses | Governor | in Nazianzen | Controversiae, De verbo Dei III, 8 |
+| circumscriptiones | frauds | Ambrose, epistle 32 | Controversiae, De verbo Dei III, 8 |
+| frigida solutio | this solution is cold |  | Controversiae, De verbo Dei III, 8 |
+| ὁμοούσιον | Greek kept, glossed "(consubstantial)" | STYLE 4 | Controversiae, De verbo Dei III, 8 |
+| ad solitariam vitam agentes; contra Collatorem; de præscriptione hæreticorum | *To them that lead the solitary life*; *Against the Collator*; *Of the prescription of heretics* | titles | Controversiae, De verbo Dei III, 8 |
+| contra epistolam fundamenti (Augustinus) | *Against the Epistle called Fundamental* | title | Controversiae, De verbo Dei III, 8 |
 
 ## Words from the Psalm text (Douay-Rheims)
 

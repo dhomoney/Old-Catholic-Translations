@@ -1,0 +1,41 @@
+<!-- Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 206-207 (printed pp. 183-184; printed page = PDF - 23): Liber III, Caput VII, whole chapter, from its heading 'CAPUT VII.' in the right column of p. 183 (PDF 206, about y 124 pt; the lines above end Caput VI, the previous unit, and are not included) through 'negotiis pertinere. »' in the right column of p. 184 (PDF 207, about y 339 pt), just before the heading 'CAPUT VIII.' (right column, y 386 pt, not included). Running heads (LIBER III., CAPUT VII. and the folios) are not transcribed; the Caput heading and its italic title are. Column limits re-derived per page (gutter at about x 211 pt on p. 183, 241 on p. 184). Footnotes: none belong to the chapter; the note at the foot of the left column of p. 184, '(1) Adv. hæres. Lib. III, Cap. 3.', is called in Caput VIII (after the Irenaeus quotation) and is not given. No word is divided across a column or page boundary; line-end hyphenation within a column is joined (including 'Sa-' / 'cerdotes' on p. 184, whose hyphen is damaged). Italic on the scan is in *asterisks* (the title). Spaces before commas and full stops are closed up; colons, semicolons and guillemets are spaced as print shows, thin spaces ignored ('claves;' is printed closed). Words printed with no or a hairline word space are written with an ordinary space: 'et præsertim', 'esse judicem', 'lib. III', 'est Candidianus', 'qui solvendi, et ligandi', 'alios prædecessores', 'Ad hæc'. Misprints and oddities kept as printed: 'Symodi' (p. 184 left, printed 'Sy-' / 'modi', for Synodi, read at 1000 dpi); 'I. Nemo C. de summa Trinitate' (p. 184 left: a full-height capital I, read at 1200 dpi, where the civil-law citation calls for 'l.', for lex); 'Carthaginen. et Milevit.' (the text layer reads a comma after 'Carthaginen'); the guillemets as they stand, including 'Constantinus, inquit, « nullas' with the name outside the quotation, '« Ecce : » inquit' and the reopened '« laicis' at the head of the right column of p. 184; numerals 'epist. 3.', '91. et 93.', '84.', '89.', 'epist. 52.', 'epist. 2', 'cap. 26.', 'cap. 12.', 'epist. 32.', '162. c. 7.' and 'cap. 7.'. Broken sorts written as the required letter: 'eorum' (p. 184 left, the m has lost the top of its first arch and looks like 'in', the text layer reads 'eoruin'; read at 1200 dpi), 'quam' (first line of p. 184 right), 'Ecclesiæ' (p. 183, 'de domo Ecclesiæ'), 'scripsit', 'posteriores', 'Candidianus' (blot), 'contendat' (stray mark over the d), 'conveniant'. The ligature of 'cœlitus' is œ (read at 1200 dpi); the others are æ. No Greek or Hebrew. No Scripture is quoted. Stray marks omitted: a raised dot between 'testimoniis' and 'Pontificum' in the title and specks in the margins and between lines. Header counts: Latin body words (regex [^\W\d_]+ over the body after this header, comments excluded, the H1 line and column labels included) 677. Checked against page images (400 dpi slices, 1000-1200 dpi for doubtful sorts) with the text layer (pdftotext -bbox) as the base. Footnotes given: 0. -->
+
+# CAPUT VII. Idem probatur testimoniis Pontificum et Imperatorum.
+
+<!-- p. 183 (PDF 206) -->
+
+[Right column]
+
+CAPUT VII.
+
+*Idem probatur testimoniis Pontificum et Imperatorum.*
+
+Accedant quarto loco testimonia veterum Pontificum, et veterum Imperatorum, id est, auctorum utriusque Juris. Damasus in epist. 3. ad Stephanum, Innocentius I, in epist. ad Concil. Carthaginen. et Milevit., quæ sunt apud Augustinum 91. et 93. Leo I, in epist. 84. ad Anastas. et 89. ad Episcopos Viennensis provinciæ, Gelasius in epist. ad Episc. Dardan. Gregorius lib. IV. epist. 52. ad Episc. Galliæ (ut etiam posteriores) docent, causas graviores, et præsertim Fidei, ad judicium Sedis Apostolicæ pertinere : et ad hoc citat Julius in epist. 2, decretum Nicæni Concilii.
+
+Jam Imperatores idem senserunt. Tempore Aureliani Imperatoris, cum esset quæstio inter Catholicos, et Paulum Samosatenum hæreticum de domo Ecclesiæ, Imperator licet gentilis respondit, et jussit illi dari Ecclesiam, cui scriberent Italiæ Sacerdotes, et Episcopus Romanus ; nimirum edoctus a suis, Episcopum Romanum esse judicem supremum Christianarum causarum. Ita scribit Eusebius lib. VII, hist. cap. 26.
+
+Constantinus, teste Eusebio lib. III, De vit. Constant. cap. 12. in Concilio Nicæno non prius assedit, quam Episcopi ut sederet annuissent. Quo signo satis indicavit, se non esse præsidentem Concilii. Deinde finito Concilio scripsit epistolam omnibus Ecclesiis, quam Eusebius ibidem totam ponit, in cujus fine sic ait : « Quæ cum ita se habeant, libentibus animis hoc decretum Concilii, tanquam donum Dei, et mandatum revera cœlitus demissum amplectamini. Nam quidquid in sanctis Episcoporum Conciliis decernitur, id universum divinæ voluntati debet attribui. »
+
+De eodem sic loquitur B. Ambrosius epist. 32. Constantinus, inquit, « nullas leges ante præmisit, sed liberum dedit judicium Sacerdotibus. » De quo etiam Augustinus in epist.
+
+<!-- p. 184 (PDF 207) -->
+
+[Left column]
+
+162. c. 7. testatur, quod cum Donatistæ vellent ab ipso judicari causam suam, ipse eos remisit ad suum judicem proprium, id est, Melchiadem Papam, et cum illi appellassent a sententia Pontificis ad ipsum Imperatorem : « Dedit ille », inquit Augustinus, « aliud Arelatense judicium », (aliorum scilicet Episcoporum) « non quia jam necesse erat, sed eorum perversitatibus cedens ». Neque enim ausus est Christianus Imperator sic eorum tumultuosas et fallaces querelas suscipere, ut de judicio Episcoporum qui Romæ sederant, ipse judicaret.
+
+Gratianus Imperator sic loquitur in epist. ad Episcop. Aquileien., quæ lecta est in Concilio Aquileiensi : « Neque controversiæ dubiæ sententiæ rectius poterant experiri » (expediri fortasse) « quam si obortæ altercationis interpretes ipsos constituissemus Antistites, ut videlicet a quibus proficiscuntur institutæ doctrinæ, ab eisdem discordis eruditionis repugnantia solveretur ». Quæ verba Ambrosius in Concilio illo sic interpretatus est : « Ecce : » inquit, « quod Christianus constituit Imperator. Noluit injuriam facere Sacerdotibus, ipsos interpretes constituit Episcopos. »
+
+Theodosius junior in epist. ad Synod. Ephesin., quam etiam citat Nicolaus I. in epist. ad Michaelem : « Deputatus », inquit, « est Candidianus, magnificus comes strenuorum domesticorum, transire usque ad sanctissimam vestram Synodum, ac in nullo quidem quæ facienda sunt de piis dogmatibus quæstiones communicare : illicitum namque est, eum qui non sit ex ordine sanctissimorum Episcoporum, Ecclesiasticis immisceri tractatibus. »
+
+Martianus Imperator, I. Nemo C. de summa Trinitate et Fide catholica : « Injuriam », inquit, « facit judicio Reverendissimæ Symodi, qui semel judicata revolvere et disputare contendat. »
+
+Valentinianus senior, ut scribit Sozomenus libro VI histor. cap. 7. rogatus, ut permitteret Synodum congregari ad quædam Fidei dogmata explicanda, sic respondit : « Mihi », inquit, « qui sum in sorte plebis, fas non est talia curiosius perscrutari. Sacerdotes, quibus ista curæ sunt, inter seipsos quocumque voluerint loco conveniant. »
+
+Basilius Imperator in VIII Synodo act. X, sic loquitur : « De vobis autem », inquit,
+
+[Right column]
+
+« laicis, tam qui in dignitatibus quam qui absolute conversamini, quid amplius dicam non habeo, quam quia nullo modo vobis licet de Ecclesiasticis causis sermonem movere : neque penitus resistere integritati Ecclesiæ, et universali Synodo adversari. Hoc enim investigare et quærere, Patriarcharum, Pontificum et Sacerdotum est, qui regiminis officium sortiti sunt, qui sanctificandi, qui solvendi, et ligandi potestatem habent, qui Ecclesiasticas adepti sunt claves; non nostrum qui pasci debemus, qui sanctificari, qui ligari, vel a ligamento solvi egemus ». Ibidem dicit idem Imperator, Imperatores alios prædecessores suos, Constantinum, Theodosium, Martianum, et alios nunquam in Synodis subscripsisse, nisi post omnes Episcopos.
+
+Denique de Theodorico Rege Gothorum, etsi Ariano, in IV Synodo Romana sub Symmacho Papa sic legimus : « Ad hæc Serenissimus Rex taliter, Deo aspirante, respondit : In synodali esse arbitrio in tanto negotio sequenda præscribere, nec aliquid ad se præter reverentiam de Ecclesiasticis negotiis pertinere. »
