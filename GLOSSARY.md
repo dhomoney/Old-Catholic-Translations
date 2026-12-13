@@ -1011,6 +1011,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | frigida solutio | this solution is cold |  | Controversiae, De verbo Dei III, 8 |
 | ὁμοούσιον | Greek kept, glossed "(consubstantial)" | STYLE 4 | Controversiae, De verbo Dei III, 8 |
 | ad solitariam vitam agentes; contra Collatorem; de præscriptione hæreticorum | *To them that lead the solitary life*; *Against the Collator*; *Of the prescription of heretics* | titles | Controversiae, De verbo Dei III, 8 |
+| contra epistolam fundamenti (Augustinus) | *Against the Epistle called Fundamental* | title | Controversiae, De verbo Dei III, 8 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
