@@ -443,6 +443,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Princeps politicus | a political Prince | dubia religionis / politica "doubts of religion / political ones" | Controversiae, De verbo Dei III, 4 |
 | sententia definitiva / executio in contumaces | the definitive sentence / the execution upon the contumacious |  | Controversiae, De verbo Dei III, 4 |
 | præceptum conditionale; conditio / assertio sive promissio | a conditional precept; a condition / an assertion, or promise | sonare "to sound" | Controversiae, De verbo Dei III, 4 |
+| claves regni cœlorum; potestas solvendi | the keys of the kingdom of heaven; the power of loosing | nodi legum, peccatorum et pœnarum, dogmatum et controversiarum "knots of laws, of sins and punishments, of dogmas and controversies" | Controversiae, De verbo Dei III, 5 |
+| ultimum judicium (Pastorum) | the last judgment | of the Pastors, in controversies | Controversiae, De verbo Dei III, 5 |
+| cathedra Moysi / Petri; ex cathedra docens | the chair of Moses / of Peter; teaching from the chair | Romanum Pontificem ex cathedra docentem non posse errare | Controversiae, De verbo Dei III, 5 |
+| singulare officium docendi totam Ecclesiam; constituere ac decernere | the singular office of teaching the whole Church; to appoint and decree |  | Controversiae, De verbo Dei III, 5 |
+| spiritus interpretandi; gratia gratis data | the spirit of interpreting; a grace freely given | as dona gratis data, II, 16 | Controversiae, De verbo Dei III, 5 |
+| privatus spiritus; spiritus vertiginis et mendacii | a private spirit; the spirit of giddiness and of lying | probare spiritus "to try the spirits" (I John iv, 1, Douay-Rheims) | Controversiae, De verbo Dei III, 5 |
+| columna et firmamentum veritatis (I Tim. iii, 15) | the pillar and ground of the truth | Douay-Rheims | Controversiae, De verbo Dei III, 5 |
 
 ## Terms of exposition
 
@@ -972,6 +979,11 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Et docuerint te (Deut. xvii, 10); Ascende ad Sacerdotes et ad judicem | and what they shall teach thee; Go up to the Priests and to the judge | kept in Latin with the English in brackets, as readings weighed | Controversiae, De verbo Dei III, 4 |
 | Angelus, id est, nuntius Dei | the Angel, that is, the messenger of God | Mal. ii, 7 | Controversiae, De verbo Dei III, 4 |
 | de simplicit. Prælat.; de vita Mosis; Eccl. hierarc. | *Of the Simplicity of Prelates*; *Of the Life of Moses*; the *Ecclesiastical Hierarchy* | titles, in italics | Controversiae, De verbo Dei III, 4 |
+| a majori; a fortiori | from the greater; *a fortiori* | a fortiori left in Latin, italic | Controversiae, De verbo Dei III, 5 |
+| Quemcumque / Quodcumque solveris; pasce; oves; Hoc significat corpus meum | Whomsoever / Whatsoever thou shalt loose; feed; sheep; This signifieth my body | kept in Latin with the English in brackets, as words weighed | Controversiae, De verbo Dei III, 5 |
+| traditor; præpositi mali | traitor; evil rulers | Augustine, epistle 165 | Controversiae, De verbo Dei III, 5 |
+| I. lib. de sum. Pontif.; De potest. Papæ; de assumpt. sua ad pontific.; cap. Majores de Baptismo et ejus effectu | Book I *Of the Supreme Pontiff*; *Of the Power of the Pope*; *Of his Assumption to the Pontificate*; chap. *Majores,* *Of Baptism and its Effect* | titles, in italics; Jerome's 'de nom. Hypost.' left abbreviated | Controversiae, De verbo Dei III, 5 |
+| Abbas Urspergensis; Swencfeldius; Lucius I; Felix I; Marcus; Agatho; Paschalis II | the Abbot of Ursperg; Swenckfeld; Lucius I; Felix I; Mark; Agatho; Paschal II | names | Controversiae, De verbo Dei III, 5 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
