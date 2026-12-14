@@ -479,7 +479,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Traditiones Divinæ, Apostolicæ, Ecclesiasticæ | Divine, Apostolic, Ecclesiastical Traditions | partition penes auctores "according to the authors" | Controversiae, De verbo Dei IV, 2 |
 | Traditiones de Fide / de moribus | Traditions of Faith / of manners | partition penes materiam "according to the matter" | Controversiae, De verbo Dei IV, 2 |
 | perpetua / temporalis; universalis / particularis; necessaria / libera | perpetual / temporal; universal / particular; necessary / free | in forma præcepti / consilii "in the form of a precept / of a counsel" | Controversiae, De verbo Dei IV, 2 |
-| jejunium Quadragesimæ et quatuor temporum; jejunium Sabbati | the fast of Lent and of the four seasons; the fast of the Sabbath |  | Controversiae, De verbo Dei IV, 2 |
+| jejunium Quadragesimæ et quatuor temporum; jejunium Sabbati | the fast of Lent and of the Ember days; the fast of the Sabbath |  | Controversiae, De verbo Dei IV, 2 |
 | aqua lustralis | lustral water | aspersio "sprinkling" | Controversiae, De verbo Dei IV, 2 |
 | status quæstionis | the state of the question |  | Controversiae, De verbo Dei IV, 3 |
 | doctrina necessaria, sive de Fide, sive de moribus | necessary doctrine, whether of Faith or of manners | expresse "expressly" | Controversiae, De verbo Dei IV, 3 |
@@ -1047,13 +1047,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | de gratia Christi; de spiritu et littera | *Of the grace of Christ*; *Of the spirit and the letter* | titles (Augustine) | Controversiae, De verbo Dei III, 10 |
 | Liber quartus, ubi de Traditione | The Fourth Book, wherein of Tradition | title block | Controversiae, De verbo Dei IV, 1 |
 | Episcopus Roffensis; Doctores Colonienses; Joannes a Lovanio | the Bishop of Rochester; the Doctors of Cologne; John of Louvain | names | Controversiae, De verbo Dei IV, 1 |
-| Petrus a Soto; Melchior Canus; Martinus Peresius; Jodocus Tiletanus; Gulielmus Lindanus; Hermannus Hamelmannus | Peter a Soto; Melchior Canus; Martin Peresius; Jodocus Tiletanus; William Lindanus; Hermann Hamelmann | names | Controversiae, De verbo Dei IV, 1 |
-| De locis Theologicis; Panoplia; Antidotum; Theologiæ Jesuitarum præcipua capita | *Of the Theological Places*; *Panoply*; *Antidote*; *The chief heads of the Theology of the Jesuits* | titles | Controversiae, De verbo Dei IV, 1 |
+| Petrus a Soto; Melchior Canus; Martinus Peresius; Jodocus Tiletanus; Gulielmus Lindanus; Hermannus Hamelmannus | Peter a Soto; Melchior Cano; Martin Peresius; Jodocus Tiletanus; William Lindanus; Hermann Hamelmann | names | Controversiae, De verbo Dei IV, 1 |
+| De locis Theologicis; Panoplia; Antidotum; Theologiæ Jesuitarum præcipua capita | *Of Theological Places*; *Panoply*; *Antidote*; *The chief heads of the Theology of the Jesuits* | titles | Controversiae, De verbo Dei IV, 1 |
 | Traditio tibi prætendetur auctrix (Tertullian) | Tradition will be held forth to thee as the originator |  | Controversiae, De verbo Dei IV, 2 |
 | distin. I. canon. Consuetudo; l. Diuturna, ff. de legibus | distinction I, canon *Consuetudo*; the law *Diuturna,* Digest, *Of laws* | legal citations | Controversiae, De verbo Dei IV, 2 |
 | Scribe hoc ob monumentum in libro, et trade in auribus Josue (Exod. xvii, 14) | Write this for a memorial in a book, and deliver it to the ears of Josue | Douay-Rheims; Vulgate without in, noted | Controversiae, De verbo Dei IV, 2 |
 | mendacium (solemne, impudentissimum) | lie (a solemn, a most shameless lie) |  | Controversiae, De verbo Dei IV, 3 |
-| Pontificii | the Pontificians | in the words of Chemnitz | Controversiae, De verbo Dei IV, 3 |
+| Pontificii | the Papists | in the words of Chemnitz; as row II, 10 | Controversiae, De verbo Dei IV, 3 |
 | Romanenses magistri; cæremoniola | the Romanist masters; petty ceremony | Calvin | Controversiae, De verbo Dei IV, 3 |
 | æquare aliquid Scripturæ; insignis audacia | to equal anything to Scripture; a notable audacity |  | Controversiae, De verbo Dei IV, 3 |
 | tradidi vobis; præcepi; docui (I Cor. xi, 23) | kept in Latin, glossed "I delivered unto you"; "I commanded"; "I taught" | STYLE 4 | Controversiae, De verbo Dei IV, 3 |
