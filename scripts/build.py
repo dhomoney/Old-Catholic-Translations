@@ -106,6 +106,8 @@ def parse(path):
     page (<!-- p. N ... --> marker), heading (## ; "heading3".."heading6" for ### to ######), margin ([Margin: ...]),
     verse (starts with **), para. Other <!-- comments --> are dropped."""
     text = path.read_text(encoding="utf-8").strip()
+    # header comments may precede the H1; page markers stay
+    text = re.sub(r"\A(?:<!--(?!\s*p\. ).*?-->\s*)+", "", text, flags=re.S)
     title = None
     m = re.match(r"#\s+(.+)\n", text + "\n")
     if m:
@@ -175,7 +177,7 @@ def load_unit(lp, ep, work, label, fallback_title):
         print(f"WARNING {lp.name}: Latin and English blocks do not match "
               f"({len(lb)} vs {len(eb)}); showing unpaired", file=sys.stderr)
     return dict(work=work, slug=lp.stem, label=label, ltitle=lt or fallback_title,
-                etitle=et or label, lat=lb, eng=eb, paired=paired, notes=notes,
+                etitle=et or label or fallback_title, lat=lb, eng=eb, paired=paired, notes=notes,
                 depth=0 if work == PSALMS else 1)
 
 
