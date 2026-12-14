@@ -467,6 +467,26 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Princeps sæcularis / Ecclesiasticus; principatus | secular / Ecclesiastical Prince; principality | Coepiscopi "fellow Bishops" | Controversiae, De verbo Dei III, 9 |
 | auctoritas coactiva | coactive authority | of a judge | Controversiae, De verbo Dei III, 9 |
 | immediate / mediate a Deo; per se / per accidens | immediately / mediately from God; of themselves / by accident | efficiens "the efficient cause" | Controversiae, De verbo Dei III, 9 |
+| docti a Deo; docibiles Dei | taught of God | Isa. liv, 13; John vi, 45 | Controversiae, De verbo Dei III, 10 |
+| secundum rationem Fidei (Rom. xii, 6) | kept in Latin, glossed "according to the rule of faith" | Douay-Rheims; mensura et proportio "measure and proportion" | Controversiae, De verbo Dei III, 10 |
+| judicium definitivum | definitive judgment | of controversies of Faith | Controversiae, De verbo Dei III, 10 |
+| fundamentum primarium / secundarium; testificatio Ecclesiæ | primary / secondary foundation; the testification of the Church |  | Controversiae, De verbo Dei III, 10 |
+| docere ex cathedra | to teach from the chair |  | Controversiae, De verbo Dei III, 10 |
+| gratiæ gratis datæ | the graces freely given |  | Controversiae, De verbo Dei III, 10 |
+| quæstiones facti / juris | questions of fact / of right |  | Controversiae, De verbo Dei III, 10 |
+| Verbum Dei scriptum / non scriptum; non scriptæ Traditiones | the written / unwritten Word of God; the unwritten Traditions |  | Controversiae, De verbo Dei IV, 1 |
+| Traditio; doctrina non scripta | Tradition; unwritten doctrine | non scripta a primo auctore "not written by the first author" | Controversiae, De verbo Dei IV, 2 |
+| Traditiones Divinæ, Apostolicæ, Ecclesiasticæ | Divine, Apostolic, Ecclesiastical Traditions | partition penes auctores "according to the authors" | Controversiae, De verbo Dei IV, 2 |
+| Traditiones de Fide / de moribus | Traditions of Faith / of manners | partition penes materiam "according to the matter" | Controversiae, De verbo Dei IV, 2 |
+| perpetua / temporalis; universalis / particularis; necessaria / libera | perpetual / temporal; universal / particular; necessary / free | in forma præcepti / consilii "in the form of a precept / of a counsel" | Controversiae, De verbo Dei IV, 2 |
+| jejunium Quadragesimæ et quatuor temporum; jejunium Sabbati | the fast of Lent and of the Ember days; the fast of the Sabbath |  | Controversiae, De verbo Dei IV, 2 |
+| aqua lustralis | lustral water | aspersio "sprinkling" | Controversiae, De verbo Dei IV, 2 |
+| status quæstionis | the state of the question |  | Controversiae, De verbo Dei IV, 3 |
+| doctrina necessaria, sive de Fide, sive de moribus | necessary doctrine, whether of Faith or of manners | expresse "expressly" | Controversiae, De verbo Dei IV, 3 |
+| canon Missæ; verba consecrationis | the canon of the Mass; the words of consecration |  | Controversiae, De verbo Dei IV, 3 |
+| Chrisma; confirmatio puerorum; Unctio infirmorum | Chrism; the confirmation of children; the Unction of the sick | patrinus "godfather" | Controversiae, De verbo Dei IV, 3 |
+| memoria et invocatio Sanctorum; anniversaria oblatio pro defunctis | the memory and invocation of the Saints; the anniversary oblation for the departed |  | Controversiae, De verbo Dei IV, 3 |
+| obligare ad credendum / ad operandum | to bind to believe / to work |  | Controversiae, De verbo Dei IV, 3 |
 
 ## Terms of exposition
 
@@ -1019,6 +1039,26 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Respublica (bene instituta) | Commonwealth (well instituted) |  | Controversiae, De verbo Dei III, 9 |
 | Zwingliani | the Zwinglians | name | Controversiae, De verbo Dei III, 9 |
 | Per quam viam pertransivit Spiritus Domini a me (II Par. xviii, 23) | Which way went the spirit of the Lord from me | Douay-Rheims; Vulgate transivit, noted | Controversiae, De verbo Dei III, 9 |
+| more doctoris / more judicis | after the manner of a doctor / of a judge | prætoria potestas "prætorian power" | Controversiae, De verbo Dei III, 10 |
+| æquivocatio | equivocation | totum in æquivocatione versari "turneth wholly on an equivocation" | Controversiae, De verbo Dei III, 10 |
+| baculus arundineus | a staff of reed |  | Controversiae, De verbo Dei III, 10 |
+| probare (I Thess. v, 21; I John iv, 1) | prove; try | Douay-Rheims, as each verse has it | Controversiae, De verbo Dei III, 10 |
+| Beroenses; Bartholus et Baldus; Academia | the Bereans; Bartolus and Baldus; University | names | Controversiae, De verbo Dei III, 10 |
+| de gratia Christi; de spiritu et littera | *Of the grace of Christ*; *Of the spirit and the letter* | titles (Augustine) | Controversiae, De verbo Dei III, 10 |
+| Liber quartus, ubi de Traditione | The Fourth Book, wherein of Tradition | title block | Controversiae, De verbo Dei IV, 1 |
+| Episcopus Roffensis; Doctores Colonienses; Joannes a Lovanio | the Bishop of Rochester; the Doctors of Cologne; John of Louvain | names | Controversiae, De verbo Dei IV, 1 |
+| Petrus a Soto; Melchior Canus; Martinus Peresius; Jodocus Tiletanus; Gulielmus Lindanus; Hermannus Hamelmannus | Peter a Soto; Melchior Cano; Martin Peresius; Jodocus Tiletanus; William Lindanus; Hermann Hamelmann | names | Controversiae, De verbo Dei IV, 1 |
+| De locis Theologicis; Panoplia; Antidotum; Theologiæ Jesuitarum præcipua capita | *Of Theological Places*; *Panoply*; *Antidote*; *The chief heads of the Theology of the Jesuits* | titles | Controversiae, De verbo Dei IV, 1 |
+| Traditio tibi prætendetur auctrix (Tertullian) | Tradition will be held forth to thee as the originator |  | Controversiae, De verbo Dei IV, 2 |
+| distin. I. canon. Consuetudo; l. Diuturna, ff. de legibus | distinction I, canon *Consuetudo*; the law *Diuturna,* Digest, *Of laws* | legal citations | Controversiae, De verbo Dei IV, 2 |
+| Scribe hoc ob monumentum in libro, et trade in auribus Josue (Exod. xvii, 14) | Write this for a memorial in a book, and deliver it to the ears of Josue | Douay-Rheims; Vulgate without in, noted | Controversiae, De verbo Dei IV, 2 |
+| mendacium (solemne, impudentissimum) | lie (a solemn, a most shameless lie) |  | Controversiae, De verbo Dei IV, 3 |
+| Pontificii | the Papists | in the words of Chemnitz; as row II, 10 | Controversiae, De verbo Dei IV, 3 |
+| Romanenses magistri; cæremoniola | the Romanist masters; petty ceremony | Calvin | Controversiae, De verbo Dei IV, 3 |
+| æquare aliquid Scripturæ; insignis audacia | to equal anything to Scripture; a notable audacity |  | Controversiae, De verbo Dei IV, 3 |
+| tradidi vobis; præcepi; docui (I Cor. xi, 23) | kept in Latin, glossed "I delivered unto you"; "I commanded"; "I taught" | STYLE 4 | Controversiae, De verbo Dei IV, 3 |
+| cap. Cum Marthæ, extra de celebratione Missarum; de consecratione dist. 4, can. In catechismo | chap. *Cum Marthæ,* Extra, *Of the celebration of Masses*; *Of consecration,* dist. 4, canon *In catechismo* | legal citations | Controversiae, De verbo Dei IV, 3 |
+| De consensu Evangelistarum; Catechesis mystagogica | *Of the agreement of the Evangelists*; *Catechesis* ..., mystagogical | titles | Controversiae, De verbo Dei IV, 3 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
