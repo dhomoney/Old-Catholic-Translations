@@ -474,6 +474,7 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | docere ex cathedra | to teach from the chair |  | Controversiae, De verbo Dei III, 10 |
 | gratiæ gratis datæ | the graces freely given |  | Controversiae, De verbo Dei III, 10 |
 | quæstiones facti / juris | questions of fact / of right |  | Controversiae, De verbo Dei III, 10 |
+| Verbum Dei scriptum / non scriptum; non scriptæ Traditiones | the written / unwritten Word of God; the unwritten Traditions |  | Controversiae, De verbo Dei IV, 1 |
 
 ## Terms of exposition
 
@@ -1032,6 +1033,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | probare (I Thess. v, 21; I John iv, 1) | prove; try | Douay-Rheims, as each verse has it | Controversiae, De verbo Dei III, 10 |
 | Beroenses; Bartholus et Baldus; Academia | the Bereans; Bartolus and Baldus; University | names | Controversiae, De verbo Dei III, 10 |
 | de gratia Christi; de spiritu et littera | *Of the grace of Christ*; *Of the spirit and the letter* | titles (Augustine) | Controversiae, De verbo Dei III, 10 |
+| Liber quartus, ubi de Traditione | The Fourth Book, wherein of Tradition | title block | Controversiae, De verbo Dei IV, 1 |
+| Episcopus Roffensis; Doctores Colonienses; Joannes a Lovanio | the Bishop of Rochester; the Doctors of Cologne; John of Louvain | names | Controversiae, De verbo Dei IV, 1 |
+| Petrus a Soto; Melchior Canus; Martinus Peresius; Jodocus Tiletanus; Gulielmus Lindanus; Hermannus Hamelmannus | Peter a Soto; Melchior Canus; Martin Peresius; Jodocus Tiletanus; William Lindanus; Hermann Hamelmann | names | Controversiae, De verbo Dei IV, 1 |
+| De locis Theologicis; Panoplia; Antidotum; Theologiæ Jesuitarum præcipua capita | *Of the Theological Places*; *Panoply*; *Antidote*; *The chief heads of the Theology of the Jesuits* | titles | Controversiae, De verbo Dei IV, 1 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
