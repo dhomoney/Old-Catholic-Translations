@@ -90,11 +90,11 @@ The twelfth argument, I *John* ii: *You have no need that any man teach you, but
 
 in anything, who have received the Holy Ghost. For if it were so; why should John write this epistle, and admonish and instruct those, whom the unction taught of all things? and to what purpose would God have set pastors and doctors in the Church? he speaketh therefore of those dogmas only which they had already received from the Apostles, and, the unction of the Holy Ghost working with them, had learned, and believed: and he admonisheth them, to continue in the Faith, and not to give ear to False apostles teaching the contrary. As if some Catholic should write to Catholics, who were beset and troubled by heretics: you have no need that any Lutheran, or Calvinist, teach you the doctrine of Christ, for the things which it behoveth you to know you have already wholly learned, and hold from the preaching of the Church, the unction of the Holy Ghost helping. That this is the sense, the words going before and following teach; in those going before he saith thus: *I have not written to you as to them that know not the truth, but as to them that know it, and as for you, let that which you have heard from the beginning, abide in you: these things have I written to you, concerning them that seduce you,* etc. And in those following he saith: *As it hath taught you, abide in him, that when he shall appear, we may have confidence, and not be confounded at his coming* (3).
 
-The thirteenth argument. The Apostle, *Eph.* chap. ii, writeth: *You are fellow citizens with the saints, and the domestics of God, built upon the foundation of the apostles and prophets*[^10] (4). But if the understanding of Scripture depended on the Pope or on the Councils, our foundation would be upon the Pope and the Councils rather than upon the writings of the Apostles and Prophets.
+The thirteenth argument. The Apostle, *Ephes.* chap. ii, writeth: *You are fellow citizens with the saints, and the domestics of God, built upon the foundation of the apostles and prophets*[^10] (4). But if the understanding of Scripture depended on the Pope or on the Councils, our foundation would be upon the Pope and the Councils rather than upon the writings of the Apostles and Prophets.
 
 I answer to this argument, which Calvin often repeateth and inculcateth: that we do not deny, yea we defend against them that deny it, that the word of God ministered by the Apostles and Prophets is the first foundation of our Faith; for therefore we believe whatsoever we believe, because God hath revealed it by the Apostles and Prophets: but we add, that besides this first foundation, there is required another, secondary foundation, that is, the testification of the Church. For neither do we know certainly what God hath revealed, save from the testimony of the Church: and therefore as we read, that Christ is the foundation stone, and the first foundation of the Church, so we read, *Matt.* xvi, of Peter: *upon*
 
-(1) I *Thess.* v, 21; I *John* iv, 1. — (2) I *John* ii, 27. — (3) *Ibid.* 21 and 28. — (4) *Eph.* ii, 19 and 20.
+(1) I *Thess.* v, 21; I *John* iv, 1. — (2) I *John* ii, 27. — (3) *Ibid.* 21 and 28. — (4) *Ephes.* ii, 19 and 20.
 
 <!-- p. 192 (PDF 215) -->
 
@@ -154,4 +154,4 @@ Many other arguments, which might seem able to pertain hither, we will solve the
 
 [^9]: Translator's note: Bellarmine has *Dominus celavit hoc a me*; the Vulgate has *Dominus celavit a me,* without *hoc* (IV *Kings* iv, 27). The Douay-Rheims English is given.
 
-[^10]: Translator's note: Bellarmine has *supra fundamentum*; the Vulgate has *super fundamentum* (*Eph.* ii, 20). The sense is the same, and the Douay-Rheims English is given.
+[^10]: Translator's note: Bellarmine has *supra fundamentum*; the Vulgate has *super fundamentum* (*Ephes.* ii, 20). The sense is the same, and the Douay-Rheims English is given.
