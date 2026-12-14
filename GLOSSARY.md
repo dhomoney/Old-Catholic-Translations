@@ -467,6 +467,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Princeps sæcularis / Ecclesiasticus; principatus | secular / Ecclesiastical Prince; principality | Coepiscopi "fellow Bishops" | Controversiae, De verbo Dei III, 9 |
 | auctoritas coactiva | coactive authority | of a judge | Controversiae, De verbo Dei III, 9 |
 | immediate / mediate a Deo; per se / per accidens | immediately / mediately from God; of themselves / by accident | efficiens "the efficient cause" | Controversiae, De verbo Dei III, 9 |
+| docti a Deo; docibiles Dei | taught of God | Isa. liv, 13; John vi, 45 | Controversiae, De verbo Dei III, 10 |
+| secundum rationem Fidei (Rom. xii, 6) | kept in Latin, glossed "according to the rule of faith" | Douay-Rheims; mensura et proportio "measure and proportion" | Controversiae, De verbo Dei III, 10 |
+| judicium definitivum | definitive judgment | of controversies of Faith | Controversiae, De verbo Dei III, 10 |
+| fundamentum primarium / secundarium; testificatio Ecclesiæ | primary / secondary foundation; the testification of the Church |  | Controversiae, De verbo Dei III, 10 |
+| docere ex cathedra | to teach from the chair |  | Controversiae, De verbo Dei III, 10 |
+| gratiæ gratis datæ | the graces freely given |  | Controversiae, De verbo Dei III, 10 |
+| quæstiones facti / juris | questions of fact / of right |  | Controversiae, De verbo Dei III, 10 |
 
 ## Terms of exposition
 
@@ -1019,6 +1026,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Respublica (bene instituta) | Commonwealth (well instituted) |  | Controversiae, De verbo Dei III, 9 |
 | Zwingliani | the Zwinglians | name | Controversiae, De verbo Dei III, 9 |
 | Per quam viam pertransivit Spiritus Domini a me (II Par. xviii, 23) | Which way went the spirit of the Lord from me | Douay-Rheims; Vulgate transivit, noted | Controversiae, De verbo Dei III, 9 |
+| more doctoris / more judicis | after the manner of a doctor / of a judge | prætoria potestas "prætorian power" | Controversiae, De verbo Dei III, 10 |
+| æquivocatio | equivocation | totum in æquivocatione versari "turneth wholly on an equivocation" | Controversiae, De verbo Dei III, 10 |
+| baculus arundineus | a staff of reed |  | Controversiae, De verbo Dei III, 10 |
+| probare (I Thess. v, 21; I John iv, 1) | prove; try | Douay-Rheims, as each verse has it | Controversiae, De verbo Dei III, 10 |
+| Beroenses; Bartholus et Baldus; Academia | the Bereans; Bartolus and Baldus; University | names | Controversiae, De verbo Dei III, 10 |
+| de gratia Christi; de spiritu et littera | *Of the grace of Christ*; *Of the spirit and the letter* | titles (Augustine) | Controversiae, De verbo Dei III, 10 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
