@@ -46,6 +46,7 @@ Owner: the Translator. Critics check the English against these rules. Fixed word
 - Marginal glosses are translated and kept as `[Margin: ...]` in the same place.
 - Bellarmine's guillemets (« ») become double quotation marks. His unmarked paraphrases of a verse begin with a capital letter and take no quotation marks, as in the Latin.
 - Titles of works are translated and set in italics.
+- A commentary named as a work (the preface of the *Commentary on Daniel*) is a title, in italics. A commentary cited by the place of Scripture it expounds (the Commentary on *Matt.* ii) is a reference: 'Commentary' stays roman and the book takes the reference form.
 
 ## 6. Translator's notes
 
