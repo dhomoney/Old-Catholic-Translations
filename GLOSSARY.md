@@ -481,6 +481,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | perpetua / temporalis; universalis / particularis; necessaria / libera | perpetual / temporal; universal / particular; necessary / free | in forma præcepti / consilii "in the form of a precept / of a counsel" | Controversiae, De verbo Dei IV, 2 |
 | jejunium Quadragesimæ et quatuor temporum; jejunium Sabbati | the fast of Lent and of the four seasons; the fast of the Sabbath |  | Controversiae, De verbo Dei IV, 2 |
 | aqua lustralis | lustral water | aspersio "sprinkling" | Controversiae, De verbo Dei IV, 2 |
+| status quæstionis | the state of the question |  | Controversiae, De verbo Dei IV, 3 |
+| doctrina necessaria, sive de Fide, sive de moribus | necessary doctrine, whether of Faith or of manners | expresse "expressly" | Controversiae, De verbo Dei IV, 3 |
+| canon Missæ; verba consecrationis | the canon of the Mass; the words of consecration |  | Controversiae, De verbo Dei IV, 3 |
+| Chrisma; confirmatio puerorum; Unctio infirmorum | Chrism; the confirmation of children; the Unction of the sick | patrinus "godfather" | Controversiae, De verbo Dei IV, 3 |
+| memoria et invocatio Sanctorum; anniversaria oblatio pro defunctis | the memory and invocation of the Saints; the anniversary oblation for the departed |  | Controversiae, De verbo Dei IV, 3 |
+| obligare ad credendum / ad operandum | to bind to believe / to work |  | Controversiae, De verbo Dei IV, 3 |
 
 ## Terms of exposition
 
@@ -1046,6 +1052,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Traditio tibi prætendetur auctrix (Tertullian) | Tradition will be held forth to thee as the originator |  | Controversiae, De verbo Dei IV, 2 |
 | distin. I. canon. Consuetudo; l. Diuturna, ff. de legibus | distinction I, canon *Consuetudo*; the law *Diuturna,* Digest, *Of laws* | legal citations | Controversiae, De verbo Dei IV, 2 |
 | Scribe hoc ob monumentum in libro, et trade in auribus Josue (Exod. xvii, 14) | Write this for a memorial in a book, and deliver it to the ears of Josue | Douay-Rheims; Vulgate without in, noted | Controversiae, De verbo Dei IV, 2 |
+| mendacium (solemne, impudentissimum) | lie (a solemn, a most shameless lie) |  | Controversiae, De verbo Dei IV, 3 |
+| Pontificii | the Pontificians | in the words of Chemnitz | Controversiae, De verbo Dei IV, 3 |
+| Romanenses magistri; cæremoniola | the Romanist masters; petty ceremony | Calvin | Controversiae, De verbo Dei IV, 3 |
+| æquare aliquid Scripturæ; insignis audacia | to equal anything to Scripture; a notable audacity |  | Controversiae, De verbo Dei IV, 3 |
+| tradidi vobis; præcepi; docui (I Cor. xi, 23) | kept in Latin, glossed "I delivered unto you"; "I commanded"; "I taught" | STYLE 4 | Controversiae, De verbo Dei IV, 3 |
+| cap. Cum Marthæ, extra de celebratione Missarum; de consecratione dist. 4, can. In catechismo | chap. *Cum Marthæ,* Extra, *Of the celebration of Masses*; *Of consecration,* dist. 4, canon *In catechismo* | legal citations | Controversiae, De verbo Dei IV, 3 |
+| De consensu Evangelistarum; Catechesis mystagogica | *Of the agreement of the Evangelists*; *Catechesis* ..., mystagogical | titles | Controversiae, De verbo Dei IV, 3 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
