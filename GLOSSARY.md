@@ -475,6 +475,12 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | gratiæ gratis datæ | the graces freely given |  | Controversiae, De verbo Dei III, 10 |
 | quæstiones facti / juris | questions of fact / of right |  | Controversiae, De verbo Dei III, 10 |
 | Verbum Dei scriptum / non scriptum; non scriptæ Traditiones | the written / unwritten Word of God; the unwritten Traditions |  | Controversiae, De verbo Dei IV, 1 |
+| Traditio; doctrina non scripta | Tradition; unwritten doctrine | non scripta a primo auctore "not written by the first author" | Controversiae, De verbo Dei IV, 2 |
+| Traditiones Divinæ, Apostolicæ, Ecclesiasticæ | Divine, Apostolic, Ecclesiastical Traditions | partition penes auctores "according to the authors" | Controversiae, De verbo Dei IV, 2 |
+| Traditiones de Fide / de moribus | Traditions of Faith / of manners | partition penes materiam "according to the matter" | Controversiae, De verbo Dei IV, 2 |
+| perpetua / temporalis; universalis / particularis; necessaria / libera | perpetual / temporal; universal / particular; necessary / free | in forma præcepti / consilii "in the form of a precept / of a counsel" | Controversiae, De verbo Dei IV, 2 |
+| jejunium Quadragesimæ et quatuor temporum; jejunium Sabbati | the fast of Lent and of the four seasons; the fast of the Sabbath |  | Controversiae, De verbo Dei IV, 2 |
+| aqua lustralis | lustral water | aspersio "sprinkling" | Controversiae, De verbo Dei IV, 2 |
 
 ## Terms of exposition
 
@@ -1037,6 +1043,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Episcopus Roffensis; Doctores Colonienses; Joannes a Lovanio | the Bishop of Rochester; the Doctors of Cologne; John of Louvain | names | Controversiae, De verbo Dei IV, 1 |
 | Petrus a Soto; Melchior Canus; Martinus Peresius; Jodocus Tiletanus; Gulielmus Lindanus; Hermannus Hamelmannus | Peter a Soto; Melchior Canus; Martin Peresius; Jodocus Tiletanus; William Lindanus; Hermann Hamelmann | names | Controversiae, De verbo Dei IV, 1 |
 | De locis Theologicis; Panoplia; Antidotum; Theologiæ Jesuitarum præcipua capita | *Of the Theological Places*; *Panoply*; *Antidote*; *The chief heads of the Theology of the Jesuits* | titles | Controversiae, De verbo Dei IV, 1 |
+| Traditio tibi prætendetur auctrix (Tertullian) | Tradition will be held forth to thee as the originator |  | Controversiae, De verbo Dei IV, 2 |
+| distin. I. canon. Consuetudo; l. Diuturna, ff. de legibus | distinction I, canon *Consuetudo*; the law *Diuturna,* Digest, *Of laws* | legal citations | Controversiae, De verbo Dei IV, 2 |
+| Scribe hoc ob monumentum in libro, et trade in auribus Josue (Exod. xvii, 14) | Write this for a memorial in a book, and deliver it to the ears of Josue | Douay-Rheims; Vulgate without in, noted | Controversiae, De verbo Dei IV, 2 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
