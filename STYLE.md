@@ -12,6 +12,7 @@ Owner: the Translator. Critics check the English against these rules. Fixed word
 
 - Traditional English in the manner of the Douay-Rheims Bible.
 - Second person singular: thou, thee, thy, thine. Plural: ye (subject), you (object).
+- The number of the Latin is kept: a plural of honour addressed to one person (*vos*, *vestra sanctitas*) stays plural (ye, you, your holiness), and a change of number within one address is followed.
 - Third person singular verbs end in -eth: teacheth, saith, hath, doth.
 - Pronouns for God are not capitalised (he, his, him), as in the Douay-Rheims.
 - Keep Bellarmine's long periods where English can bear them. Break one only where it would otherwise be unclear, and use a semicolon or colon before a full stop.

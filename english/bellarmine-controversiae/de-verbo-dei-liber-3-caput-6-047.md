@@ -56,7 +56,7 @@ In the ninth age certain Ecclesiastical controversies were defined in the VIII S
 
 In the tenth age, which is the most obscure of all, no heresy arose, and therefore also we read of no Council celebrated: yet the schism and error of the Greeks, which had begun a little before, were in this age most vigorous; of whose condemnation we shall speak presently.
 
-In the eleventh age Leo IX condemned the heresy of Berengarius in the Council of Vercelli, and Nicholas II afterwards in the Roman Council, as Lanfranc and Guitmund relate, Book I against Berengarius.
+In the eleventh age Leo IX condemned the heresy of Berengarius in the Council of Vercelli, and Nicholas II afterwards in the Roman Council, as Lanfranc and Guitmund relate, Book I *Against Berengarius.*
 
 In the twelfth age the heresy of Peter Abailard was condemned by Innocent II, as it is in the epistles of Blessed Bernard, epistle 194. Likewise the error of Gilbert Porretanus was condemned by Eugenius III in the Council of Rheims, as Blessed Bernard witnesseth, sermon 80 on the *Canticles.*
 
