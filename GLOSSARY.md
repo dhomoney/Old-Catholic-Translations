@@ -463,6 +463,10 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | definitio Pontificum; vitium hæresis | the definition of the Pontiffs; the fault of heresy | utramvis partem tenere "to hold either part" | Controversiae, De verbo Dei III, 8 |
 | persuasio privata; spiritus privatus; suasio / imperium | private persuasion; private spirit; persuasion / command | against Calvin on Augustine | Controversiae, De verbo Dei III, 8 |
 | norma sensus Catholici; Ecclesiastica intelligentia | the rule of the Catholic sense; the Ecclesiastical understanding | Vincent of Lerins | Controversiae, De verbo Dei III, 8 |
+| spiritus revelans privatus | a private revealing spirit |  | Controversiae, De verbo Dei III, 9 |
+| Princeps sæcularis / Ecclesiasticus; principatus | secular / Ecclesiastical Prince; principality | Coepiscopi "fellow Bishops" | Controversiae, De verbo Dei III, 9 |
+| auctoritas coactiva | coactive authority | of a judge | Controversiae, De verbo Dei III, 9 |
+| immediate / mediate a Deo; per se / per accidens | immediately / mediately from God; of themselves / by accident | efficiens "the efficient cause" | Controversiae, De verbo Dei III, 9 |
 
 ## Terms of exposition
 
@@ -1012,6 +1016,9 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ὁμοούσιον | Greek kept, glossed "(consubstantial)" | STYLE 4 | Controversiae, De verbo Dei III, 8 |
 | ad solitariam vitam agentes; contra Collatorem; de præscriptione hæreticorum | *To them that lead the solitary life*; *Against the Collator*; *Of the prescription of heretics* | titles | Controversiae, De verbo Dei III, 8 |
 | contra epistolam fundamenti (Augustinus) | *Against the Epistle called Fundamental* | title | Controversiae, De verbo Dei III, 8 |
+| Respublica (bene instituta) | Commonwealth (well instituted) |  | Controversiae, De verbo Dei III, 9 |
+| Zwingliani | the Zwinglians | name | Controversiae, De verbo Dei III, 9 |
+| Per quam viam pertransivit Spiritus Domini a me (II Par. xviii, 23) | Which way went the spirit of the Lord from me | Douay-Rheims; Vulgate transivit, noted | Controversiae, De verbo Dei III, 9 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
