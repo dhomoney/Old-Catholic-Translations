@@ -487,6 +487,26 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Chrisma; confirmatio puerorum; Unctio infirmorum | Chrism; the confirmation of children; the Unction of the sick | patrinus "godfather" | Controversiae, De verbo Dei IV, 3 |
 | memoria et invocatio Sanctorum; anniversaria oblatio pro defunctis | the memory and invocation of the Saints; the anniversary oblation for the departed |  | Controversiae, De verbo Dei IV, 3 |
 | obligare ad credendum / ad operandum | to bind to believe / to work |  | Controversiae, De verbo Dei IV, 3 |
+| necessitas Traditionum; simpliciter necessaria / ad bene esse | the necessity of Traditions; simply necessary / for well-being | of Scripture; utilitas "utility" | Controversiae, De verbo Dei IV, 4 |
+| Traditio non scripta; verbum Dei non scriptum | Tradition not written; a word of God not written | viva voce "by the living voice" | Controversiae, De verbo Dei IV, 4 |
+| Symbolum Fidei | the Creed of the Faith | composed in common by the Apostles | Controversiae, De verbo Dei IV, 4 |
+| remedium (peccati originalis); justificatio a peccato originali | remedy (of original sin); justification from original sin | of women and of infants before the eighth day in the old Testament | Controversiae, De verbo Dei IV, 4 |
+| Fides actualis propria; Baptismus parvulorum ratus | actual Faith of one's own; the Baptism of little ones is valid | against the Anabaptists | Controversiae, De verbo Dei IV, 4 |
+| processio Spiritus sancti a Patre et Filio ut ab uno principio; descensus Christi ad inferos | the procession of the Holy Ghost from the Father and the Son as from one principle; the descent of Christ into hell | | Controversiae, De verbo Dei IV, 4 |
+| Pascha die Dominico celebrandum | the Pasch is to be celebrated on the Lord's day | Quartodecimani "the Quartodecimans" | Controversiae, De verbo Dei IV, 4 |
+| verbum traditum | a word delivered | sermo "word" (II Thess. ii, 14, Douay-Rheims) | Controversiae, De verbo Dei IV, 5 |
+| præcepta (I Cor. xi, 2) | ordinances | Douay-Rheims; "præcepta non scripta" "ordinances not written" | Controversiae, De verbo Dei IV, 5 |
+| depositum (I Tim. vi, 20; II Tim. i, 14) | that which is committed to thy trust; the deposit | Douay-Rheims in the quotation, the Latin beside it at the first mention (STYLE 3); depositorium "depository" | Controversiae, De verbo Dei IV, 5 |
+| Ordinatio ministrorum; sacrificium altaris; Sacramentorum forma et materia | the Ordination of ministers; the sacrifice of the altar; the form and matter of the Sacraments | | Controversiae, De verbo Dei IV, 5 |
+| exorcismus; exsufflatio; unctio (circa Baptismum) | the exorcism; the breathing; the anointing | mysteries about Baptism | Controversiae, De verbo Dei IV, 5 |
+| festa Natalis, Paschæ, Ascensionis, Pentecostes | the feasts of the Nativity, of the Pasch, of the Ascension, of Pentecost | | Controversiae, De verbo Dei IV, 5 |
+| Chrisma veritatis certum | the sure Chrism of truth | Irenæus, as printed | Controversiae, De verbo Dei IV, 5 |
+| sacrum Chrisma renovandum | the sacred Chrism is to be renewed | every year; Fabian | Controversiae, De verbo Dei IV, 6 |
+| instituta Ecclesiastica; Ordines et consecrationes | the Ecclesiastical institutions; the Orders and consecrations | Innocent I | Controversiae, De verbo Dei IV, 6 |
+| Confirmatio parvulis conferenda; forma verborum | Confirmation is to be conferred on little ones; form of words | | Controversiae, De verbo Dei IV, 6 |
+| observantia Christiana; consuetudo devotionis | Christian observance; the custom of devotion | Leo I | Controversiae, De verbo Dei IV, 6 |
+| imaginum factio | the making of images | II of Nicæa | Controversiae, De verbo Dei IV, 6 |
+| Traditiones Apostolicæ / Ecclesiasticæ; scripta / non scripta | Traditions Apostolic / Ecclesiastical; written / not written | | Controversiae, De verbo Dei IV, 6 |
 
 ## Terms of exposition
 
@@ -1059,6 +1079,26 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tradidi vobis; præcepi; docui (I Cor. xi, 23) | kept in Latin, glossed "I delivered unto you"; "I commanded"; "I taught" | STYLE 4 | Controversiae, De verbo Dei IV, 3 |
 | cap. Cum Marthæ, extra de celebratione Missarum; de consecratione dist. 4, can. In catechismo | chap. *Cum Marthæ,* Extra, *Of the celebration of Masses*; *Of consecration,* dist. 4, canon *In catechismo* | legal citations | Controversiae, De verbo Dei IV, 3 |
 | De consensu Evangelistarum; Catechesis mystagogica | *Of the agreement of the Evangelists*; *Catechesis* ..., mystagogical | titles | Controversiae, De verbo Dei IV, 3 |
+| voces scriptæ / sensus; vagina / gladius spiritus | the written words / the sense; the scabbard / the sword of the spirit | purum nomen "a bare name" (Basil) | Controversiae, De verbo Dei IV, 4 |
+| Alcoranus Mahumeti; Mahumetani; Manichæi | the Alcoran of Mahomet; the Mahometans; the Manichees | | Controversiae, De verbo Dei IV, 4 |
+| epistola straminea (Lutherus de Jacobi epistola) | to be of straw | Luther of the epistle of James | Controversiae, De verbo Dei IV, 4 |
+| suppositium (suppositicium) Evangelium | a supposititious Gospel | letter slip of the print | Controversiae, De verbo Dei IV, 4 |
+| Petrus Antonius Beuter, annotat. 9 de sac. Script.; Serapion; Helvidius; Pulcheria; Siricius | Peter Anthony Beuter, annotation 9 *Of the sacred Scripture*; Serapion; Helvidius; Pulcheria; Siricius | names | Controversiae, De verbo Dei IV, 4 |
+| De pecc. orig.; De prædest. Sanctor.; De Spir. sanct.; in assert. art. 37; Prolegomena; Synodus Würtembergæ habita | *Of Original Sin*; *Of the Predestination of the Saints*; *Of the Holy Ghost*; the *Assertion,* art. 37; the *Prolegomena*; the Synod held at Würtemberg | titles, in italics | Controversiae, De verbo Dei IV, 4 |
+| Reliqua autem opera Salomonis (II Par. ix, 29); carmina ejus quinque millia (III Reg. iv, 32) | Now the rest of the acts of Solomon; his poems were five thousand | his words differ from the Vulgate; translator's notes | Controversiae, De verbo Dei IV, 4 |
+| vere religio; ut ille judicavit; At primum; testatur quem. De prædest. | true religion; he judged it profitable; And first; testifieth in the book ... which book nevertheless | misprints translated by the sense; translator's notes | Controversiae, De verbo Dei IV, 4 |
+| particula disjunctiva sive | that disjunctive particle *sive* (whether, or) | STYLE 4 | Controversiae, De verbo Dei IV, 5 |
+| Pseudo-Apostolorum commenta; extranea | inventions of False apostles; foreign things | supposititia "supposititious" | Controversiae, De verbo Dei IV, 5 |
+| Librarii; thecæ; exempla | Copyists; cases; copies | | Controversiae, De verbo Dei IV, 5 |
+| per manus tradere | to deliver as by hand | | Controversiae, De verbo Dei IV, 5 |
+| Hermannus (Hamelmannus); Primasius; Pelagius hæreticus; Apostolici (hæres. 61) | Hermann; Primasius; the heretic Pelagius; the Apostolics | names | Controversiae, De verbo Dei IV, 5 |
+| De peccat. merit. et remiss.; Damascenus lib. IV De Fide; Commonitor. Vincentii Lirinen. adversus profanas vocum novitates; VIII Synodus generalis Act. ult. | *Of the Merits and Remission of Sins*; Damascene, Book IV *Of the Faith*; the *Commonitory* of Vincent of Lerins *against the profane novelties of words*; the VIII general Synod, last action | titles, in italics | Controversiae, De verbo Dei IV, 5 |
+| Num retinetis, quod cum essem apud vos (II Thess. ii, 5) | Remember you not, that when I was with you | his words differ from the Vulgate; translator's note | Controversiae, De verbo Dei IV, 5 |
+| Respondet; cum venere disponam; Baptismi Sacramentum esse Apostolicam Traditionem | They answer; when I come; that the Sacraments of Baptism are the Apostolic Tradition | misprints translated by the sense; translator's notes | Controversiae, De verbo Dei IV, 5 |
+| de consecr. dist. 3, c. Litteris | *Of consecration,* dist. 3, chap. *Litteris* | legal citation | Controversiae, De verbo Dei IV, 6 |
+| serm. de Quadrag.; de jejun. Pentec.; de jejun. sept. mens. | sermon *Of Lent*; *Of the Fast of Pentecost*; *Of the Fast of the Seventh Month* | Leo I; titles, in italics | Controversiae, De verbo Dei IV, 6 |
+| Nicænum I, II; act. VI, tom. 4; Concilium VIII generale | the I Council of Nicæa; the II of Nicæa, action VI, tome 4; the VIII general Council | | Controversiae, De verbo Dei IV, 6 |
+| Et XI, certe | And XI, certainly | kept as printed; translator's note | Controversiae, De verbo Dei IV, 6 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
