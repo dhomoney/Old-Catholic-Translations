@@ -169,12 +169,12 @@ SWITCH = ('<div class="viewswitch" role="group" aria-label="Show" hidden><span>S
           '<button type="button" data-v="en" aria-pressed="false">English</button></div>')
 
 
-def page(title, body, work=PSALMS, depth=0):
+def page(title, body, work=PSALMS, depth=0, switch=False):
     up = "../" * depth
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
             f'<title>{html.escape(title)}</title><link rel="stylesheet" href="{up}site.css">'
-            f'<script>{VIEW_JS}</script></head>'
+            f'{"<script>" + VIEW_JS + "</script>" if switch else ""}</head>'
             f'<body><a class="skip" href="#main">Skip to content</a>'
             f'<main id="main">{body}<footer>{credit_html(work)}</footer></main></body></html>')
 
@@ -350,14 +350,16 @@ def unit_html(p, prev, nxt):
            + f'<a class="home" href="{up}index.html#{p["work"]}">Contents</a>'
            + step(nxt, "next", "Next &rarr;") + "</nav>")
     cols = ('<div class="cols" aria-hidden="true"><span>Latin</span><span>English</span></div>')
-    head = f'<h1>{html.escape(p["etitle"])}</h1><p class="sub" lang="la">{html.escape(p["ltitle"])}</p>'
+    head = (f'<h1><span class="t-en">{html.escape(p["etitle"])}</span>'
+            f'<span class="t-la" lang="la">{html.escape(p["ltitle"])}</span></h1>'
+            f'<p class="sub" lang="la">{html.escape(p["ltitle"])}</p>')
     notes = ""
     if p["notes"]:
         notes = ('<section class="notes"><h2>Translator\'s notes</h2><ol>' + "".join(
             f'<li id="fn-{html.escape(i)}">[{html.escape(i)}] {md_inline(t)} '
             f'<a href="#r-{html.escape(i)}">&uarr;</a></li>' for i, t in p["notes"]) + "</ol></section>")
-    return page(p["etitle"], nav + head + SWITCH + f'<section class="pair">{cols}{rows}</section>' + notes + nav,
-                p["work"], p["depth"])
+    return page(p["etitle"], nav + head + (SWITCH if p["paired"] else "") + f'<section class="pair">{cols}{rows}</section>' + notes + nav,
+                p["work"], p["depth"], switch=p["paired"])
 
 
 def pandoc(*args):

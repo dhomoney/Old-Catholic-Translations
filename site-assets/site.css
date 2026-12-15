@@ -91,3 +91,7 @@ html[data-view=la] .row,html[data-view=en] .row{grid-template-columns:1fr}
 html[data-view=la] .cols,html[data-view=en] .cols{grid-template-columns:1fr}
 html[data-view=la] .cols span:nth-child(2),html[data-view=en] .cols span:nth-child(1){display:none}
 @media (max-width:640px){html[data-view=la] .row [lang=la]{border-left:0;background:none;padding:0}}
+.t-la{display:none}
+html[data-view=la] .t-la{display:inline}html[data-view=la] .t-en{display:none}
+html[data-view=la] .sub,html[data-view=en] .sub{display:none}
+html[data-view=la] .notes{display:none}
