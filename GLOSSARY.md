@@ -487,6 +487,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Chrisma; confirmatio puerorum; Unctio infirmorum | Chrism; the confirmation of children; the Unction of the sick | patrinus "godfather" | Controversiae, De verbo Dei IV, 3 |
 | memoria et invocatio Sanctorum; anniversaria oblatio pro defunctis | the memory and invocation of the Saints; the anniversary oblation for the departed |  | Controversiae, De verbo Dei IV, 3 |
 | obligare ad credendum / ad operandum | to bind to believe / to work |  | Controversiae, De verbo Dei IV, 3 |
+| necessitas Traditionum; simpliciter necessaria / ad bene esse | the necessity of Traditions; simply necessary / for well-being | of Scripture; utilitas "utility" | Controversiae, De verbo Dei IV, 4 |
+| Traditio non scripta; verbum Dei non scriptum | Tradition not written; a word of God not written | viva voce "by the living voice" | Controversiae, De verbo Dei IV, 4 |
+| Symbolum Fidei | the Creed of the Faith | composed in common by the Apostles | Controversiae, De verbo Dei IV, 4 |
+| remedium (peccati originalis); justificatio a peccato originali | remedy (of original sin); justification from original sin | of women and of infants before the eighth day in the old Testament | Controversiae, De verbo Dei IV, 4 |
+| Fides actualis propria; Baptismus parvulorum ratus | actual Faith of one's own; the Baptism of little ones is valid | against the Anabaptists | Controversiae, De verbo Dei IV, 4 |
+| processio Spiritus sancti a Patre et Filio ut ab uno principio; descensus Christi ad inferos | the procession of the Holy Ghost from the Father and the Son as from one principle; the descent of Christ into hell | | Controversiae, De verbo Dei IV, 4 |
+| Pascha die Dominico celebrandum | the Pasch is to be celebrated on the Lord's day | Quartodecimani "the Quartodecimans" | Controversiae, De verbo Dei IV, 4 |
 
 ## Terms of exposition
 
@@ -1059,6 +1066,14 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | tradidi vobis; præcepi; docui (I Cor. xi, 23) | kept in Latin, glossed "I delivered unto you"; "I commanded"; "I taught" | STYLE 4 | Controversiae, De verbo Dei IV, 3 |
 | cap. Cum Marthæ, extra de celebratione Missarum; de consecratione dist. 4, can. In catechismo | chap. *Cum Marthæ,* Extra, *Of the celebration of Masses*; *Of consecration,* dist. 4, canon *In catechismo* | legal citations | Controversiae, De verbo Dei IV, 3 |
 | De consensu Evangelistarum; Catechesis mystagogica | *Of the agreement of the Evangelists*; *Catechesis* ..., mystagogical | titles | Controversiae, De verbo Dei IV, 3 |
+| voces scriptæ / sensus; vagina / gladius spiritus | the written words / the sense; the scabbard / the sword of the spirit | purum nomen "a bare name" (Basil) | Controversiae, De verbo Dei IV, 4 |
+| Alcoranus Mahumeti; Mahumetani; Manichæi | the Alcoran of Mahomet; the Mahometans; the Manichees | | Controversiae, De verbo Dei IV, 4 |
+| epistola straminea (Lutherus de Jacobi epistola) | to be of straw | Luther of the epistle of James | Controversiae, De verbo Dei IV, 4 |
+| suppositium (suppositicium) Evangelium | a supposititious Gospel | letter slip of the print | Controversiae, De verbo Dei IV, 4 |
+| Petrus Antonius Beuter, annotat. 9 de sac. Script.; Serapion; Helvidius; Pulcheria; Siricius | Peter Anthony Beuter, annotation 9 *Of the sacred Scripture*; Serapion; Helvidius; Pulcheria; Siricius | names | Controversiae, De verbo Dei IV, 4 |
+| De pecc. orig.; De prædest. Sanctor.; De Spir. sanct.; in assert. art. 37; Prolegomena; Synodus Würtembergæ habita | *Of Original Sin*; *Of the Predestination of the Saints*; *Of the Holy Ghost*; the *Assertion,* art. 37; the *Prolegomena*; the Synod held at Würtemberg | titles, in italics | Controversiae, De verbo Dei IV, 4 |
+| Reliqua autem opera Salomonis (II Par. ix, 29); carmina ejus quinque millia (III Reg. iv, 32); nec auferetis ex eo (Deut. iv, 2) | Now the rest of the acts of Solomon; his poems were five thousand; neither shall you take away from it | his words differ from the Vulgate; translator's notes | Controversiae, De verbo Dei IV, 4 |
+| vere religio; ut ille judicavit; At primum; testatur quem. De prædest. | true religion; he judged it profitable; And first; testifieth in the book ... which book nevertheless | misprints translated by the sense; translator's notes | Controversiae, De verbo Dei IV, 4 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
