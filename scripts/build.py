@@ -153,11 +153,28 @@ def md_inline(s):
     return re.sub(r"\*(.+?)\*", r"<em>\1</em>", s).replace("\x00", "*")
 
 
+# Reader's choice of view on unit pages: Latin, English or both side by side. Stored in localStorage
+# ("view"); without JavaScript the switch stays hidden and both columns show.
+VIEW_JS = ("try{var v=localStorage.getItem('view');if(v!='la'&&v!='en')v='both';"
+           "document.documentElement.dataset.view=v}catch(e){}"
+           "document.addEventListener('DOMContentLoaded',function(){var s=document.querySelector('.viewswitch');"
+           "if(!s)return;s.hidden=false;function set(v){document.documentElement.dataset.view=v;"
+           "try{localStorage.setItem('view',v)}catch(e){}"
+           "s.querySelectorAll('button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.v==v)})}"
+           "s.addEventListener('click',function(e){var b=e.target.closest('button');if(b)set(b.dataset.v)});"
+           "set(document.documentElement.dataset.view||'both')})")
+SWITCH = ('<div class="viewswitch" role="group" aria-label="Show" hidden><span>Show</span>'
+          '<button type="button" data-v="la" aria-pressed="false">Latin</button>'
+          '<button type="button" data-v="both" aria-pressed="true">Side by side</button>'
+          '<button type="button" data-v="en" aria-pressed="false">English</button></div>')
+
+
 def page(title, body, work=PSALMS, depth=0):
     up = "../" * depth
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
             f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{html.escape(title)}</title><link rel="stylesheet" href="{up}site.css"></head>'
+            f'<title>{html.escape(title)}</title><link rel="stylesheet" href="{up}site.css">'
+            f'<script>{VIEW_JS}</script></head>'
             f'<body><a class="skip" href="#main">Skip to content</a>'
             f'<main id="main">{body}<footer>{credit_html(work)}</footer></main></body></html>')
 
@@ -339,7 +356,7 @@ def unit_html(p, prev, nxt):
         notes = ('<section class="notes"><h2>Translator\'s notes</h2><ol>' + "".join(
             f'<li id="fn-{html.escape(i)}">[{html.escape(i)}] {md_inline(t)} '
             f'<a href="#r-{html.escape(i)}">&uarr;</a></li>' for i, t in p["notes"]) + "</ol></section>")
-    return page(p["etitle"], nav + head + f'<section class="pair">{cols}{rows}</section>' + notes + nav,
+    return page(p["etitle"], nav + head + SWITCH + f'<section class="pair">{cols}{rows}</section>' + notes + nav,
                 p["work"], p["depth"])
 
 
