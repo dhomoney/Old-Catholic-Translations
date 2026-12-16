@@ -507,6 +507,30 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | observantia Christiana; consuetudo devotionis | Christian observance; the custom of devotion | Leo I | Controversiae, De verbo Dei IV, 6 |
 | imaginum factio | the making of images | II of Nicæa | Controversiae, De verbo Dei IV, 6 |
 | Traditiones Apostolicæ / Ecclesiasticæ; scripta / non scripta | Traditions Apostolic / Ecclesiastical; written / not written | | Controversiae, De verbo Dei IV, 6 |
+| Traditiones non scriptæ; per manus tradita | Traditions not written; delivered by hand | consonum Scripturæ / probari ex Scriptura "consonant to Scripture / proved from Scripture" | Controversiae, De verbo Dei IV, 7 |
+| charisma veritatis certum | the sure gift of truth | Irenæus IV, 43; printed 'Chrisma' in IV, 5 | Controversiae, De verbo Dei IV, 7 |
+| ritus liberi; essentialia | free rites; essential things | Chemnitz on Basil; observatio libera "free observance" | Controversiae, De verbo Dei IV, 7 |
+| obligare ad observationem / ad Fidem et venerationem | to bind to observance / to Faith and veneration | Traditions equalled to the Scriptures | Controversiae, De verbo Dei IV, 7 |
+| signum Crucis; aqua benedicta; abrenuntiatio Satanæ et pompis ejus | the sign of the Cross; blessed water; the renouncing of Satan and his pomps | | Controversiae, De verbo Dei IV, 7 |
+| olei unctio in Sacramento Confirmationis; Symbolum Apostolicum | the anointing of oil in the Sacrament of Confirmation; the Apostles' Creed | | Controversiae, De verbo Dei IV, 7 |
+| jejunium Quadragesimæ; Ordines minores; dies Dominicus | the fast of Lent; the minor Orders; the Lord's day | in Ignatius | Controversiae, De verbo Dei IV, 7 |
+| conjunctio realis / significativa | a real / a significative conjunction | of Christ and the Church, in the mixed chalice | Controversiae, De verbo Dei IV, 7 |
+| consubstantialitas; ὁμοούσιος | consubstantiality; ὁμοούσιος (consubstantial) | Hilary | Controversiae, De verbo Dei IV, 7 |
+| rebaptizare; Anabaptismus; Baptismus hæreticorum ratus | to rebaptize; Anabaptism; the Baptism of heretics is valid | Augustine against the Donatists | Controversiae, De verbo Dei IV, 7 |
+| quæstio de exemplo sive de facto / de jure | a question of example, or of fact / of right | | Controversiae, De verbo Dei IV, 7 |
+| plenarium Concilium | a plenary Council | Augustine | Controversiae, De verbo Dei IV, 7 |
+| consensus hæreticorum in Traditionibus contemnendis | the consent of the heretics in contemning Traditions | | Controversiae, De verbo Dei IV, 8 |
+| a Traditione ad Scripturam provocare | to appeal from Tradition to Scripture | Cyprian | Controversiae, De verbo Dei IV, 8 |
+| eloquia Dei credita (Rom. iii, 2); columna et firmamentum veritatis (I Tim. iii, 15) | the words of God were committed; the pillar and ground of the truth | Douay-Rheims | Controversiae, De verbo Dei IV, 8 |
+| tremenda mysteria Missæ; initiati | the tremendous mysteries of the Mass; the initiated | | Controversiae, De verbo Dei IV, 8 |
+| conscia secretorum sponsi | privy to the secrets of the bridegroom | of the Church | Controversiae, De verbo Dei IV, 8 |
+| regula (cognoscendi veras Traditiones) | rule | five rules | Controversiae, De verbo Dei IV, 9 |
+| Ecclesia universa errare non potest in credendo nec in operando | the universal Church cannot err in believing, nor in working | ritus et cultus divinus "rite and divine worship" | Controversiae, De verbo Dei IV, 9 |
+| perpetua virginitas B. Mariæ; numerus librorum Canonicorum | the perpetual virginity of Blessed Mary; the number of the Canonical books | | Controversiae, De verbo Dei IV, 9 |
+| Baptisma parvulorum; qui actu non credunt | the Baptism of little ones; who do not actually believe | | Controversiae, De verbo Dei IV, 9 |
+| Ordines minores: Acolythi, Lectores, Exorcistæ, Ostiarii | the minor Orders: Acolytes, Readers, Exorcists, Doorkeepers | Subdiaconi "Subdeacons" | Controversiae, De verbo Dei IV, 9 |
+| imaginum veneratio | the veneration of images | II of Nicæa | Controversiae, De verbo Dei IV, 9 |
+| successio integra et continuata; non interrupta | an entire and continued succession; uninterrupted | | Controversiae, De verbo Dei IV, 9 |
 
 ## Terms of exposition
 
@@ -1099,6 +1123,26 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | serm. de Quadrag.; de jejun. Pentec.; de jejun. sept. mens. | sermon *Of Lent*; *Of the Fast of Pentecost*; *Of the Fast of the Seventh Month* | Leo I; titles, in italics | Controversiae, De verbo Dei IV, 6 |
 | Nicænum I, II; act. VI, tom. 4; Concilium VIII generale | the I Council of Nicæa; the II of Nicæa, action VI, tome 4; the VIII general Council | | Controversiae, De verbo Dei IV, 6 |
 | Et XI, certe | And XI, certainly | kept as printed; translator's note | Controversiae, De verbo Dei IV, 6 |
+| nebulo; garrire; petulantia | knave; to prate; petulance | of and against Hermann | Controversiae, De verbo Dei IV, 7 |
+| nævi et errores; porci et imitatores Cham; Traditiones pædagogicæ | blemishes and errors; swine and imitators of Cham; pedagogical Traditions | Brentius's words | Controversiae, De verbo Dei IV, 7 |
+| mala fide (citare, omittere) | in bad faith | of Chemnitz | Controversiae, De verbo Dei IV, 7 |
+| formæ (figuræ) Ecclesiæ; politia; monachatus; virginum cœnobia | the forms of the Church; the polity; the monastic state; the convents of virgins | Nazianzen | Controversiae, De verbo Dei IV, 7 |
+| II Apologia pro Christianis; De Pasch.; De Demonstr. Evang.; De decr. Nicænæ Synodi; Orat. pro Sanct. imagin. | the II *Apology for the Christians*; *Of the Pasch*; the *Demonstration of the Gospel*; *Of the Decrees of the Nicene Synod*; Oration *For the Holy Images* | titles, in italics | Controversiae, De verbo Dei IV, 7 |
+| De Cor. mil.; Cont. Marcion.; Ad uxorem; De veland. virg.; De præscript. hæret. | *Of the Soldier's Crown*; *Against Marcion*; *To his Wife*; *Of the Veiling of Virgins*; *Of the Prescription of Heretics* | Tertullian | Controversiae, De verbo Dei IV, 7 |
+| Cont. Constant. Imperat.; de iis qui init. myster.; de Sacram.; de error. Montani; dial. adv. Lucifer.; cont. Adimant.; de Bap. cont. Donat.; cont. Crescon. | *Against the Emperor Constantius*; *Of those who are initiated in the Mysteries*; *Of the Sacraments*; *Of the Errors of Montanus*; *Against the Luciferians*; *Against Adimantus*; *Of Baptism against the Donatists*; *Against Cresconius* | titles, in italics | Controversiae, De verbo Dei IV, 7 |
+| Melchisedeciani; Aerius; Eleutherius; Hegesippus; Agatho; Amphilochius; Catharina | the Melchisedechians; Aerius; Eleutherius; Hegesippus; Agatho; Amphilochius; Catharine | names | Controversiae, De verbo Dei IV, 7 |
+| De omni verbo otioso reddent rationem (Matth. xii, 36); contra vos (Luc. ix, 50); non indiget ut iterum lavet (Joan. xiii, 10) | Of every idle word they shall render an account; against you; needeth not to wash again | his words differ from the Vulgate; translator's notes | Controversiae, De verbo Dei IV, 7 |
+| Cum, inquit, Augustine; nihil exinde perceperunt | Why, saith he, Augustine; commanded nothing concerning this | misprints translated by the sense; translator's notes | Controversiae, De verbo Dei IV, 7 |
+| jus scriptum / non scriptum; jus animatum | law written / not written; a living law | Pericles; Aristotle | Controversiae, De verbo Dei IV, 8 |
+| profanæ Respublicæ | profane Commonwealths | | Controversiae, De verbo Dei IV, 8 |
+| Aeriani (print: Arianos, hæres. 75); Eunomiani; Apostolici; Valentiniani; Marcionistæ | the Aerians; the Eunomians; the Apostolics; the Valentinians; the Marcionists | translator's note on the misprint | Controversiae, De verbo Dei IV, 8 |
+| cont. Maximin., sive Collat. cum Maxim.; confess. Cathol.; doctr. Fid. ant.; Polit.; De moribus; De legibus; De bello Gallico | *Against Maximinus,* or the *Conference with Maximinus*; the *Catholic Confession*; the *Doctrine of the Ancient Faith*; the *Politics*; *Of Morals*; *Of Laws*; *Of the Gallic War* | titles, in italics | Controversiae, De verbo Dei IV, 8 |
+| Pompejus; Jubajanus; Basilius Ancyranus; Anatolius; Lycurgus | Pompeius; Jubaianus; Basil, Bishop of Ancyra; Anatolius; Lycurgus | names | Controversiae, De verbo Dei IV, 8 |
+| inventum novitium; Rabulæ, Sorbonistæ, Canonistæ | a new invention; Pettifoggers, Sorbonists, Canonists | Calvin's words | Controversiae, De verbo Dei IV, 9 |
+| κακοξηλία (print) | κακοξηλία (a perverse emulation) | copied as printed; translator's note | Controversiae, De verbo Dei IV, 9 |
+| l. Cunctos populos, C. de sum. Trinit. et Fide catholica | the law *Cunctos populos,* Code, *Of the supreme Trinity and the Catholic Faith* | legal citation | Controversiae, De verbo Dei IV, 9 |
+| De Genes.; Etymol.; cons. (Clementis); orat. in sanct. Lavacr.; de vit. cleric. | *On Genesis*; the *Etymologies*; the *Constitutions*; *On the holy Laver*; *Of the Life of Clerics* | titles, in italics | Controversiae, De verbo Dei IV, 9 |
+| Ædificata supra fundamentum Apostolorum et Prophetarum (Ephes. ii, 20) | Built upon the foundation of the Apostles and Prophets | his words differ from the Vulgate; translator's note | Controversiae, De verbo Dei IV, 9 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
