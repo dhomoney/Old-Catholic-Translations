@@ -531,6 +531,20 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Ordines minores: Acolythi, Lectores, Exorcistæ, Ostiarii | the minor Orders: Acolytes, Readers, Exorcists, Doorkeepers | Subdiaconi "Subdeacons" | Controversiae, De verbo Dei IV, 9 |
 | imaginum veneratio | the veneration of images | II of Nicæa | Controversiae, De verbo Dei IV, 9 |
 | successio integra et continuata; non interrupta | an entire and continued succession; uninterrupted | | Controversiae, De verbo Dei IV, 9 |
+| sufficientia Scripturæ; Scripturas esse sufficientes | the sufficiency of Scripture; that the Scriptures are sufficient | the adversaries' claim | Controversiae, De verbo Dei IV, 10 |
+| in universali; in genere; in particulari | in the universal; in general; in particular | how Traditions are contained in Scripture | Controversiae, De verbo Dei IV, 10 |
+| legalia | the legal ceremonies | as in IV, 2 | Controversiae, De verbo Dei IV, 10 |
+| utilis (II Tim. iii, 16); necessarium; sufficiens | profitable; necessary; sufficient | Douay-Rheims "profitable" | Controversiae, De verbo Dei IV, 10 |
+| homo Dei, id est, doctor Christianus | the man of God, that is, the Christian teacher | Chemnitz's gloss | Controversiae, De verbo Dei IV, 10 |
+| Traditiones Judaicæ; recentiores seniores | the Jewish Traditions; the more recent elders | reproved by Christ; not those of Moses | Controversiae, De verbo Dei IV, 10 |
+| simpliciter omnibus necessaria ad salutem | simply necessary to all for salvation | Creed, ten commandments, some Sacraments | Controversiae, De verbo Dei IV, 11 |
+| explicita notitia et Fides; Fide saltem explicita | explicit knowledge and Faith; Faith at least explicit |  | Controversiae, De verbo Dei IV, 11 |
+| charisma scientiæ | the gift of knowledge | Irenæus IV, 43; cf. charisma veritatis, IV, 7 | Controversiae, De verbo Dei IV, 11 |
+| sermones non scripti, pie tamen intellecti | words not written, yet piously understood | Theodoret on Nicæa | Controversiae, De verbo Dei IV, 11 |
+| tres hypostases, et una natura | three hypostases, and one nature |  | Controversiae, De verbo Dei IV, 11 |
+| præscriptum Scripturarum | the prescript of the Scriptures | Cyril | Controversiae, De verbo Dei IV, 11 |
+| verbum Dei non scriptum; tertia Scriptura | the word of God not written; a third Scripture |  | Controversiae, De verbo Dei IV, 11 |
+| plenitudo Scripturæ | the fulness of Scripture | Tertullian | Controversiae, De verbo Dei IV, 11 |
 
 ## Terms of exposition
 
@@ -1143,6 +1157,21 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | l. Cunctos populos, C. de sum. Trinit. et Fide catholica | the law *Cunctos populos,* Code, *Of the supreme Trinity and the Catholic Faith* | legal citation | Controversiae, De verbo Dei IV, 9 |
 | De Genes.; Etymol.; cons. (Clementis); orat. in sanct. Lavacr.; de vit. cleric. | *On Genesis*; the *Etymologies*; the *Constitutions*; *On the holy Laver*; *Of the Life of Clerics* | titles, in italics | Controversiae, De verbo Dei IV, 9 |
 | Ædificata supra fundamentum Apostolorum et Prophetarum (Ephes. ii, 20) | Built upon the foundation of the Apostles and Prophets | his words differ from the Vulgate; translator's note | Controversiae, De verbo Dei IV, 9 |
+| præter; contra (Gal. i, 8) | *præter* (besides); *contra* (against) | words weighed as words; Latin kept in italics | Controversiae, De verbo Dei IV, 10 |
+| præter doctrinam (Rom. xvi, 17) | contrary to (*præter*) the doctrine | Douay-Rheims wording kept, the Latin word beside it; translator's note | Controversiae, De verbo Dei IV, 10 |
+| quod ego præcipio vobis (Deut. iv, 2) | that I command you | his words differ from the Vulgate; translator's note | Controversiae, De verbo Dei IV, 10 |
+| ex professo | of set purpose |  | Controversiae, De verbo Dei IV, 10 |
+| Achilles Brentii et Kemnitii | the Achilles of Brentius, and Chemnitz | their strongest place | Controversiae, De verbo Dei IV, 10 |
+| Sum. Moral., sum. 72; lib. III cont. lit. Petil.; Tract. 98 in Jo. | the *Morals,* summary 72; Book III *Against the Letters of Petilian*; Tract 98 on *John* | titles and references | Controversiae, De verbo Dei IV, 10 |
+| δευτερώσεις; deuterosis, quasi secundaria Traditio | δευτερώσεις (second traditions); deuterosis, as it were a secondary Tradition | Greek copied from the Latin file; Novel 146 | Controversiae, De verbo Dei IV, 10 |
+| in hær. Prol. (print) | in the heresy *Prol.* | kept as printed; translator's note | Controversiae, De verbo Dei IV, 10 |
+| Auctor operis imperfecti | the Author of the *Unfinished Work* | as in Book I | Controversiae, De verbo Dei IV, 11 |
+| homousiani | the homousians | as the Arian author calls the Catholics | Controversiae, De verbo Dei IV, 11 |
+| garrulitas | babbling | Jerome on Titus | Controversiae, De verbo Dei IV, 11 |
+| Omnem; Præterquam; contra quam | *Omnem* (all); *Præterquam* (besides that which); *contra quam* (against that which) | words weighed as words; Latin kept in italics | Controversiae, De verbo Dei IV, 11 |
+| Jesus Nave | Jesus the son of Nave | Douay-Rheims, Ecclus. xlvi, 1 | Controversiae, De verbo Dei IV, 11 |
+| Orat. cont. Gent.; Serm. de Fid. confess.; De bono viduit.; De catechizandis rudibus; De pastorib. | the Oration *Against the Gentiles*; the Sermon *Of the Confession of Faith*; *Of the Good of Widowhood*; *Of Catechizing the Unlearned*; *Of Pastors* | titles, in italics | Controversiae, De verbo Dei IV, 11 |
+| per malas consequentias | through bad consequences |  | Controversiae, De verbo Dei IV, 11 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
