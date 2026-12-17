@@ -55,6 +55,8 @@ GROUP_RULES = {
         (r"^(epistola|ad-lectorem|admonitio|praefatio)", FRONT),
         (r"^de-verbo-dei-liber-(\d+)-",
          lambda m: f"Of the Word of God, Book {roman(int(m[1]))}"),
+        (r"^de-christo-praefatio", "Of Christ"),
+        (r"^de-christo-liber-(\d+)-", lambda m: f"Of Christ, Book {roman(int(m[1]))}"),
     ],
     "liguori-theologia-moralis": [
         (r"^(monitum|dedicatio)", FRONT),
