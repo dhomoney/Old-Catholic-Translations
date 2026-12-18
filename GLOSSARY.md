@@ -545,6 +545,31 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | præscriptum Scripturarum | the prescript of the Scriptures | Cyril | Controversiae, De verbo Dei IV, 11 |
 | verbum Dei non scriptum; tertia Scriptura | the word of God not written; a third Scripture |  | Controversiae, De verbo Dei IV, 11 |
 | plenitudo Scripturæ | the fulness of Scripture | Tertullian | Controversiae, De verbo Dei IV, 11 |
+| regula Fidei totalis; partialis | the total rule of Faith; partial | Scripture and Tradition the two partial rules | Controversiae, De verbo Dei IV, 12 |
+| regula et norma Fidei, et morum; adæquata | a rule and standard of Faith, and of manners; adequate |  | Controversiae, De verbo Dei IV, 12 |
+| commonitorium | remembrancer | the proper end of Scripture | Controversiae, De verbo Dei IV, 12 |
+| ex se ad fidem pertinent | of themselves pertain to faith |  | Controversiae, De verbo Dei IV, 12 |
+| causæ adjuvantes: Scriptura, usus continuus, monumenta externa, hæresis | helping causes: Writing, continual use, outward monuments, heresy | by which Traditions are preserved | Controversiae, De verbo Dei IV, 12 |
+| revelatio Dei Ecclesiæ facta | the revelation of God made to the Church |  | Controversiae, De verbo Dei IV, 12 |
+| distinctio personalis | personal distinction | denied by Servetus | Controversiae, De Christo, Preface |
+| Tritheistæ; Tritheismus | Tritheists; Tritheism |  | Controversiae, De Christo, Preface |
+| Trinitas non modo personarum, sed etiam naturarum; essentiali numero differentes | a Trinity not only of persons, but also of natures; differing in essential number | Gentilis | Controversiae, De Christo, Preface |
+| essentiæ proles | offspring of the essence | Gentilis on the Son and the Holy Ghost | Controversiae, De Christo, Preface |
+| homousion; homousios (Latin letters) | *homousion*; *homousios* | kept, in italics; ὁμοούσιος "(of one substance)" | Controversiae, De Christo, Preface |
+| hypostatica unio | hypostatical union |  | Controversiae, De Christo, Preface |
+| officium Mediatoris | the office of Mediator |  | Controversiae, De Christo, Preface |
+| res creata | a created thing |  | Controversiae, De Christo, Preface |
+| numen | Godhead | divinum numen "the divine Godhead" | Controversiae, De Christo, Preface |
+| novi Samosateni; Servetiani | the new Samosatenes; the Servetians |  | Controversiae, De Christo, I, 1 |
+| in mente Dei per ideam | in the mind of God by idea |  | Controversiae, De Christo, I, 1 |
+| per unctionem gratiæ et inhabitationem | by the unction of grace and indwelling |  | Controversiae, De Christo, I, 1 |
+| Deus factus et temporalis | a God made and temporal |  | Controversiae, De Christo, I, 1 |
+| invocatio Jesu Christi | the invocation of Jesus Christ |  | Controversiae, De Christo, I, 1 |
+| essentiator; essentiatus | essentiator; essentiated | Gentilis | Controversiae, De Christo, I, 2 |
+| una res, sive una essentia numero; per collectionem | one thing, or one essence in number; by collection | the Abbot Joachim | Controversiae, De Christo, I, 2 |
+| ex nihilo; in tempore genitus; ab æterno | of nothing; begotten in time; from eternity |  | Controversiae, De Christo, I, 2 |
+| pro generationis modulo circumscriptibilis | circumscribable according to the measure of the generation |  | Controversiae, De Christo, I, 2 |
+| substantiali numero differt | differeth in substantial number |  | Controversiae, De Christo, I, 2 |
 
 ## Terms of exposition
 
@@ -1172,6 +1197,28 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Jesus Nave | Jesus the son of Nave | Douay-Rheims, Ecclus. xlvi, 1 | Controversiae, De verbo Dei IV, 11 |
 | Orat. cont. Gent.; Serm. de Fid. confess.; De bono viduit.; De catechizandis rudibus; De pastorib. | the Oration *Against the Gentiles*; the Sermon *Of the Confession of Faith*; *Of the Good of Widowhood*; *Of Catechizing the Unlearned*; *Of Pastors* | titles, in italics | Controversiae, De verbo Dei IV, 11 |
 | per malas consequentias | through bad consequences |  | Controversiae, De verbo Dei IV, 11 |
+| major propositio | the major proposition |  | Controversiae, De verbo Dei IV, 12 |
+| incommodum | inconvenience | the third argument | Controversiae, De verbo Dei IV, 12 |
+| simii Catholicorum | the apes of Catholics | Cyprian | Controversiae, De verbo Dei IV, 12 |
+| instrumenta et litteræ | instruments and writings | legal deeds | Controversiae, De verbo Dei IV, 12 |
+| CAPUT XV. (print) | CHAPTER XV. | the twelfth chapter; number kept as printed; translator's note | Controversiae, De verbo Dei IV, 12 |
+| Baleoli in Flandria | at Bailleul in Flanders |  | Controversiae, De verbo Dei IV, 12 |
+| agmen; cornu; castra | band; wing; camp | the military figure of the Preface | Controversiae, De Christo, Preface |
+| prothesis | prothesis | Gentilis's theses; kept | Controversiae, De Christo, Preface |
+| clava | club | Erasmus on Philipp. ii, 6 | Controversiae, De Christo, Preface |
+| conciliabula | conventicles | of the Arians | Controversiae, De Christo, Preface |
+| Symmistæ | Fellow-ministers |  | Controversiae, De Christo, Preface |
+| Loci communes; magnæ Postillæ; De Conciliis; Institutiones | the *Common Places*; the great Postils; *Of Councils*; the *Institutes* | titles | Controversiae, De Christo, Preface |
+| κατὰ ὑπεροχήν, id est, per excellentiam quamdam | κατὰ ὑπεροχήν, that is, by a certain excellence | Greek copied from the Latin file | Controversiae, De Christo, Preface |
+| anno 1555 (print) | in the year 1555 | kept as printed; translator's note (1553) | Controversiae, De Christo, Preface |
+| Tigurum; Marpurgum; Lipsia; Petricovia; Consentia | Zurich; Marburg; Leipsic; Piotrków; Cosenza | place names | Controversiae, De Christo, Preface |
+| hæret. fabul. | *Of Heretical Fables* | Theodoret | Controversiae, De Christo, I, 1 |
+| disput. 6. Albana | the 6th disputation of Alba |  | Controversiae, De Christo, I, 1 |
+| bellum hæreticorum pax est Ecclesiæ | the war of heretics is the peace of the Church | Hilary | Controversiae, De Christo, I, 1 |
+| αυτόθεος (print); ἀγένητος | αυτόθεος; ἀγένητος (unbegotten) | Greek copied from the Latin file | Controversiae, De Christo, I, 2 |
+| λόγος | λόγος (the Word) | Greek kept in the theses of Gentilis | Controversiae, De Christo, I, 2 |
+| prothesi II, et 21 (print) | prothesis 11 and 21 | translator's note | Controversiae, De Christo, I, 2 |
+| præstigias facit | worketh juggleries |  | Controversiae, De Christo, I, 2 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
