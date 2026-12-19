@@ -570,6 +570,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | ex nihilo; in tempore genitus; ab æterno | of nothing; begotten in time; from eternity |  | Controversiae, De Christo, I, 2 |
 | pro generationis modulo circumscriptibilis | circumscribable according to the measure of the generation |  | Controversiae, De Christo, I, 2 |
 | substantiali numero differt | differeth in substantial number |  | Controversiae, De Christo, I, 2 |
+| unitas numerica; unitas specifica | numerical unity; specific unity | unum numero "one in number"; unum specie "one in species" | Controversiae, De Christo, I, 3 |
+| Deitas; Divinitas | Deity; Divinity | numen "Godhead" | Controversiae, De Christo, I, 3 |
+| individua (ejusdem speciei); natura individua | individuals (of the same species); individual nature | singularis Deus "a singular God" | Controversiae, De Christo, I, 3 |
+| ens; esse; existentia | a being; being; existence | summum ens "the supreme being"; Deus est suum esse "God is his own being" | Controversiae, De Christo, I, 3 |
+| unum est passio entis | one is a passion of being |  | Controversiae, De Christo, I, 3 |
+| esse et essentia | being and essence |  | Controversiae, De Christo, I, 3 |
+| abstrahibile ab inferioribus; contrahibile per differentias | abstractable from inferiors; contractible by differences | of nature, not of being | Controversiae, De Christo, I, 3 |
+| supposita, sive personæ | supposits, or persons |  | Controversiae, De Christo, I, 3 |
+| principia prima disparata | many first principles disparate | sine principio "without a principle" | Controversiae, De Christo, I, 3 |
+| simplex Monarchia; regimen | simple Monarchy; government | Rector mundi "the Ruler of the world" | Controversiae, De Christo, I, 3 |
+| ultimus finis | the last end |  | Controversiae, De Christo, I, 3 |
+| deitas; divinitas (communicata) | deity; divinity | of the Transylvanians: per inhabitationem et unctionem "by indwelling and unction" | Controversiae, De Christo, I, 4 |
+| participatio creata | a created participation |  | Controversiae, De Christo, I, 4 |
+| species (quam vidit Isaias) | appearance | not "species" here | Controversiae, De Christo, I, 4 |
+| simpliciter; secundum quid | simply; in a certain respect |  | Controversiae, De Christo, I, 4 |
+| sacrum Trisagium | the sacred Trisagion |  | Controversiae, De Christo, I, 4 |
+| complementum operum Dei | the completion of the works of God |  | Controversiae, De Christo, I, 4 |
+| primum principium, et ultimus finis | the first principle, and last end |  | Controversiae, De Christo, I, 4 |
+| ad litteram; secundum verborum proprietatem | to the letter; according to the propriety of the words | in figura "in figure" | Controversiae, De Christo, I, 4 |
 
 ## Terms of exposition
 
@@ -1219,6 +1238,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | λόγος | λόγος (the Word) | Greek kept in the theses of Gentilis | Controversiae, De Christo, I, 2 |
 | prothesi II, et 21 (print) | prothesis 11 and 21 | translator's note | Controversiae, De Christo, I, 2 |
 | præstigias facit | worketh juggleries |  | Controversiae, De Christo, I, 2 |
+| Peratæ; Philoponus; Joachimus | the Peratæ; Philoponus; Joachim | names | Controversiae, De Christo, I, 3 |
+| Nissenus, Nyssenus; Hormisda; Anastasius Antiochenus; Porphirius | Nyssen; Hormisdas; Anastasius of Antioch; Porphyry | names | Controversiae, De Christo, I, 3 |
+| De Rect. Fide; De Monarch. Dei; Orat. paræn. ad Gent. | *Of the Right Faith*; *Of the Monarchy of God*; the Parænetic Oration *To the Gentiles* | Justin | Controversiae, De Christo, I, 3 |
+| Collat. cum Maxim.; De rect. dogmat.; Biblioth. sanct. Patr. | the *Conference with Maximinus*; *Of the Right Dogmas*; the *Library of the holy Fathers* |  | Controversiae, De Christo, I, 3 |
+| De vanitate idol.; De curan. Græc. affect.; De confus. lingu. | *Of the Vanity of Idols*; *Of Curing the Affections of the Greeks*; *Of the Confusion of Tongues* | Cyprian; Theodoret; Philo | Controversiae, De Christo, I, 3 |
+| in polit.; de morib.; de form. Reipub. | the *Statesman*; the *Ethics*; *Of the Forms of a Commonwealth* | Plato; Aristotle; Plutarch | Controversiae, De Christo, I, 3 |
+| Divum Pater atque hominum Rex | Latin kept; "(The Father of the Gods and King of men.)" | Virgil; STYLE 4; so also the verses of Prudentius | Controversiae, De Christo, I, 3 |
+| et non est alius præter unum (Deut. iv, 35) | and there is no other besides one | his words; Vulgate præter eum, noted | Controversiae, De Christo, I, 3 |
+| Dominus Deus noster Deus unus est (Deut. vi, 4) | the Lord our God is one God | his words; Vulgate Dominus unus est, noted | Controversiae, De Christo, I, 3 |
+| Et magnitudinis ejus non est numerus (Ps. cxliv, 3) | And of his greatness there is no number | his words; Vulgate non est finis, noted | Controversiae, De Christo, I, 3 |
+| classes argumentorum | classes of arguments | Prima Classis "The first Class" | Controversiae, De Christo, I, 4 |
+| locus (primus, secundus) | place | solutio "solution" | Controversiae, De Christo, I, 4 |
+| Servetiani; Gentilistæ; Transylvani; Mahumetani | Servetians; Gentilists; Transylvanians; Mahometans | names | Controversiae, De Christo, I, 4 |
+| disp. 5. Alb.; disp. Alb. tertiæ diei | the 5th disputation of Alba; the disputation of Alba of the third day |  | Controversiae, De Christo, I, 4 |
+| Aretas Græcus; Primasius; Haymo; Rupertus; Petrus Melius | the Greek Aretas; Primasius; Haymo; Rupert; Peter Melius | names | Controversiae, De Christo, I, 4 |
+| Qui est, et qui erat, et qui venturus est | Who is, and who was, and who is to come | Qui venit "Who cometh", kept in Latin as the reading of Aretas | Controversiae, De Christo, I, 4 |
+| lapis offensionis; petra scandali | in the Douay-Rheims wording of each place | Isa. viii, 14; Rom. ix, 32-33; I Pet. ii, 8; noted | Controversiae, De Christo, I, 4 |
+| ratiunculæ | petty reasons |  | Controversiae, De Christo, I, 4 |
+| apostrophe | apostrophe |  | Controversiae, De Christo, I, 4 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
