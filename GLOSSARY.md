@@ -589,6 +589,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | complementum operum Dei | the completion of the works of God |  | Controversiae, De Christo, I, 4 |
 | primum principium, et ultimus finis | the first principle, and last end |  | Controversiae, De Christo, I, 4 |
 | ad litteram; secundum verborum proprietatem | to the letter; according to the propriety of the words | in figura "in figure" | Controversiae, De Christo, I, 4 |
+| in unitatem hypostasis suæ assumere | to assume into the unity of his hypostasis | of the Word and true flesh | Controversiae, De Christo, I, 5 |
+| solvere Jesum (I John iv, 3) | to dissolve Jesus | Douay-Rheims; dividere Verbum a carne "to divide the Word from the flesh" | Controversiae, De Christo, I, 5 |
+| imperium vitæ et mortis | the dominion of life and death |  | Controversiae, De Christo, I, 5 |
+| nomen ineffabile | the ineffable name | the Hebrew name copied as printed | Controversiae, De Christo, I, 5 |
+| personam gerere, referre; repræsentare | to bear the person; to represent | of an Angel and the Lord; ut Christum referebat "as he represented Christ" | Controversiae, De Christo, I, 5 |
+| distingui personaliter | to be distinguished personally |  | Controversiae, De Christo, I, 5 |
+| templum divinitatis | the temple of the divinity | of the humanity of Christ | Controversiae, De Christo, I, 5 |
 
 ## Terms of exposition
 
@@ -1257,6 +1264,17 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | lapis offensionis; petra scandali | in the Douay-Rheims wording of each place | Isa. viii, 14; Rom. ix, 32-33; I Pet. ii, 8; noted | Controversiae, De Christo, I, 4 |
 | ratiunculæ | petty reasons |  | Controversiae, De Christo, I, 4 |
 | apostrophe | apostrophe |  | Controversiae, De Christo, I, 4 |
+| in Hebræo fonte | in the Hebrew fountain |  | Controversiae, De Christo, I, 5 |
+| Osculamini Filium; Apprehendite disciplinam (Ps. ii, 12) | Latin kept; "(Kiss the Son)"; "(Embrace discipline)" | readings of the Hebrew and of the LXX; STYLE 4 | Controversiae, De Christo, I, 5 |
+| a tempore essendi hoc, ibi ego | Latin kept; "(from the time of this being, there I)" | his rendering of the Hebrew of Isa. xlviii, 16 | Controversiae, De Christo, I, 5 |
+| copulativa; copula | copulative; copula | the *Et* of Isa. xlviii, 16 | Controversiae, De Christo, I, 5 |
+| mutare personam; mutationes personarum | to change the person; changes of persons | of the Prophet speaking | Controversiae, De Christo, I, 5 |
+| vim facere in (præterito aut futuro) | to lay stress on | Zach. ii | Controversiae, De Christo, I, 5 |
+| Rabbi Salomon; Galatinus; Vatablus; Paulus Thurius; Benedictus Arias Montanus | Rabbi Solomon; Galatinus; Vatablus; Paul Thurius; Benedict Arias Montanus | names | Controversiae, De Christo, I, 5 |
+| Jesus Filius Josedech | Jesus the Son of Josedec | Zach. iii | Controversiae, De Christo, I, 5 |
+| demonstrat.; de sanctiss. Deip.; de sanct. et ador. Spir.; De humanit. Verbi; de quinq. hæres. | the *Demonstration*; *Of the Most Holy Mother of God*; *Of the Holy and Adorable Spirit*; *Of the Humanity of the Word*; *Of Five Heresies* | Eusebius; Athanasius; Chrysostom; Athanasius; Augustine | Controversiae, De Christo, I, 5 |
+| Deus ipse veniet et salvabit nos (Isa. xxxv, 4) | God himself will come and will save us | his words; Vulgate salvabit vos, noted | Controversiae, De Christo, I, 5 |
+| Increpet Dominus in te (Zach. iii, 2) | The Lord rebuke thee | Douay-Rheims; so also where he gives it for Jude 9 | Controversiae, De Christo, I, 5 |
 
 ## Words from the Psalm text (Douay-Rheims)
 

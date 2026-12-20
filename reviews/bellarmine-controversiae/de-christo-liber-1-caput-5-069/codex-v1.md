@@ -1,0 +1,11 @@
+# PASS — Controversiae 069 v1
+
+English `d6bf788`; Latin `a103155`. No meaning-affecting finding. Independently compared the complete unit line by line with the Latin, submitted STYLE.md and all 18 glossary rows. Displayed and proofed every source page, PDF 280–284 (printed 257–261), including all 14 author reference notes, seven Hebrew runs and the Greek. No Latin transcription correction found. Blocks 49 = 49; page and column transitions match; all seven translator’s notes have matching calls. Hebrew and Greek agree exactly with the Latin body.
+
+1. **STYLE 3: disclose the different wording attributed to Jude (nonblocking, p. 261).**
+   - Latin: `in epistola Judæ, Angelo Michaeli tribuitur hæc vox ad Satanam Increpet in te Dominus`.
+   - Current English: “in the epistle of Jude, this word to Satan *The Lord rebuke thee* is attributed to the Angel Michael”.
+   - Problem: the English correctly translates Bellarmine’s words, but this is a wording difference from the Vulgate of Jude 9, not shortening or grammatical fitting. The header alone records it. STYLE 3 calls for a reader’s note: Jude has `Imperet tibi Dominus`, whereas Bellarmine repeats the wording of Zacharias.
+   - Suggested fix: keep the body and add: “Translator’s note: Bellarmine gives *Increpet in te Dominus*, as in Zacharias; Jude 9 has *Imperet tibi Dominus*, and the Douay-Rheims ‘The Lord command thee’.” Checked against [the Vulgate of Jude](https://www.drbo.org/lvb/chapter/72001.htm) and [the Douay-Rheims of Jude](https://www.drbo.org/chapter/72001.htm).
+
+The nine Old Testament arguments preserve their sense, including the Son’s pre-existence, the unity of his hypostasis, the identity of the Lord of hosts with the Father in divinity and their personal distinction, and the argument from the Angel’s representation of the Lord. The faulty Hebrew forms are copied and disclosed rather than silently repaired. The variant notes on salvabit nos and antequam fierent are correct, checked against [Isaias xxxv](https://www.drbo.org/lvb/chapter/27035.htm) and [Isaias xlviii](https://www.drbo.org/lvb/chapter/27048.htm). The shortened Baruch and Zacharias quotations do not require additional notes. The wrong final reference is preserved and corrected in note 7. No other findings.
