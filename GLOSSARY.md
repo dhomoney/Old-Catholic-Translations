@@ -608,6 +608,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | instaurare; instauratio | to re-establish; re-establishing | Douay-Rheims, Ephes. i, 10 | Controversiae, De Christo, I, 6 |
 | renovatio; reparatio; nova creatio | renewing; reparation; a new creation | revocatio rerum "the recalling of things" | Controversiae, De Christo, I, 6 |
 | condere; creare | to create (*condere*); to create | Douay-Rheims, Coloss. i, 16; "to found and create" where both stand together | Controversiae, De Christo, I, 6 |
+| absolute; definitive (Deum nominare) | absolutely; definitively | of naming God | Controversiae, De Christo, I, 7 |
+| Altissimus | the most High | the Highest in Ps. lxxxvi, 5 and Luke i, 76 with the Douay-Rheims, Latin beside | Controversiae, De Christo, I, 7 |
+| Invisibilis | Invisible | a name of the true God | Controversiae, De Christo, I, 7 |
+| Deus Gloriæ; Rex Gloriæ | the God of Glory; the King of Glory |  | Controversiae, De Christo, I, 7 |
+| Rex Regum, et Dominus Dominantium | King of Kings, and Lord of Lords |  | Controversiae, De Christo, I, 7 |
+| fons essendi | the fountain of being | of the ineffable name | Controversiae, De Christo, I, 7 |
+| Dominus justitia nostra | The Lord our justice | Jer. xxiii, 6; Dominus justus noster "the Lord our just one" (Douay-Rheims) | Controversiae, De Christo, I, 7 |
 
 ## Terms of exposition
 
@@ -1299,6 +1306,15 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | canis cœlestis | the heavenly dog | the dog star | Controversiae, De Christo, I, 6 |
 | principium petere | to beg the question |  | Controversiae, De Christo, I, 6 |
 | De unita Deit. Trinit.; adver. Varimadum; cont. object. Arian.; explicat. Fidei Cath. | *Of the United Deity of the Trinity*; *Against Varimadus*; *Against the Objections of the Arians*; the *Explanation of the Catholic Faith* | titles | Controversiae, De Christo, I, 6 |
+| τετραγράμματον | Greek kept | the name copied as printed | Controversiae, De Christo, I, 7 |
+| littera nominis proprii formatrix, id est, Jod | the letter formative of a proper name, that is, Jod |  | Controversiae, De Christo, I, 7 |
+| Ero qui ero; Sum qui sum | *Ero qui ero* (I will be who I will be); *Sum qui sum* (I am who am) | Exod. iii, 14; STYLE 4 | Controversiae, De Christo, I, 7 |
+| Ihie; Jehovah | *Ihie*; *Jehovah* | kept as he spells them | Controversiae, De Christo, I, 7 |
+| Elohim, Sadai, Adonai | Elohim, Sadai, Adonai | kept | Controversiae, De Christo, I, 7 |
+| noster interpres | our interpreter | of the Vulgate | Controversiae, De Christo, I, 7 |
+| Rabbini | the Rabbins |  | Controversiae, De Christo, I, 7 |
+| Hebraica phrasis | a Hebrew phrase | adventus gloriæ "the coming of the glory" | Controversiae, De Christo, I, 7 |
+| Dialog. cum Triph. | the *Dialogue with Trypho* | Justin | Controversiae, De Christo, I, 7 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
