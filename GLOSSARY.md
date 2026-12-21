@@ -596,6 +596,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | personam gerere, referre; repræsentare | to bear the person; to represent | of an Angel and the Lord; ut Christum referebat "as he represented Christ" | Controversiae, De Christo, I, 5 |
 | distingui personaliter | to be distinguished personally |  | Controversiae, De Christo, I, 5 |
 | templum divinitatis | the temple of the divinity | of the humanity of Christ | Controversiae, De Christo, I, 5 |
+| Filius naturalis; filius adoptivus | natural Son; adopted son |  | Controversiae, De Christo, I, 6 |
+| purus homo | a mere man |  | Controversiae, De Christo, I, 6 |
+| forma Dei; forma servi | the form of God; the form of a servant | Philipp. ii, 6-7; forma = essence, nature | Controversiae, De Christo, I, 6 |
+| rapina | robbery | Douay-Rheims, Philipp. ii, 6 | Controversiae, De Christo, I, 6 |
+| omnipotentia communicata; intrinsece; extrinsece per inhabitationem | omnipotence communicated; intrinsically; extrinsically by indwelling |  | Controversiae, De Christo, I, 6 |
+| ratione principii; originis auctoritas | by reason of principle; the authority of origin | of the Father greater | Controversiae, De Christo, I, 6 |
+| uniri hypostatice; accidentaliter; essentialiter | to be united hypostatically; accidentally; essentially | extrinseca unio "an extrinsic union" | Controversiae, De Christo, I, 6 |
+| æquivoce; æquivocatio perfecta; analogia | equivocally; perfect equivocation; analogy | the Eunomians | Controversiae, De Christo, I, 6 |
+| intelligens, intellectum, intellectio, species intelligibilis | he that understandeth, that which is understood, the act of understanding, the intelligible species | notitia "knowledge"; conceptus "concept" | Controversiae, De Christo, I, 6 |
+| instaurare; instauratio | to re-establish; re-establishing | Douay-Rheims, Ephes. i, 10 | Controversiae, De Christo, I, 6 |
+| renovatio; reparatio; nova creatio | renewing; reparation; a new creation | revocatio rerum "the recalling of things" | Controversiae, De Christo, I, 6 |
+| condere; creare | to create (*condere*); to create | Douay-Rheims, Coloss. i, 16; "to found and create" where both stand together | Controversiae, De Christo, I, 6 |
 
 ## Terms of exposition
 
@@ -1275,6 +1287,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | demonstrat.; de sanctiss. Deip.; de sanct. et ador. Spir.; De humanit. Verbi; de quinq. hæres. | the *Demonstration*; *Of the Most Holy Mother of God*; *Of the Holy and Adorable Spirit*; *Of the Humanity of the Word*; *Of Five Heresies* | Eusebius; Athanasius; Chrysostom; Athanasius; Augustine | Controversiae, De Christo, I, 5 |
 | Deus ipse veniet et salvabit nos (Isa. xxxv, 4) | God himself will come and will save us | his words; Vulgate salvabit vos, noted | Controversiae, De Christo, I, 5 |
 | Increpet Dominus in te (Zach. iii, 2) | The Lord rebuke thee | Douay-Rheims; so also where he gives it for Jude 9 | Controversiae, De Christo, I, 5 |
+| Ministri Transylvani; Franciscus David; Georgius Blandrata | the Transylvanian Ministers; Francis David; George Blandrata | names | Controversiae, De Christo, I, 6 |
+| μορφή; σχῆμα; ἀλλά; ἐγένετο | Greek kept | copied from the Latin file | Controversiae, De Christo, I, 6 |
+| nota correctionis; particula adversativa | a mark of correction; the adversative particle | of *Sed*, ἀλλά | Controversiae, De Christo, I, 6 |
+| Sed; tamen; sed tamen | *Sed* (But); *tamen* (yet); *sed tamen* (but yet) | STYLE 4 | Controversiae, De Christo, I, 6 |
+| erat; fuit; est (of ἐγένετο) | *erat* (was); *fuit* (was, hath been); *est* (is) | Latin kept, the tenses being the point | Controversiae, De Christo, I, 6 |
+| Et Deus erat Verbum | and the Word was God (*Et Deus erat Verbum*) | Douay-Rheims kept; Latin beside, the order being the point; translator's note | Controversiae, De Christo, I, 6 |
+| secula (Heb. i, 2; xi, 3) | the world; "the worlds" in his own words | translator's note | Controversiae, De Christo, I, 6 |
+| et hi tres in unum sunt | and these three are unto one | his Latin for the Greek of I John v, 8 | Controversiae, De Christo, I, 6 |
+| Biblia Lovaniensia; Biblia Vatabli | the Louvain Bible; the Bible of Vatablus |  | Controversiae, De Christo, I, 6 |
+| canis cœlestis | the heavenly dog | the dog star | Controversiae, De Christo, I, 6 |
+| principium petere | to beg the question |  | Controversiae, De Christo, I, 6 |
+| De unita Deit. Trinit.; adver. Varimadum; cont. object. Arian.; explicat. Fidei Cath. | *Of the United Deity of the Trinity*; *Against Varimadus*; *Against the Objections of the Arians*; the *Explanation of the Catholic Faith* | titles | Controversiae, De Christo, I, 6 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
