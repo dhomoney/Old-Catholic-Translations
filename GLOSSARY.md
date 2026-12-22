@@ -634,6 +634,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | auctoritas principii | the authority of principle | in the Father | Controversiae, De Christo, I, 9 |
 | subsistentia | subsistence | of all things, Coloss. i, 17 | Controversiae, De Christo, I, 9 |
 | scrutatio cordium | the searching of hearts |  | Controversiae, De Christo, I, 9 |
+| sine medio (gignere) | without a mean | of the Father begetting the Son; immediatum opus "immediate work" | Controversiae, De Christo, I, 10 |
+| impartibilis (unitas, natura divina) | indivisible | of the divine unity and nature | Controversiae, De Christo, I, 10 |
+| in suppositis tribus; hypostases | in three supposits; hypostases | Dionysius | Controversiae, De Christo, I, 10 |
+| trinominis | of three names | Ignatius: non in unum trinominem | Controversiae, De Christo, I, 10 |
+| nudus homo; purus homo | a bare man; a mere man | of Christ, in the mouth of the Ebionites and Transylvanians | Controversiae, De Christo, I, 10 |
+| tenere se ex parte Dei, prædicati, subjecti | to hold itself on the part of God, of the predicate, of the subject | of the word *Unum*, unus | Controversiae, De Christo, I, 10 |
+| proprietates personales | the personal properties | exceptis proprietatibus personalibus "the personal properties only excepted" | Controversiae, De Christo, I, 10 |
+| œconomia Dei; Monarchia | the economy of God; the Monarchy | Tertullian; the Greek οἰκονομία is kept | Controversiae, De Christo, I, 10 |
+| derivatio totius et portio; modulus derivationis | a derivation of the whole and a portion; the measure of derivation | Tertullian of the Son | Controversiae, De Christo, I, 10 |
+| majoritas; prioritas originis | majority; priority of origin | of the Father as fountain and principle | Controversiae, De Christo, I, 10 |
+| Sermo (Tertulliani); Ratio | the Word (*Sermo*); Reason | Latin kept beside the English, with a note on John i, 1 | Controversiae, De Christo, I, 10 |
+| invertibilis | inconvertible | of the Son in the Nicene Creed; immutabilis "immutable" | Controversiae, De Christo, I, 10 |
+| substantiæ alienigenæ | substances of different kind | Dionysius of Rome against the Tritheists | Controversiae, De Christo, I, 10 |
 
 ## Terms of exposition
 
@@ -1348,6 +1361,13 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Dei nuntius | the messenger of God | of Luther, in the mouth of the Transylvanians | Controversiae, De Christo, I, 9 |
 | umbra Petri; cingulum Pauli | the shadow of Peter; the girdle of Paul |  | Controversiae, De Christo, I, 9 |
 | comministri | fellow-ministers |  | Controversiae, De Christo, I, 9 |
+| ætas (prima, secunda ... decimasexta) | age (the first, the second ... the sixteenth) | the ages of the Fathers, by hundreds of years | Controversiae, De Christo, I, 10 |
+| exclusiva (Solus) | exclusive | illa exclusiva *Solus* "that exclusive *Solus* (alone)" | Controversiae, De Christo, I, 10 |
+| concilium vanitatis | a council of vanity | Ps. xxv, 4, Douay-Rheims | Controversiae, De Christo, I, 10 |
+| deliria; delirare | ravings; to rave | of the Transylvanians on the Creed | Controversiae, De Christo, I, 10 |
+| numero, non sententia | in number, not in mind | Justin; id est, persona, non essentia | Controversiae, De Christo, I, 10 |
+| Constit. (Clementis); de myst. Theol.; de rect. Fid. explicat.; Apol. ad Senat.; Apol. ad Antonin.; Apol. pro Orig.; de sent. Dionys. Alexandr.; cont. Hermog.; De idolor. vanit.; thesaurus (Cyrilli); De hæret. fabul. | the *Constitutions*; the *Mystical Theology*; *Of the Explication of the Right Faith*; the *Apology to the Senate*; the *Apology to Antoninus*; the *Apology for Origen*; *Of the Sentence of Dionysius of Alexandria*; *Against Hermogenes*; *Of the Vanity of Idols*; the *Treasure*; *Of Heretical Fables* | titles, in italics | Controversiae, De Christo, I, 10 |
+| Martialis; Gregorius Thaumaturgus Neocæsariensis; Lucifer Calaritanus; Gregorius Beticus; Sæbadius (Phœbadius); Idacius Clarus; Vigilius Tridentinus; Joannes Maxentius; Boetius Severinus; Gregorius Turonicus; Ambrosius Ansbertus; Radulphus Flaviacensis; Giselbertus; Alexander Alensis | Martial; Gregory Thaumaturgus Bishop of Neocæsarea; Lucifer of Cagliari; Gregory of Bætica; Phœbadius; Idacius Clarus; Vigilius of Trent; John Maxentius; Boetius Severinus; Gregory of Tours; Ambrose Ansbert; Radulphus of Flavigny; Giselbert; Alexander of Hales | names; translator's note on the misprint Sæbadius | Controversiae, De Christo, I, 10 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
