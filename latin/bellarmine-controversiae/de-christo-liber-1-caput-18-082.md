@@ -1,0 +1,59 @@
+<!-- Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 330-331 (printed pp. 307-308; printed page = PDF - 23): Second controversy, De Christo, Liber I, Caput XVIII, whole chapter, from its heading in the left column of p. 307 (PDF y about 213 pt) through 'non qua Deus erat.' in the right column of p. 308; Caput XVII above the heading and Caput XIX are not included. Running heads, folios and signature figures are not transcribed; the Caput heading and its italic title are. Italic is in *asterisks*, closing punctuation after an italic phrase being given outside it unless the sense binds it in; the italic ligature that looks like œ is written æ or œ as the word requires. Line-end hyphenation within a column is joined; words divided across a column or page boundary stay divided. Spacing of : ; ? ! follows the print (hairline gaps judged by eye); spaces before commas and full stops are closed up; words set tight are spaced. Words divided: 'ef-|fectus' (p. 307). Footnotes stand once at the foot of the page whose text calls them (p. 307: 5; p. 308: 1); every call has its footnote and every footnote its call. Set tight and spaced: 'potuit fieri Dominus et Christus', 'nostræ Jesum'. Misprints and odd readings KEPT as printed: 'caruem' (p. 307, for carnem); 'Heb. 1' with an arabic figure; 'docent Heb. III' without a stop before Heb.; 'etc propterea' without stop after etc; 'cap 3.' without stop after cap; 'Scipturam' (p. 307, for Scripturam); 'dieitur' (p. 308, for dicitur); 'creationem.quia' (p. 308, stop for comma, set tight); 'cap.4' set tight; footnote (2) 'Prov. VIII, 15' (the text meant is verse 22; the 5 is clear at 1200 dpi); footnote (3) 'I. Joan. I. 1' and 'Apoc. I. 8.', footnote (5) 'XXXII. 18' and 'II. 7' with stops. Broken sorts written as the required letter: 'dixit' in the Eccl. XXIV quotation (blotted d), 'Hebr.' in footnote (2). Greek read at 1600-1800 dpi: ἔκτισε (twice) and ἔκτησε, with breathing and acute. Hebrew (points not transcribed): ברה, קנה, איש את יהוה, and two forms where this fount cuts yod and vav alike, so that they are written by the sense as קניתי (Gen. IV, 1) and קנני (Prov. VIII, 22). Scripture quotations differing from the Clementine Vulgate (checked against drbo.org on 22 Dec 2026): Joan. II, 11 'Hoc fecit initio signorum Jesu' (initium signorum Jesus); Prov. VIII, 22 'Dominus creavit me initio viarum suarum' (given as LXX; Vulgate Dominus possedit me in initio); Eccli. XXIV, 12 'Tunc dixit mihi creator' (Tunc præcepit, et dixit mihi Creator); Heb. I, 4 'quanto excellentius' (quanto differentius); Heb. III, 1 'Considerate Pontificem' (considerate Apostolum, et pontificem), and 'Christum' added after 'nostræ Jesum'; Act. II, 36 'Certissime sciat ... omnis domus Israel' (Certissime sciat ergo omnis domus Israel); Prov. VIII, 25 'Ante omnes colles ego parturiebar' (ante colles); I. Joan. I, 1 'quod vidimus' without 'quod audivimus' before it; Philip. II, 9 'Dedit illi nomen' (donavit); Gen. I, 27 'Fecit Deus hominem' (creavit). The quotations of Joan. I, 15, Deut. XXXII, 18, Gen. IV, 1 and Eccli. XXIV, 5 agree. Header counts: Latin body words (regex [^\W\d_]+ over the body after this header, comments excluded, H1 line and column labels excluded, footnote lines included; any Greek and Hebrew words are within the count) 1151. Drafted from the page images (400 dpi slices, column by column; 900-2400 dpi crops for doubtful sorts) and word-compared with the text layer. Footnotes given: 6. Second proof (23 Dec 2026): every line compared with 400 dpi column bands, doubtful places at 1200-1600 dpi, Vulgate list rechecked at drbo.org; the Hebrew (checked letter by letter; yod and vav are indeed one shape), 'Prov. VIII, 15' and 'dieitur' confirmed; body unchanged. -->
+
+# CAPUT XVIII. Solvitur argumentum Quintum.
+
+<!-- p. 307 (PDF 330) -->
+
+[Left column]
+
+CAPUT XVIII.
+
+*Solvitur argumentum Quintum*.
+
+Quinta objectio : Evangelistæ et Apostoli perpetuo inculcant, verum Christum natum esse ex Virgine, passum, mortuum, nec alium noverunt ante istum; alioqui Matthæus, Marcus, et Lucas non incœpissent Evangelium a nativitate, sed narrassent aliquas res gestas Christi ante caruem, et Joannes non dixisset : *Hoc fecit initio signorum* Jesu Joan. II, si ab æterno Christus fuisset. Præterea Actor. II : *Certissime sciat*, ait Petrus, *omnis domus Israel, quia et Dominum eum et Christum fecit Deus hunc* Jesum, *quem vos crucifixistis* (1). At Christus æternus Deus non potuit fieri Dominus et Christus, quia id semper naturaliter fuisset, igitur verus Christus non fuit ab æterno, ac propterea nec verus Deus esse potest. Hoc argumentum non semel repetunt Transylvani in illo suo opere, quod jam sæpe citavimus.
+
+Possumus addere ad confirmationem hujus erroris ( ut ex solutione magis elucescat veritas) quæ proferebant testimonia veteres Ariani. Igitur illi quidem Christum fuisse ante Incarnationem agnoscebant, sed creatum probabant ex illo Prov. VIII juxta LXX : *Dominus creavit me initio viarum suarum*. Et Eccl. XXIV : *Tunc dixit mihi creator omnium, et qui creavit me, requievit in tabernaculo meo*. Joan. I : *Qui post me venturus est, ante me factus est*. Coloss. I : *Primogenitus omnis creaturæ*. At primogenitus est similis fratribus in natura Heb. 1 : *Tanto melior Angelis ef-*
+
+[Right column]
+
+*fectus, quanto excellentius præ illis nomen hæreditavit*, etc. Et agitur hic de nativitate ex Patre, ut omnes docent Heb. III : *Considerate Pontificem confessionis nostræ Jesum Christum, qui fidelis est ei, qui fecit illum* (2).
+
+Respondeo ad argumentum Transylvanorum : nos quoque non agnoscere alium Christum, quam eum, qui natus, passus, mortuus est : unus enim est Christus, non plures, tamen illum unum credimus bis natum secundum duas naturas.
+
+Ad illud, quod Evangelistæ non meminerunt ullius Christi ante carnem, dico : Evangelistas propositum sibi habuisse describere adventum Messiæ, et res gestas ejus, id est, Dei incarnati adventum, vitam, doctrinam, mortem, resurrectionem, etc propterea non fuisse necessarium ut altius inciperent. Et tamen ne putaremus, Verbum ante carnem non fuisse, Joannes Evangelista ita incœpit : *In principio erat Verbum*, etc. Et in I. Epist. incœpit : *Quod fuit ab initio, quod vidimus*, etc. Et in I. cap. Apocalyps. *Qui est, et qui erat, et qui venturus est* (3).
+
+Ad locum Act. II respondeo cum Cyrillo lib. IX thes. cap 3. Christum factum Dominum a Patre ratione humanitatis, quomodo etiam posset dici factus Deus, id enim factum est per incarnationem, ut ille homo Jesus sit Deus, et Dominus, non per participationem et gratiam, sed per unionem Verbi et carnis. Posset etiam dici, ut idem Cyrillus ibidem notat, illud *fecit* positum esse pro *declaravit*, sicut Philip. II : *Dedit illi nomen quod est super omne nomen* (4).
+
+Ad illud Prov. VIII : *Dominus creavit me*, Patres multis modis responderunt. Prima responsio refertur ab Athanasio in lib. De decretis Nicænæ Synodi ex Dionysio Romano, quod verbum Græcum ἔκτισε hoc loco non significet facere, sed præficere, ut sensus sit : *Dominus in initio præfecit me omnibus operibus suis creandis*.
+
+Secunda est Athanasii serm. 3. contra Arianos, et Cyrilli lib. V thes. cap. 6. qui dicunt, Scipturam promiscue usurpare vocabula faciendi, creandi, gignendi. Nam Deuter. XXXII dicitur : *Deum qui te genuit dereliquisti*. Et tamen legimus Gen. I et II : *Fecit Deus hominem* (5), itaque non ex solo verbo creavit, aut genuit, sed ex adjunctis
+
+(1) Joan. II, 11 ; Act. II, 36. — (2) Prov. VIII, 15; Eccl. XXIV, 12; Joan. I, 15; Coloss. I, 15 ; Hebr. I, 4; Ibid. III, 1 et 2. — (3) Joan. I, 1 ; I. Joan. I. 1 ; Apoc. I. 8. — (4) Philipp. II, 9. — (5) Deut. XXXII. 18 ; Gen. I, 27 ; et II. 7.
+
+<!-- p. 308 (PDF 331) -->
+
+[Left column]
+
+sensum Scripturæ elicere oportet. Et quia hic dicitur Filius creatus antequam Deus quidquam faceret, apparet, creatum dictum esse pro genitum.
+
+Tertia est ejusdem Athanasii ibidem, et Nazianzeni Orat. 4. de Theol. Cyrilli lib. V thes. cap.4, 5, 6, 7. et Augustini lib. I Trin. cap. 12. qui monent, in hoc eodem capite scriptum esse : *Ante omnes colles ego parturiebar ;* et proinde hic explicari utramque naturam Christi, naturam divinam cum dieitur *parturiebar*, humanam cum dicitur *creavit me*.
+
+Quarta est Basilii lib. II in Eunom. Epiphanii hær. 69. quæ est Arianorum, et Hieronymi in epist. ad Cyprian. qui monent recurrendum ad fontem Hebraicum, siquidem in Hebræo non est *creavit*, quod ipsi dicunt ברה sed *possedit* קנה quo verbo solet explicari vera generatio, ut Gen. IV : *Possedi hominem per Deum* (1), dixit Eva quando genuit Cain קניתי איש את יהוה et hoc modo hic habetur קנני hoc est, *possedit per generationem*, et forte ita etiam verterunt LXX, sed depravatus est codex mutatione unius litterulæ, nam ἔκτισε, est *creavit*, ἔκτησε, est *possedit*.
+
+Quinta est pulcherrima, et servit etiam sequenti testimonio Eccl. XXIV, ubi non potest negari quin scriptum sit *creavit*. Est autem hæc explicatio Concilii cujusdam Catholici Orientalis can. 5. apud Hilarium lib. de Synod. paulo post principium, et eamdem sequitur B. Thomas lib. IV contra Gentes, cap. 8.
+
+Dicimus igitur productionem Filii Dei nunc vocari generationem, nunc creationem.quia nullo vocabulo perfecte explicari potest : nam generatio significat productionem in eadem substantia, sed cum mutatione quadam generantis : creatio significat productionem alterius substantiæ, sed sine mutatione creantis. Porro Filius Dei ita producitur, ut recipiat substantiam gignentis, et ea ratione dici potest generari : sed recipit sine mutatione, aut alteratione producentis, et ea ratione dici potest creari. Utrumque igitur dicitur, ut ex utroque sumatur, quod est perfectionis, et quod est imperfectionis omittatur.
+
+Ad illud Joan. I : *Ante me factus est* dico, significari illis verbis, non Christum productum ante Joannem, sed Joanni prælatum, et antepositum fuisse, ac si Joannes dixisset,
+
+[Right column]
+
+*qui post me venit, major me est*. Ita explicat Ambrosius lib. IV. de Fide, cap. 5. et omnes Interpretes, ut Augustinus, Chrysostomus, Cyrillus, Theophylactus, et colligitur ex textu, nam sic ait : *Ante me factus est, quia prior me erat,* id est, *præcessit me dignitate, quia æternus erat, et ego temporalis*.
+
+Ad illud *Primogenitus omnis creaturæ* Cyrillus lib. X. thes. cap. 4. respondet : Christum dici primogenitum ut homo est, sicut dicitur unigenitus ut Deus est. Addit etiam, Christum posse dici primogenitum etiam ut Deus est, quia ipse est causa ut alii efficiantur Filii Dei ; dicitur enim primum, quod est causa aliorum. Verum simplicior et magis ad litteram videtur Ambrosii et Chrysostomi Commentarius, qui docent, primogenitum omnis creaturæ dici Filium, quia est genitus antequam ulla creatura fieret, quod clarius dicitur Ecclesiastici XXIV : *Ego ex ore Altissimi prodivi, primogenita ante omnem creaturam*. Si enim ante omnem creaturam prodiit, non est ipse creatura.
+
+Illud Hebr. I : *Tanto melior Angelis effectus*, etc. Chrysostomus et Theophylactus exponunt, id est, *declaratus*, et recte : nam hic agitur de statu adepto post resurrectionem; sic enim ait Paulus : *Purgationem peccatorum faciens, sedet ad dexteram majestatis in excelsis, tanto melior Angelis effectus*, etc. id est *post passionem exaltatus est, et declaratus tanto excellentior omnibus Angelis, quantum distat Filii gloria a conditione servi*. Potest etiam cum Cyrillo lib. VIII thes. cap. 2. illud *Effectus melior* significare *magis honoratus*, seu *pluris æstimatus* : quomodo dicimus pluris facio, vel majoris facio probum quam divitem, Angelum quam hominem, etc.
+
+Ad ultimum patet responsio. Non enim dicitur Christus simpliciter factus ad Hebr. III, sed factus Pontifex, quod quidem verissimum est, si intelligatur, ut debet intelligi, de Christo qua homo erat, non qua Deus erat.
+
+(1) Gen. IV, 1.

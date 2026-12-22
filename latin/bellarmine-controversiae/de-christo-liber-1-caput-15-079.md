@@ -1,0 +1,23 @@
+<!-- Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 326-327 (printed pp. 303-304; printed page = PDF - 23): Second controversy, De Christo, Liber I, Caput XV, whole chapter, from its heading in the right column of p. 303 (PDF y about 333 pt) through 'et alii nonnulli.' in the left column of p. 304; Caput XIV above the heading and Caput XVI (from its heading, p. 304 left column, about y 523 pt) are not included. Running heads and folios are not transcribed; the Caput heading and its italic title are (the title's line-end hyphen, if any, joined). Italic is in *asterisks*, closing punctuation after an italic phrase being given outside it; the italic ligature that looks like œ is written æ or œ as the word requires. Line-end hyphenation within a column is joined; words divided across a column or page boundary stay divided. Spacing of : ; ? ! follows the print (hairline gaps judged by eye); spaces before commas and full stops are closed up; words set tight are spaced. Words divided: 'profe-|ramus' (pp. 303-304). The chapter calls no footnote: the footnotes at the foot of p. 303 belong to Caput XIV and that of p. 304 to Caput XVI. It has no Scripture quotation. Misprints and odd readings KEPT as printed: 'Ebion.' with a stop in mid-sentence (p. 303); 'Irenæns' (p. 303, for Irenæus); 'hæret, cap.' with a comma (p. 304). Guillemets are given with the spacing of the print ('Christus.»', 'Jesum.»'; 'docent. » Idem', set tight before Idem). A stray mark over the e of 'et alii' (p. 304) is omitted. Header counts: Latin body words (regex [^\W\d_]+ over the body after this header, comments excluded, H1 line and column labels excluded, footnote lines included) 347. Drafted from the page images (400 dpi slices, column by column; 900-2400 dpi crops for doubtful sorts) and word-compared with the text layer. Footnotes given: 0. Second proof 23 Dec 2026: read again line by line against 400 dpi column bands; no change to the text. -->
+
+# CAPUT XV. Solvitur argumentum Secundum.
+
+<!-- p. 303 (PDF 326) -->
+
+[Right column]
+
+CAPUT XV.
+
+*Solvitur argumentum Secundum*.
+
+Secunda objectio Transylvanorum lib. I, cap. 1, et 3. Et lib. in explicat. I cap. Evang. secundum Joan. Tempore Apostolorum Ebion. et Cerinthus docuerunt, Christum æternum descendisse in hominem Jesum, ut Irenæns docet lib. III, cap. 19, nec est verum, quod vulgo fertur, Ebionitas docuisse Christum nudum hominem esse ; igitur illi sunt veri Ebionitæ, qui Christum faciunt compositum ex duabus naturis.
+
+Respondeo : et hanc etiam miram Diaboli artem fuisse, qua hæresis Ebionis, quam Transylvani vere sequuntur, nobis attribuitur. Dico igitur veram hæresim Ebionis fuisse, Filium Mariæ nudum esse hominem, sed anno 30. in eum descendisse, et in eo habitasse aliam personam, quam dicebat Ebion esse Christum, et hoc modo fuisse Jesum unitum cum Christo per conjunctionem, et inhabitationem, quod idem Transylvani docent.
+
+Ac ut mendacium eorum arguatur, profe-
+
+<!-- p. 304 (PDF 327) -->
+
+[Left column]
+
+ramus testimonia Veterum dicentium, Ebionem asseruisse, Filium Mariæ purum hominem. Ignatius in epist. ad Philadelph. « Si quis, inquit, confiteatur Christum Jesum, sed eumdem nudum esse hominem putet ; hujusmodi serpens est, inops sensu, cognomento Ebion. » Irenæus lib. III. cap. II. « Secundum nullam sententiam hæreticorum Verbum caro factum est. » Et lib. I, cap. 25 et 26. dicit, secundum Ebionem et Cerinthum, Jesum nudum hominem natum, deinde autem descendisse in eum Christum in forma columbæ, ut in eo habitaret. Et lib. III, cap. 20. « Ostenso quod in principio Verbum existens apud Deum, quod et semper aderat generi humano hunc unitum suo plasmati passibilem hominem factum, exclusa est omnis contradictio dicentium : Si ergo tunc natus est, non erat ante Christus.» Tertullianus lib. de carn. Christi, cap. 14. « Poterit, inquit, hæc opinio Ebioni convenire, qui nudum hominem constituit Jesum.» Et lib. de præscript. hæret, cap. 45. « Cerinthus, inquit, Christum hominem tantummodo sine divinitate contendens. » Eusebius lib. III. histor. cap. 27. dicit, Ebionitarum quosdam facere Christum Filium Josephi : quosdam solius Virginis ; omnes tamen in eo convenire, ut ante Mariam non fuerit. Hieronymus de vir. illustrib. in Joan. dicit, S. Joannem compulsum ab Episcopis Asiæ Evangelium scribere, et æternam Christi generationem edicere propter Ebionitas, qui tunc docebant, Christum purum esse hominem. Augustinus hæres. 10. « Ebionei, inquit, Christum tantummodo esse hominem docent. » Idem habet Joannes Cassianus lib. I. de incarnat. et alii nonnulli.

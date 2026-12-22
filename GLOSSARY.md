@@ -647,6 +647,35 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Sermo (Tertulliani); Ratio | the Word (*Sermo*); Reason | Latin kept beside the English, with a note on John i, 1 | Controversiae, De Christo, I, 10 |
 | invertibilis | inconvertible | of the Son in the Nicene Creed; immutabilis "immutable" | Controversiae, De Christo, I, 10 |
 | substantiæ alienigenæ | substances of different kind | Dionysius of Rome against the Tritheists | Controversiae, De Christo, I, 10 |
+| testatissimum esse voluit | would have it most fully attested | of the Arian heresy | Controversiae, De Christo, I, 12 |
+| reconciliare Ecclesiam | to reconcile a Church | by bringing in the relics of the Saints | Controversiae, De Christo, I, 12 |
+| illuminare cæcum; coruscare miraculis | to give sight to a blind man; to shine with miracles |  | Controversiae, De Christo, I, 12 |
+| absolute Deus (vocari) | (to be called) God absolutely | of the Holy Ghost, Acts v | Controversiae, De Christo, I, 13 |
+| Spiritus est Deus (Joan. iv, 24) | God is a spirit (*Spiritus est Deus*) | Douay-Rheims kept with the Latin beside it and a note; the Arians erased the words | Controversiae, De Christo, I, 13 |
+| litura / littera | blot / letter | litura sua, littera Dei "their own blot, the letter of God" | Controversiae, De Christo, I, 13 |
+| immensus et ubique; attributa | immense and everywhere; attributes | of God alone | Controversiae, De Christo, I, 13 |
+| Dominus absolutus; absoluta potestas | absolute Lord; absolute power | of the Holy Ghost governing the Church | Controversiae, De Christo, I, 13 |
+| homo Christus | Christ as man | majorem homine Christo "greater than Christ as man" | Controversiae, De Christo, I, 13 |
+| eximius ille Antichristus; præcursores | that singular Antichrist; forerunners | of the heretics called Antichrists; Christus summus et eximius "Christ supreme and singular" | Controversiae, De Christo, I, 14 |
+| abolitio (Fidei) | abolition | tempus suæ abolitionis "the time of his abolition" | Controversiae, De Christo, I, 14 |
+| mysterium iniquitatis | the mystery of iniquity | II Thess. ii, 7, Douay-Rheims | Controversiae, De Christo, I, 14 |
+| compositus ex duabus naturis | compounded of two natures | of Christ, in the Transylvanians' objection | Controversiae, De Christo, I, 15 |
+| per conjunctionem, et inhabitationem | by conjunction, and indwelling | the heresy of Ebion | Controversiae, De Christo, I, 15 |
+| plasma (suum) | his own workmanship | Irenæus; passibilis homo "passible man" | Controversiae, De Christo, I, 15 |
+| nomen essentiæ; nomen dignitatis et imperii | a name of essence; a name of dignity and empire | of the name of God; imperium summum "supreme empire" | Controversiae, De Christo, I, 16 |
+| jurare execratorie | to swear with execration | etymology of the Hebrew name | Controversiae, De Christo, I, 16 |
+| exinanitio; assumptio formæ servi | emptying; assumption of the form of a servant | the descent of the Son of God | Controversiae, De Christo, I, 16 |
+| in ordinem redigere | to reduce into order | of Saturn by Jupiter | Controversiae, De Christo, I, 16 |
+| particula solum; solus (Joan. xvii, 3; I Cor. ix, 6) | the particle *solum* (only); *solus* (only) | kept in Latin with the English in round brackets; restringi / extendi "to be restrained / extended" | Controversiae, De Christo, I, 17 |
+| mediator sui ipsius | mediator of himself | Christ as man, inasmuch as he himself is God | Controversiae, De Christo, I, 17 |
+| quid universale; vim habet universalis | something universal; hath the force of a universal | of the Deity in several supposits | Controversiae, De Christo, I, 17 |
+| Trinitas superessentialis; longanimis Trinitas | Superessential Trinity; long-suffering Trinity | Dionysius; Nazianzen | Controversiae, De Christo, I, 17 |
+| creavit me (Prov. viii, 22 juxta LXX; Ecclus. xxiv, 12) | The Lord created me (the Seventy); he that made me (*creavit me*) | Douay-Rheims kept with the Latin beside it where it renders otherwise | Controversiae, De Christo, I, 18 |
+| ante me factus est (Joan. i, 15) | is preferred before me (*ante me factus est*) | Douay-Rheims; prælatus, et antepositus "preferred, and set before" | Controversiae, De Christo, I, 18 |
+| possedit per generationem; Possedi hominem per Deum | possessed by generation; I have gotten (*Possedi*) a man through God | Gen. iv, 1, Douay-Rheims | Controversiae, De Christo, I, 18 |
+| productio Filii Dei; generatio / creatio | the production of the Son of God; generation / creation | quod est perfectionis / imperfectionis "that which is of perfection / of imperfection" | Controversiae, De Christo, I, 18 |
+| effectus (Hebr. i, 4); fecit pro declaravit | being made (*effectus*); *fecit* (hath made) put for *declaravit* (hath declared) | Chrysostom, Theophylact, Cyril | Controversiae, De Christo, I, 18 |
+| ratione humanitatis; simpliciter factus | in respect of the humanity; simply made | Acts ii, 36; Heb. iii, 2 | Controversiae, De Christo, I, 18 |
 
 ## Terms of exposition
 
@@ -1368,6 +1397,26 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | numero, non sententia | in number, not in mind | Justin; id est, persona, non essentia | Controversiae, De Christo, I, 10 |
 | Constit. (Clementis); de myst. Theol.; de rect. Fid. explicat.; Apol. ad Senat.; Apol. ad Antonin.; Apol. pro Orig.; de sent. Dionys. Alexandr.; cont. Hermog.; De idolor. vanit.; thesaurus (Cyrilli); De hæret. fabul. | the *Constitutions*; the *Mystical Theology*; *Of the Explication of the Right Faith*; the *Apology to the Senate*; the *Apology to Antoninus*; the *Apology for Origen*; *Of the Sentence of Dionysius of Alexandria*; *Against Hermogenes*; *Of the Vanity of Idols*; the *Treasure*; *Of Heretical Fables* | titles, in italics | Controversiae, De Christo, I, 10 |
 | Martialis; Gregorius Thaumaturgus Neocæsariensis; Lucifer Calaritanus; Gregorius Beticus; Sæbadius (Phœbadius); Idacius Clarus; Vigilius Tridentinus; Joannes Maxentius; Boetius Severinus; Gregorius Turonicus; Ambrosius Ansbertus; Radulphus Flaviacensis; Giselbertus; Alexander Alensis | Martial; Gregory Thaumaturgus Bishop of Neocæsarea; Lucifer of Cagliari; Gregory of Bætica; Phœbadius; Idacius Clarus; Vigilius of Trent; John Maxentius; Boetius Severinus; Gregory of Tours; Ambrose Ansbert; Radulphus of Flavigny; Giselbert; Alexander of Hales | names; translator's note on the misprint Sæbadius | Controversiae, De Christo, I, 10 |
+| Sibyllæ; Sibylla Erithrea; lib. VI Sibyllin. | the Sibyls; the Erythræan Sibyl; Book VI of the *Sibyllines* | their verses are given in plain English, line for line | Controversiae, De Christo, I, 11 |
+| capitales litteræ; initiales litteræ; distichon | capital letters; initial letters; distich | of the acrostic; the Greek ἀκροστιχὶς is kept | Controversiae, De Christo, I, 11 |
+| Oratio Constantini Magni ad Sanctorum cœtum; de divinat. | the *Oration of Constantine the Great to the Assembly of the Saints*; *Of Divination* | titles, in italics; Cicero | Controversiae, De Christo, I, 11 |
+| Orat. de laudib. Thaumaturgi; hist. Francor.; serm. de S. Gervasio, et Prothasio | the Oration *Of the Praises of the same Thaumaturgus*; the *History of the Franks*; the sermon *Of St. Gervasius, and Protasius* | titles, in italics | Controversiae, De Christo, I, 12 |
+| S. Petrus Martyr Episcopus Alexandrinus; Ado; Sulpitius; Fortunatus; Victor Uticensis; Hermenegildus; Cyrola; Vindemialis | St. Peter the Martyr Bishop of Alexandria; Ado; Sulpitius; Fortunatus; Victor of Utica; Hermenegild; Cyrola; Vindemialis | names | Controversiae, De Christo, I, 12 |
+| in specie horrendæ suis | in the form of a horrid sow | suis genitive of sus; Gregory, *Dialogues* III, 30 | Controversiae, De Christo, I, 12 |
+| Canticum puerorum | the Canticle of the children | Dan. iii | Controversiae, De Christo, I, 13 |
+| in Ancor.; lib. ad Eustath. quod Spiritus sanctus sit Deus; cont. gent. | the *Ancoratus*; the book to Eustathius *That the Holy Ghost is God*; *Against the Gentiles* | titles, in italics; Epiphanius, Nyssen, St. Thomas | Controversiae, De Christo, I, 13 |
+| antistes | prelate | nostræ religionis antistes, of Cyrola | Controversiae, De Christo, I, 13 |
+| Christos meos (I Paral. xvi, 22) | my anointed (*Christos meos*) | Douay-Rheims kept, the Latin beside it, because the argument turns on the word | Controversiae, De Christo, I, 14 |
+| Matth. ult. | *Matt.* last chap. | reference form | Controversiae, De Christo, I, 14 |
+| Asiani; hæretici Asiatici | the Asians; Asiatic heretics | Acts xx; Montanus | Controversiae, De Christo, I, 14 |
+| de carn. Christi; de præscript. hæret. | *Of the Flesh of Christ*; *Of the Prescription of Heretics* | Tertullian | Controversiae, De Christo, I, 15 |
+| illud tunc | that *tunc* (then) | Latin word kept, I Cor. xv, 28; emphasis "emphasis" | Controversiae, De Christo, I, 16 |
+| ad has angustias redigi | to be reduced to these straits |  | Controversiae, De Christo, I, 16 |
+| usus precandi; formula precandi | the use of praying; form of praying | Sancta Trinitas unus Deus, miserere nobis "Holy Trinity one God, have mercy on us" | Controversiae, De Christo, I, 17 |
+| de Orat.; de myst. Theolog.; Orat. 2 de pace; Orat. ad 150 Episcopos; 3. hymnus de Trinit. | *Of Prayer*; *Of Mystical Theology*; Oration 2 *Of Peace*; the Oration *To the 150 Bishops*; the 3rd hymn *Of the Trinity* | titles, in italics; Tertullian, Dionysius, Nazianzen, Marius Victorinus | Controversiae, De Christo, I, 17 |
+| præficere; promiscue usurpare; ex adjunctis | to set over; to use promiscuously; from the adjuncts | of the Greek word in Prov. viii, 22 | Controversiae, De Christo, I, 18 |
+| fons Hebraicus; litterula | the Hebrew fountain; little letter | Jerome | Controversiae, De Christo, I, 18 |
+| De decretis Nicænæ Synodi; lib. thes. | *Of the Decrees of the Nicene Synod*; the *Treasure* | titles, in italics; Athanasius, Cyril | Controversiae, De Christo, I, 18 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
