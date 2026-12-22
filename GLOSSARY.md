@@ -615,6 +615,25 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Rex Regum, et Dominus Dominantium | King of Kings, and Lord of Lords |  | Controversiae, De Christo, I, 7 |
 | fons essendi | the fountain of being | of the ineffable name | Controversiae, De Christo, I, 7 |
 | Dominus justitia nostra | The Lord our justice | Jer. xxiii, 6; Dominus justus noster "the Lord our just one" (Douay-Rheims) | Controversiae, De Christo, I, 7 |
+| attributa Dei | the attributes of God | Æternitas, Immensitas, Potentia, Sapientia, Bonitas, Majestas: Eternity, Immensity, Power, Wisdom, Goodness, Majesty | Controversiae, De Christo, I, 8 |
+| sapientia essentialis; genita; creata | essential wisdom; begotten wisdom; created wisdom | Prov. viii | Controversiae, De Christo, I, 8 |
+| appropriatum | that which is appropriated | of wisdom and the Son | Controversiae, De Christo, I, 8 |
+| adoratio latriæ; cultus latriæ | the adoration of latria; the worship of latria | latriæ signum "the sign of latria" | Controversiae, De Christo, I, 8 |
+| qua homo; qua Deus | as he was man, as man; as God |  | Controversiae, De Christo, I, 8 |
+| donum gratiæ increatæ | the gift of uncreated grace | of the hypostatical union | Controversiae, De Christo, I, 8 |
+| ratione personæ; ratione essentiæ | by reason of person; by reason of essence | Augustine on *Solus* | Controversiae, De Christo, I, 8 |
+| ex tempore | in time | opposed to ab æterno "from eternity" | Controversiae, De Christo, I, 8 |
+| invocatio absentis | the invocation of one absent |  | Controversiae, De Christo, I, 8 |
+| Creatio, Conservatio, Salvatio, Præcognitio occultorum, Patratio miraculorum | Creation, Conservation, Salvation, Foreknowledge of hidden things, the Working of miracles | the five works of God alone | Controversiae, De Christo, I, 9 |
+| principalis auctor; causa principalis; agens principale | principal author; principal cause; principal agent | opposed to instrumentum "instrument" | Controversiae, De Christo, I, 9 |
+| minister; ministerialiter | minister; ministerially | of the Son in creation, as the Arians say | Controversiae, De Christo, I, 9 |
+| causa prima; secunda; primaria | first cause; second; primary cause |  | Controversiae, De Christo, I, 9 |
+| principium sine principio; principium de principio | the principle without principle; principle of principle | of the Father; of the Son | Controversiae, De Christo, I, 9 |
+| nota causæ efficientis; signum causæ mediæ | the mark of the efficient cause; the sign of the mean cause | of *Ex* and *Per* | Controversiae, De Christo, I, 9 |
+| nexus Patris et Filii | the bond of the Father and the Son | the Holy Ghost | Controversiae, De Christo, I, 9 |
+| auctoritas principii | the authority of principle | in the Father | Controversiae, De Christo, I, 9 |
+| subsistentia | subsistence | of all things, Coloss. i, 17 | Controversiae, De Christo, I, 9 |
+| scrutatio cordium | the searching of hearts |  | Controversiae, De Christo, I, 9 |
 
 ## Terms of exposition
 
@@ -1315,6 +1334,20 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | Rabbini | the Rabbins |  | Controversiae, De Christo, I, 7 |
 | Hebraica phrasis | a Hebrew phrase | adventus gloriæ "the coming of the glory" | Controversiae, De Christo, I, 7 |
 | Dialog. cum Triph. | the *Dialogue with Trypho* | Justin | Controversiae, De Christo, I, 7 |
+| Solus (particula) | *Solus* (alone) | Latin kept, STYLE 4 | Controversiae, De Christo, I, 8 |
+| Et Domino Jesu Christo; et Domini Jesu Christi | *Et Domino Jesu Christo* (and from the Lord Jesus Christ); *et Domini Jesu Christi* (and of the Lord Jesus Christ) | the ambiguity of the Greek | Controversiae, De Christo, I, 8 |
+| Domine Jesu; Jesu genitivi casus; Dominus Jesus | *Domine Jesu* (Lord Jesus); *Jesu* of the genitive case; *Dominus Jesus* | Francis David on Acts vii, 58 | Controversiae, De Christo, I, 8 |
+| Magnus est (Baruch iii, 25) | It is great (*Magnus est*) | Douay-Rheims kept; Latin beside | Controversiae, De Christo, I, 8 |
+| Antitrinitarii; Papistæ | the Antitrinitarians; the Papists | the second in the mouth of Francis David | Controversiae, De Christo, I, 8 |
+| lib. cont. Faust. | the book *Against Faustus* | of Francis David | Controversiae, De Christo, I, 8 |
+| dies æternitatis | the days of eternity | Mich. v, 2 | Controversiae, De Christo, I, 8 |
+| Ex; Per; In; De (præpositiones) | *Ex* (Of); *Per* (By); *In* (In); *De* (Of) | Latin kept, STYLE 4 | Controversiae, De Christo, I, 9 |
+| ratio demonstrativa per resolutionem | a demonstrative reason by resolution |  | Controversiae, De Christo, I, 9 |
+| Concilium Sirmiense; lib. de Synod. | the Council of Sirmium; the book *Of Synods* | Hilary | Controversiae, De Christo, I, 9 |
+| serm. Arian. | the *Sermon of the Arians* | Augustine | Controversiae, De Christo, I, 9 |
+| Dei nuntius | the messenger of God | of Luther, in the mouth of the Transylvanians | Controversiae, De Christo, I, 9 |
+| umbra Petri; cingulum Pauli | the shadow of Peter; the girdle of Paul |  | Controversiae, De Christo, I, 9 |
+| comministri | fellow-ministers |  | Controversiae, De Christo, I, 9 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
