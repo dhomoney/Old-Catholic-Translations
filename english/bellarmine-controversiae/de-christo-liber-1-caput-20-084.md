@@ -1,0 +1,51 @@
+<!-- Translated from latin/bellarmine-controversiae/de-christo-liber-1-caput-20-084.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 926f0c3). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 332-333 (printed pp. 309-310). Book I Of Christ, Chapter XX, the whole chapter, the last of Book I. The Scribe's Latin was proofed against the page images (two independent passes). Paragraphs, column marks, page markers and the lines of reference notes at the foot of pp. 309 and 310 follow the Latin file one for one, and this header stands before the chapter title as in the Latin file; where a sentence or a word runs over a page or column, the English is divided between whole words (the print divides 'nus-quam' and 'mit-tentis'). The reference note on p. 309 is numbered (5) in the print, because (1)-(4) belong to Chapter XIX. Titles of works are in italics by STYLE.md; Scripture references are in the house form. Scripture which he cites is in the Douay-Rheims English, in italics where the print is italic. Each quotation was compared with the Douay-Rheims and with the Clementine Vulgate (drbo.org). Where his words differ from the Vulgate in a word, his words are translated and there is a translator's note: I Cor. vi, 20 ('ergo' added); Amos iv, 13 (after the Seventy); Joel ii, 28 ('de Spiritu meo'); John xv, 26 ('Spiritus veritatis'). Verses which he shortens are given as he has them, without a note: Acts v, 3 and 4 (the middle left out); Rom. viii, 26 (without 'sed'); John i, 10 (without 'et mundus per ipsum factus est') and 11 (a part). I Cor. vi, 19 and Ps. cxxxviii, 7 agree with the Vulgate as far as quoted. In Ps. cxlviii, 8 the Douay-Rheims 'stormy winds' is kept with the Latin 'Spiritus procellarum' beside it, because his point is that the wind is there called 'spiritus' (STYLE 4). In the place of Augustine the words of Rom. viii, 26, Gal. iv, 6 and Rom. viii, 15 are in roman within the quotation marks, as in the print, and are given in the Douay-Rheims wording ('Crying Abba Father', 'Whereby we cry Abba Father'); 'interpellat' is 'maketh intercession'. The wrong reference 'I. Cor. VI, 15 et 20' is kept and corrected in a translator's note (19 and 20). Misprints and slips translated as the word meant, without a note: 'Hieroymus' (Hieronymus), 'ad Rom per', 'meo Jo. XV.' (a full stop supplied), 'creatura Nam' (a full stop supplied), 'auten' (autem), '(5)' without a stop, 'Amos. IV'. The figures of books and chapters are kept as printed. Names: 'Transylvani' the Transylvanians; 'Gregorius Nazianzenus' Gregory Nazianzen; 'Theodoretus' Theodoret; 'Rupertus' Rupert. Terms: 'opera Deo soli propria' 'the works proper to God alone'; 'locutio' 'manner of speech'; 'donum orationis' 'the gift of prayer'; 'missio per modum imperii' 'mission by way of command'; 'secundum imperium' 'according to command'; 'excellentia mittentis' 'the excellency of him that sendeth'; 'ex tempore' 'in time'; 'in columbæ specie' 'in the form of a dove'; 'in linguis igneis' 'in fiery tongues'; 'manifestatio visibilis personæ invisibilis' 'visible manifestation of an invisible person'; 'ratiuncula' 'a little reasoning'; 'modi agendi, per naturam et per artem' 'manners of acting, by nature and by art'; 'opificium' 'work of craft'; 'per modum naturæ' 'by way of nature'; 'intellectus / voluntas' 'the understanding / the will'; 'notio' 'notion'; 'hypostases' 'hypostases'; 'mentis conceptus' 'the conception of our mind'; 'Mundus' is 'the World' with his capital; 'Collat. cum Maxim.' the *Conference with Maximinus*. -->
+
+# CHAPTER XX. The objections against the Divinity of the Holy Ghost are solved.
+
+<!-- p. 309 (PDF 332) -->
+
+[Right column]
+
+CHAPTER XX.
+
+*The objections against the Divinity of the Holy Ghost are solved*.
+
+The Transylvanians Book II, chap. 5 bring almost nothing else against the divinity of the Holy Ghost, than that he is nowhere in the Scriptures called God, or Lord, which was also the argument of the old Arians, as Gregory Nazianzen witnesseth Book V *Of Theology*. But it is easy to answer: for it is both false, that he is not called God, since *Acts* v we read: *Ananias, why hath Satan tempted thy heart, that thou shouldst lie to the Holy Ghost? thou hast not lied to men, but to God*. And I *Cor.* vi: *Your members are the temple of the Holy Ghost*. And a little below: *Glorify therefore, and bear God in your body*[^1] (5). And besides, although the name *God* were not had in the Scriptures, ought it not to be enough, if it be evidently shewn in the Scriptures, from the works proper to God alone, that the Holy Ghost is God? What, that Scripture
+
+(5) *Acts* v, 3; I *Cor.* vi, 15 and 20.[^2]
+
+<!-- p. 310 (PDF 333) -->
+
+[Left column]
+
+nowhere saith, that the Holy Ghost is a creature; and yet the adversaries boldly call the Holy Ghost a creature?
+
+The old Arians objected certain places of Scripture, which yet were easily explained by the holy Fathers. First they objected that of *Amos* iv: *I that establish the thunder, and create the spirit*[^3] (1). But Basil answered Book III *Against Eunomius*, that the wind in that place is called spirit, not the Holy Ghost, as also in *Ps.* cxlviii it is said *stormy winds* (*Spiritus procellarum*) (2). In the same manner all the interpreters of that Prophet expound, as Jerome, Theodoret and Rupert.
+
+Secondly they objected that of *Rom.* viii: *The Spirit himself asketh for us with unspeakable groanings* (3). Augustine answered Book I *Against Maximinus* now the *Conference with Maximinus* n. 3, not far from the beginning, in these words: "Understand, saith he, the manner of speech, and thou shalt avoid blasphemy: For so it is said: With groanings he maketh intercession, that we might understand, he maketh us to make intercession with groanings. Finally in another place the Apostle, when he saith Crying Abba Father; in another place saith, Whereby we cry Abba Father, hath expounded what is, Crying Abba Father, by saying: Whereby we cry: and by this, what is Crying, but making to cry?" Thus he. Chrysostom also homily 14 on the epistle to the Romans teacheth that by the Holy Ghost crying is to be understood the gift of prayer, by which the soul crieth, and groaneth.
+
+Thirdly they objected that of *Joel* ii: *I will pour out of my Spirit*.[^4] *John* xv. *When the Spirit of truth cometh, whom I will send you from the Father* etc.[^5] (4) For as Augustine relateth Book II *Of the Trinity* chap. 5, the Arians taught, that he who is sent, is less than he by whom he is sent, and because they read, that the Son was sent by the Father, but the Holy Ghost by the Father and the Son; thence they gathered, that the Son is less than the Father, and the Holy Ghost than both.
+
+But Augustine answered, that mission by way of command signifieth the excellency of him
+
+[Right column]
+
+that sendeth, but not any mission whatsoever. Now that the Son and the Holy Ghost are not sent according to command, but are only said to be sent, because the Son proceedeth from the Father, and the Holy Ghost from the Father and the Son, and as well the Son, as the Holy Ghost began in time to be in the creature in a new manner, and that indeed manifest, and visible. For the Son appeared in flesh, but the Holy Ghost in the form of a dove, and again at another time in fiery tongues.
+
+Therefore that visible manifestation of an invisible person proceeding from another, is in the Scriptures called mission: but that this mission is no hindrance to the true divinity of the Son, or of the Holy Ghost, Augustine gathereth from this, that each was sent to that place, where he was before by invisible majesty: for of the Son it is said *John* i: *He was in the World, and the World knew him not:* and afterwards: *He came unto his own:* and of the Holy Ghost in *Ps.* cxxxviii: *Whither shall I go from thy Spirit?* (5)
+
+They objected lastly, a little reasoning of this sort. There are two manners of acting, by nature and by art: for by nature Sons are begotten, by art works of craft are made: but the word alone was produced by God by way of nature, since he is the only begotten Son; therefore the Holy Ghost proceeded from art, and so is a work of craft.
+
+We answer: that the manner of acting by nature is twofold in those things, which are endowed with mind and understanding, one by the understanding, the other by the will; for both the understanding naturally produceth a notion, and the will naturally produceth love: yet there is this difference between God and creatures, that he by understanding and loving produceth a substance, but creatures accidents; whence it cometh, that the Word and the Holy Ghost are true hypostases; but the conception of our mind, and the love of our will cannot be called hypostases. But of these things we shall say more in the following book, if the Lord shall vouchsafe to help.
+
+(1) *Amos* iv, 13. — (2) *Ps.* cxlviii, 8. — (3) *Rom.* viii, 26. — (4) *Joel* ii, 28; *John* xv, 26. — (5) *John* i, 10 and 11; *Ps.* cxxxviii, 7.
+
+[^1]: Translator's note: Bellarmine has *Glorificate ergo, et portate Deum in corpore vestro*; the Vulgate has *Glorificate, et portate Deum in corpore vestro,* and the Douay-Rheims "Glorify and bear God in your body" (I *Cor.* vi, 20).
+
+[^2]: Translator's note: the print has *I. Cor. VI, 15 et 20*; the words are in verses 19 and 20.
+
+[^3]: Translator's note: Bellarmine has *Ego firmans tonitru, et creans spiritum*, which follows the Seventy; the Vulgate has *Quia ecce formans montes, et creans ventum,* and the Douay-Rheims "For behold he that formeth the mountains and createth the wind" (*Amos* iv, 13).
+
+[^4]: Translator's note: Bellarmine has *Effundam de Spiritu meo*, as the words are cited in *Acts* ii, 17; the Vulgate has in *Joel* ii, 28 *effundam spiritum meum,* and the Douay-Rheims "I will pour out my spirit."
+
+[^5]: Translator's note: Bellarmine has *Cum venerit Spiritus veritatis, quem ego mittam vobis a Patre*; the Vulgate has *Cum autem venerit Paraclitus, quem ego mittam vobis a Patre, Spiritum veritatis,* and the Douay-Rheims "But when the Paraclete cometh, whom I will send you from the Father, the Spirit of truth" (*John* xv, 26).

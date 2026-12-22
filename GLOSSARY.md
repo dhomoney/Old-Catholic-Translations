@@ -676,6 +676,33 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | productio Filii Dei; generatio / creatio | the production of the Son of God; generation / creation | quod est perfectionis / imperfectionis "that which is of perfection / of imperfection" | Controversiae, De Christo, I, 18 |
 | effectus (Hebr. i, 4); fecit pro declaravit | being made (*effectus*); *fecit* (hath made) put for *declaravit* (hath declared) | Chrysostom, Theophylact, Cyril | Controversiae, De Christo, I, 18 |
 | ratione humanitatis; simpliciter factus | in respect of the humanity; simply made | Acts ii, 36; Heb. iii, 2 | Controversiae, De Christo, I, 18 |
+| Beatius est dare quam accipere (Act. xx, 35) | It is a more blessed thing to give than to receive | Douay-Rheims, without "rather"; he leaves out magis | Controversiae, De Christo, I, 19 |
+| non docendo, sed gignendo; non discendo, sed nascendo | not by teaching, but by begetting; not by learning, but by being born | of the Father shewing and the Son hearing | Controversiae, De Christo, I, 19 |
+| communicando essentiam communicat scientiam | in communicating the essence communicateth knowledge |  | Controversiae, De Christo, I, 19 |
+| missio per modum imperii; secundum imperium | mission by way of command; according to command | Augustine; excellentia mittentis "the excellency of him that sendeth" | Controversiae, De Christo, I, 20 |
+| manifestatio visibilis personæ invisibilis ab alio procedentis | visible manifestation of an invisible person proceeding from another | what Scripture calls mission | Controversiae, De Christo, I, 20 |
+| modi agendi, per naturam et per artem; opificium | manners of acting, by nature and by art; work of craft | per modum naturæ "by way of nature" | Controversiae, De Christo, I, 20 |
+| notio; mentis conceptus | notion; the conception of our mind | the understanding produceth a notion, the will love | Controversiae, De Christo, I, 20 |
+| tria supposita ac distincta; entia rationis | three supposits and distinct; beings of reason | not three names | Controversiae, De Christo, II, 1 |
+| distincta re; reipsa distinctæ; intrinseca distinctio | distinct in reality; distinct in very deed; intrinsic distinction | of the three persons | Controversiae, De Christo, II, 1 |
+| persona sophistica; diabolica | a sophistical person; a diabolical one | Gentilis of the first person | Controversiae, De Christo, II, 1 |
+| αὐτόθεον | Greek kept, glossed "(God of himself)" | STYLE 4 | Controversiae, De Christo, II, 1 |
+| Essentia, Homousios, Hypostasis, Substantia, Persona, Proprietas, Relatio, Notio, Circuminsessio, Trinitas | Essence, *Homousios*, Hypostasis, Substance, Person, Property, Relation, Notion, Circuminsession, Trinity | the names used in explaining the mystery | Controversiae, De Christo, II, 2 |
+| non ut dicatur, sed ut non taceatur | not that it might be said, but that it might not be left unsaid | Augustine, of the three persons; quid tria? "what three?" | Controversiae, De Christo, II, 2 |
+| semina, et æquivalentia; synonyma | seeds, and equivalents; synonyms | of the names in Scripture | Controversiae, De Christo, II, 2 |
+| essentia dicitur ab esse; abstractum; in concreto ens | *essentia* (essence) is said from *esse* (to be); the abstract; in the concrete *ens* (being) | Latin kept with glosses | Controversiae, De Christo, II, 3 |
+| ejusdem essentiæ; alterius essentiæ; similis essentiæ | of the same essence; of another essence; of like essence | his glosses of the three Greek words | Controversiae, De Christo, II, 3 |
+| synusion; homousion | *synusion*; *homousion* | kept, in italics; unity without distinction / unity with distinction, and procession of one from the other | Controversiae, De Christo, II, 3 |
+| ad mentem Samosateni, non simpliciter; corporaliter | in the mind of the Samosatene, not simply; corporally | how the Fathers of Antioch denied homousion | Controversiae, De Christo, II, 3 |
+| coessentialis; Deus recens | coessential; a recent God | the Transylvanians of the Nicene Council | Controversiae, De Christo, II, 3 |
+| univoca; æquivoca | *univoca* (univocal things); *æquivoca* (equivocal things) | Latin kept with glosses; univocum nomen "a univocal name" | Controversiae, De Christo, II, 3 |
+| hypostasis; prima substantia | hypostasis; first substance | universally a supposit, in an intelligent nature a person | Controversiae, De Christo, II, 4 |
+| per modum formæ totalis in alio existentis; per modum totius | by way of a total form existing in another; by way of a whole | essence / hypostasis | Controversiae, De Christo, II, 4 |
+| modus essendi; gradus naturæ aut actus | manner of being; degree of nature or act | what hypostasis adds to essence | Controversiae, De Christo, II, 4 |
+| communicabilis; incommunicabilis; superaddere | communicable; incommunicable; to superadd | essence / hypostasis | Controversiae, De Christo, II, 4 |
+| hypostatica proprietas; tria individua | hypostatical property; three individuals | three by reason of hypostatical property only | Controversiae, De Christo, II, 4 |
+| fundamentum seu basis | foundation or base | the general sense of hypostasis | Controversiae, De Christo, II, 4 |
+| usia (Latin letters) | *usia* | kept, in italics | Controversiae, De Christo, II, 4 |
 
 ## Terms of exposition
 
@@ -1417,6 +1444,18 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | præficere; promiscue usurpare; ex adjunctis | to set over; to use promiscuously; from the adjuncts | of the Greek word in Prov. viii, 22 | Controversiae, De Christo, I, 18 |
 | fons Hebraicus; litterula | the Hebrew fountain; little letter | Jerome | Controversiae, De Christo, I, 18 |
 | De decretis Nicænæ Synodi; lib. thes. | *Of the Decrees of the Nicene Synod*; the *Treasure* | titles, in italics; Athanasius, Cyril | Controversiae, De Christo, I, 18 |
+| naturaliter et necessario / libere et gratuito | naturally and necessarily / freely and gratuitously | of giving | Controversiae, De Christo, I, 19 |
+| primæ sedes; calicis epotatio | the first seats; the drinking of the chalice | Matt. xx | Controversiae, De Christo, I, 19 |
+| Spiritus procellarum (Ps. cxlviii, 8) | stormy winds (*Spiritus procellarum*) | Douay-Rheims kept with the Latin beside it | Controversiae, De Christo, I, 20 |
+| ratiuncula; locutio | a little reasoning; manner of speech |  | Controversiae, De Christo, I, 20 |
+| Collat. cum Maxim. | the *Conference with Maximinus* | title, in italics; Augustine | Controversiae, De Christo, I, 20 |
+| historia Benedicti Aretii de supplicio Valentini Gentilis | the *History of the Punishment of Valentine Gentilis* of Benedict Aretius | title, in italics | Controversiae, De Christo, II, 1 |
+| nomina exotica | outlandish names | the Transylvanians | Controversiae, De Christo, II, 2 |
+| propriæ ac singulares sententiæ; summa consensione | their own and singular opinions; with the highest agreement | of the Fathers | Controversiae, De Christo, II, 2 |
+| disput. cum Pascentio; de Synod. Arimini et Seleuc.; anteprædicamenta | the *Disputation with Pascentius*; *Of the Synods of Ariminum and Seleucia*; the *Antepredicaments* | titles, in italics; Augustine, Athanasius, Aristotle | Controversiae, De Christo, II, 3 |
+| nudo modo; tractatus Fidei | in bare manner; the treatise of the Faith | Epiphanius; Ambrose | Controversiae, De Christo, II, 3 |
+| de differ. essent. et hypost. (suppositi); de recta Fidei confess.; de hypost.; de laud. Athan.; de homous.; q. de Poten.; Breviarium S. Liberati | *Of the Difference of Essence and Hypostasis* (*and Supposit*); *Of the Right Confession of Faith*; *Of the Hypostases*; *Of the Praises of Athanasius*; *Of Homousios*; *Of Power*; the *Breviary* of St. Liberatus | titles, in italics | Controversiae, De Christo, II, 4 |
+| nugamenta; in rigore; prædicamentum substantiæ | trifles; in rigour; the predicament of substance | | Controversiae, De Christo, II, 4 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
