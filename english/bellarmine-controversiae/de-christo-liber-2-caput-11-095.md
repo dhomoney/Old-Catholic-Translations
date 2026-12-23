@@ -1,0 +1,35 @@
+<!-- Translated from latin/bellarmine-controversiae/de-christo-liber-2-caput-11-095.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 9de3802). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 348-349 (printed pp. 325-326). Book II Of Christ, Chapter XI, the whole chapter. The Scribe's Latin was proofed against the page images (two independent passes). Paragraphs, column marks and page markers follow the Latin file one for one, and this header stands before the chapter title as in the Latin file; where a sentence runs over a page or column, the English is divided between whole words. The chapter has no reference notes, no Greek and no translator's notes. Scripture: only the words 'formam Dei', named from Philipp. ii (verse 6, Vulgate 'in forma Dei', Douay-Rheims 'in the form of God'), fitted to his sentence, 'the form of God'. Titles of works are in italics by STYLE.md; the Scripture reference is in the house form. The Latin words 'Nascitur' and 'Natus est', discussed as words, stay in Latin, in italics, with a gloss in round brackets. The figures of books, questions and chapters are kept as printed. Names: 'Basilius in Eunom.' Basil 'Against Eunomius' (GLOSSARY); 'Calvinus' Calvin; 'Pascentius'. Terms: 'gigni, genitus' 'to be begotten, begotten'; 'terminus et perfectio ultima' 'the term and last perfection'; 'ad terminum sine via' 'to the term without the way'; 'præesse in Patre actu, vel potentia' 'to be beforehand in the Father in act, or in potency'; 'potentia passiva, potentia activa' 'passive potency, active potency'; 'ex nihilo' 'out of nothing'; 'frustra' 'in vain'; 'momenta temporis' 'the moments of time'; 'continuus actus generandi' 'a continual act of generating'; 'semper nasci, semper natum' 'always to be being born, always born'; 'perfectus, et consummatus' 'perfect, and consummate'; 'imperfectio carentiæ termini' 'the imperfection of the want of the term'; 'nativitas' 'nativity'; 'in potentia activa agentis' 'in the active potency of the agent'; 'educitur de potentia materiæ' 'is brought forth out of the potency of matter'; 'suppositum' 'supposit' (GLOSSARY); 'secundum modum nostrum intelligendi' 'according to our manner of understanding'; 'quod ad rem attinet' 'as to the thing itself'. -->
+
+# CHAPTER XI. The fifth argument is dissolved.
+
+<!-- p. 325 (PDF 348) -->
+
+[Right column]
+
+CHAPTER XI.
+
+*The fifth argument is dissolved*.
+
+The fifth argument. When the Son was begotten, either he was, or he was not. If he was; why was he begotten? If he was not; therefore at some time the Son was not; therefore he is not the true God; therefore there are not more persons of the same essence.
+
+Likewise. Either the Son is always being begotten, or he is always begotten, or at some time he was being begotten, and at some time was begotten: if he is always being begotten; he will never attain the term and last perfection:
+
+<!-- p. 326 (PDF 349) -->
+
+[Left column]
+
+if he was always begotten; how came he to the term without the way? if at some time he was being begotten, and at some time was begotten; he was not always in the same manner, but was changed, all which are absurd in God: therefore more persons are not to be asserted in God.
+
+Likewise. Either the Son was beforehand in the Father in act, or in potency, or in no manner: if in act; therefore he was before he was begotten; if in potency; therefore there is passive potency in God: if in no manner; therefore he was made out of nothing.
+
+I answer to the first reason with Basil Book II *Against Eunomius*, that it is to be denied, that the Son was before he was begotten, and to be granted that he was when he was begotten: nor doth it follow, that he was begotten in vain; for that would be done in vain, nay could not even be done, which was before it was done: but what is whilst it is being done, is not done in vain; certainly in created things the moments of time both are when they are made, and are made when they are. Nor also doth it follow, that the Son was not always, if it be denied that he was before he was begotten: for he was always begotten, and so also he always was.
+
+To the second Calvin Book I, of the *Institutes* chap. 13, the last §, answereth: that the Son was once begotten, and is not now generated; for he saith, that a continual act of generating is foolishly feigned in God. But truly Calvin is against Augustine in epistle 174 to Pascentius chap. 4, who saith thus: "The Father always begetteth, and the Son is always being born." And he bringeth a very good reason, because if the Father at some time begot, and afterwards ceased; therefore at some time also he began to beget, and before did not beget; therefore the Son is not eternal. Yet the same Augustine in the book *Of Eighty-three Questions* quest. 37 and Gregory Book XXIX of the *Morals* chap. 1 say: that it is better said that the Son of God is always born, than that he is always being born; for although the act of generating, and of being born always endureth, yet it is also always perfect, and consummate.
+
+To the argument therefore I say that in the divine generation there is whatsoever of perfection is in the way and in the term of generation, the imperfection being removed. In the way, which is expressed by the word *Nascitur* (is being born) there is found the perfection of the very act of being born, and the imperfection of the want of the term; in the term, which is expressed by the word *Natus est* (is born) there is found the perfection of the very thing produced, but the perfection of the act of being born is wanting. In God therefore there is always nativity, but perfect: for the Son of God is always being born, but perfect. And this is to be always born.
+
+[Right column]
+
+To the third I answer: that a thing is said to be in potency in two ways. In one way in the active potency of the agent, and this properly agreeth to the supposits which are produced: in the other way in the passive potency of matter, and this agreeth to the form; for not the supposit is brought forth out of the potency of matter, but the form. Now therefore if thou consider the very supposit of the Son, it was beforehand in the active potency of the Father, and this putteth no imperfection in God: for passive potency speaketh imperfection, active perfection. If thou regard the form of the Son, that is, his essence, which Paul *Philipp.* ii calleth the form of God, that was beforehand in act in the Father, not in potency, because it is common to both.
+
+To the argument, when it is said: if he was beforehand in act; therefore he was before he was made; I answer: that the form itself was not made, but communicated; nor is it absurd, nay it is necessary, that that should exist before which was to be communicated. But all these things, which sound priority, are to be understood according to our manner of understanding: for as to the thing itself, there is no priority, but the Father hath always in act begotten, and begetteth the Son.

@@ -1,0 +1,43 @@
+<!-- Translated from latin/bellarmine-controversiae/de-christo-liber-2-caput-8-092.md (Scribe branch agent/mose-scribe--mwp7hse4, commit 397a27e). Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 345-346 (printed pp. 322-323). Book II Of Christ, Chapter VIII, the whole chapter. The Scribe's Latin was proofed against the page images (two independent passes). Paragraphs, column marks and page markers follow the Latin file one for one, and this header stands before the chapter title as in the Latin file; where a sentence or a word runs over a page or column, the English is divided between whole words (the print divides 'per-sonæ' and 'sup-plic.'; the title 'hist. de supplic. Valent. Gentil.' is divided between the columns of p. 323). The chapter has no reference notes, no Greek, no Scripture quotation and no translator's notes. The words of the Creed are in italics where the print is italic. Titles of works are in italics by STYLE.md. Misprints translated as the word meant, being spellings only: 'distingunt' (distinguunt), 'At quintam' (Ad quintam), 'art 3.'. The figures of books, questions and chapters are kept as printed. Names: 'Transylvani' the Transylvanians; 'Papistæ' the Papists; 'Benedictus Aretius Zwinglianus' Benedict Aretius the Zwinglian; 'Valentinus Gentilis' Valentine Gentilis; 'Anselmus' Anselm; 'Ruffinus' Rufinus. Terms: 'quaternitas' 'quaternity'; 'numerus quaternarius' 'the number of four'; 'fons personarum; rivuli' 'the fountain of the persons; the streams'; 'emanare' 'to flow'; 'realiter' 'really'; 'virgula' 'comma'; 'residere' 'to reside'; 'res absoluta; res relativæ' 'an absolute thing; relative things'; 'una quædam summa res' 'one certain supreme thing'; 'distinctio realis / rationis' 'a real distinction / of reason'; 'per se consequuntur ad productionem suppositorum' 'follow of themselves upon the production of the supposits'; 'principium totius Divinitatis' 'the principle of the whole Divinity'; 'spiratio; spiratur' 'spiration; is spirated'; 'Catechismi Catholici' 'the Catholic Catechisms'; 'Filius unicus, Dominus noster' 'only Son, our Lord'. -->
+
+# CHAPTER VIII. The second argument is dissolved.
+
+<!-- p. 322 (PDF 345) -->
+
+[Right column]
+
+CHAPTER VIII.
+
+*The second argument is dissolved*.
+
+The second argument is of the Transylvanians Book I, chap. 5. If the three persons be one in essence, there will be in God a quaternity, not a Trinity: for Essence, Father, Son, and Holy Ghost are four names, and not synonyms; therefore they signify four things. Likewise the Father, the Son, the Holy Ghost are three: but the Essence is none of these, for the essence is not the Father, because it did not beget, nor the Son, because it is not a thing begotten, nor the Spirit, because it did not proceed; it is therefore some fourth thing.
+
+Besides the Essence is the fountain of the persons, for from it flow the relations, and accordingly the persons, which are constituted by the relations: but the fountain, and the streams are really distinguished; therefore the Essence is really distinguished from the three persons; therefore with them it maketh the number of four.
+
+Besides the Papists in the Creed, after those words *I believe in one God*, put a comma, lest they be compelled to say *I believe in one God the Father*; therefore they distinguish God from the Father: but below also they distinguish the Father from the Son, and the Son from the Holy Ghost; therefore there are four.
+
+Besides the Papists say, that three persons reside in one God, and that one God hath manifested himself in three persons: but who is that God? Certainly not the Father, not the Son, nor the Spirit: for none of these hath manifested himself in three persons, nor in any of these do three
+
+<!-- p. 323 (PDF 346) -->
+
+[Left column]
+
+persons reside: therefore he is a certain fourth God.
+
+I answer: that we set up no quaternity in God; nay rather that we say anathema to them, who worship a quaternity for the Trinity. Nor do the arguments proposed move us at all. For we answer to the first reason: that those names are not synonyms, nor yet signify four things, but one only, if it be said of an absolute thing: or three only, if of relative things: which Augustine seemeth to shew Book I, *Of Christian Doctrine* chap. 5 when he saith: "The things, which are to be enjoyed, are the Father, and the Son, and the Spirit, and the same Trinity is one certain supreme thing." But more openly Anselm in the book *Of the Incarnation of the Word* chap. 3 teacheth, that the three persons are three things, and one thing: three relative things, and one absolute. Nor is it unusual that more names not synonyms signify one thing, but in a diverse manner.
+
+Thou wilt say: if those names signify one absolute thing, and three relative; therefore they signify four things. I answer: that there is no consequence, for that absolute thing is not distinguished in reality, but in reason only from those three relative things; accordingly in God there is unity of essence, there is Trinity of persons, but there is no quaternity.
+
+To the second I say: that the Essence is those three, and those three are the Essence. But that the Essence doth not generate, and the Father doth generate, argueth not a real distinction, but of reason only. For man and humanity also are one thing, and yet man generateth, humanity doth not generate.
+
+To the third, I deny that the Essence is the fountain of the persons, or of the relations: for persons are produced by persons, but relations are not produced, as they are relations, but follow of themselves upon the production of the supposits. See St. Thomas Part I, q. xl, art. 4 and on Book I of the *Sentences* dist. 27, quest. 1, art. 3. Nay Augustine Book IV, *Of the Trinity* chap. 20, speaketh in the contrary manner when he saith, that the Father is the principle of the whole Divinity: where yet he meaneth not to say, that the Divinity is produced, but that the Father is the principle of all the divine persons; forasmuch as he produceth the Son by generation, and the Holy Ghost by spiration: but he himself is neither begotten, nor spirated by any person.
+
+To the fourth of the Creed I say: that that argument maketh against Benedict Aretius the Zwinglian. For he in the *History of the*
+
+[Right column]
+
+*Punishment of Valentine Gentilis* chap. 6 and 11, when he knew not how to answer the argument of Gentilis, who proved that the Father alone is the one God, because in the Creed it is said *I believe in one God the Father*; implored the help of one comma, which he said was to be inserted between *Deum* (God), and *Patrem* (the Father).
+
+But the Catholic Catechisms have not that comma, and the ancient Fathers expounding the Creed, always read *unum Deum Patrem* (one God the Father), as Irenæus Book I, chap. 2, Cyril catechesis 7, Rufinus in the *Explanation of the Creed* and others. Although even if we distinguished God from the Father by a comma put between, a quaternity would not therefore be brought in: for there God would be distinguished from the Father, that it might be signified that by the name of God not the Father alone is comprehended, but also the Son and the Holy Ghost. But how that the Father is called in the Creed the one God is not repugnant to the Divinity of the Son, hath been explained above more than once; especially since in the same Creed the Son is called the only, our Lord, and yet no one denieth that the Father also is our only Lord. For although the Catechisms, for the most part, read, and in Jesus Christ his only Son, our Lord, yet Rufinus, in the *Exposition of the Creed* writeth, that that word, *unicum* (only), may be referred both to his Son, and to our Lord. For truly Christ both is the only Son of God, and our only Lord.
+
+To the fifth I answer: that when we say that God hath manifested himself in three persons, we mean to say, that God is three persons, and that this hath been revealed to us divinely. When they ask, who is that God? whether the Father? whether the Son? I answer: he is the Divinity, or he is the Trinity, or he is the Father, and the Son, and the Holy Ghost; for whichsoever of these be answered, it will be most rightly answered. In like manner they who say, if yet any of the Catholics so say, that three persons reside in one God, mean to signify nothing else, than that the three persons are of one Deity, of one essence, of one nature, nor is controversy to be made of words, when the thing is certain, as Augustine hath well admonished Book I of the *Retractations* chap. 15.

@@ -703,6 +703,55 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | hypostatica proprietas; tria individua | hypostatical property; three individuals | three by reason of hypostatical property only | Controversiae, De Christo, II, 4 |
 | fundamentum seu basis | foundation or base | the general sense of hypostasis | Controversiae, De Christo, II, 4 |
 | usia (Latin letters) | *usia* | kept, in italics | Controversiae, De Christo, II, 4 |
+| agere personam; larva histrionum | to play the person; the mask of players | persona as quality (Valla) | Controversiae, De Christo, II, 5 |
+| non re, sed ratione solum distinguuntur | are distinguished not in reality, but in reason only | qualities said of God | Controversiae, De Christo, II, 5 |
+| filiatio; paternitas; processio | filiation; paternity; procession | the properties | Controversiae, De Christo, II, 5 |
+| Innascibilitas; Spiratio activa; Spiratio passiva | Innascibility; Active Spiration; Passive Spiration | the five notions of the Scholastics | Controversiae, De Christo, II, 5 |
+| Circuminsessio; inhabitatio unius personæ in alia | Circuminsession; indwelling of one person in another | Greek kept beside it | Controversiae, De Christo, II, 5 |
+| ternarius personarum; trium unitas | the ternary of persons; the unity of three | what Trinity signifies, against Gentilis | Controversiae, De Christo, II, 5 |
+| quid numeratum sit | what hath been numbered | Council of Toledo XI | Controversiae, De Christo, II, 5 |
+| realis distinctio trium; tria reipsa distincta | real distinction of three; three things distinct in very deed | persons, or hypostases | Controversiae, De Christo, II, 6 |
+| accipere esse ab alio; produci a seipso | to receive being from another; to be produced by himself | the demonstrative argument | Controversiae, De Christo, II, 6 |
+| inhærens seu non subsistens; tria subsistentia | inhering or not subsisting; three subsisting things | no accident, no composition in God | Controversiae, De Christo, II, 6 |
+| in prædestinatione, seu prævisione | in predestination, or foresight | Christus homo "Christ as man" | Controversiae, De Christo, II, 6 |
+| alius; aliud | *alius* (another person); *aliud* (another thing) | Latin kept with glosses; distinction in person / in essence (Fulgentius) | Controversiae, De Christo, II, 6 |
+| missio in divinis | mission in divine things | understood only according to procession | Controversiae, De Christo, II, 6 |
+| congruentiæ naturales; vestigia Trinitatis | natural congruences; vestiges of the Trinity | demonstrate not the Faith | Controversiae, De Christo, II, 6 |
+| passiones omnibus rebus communes: unum, verum, bonum | passions common to all things: the one, the true, the good | | Controversiae, De Christo, II, 6 |
+| memoria, intelligentia, voluntas; notitia; amor | memory, understanding, will; knowledge; love | the image of the Trinity in angelic spirits | Controversiae, De Christo, II, 6 |
+| essentia non gignit nec gignitur | the essence doth not beget nor is begotten | Lateran Council chap. 2; generare, generari "to generate, to be generated" | Controversiae, De Christo, II, 7 |
+| propositio; assumptio (syllogismi) | the proposition; the assumption | of a syllogism | Controversiae, De Christo, II, 7 |
+| fallacia accidentis | the fallacy of accident | Wigand's argument | Controversiae, De Christo, II, 7 |
+| persona divina in communi; formaliter | a divine person in common; formally | the essence is not a divine person formally | Controversiae, De Christo, II, 7 |
+| relatio, quam dicit præter essentiam | the relation, which he speaketh besides the essence | dicere "to speak" of what a term imports | Controversiae, De Christo, II, 7 |
+| quaternitas; numerus quaternarius | quaternity; the number of four | objected by the Transylvanians | Controversiae, De Christo, II, 8 |
+| res absoluta; res relativæ | an absolute thing; relative things | three relative things, and one absolute (Anselm) | Controversiae, De Christo, II, 8 |
+| una quædam summa res | one certain supreme thing | Augustine, of the Trinity | Controversiae, De Christo, II, 8 |
+| fons personarum; principium totius Divinitatis | the fountain of the persons; the principle of the whole Divinity | the Father, not the essence | Controversiae, De Christo, II, 8 |
+| spiratio; spiratur | spiration; is spirated | | Controversiae, De Christo, II, 8 |
+| distinctio realis; distinctio rationis | a real distinction; a distinction of reason | | Controversiae, De Christo, II, 8 |
+| ingenitus; genitus | unbegotten; begotten | | Controversiae, De Christo, II, 9 |
+| generabile; ingenerabile; differunt plusquam genere | the generable; the ingenerable; differ more than in genus | | Controversiae, De Christo, II, 9 |
+| prædicatum notionale; restringitur subjectum | a notional predicate; the subject is restrained | Deus genuit | Controversiae, De Christo, II, 9 |
+| modus naturam habendi | the manner of having the nature | how the Son is distinguished from the Father | Controversiae, De Christo, II, 9 |
+| rationes substantiales; secundum relativum | substantial reasons; according to the relative | of the divine relations | Controversiae, De Christo, II, 9 |
+| accidere (Deo) | to be accidental to | nothing can be accidental to God | Controversiae, De Christo, II, 9 |
+| secundum suam formalem rationem abstrahit a substantia et accidente | according to its formal reason abstracteth from substance and accident | of relation | Controversiae, De Christo, II, 9 |
+| principium quo; terminus quo | *principium quo* (the principle whereby); *terminus quo* (the term whereby) | Latin kept with a gloss at the first coming | Controversiae, De Christo, II, 10 |
+| generatio activa; generatio passiva | active generation; passive generation | | Controversiae, De Christo, II, 10 |
+| dependentia in esse; ens ex se independens | dependence in being; a being of itself independent | | Controversiae, De Christo, II, 10 |
+| prioritas, et posterioritas; simul natura | priority, and posteriority; together in nature | none between the divine persons | Controversiae, De Christo, II, 10 |
+| ex non esse deducitur ad esse | is brought from not being to being | of a new nature in creatures | Controversiae, De Christo, II, 10 |
+| semper gignit Pater, et semper nascitur Filius | the Father always begetteth, and the Son is always being born | Augustine; semper natus "always born" (the better saying) | Controversiae, De Christo, II, 11 |
+| via; terminus (generationis) | the way; the term | perfection of the act / of the thing produced | Controversiae, De Christo, II, 11 |
+| Nascitur; Natus est | *Nascitur* (is being born); *Natus est* (is born) | Latin kept with glosses | Controversiae, De Christo, II, 11 |
+| potentia activa agentis; potentia passiva materiæ | the active potency of the agent; the passive potency of matter | educitur de potentia materiæ "is brought forth out of the potency of matter" | Controversiae, De Christo, II, 11 |
+| præesse actu, vel potentia | to be beforehand in act, or in potency | of the Son in the Father | Controversiae, De Christo, II, 11 |
+| secundum modum nostrum intelligendi | according to our manner of understanding | of words that sound priority | Controversiae, De Christo, II, 11 |
+| multiplicatio suppositorum | the multiplication of supposits | not for the conservation of the species | Controversiae, De Christo, II, 12 |
+| persona ut persona dicit perfectionem | person as person speaketh perfection | ut talis "as such" | Controversiae, De Christo, II, 12 |
+| modi producendi aliquid intra seipsam: cognitio, et amor | manners of producing something within itself: knowledge, and love | why there are three persons only | Controversiae, De Christo, II, 12 |
+| relatio in genere sumpta; abstrahit ab ente reali, et rationis | relation taken in general; abstracteth from real being, and being of reason | relatio realis "real relation" | Controversiae, De Christo, II, 12 |
 
 ## Terms of exposition
 
@@ -1456,6 +1505,19 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | nudo modo; tractatus Fidei | in bare manner; the treatise of the Faith | Epiphanius; Ambrose | Controversiae, De Christo, II, 3 |
 | de differ. essent. et hypost. (suppositi); de recta Fidei confess.; de hypost.; de laud. Athan.; de homous.; q. de Poten.; Breviarium S. Liberati | *Of the Difference of Essence and Hypostasis* (*and Supposit*); *Of the Right Confession of Faith*; *Of the Hypostases*; *Of the Praises of Athanasius*; *Of Homousios*; *Of Power*; the *Breviary* of St. Liberatus | titles, in italics | Controversiae, De Christo, II, 4 |
 | nugamenta; in rigore; prædicamentum substantiæ | trifles; in rigour; the predicament of substance | | Controversiae, De Christo, II, 4 |
+| acceptator personarum; acceptio personarum | respecter of persons; respect of persons | Douay-Rheims, Acts x, 34 and Rom. ii, 11 | Controversiae, De Christo, II, 5 |
+| Elegant. (Vallæ); de Invent., Topica, Partitiones; Institut. Justin.; lib. II ad Bonif.; de different.; de perfidia Valentini Gentilis | the *Elegances*; *Of Invention*, the *Topics*, the *Partitions*; the *Institutes* of Justinian; Book II *To Boniface*; *Of Differences*; *Of the Perfidy of Valentine Gentilis* | titles, in italics | Controversiae, De Christo, II, 5 |
+| numerus multitudinis; numerus singularis | the number of multitude; the singular number | of Hebrew plural names of God | Controversiae, De Christo, II, 6 |
+| creavit Dii; iverunt Dii; Domini ridebit | Latin kept in italics with a gloss in round brackets | his word-for-word Latin of the Hebrew; STYLE 4 | Controversiae, De Christo, II, 6 |
+| Rabbinismum redolere; Rabbini | to savour of Rabbinism; the Rabbins | | Controversiae, De Christo, II, 6 |
+| lib. II ad Græc.; de object. Arian. | Book II *To the Greeks*; *Against the Objections of the Arians* | titles, in italics; Theodoret, Fulgentius | Controversiae, De Christo, II, 6 |
+| Sententiarii; Joannes Wigandus | the Sententiaries; John Wigand | names | Controversiae, De Christo, II, 7 |
+| ut verba sonant | as the words sound | | Controversiae, De Christo, II, 7 |
+| virgula | comma | in the Creed, between God and the Father | Controversiae, De Christo, II, 8 |
+| de Incarnat. Verb.; retract.; in 1. sent. | *Of the Incarnation of the Word*; the *Retractations*; on Book I of the *Sentences* | titles, in italics | Controversiae, De Christo, II, 8 |
+| Franc. Ferrarien. in IV. cont. Gent. | Francis of Ferrara on IV *Against the Gentiles* | name and title | Controversiae, De Christo, II, 9 |
+| per accidens | by accident | | Controversiae, De Christo, II, 10 |
+| lib. LXXXIII quæstion. | the book *Of Eighty-three Questions* | Augustine; title in italics | Controversiae, De Christo, II, 11 |
 
 ## Words from the Psalm text (Douay-Rheims)
 
