@@ -1,0 +1,27 @@
+<!-- Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 354-355 (printed pp. 331-332; printed page = PDF - 23): Second controversy, De Christo, Liber II, Caput XVI, whole chapter, from its heading in the right column of p. 331 (PDF 354, y about 298 pt) through 'admittuntur.' in the left column of p. 332 (PDF 355); Caput XV above the heading is not included, and Caput XVII begins in the left column of p. 332 (PDF 355, y about 532 pt). Running heads, folios and signature figures are not transcribed; the Caput heading and its italic title are. Italic is in *asterisks*, closing punctuation after an italic phrase being given outside it. Line-end hyphenation within a column is joined; words divided across a column or page boundary stay divided. Spacing of : ; ? ! follows the print (hairline gaps judged by eye on 400-600 dpi images and checked against the gaps in the text layer); spaces before commas and full stops are closed up; words set tight are spaced; broken or partly printed sorts are written as the required letter. No footnote is called in this chapter and none is printed on pp. 331-332. No Scripture quotation (Anselm and the Council of Toledo are cited by book and chapter only). No Greek or Hebrew. No word is divided across a column or page boundary. Italic: the title and the two 'Ad' in 'ratione sui *Ad* habet' and 'ratione ipsius *Ad* non dicit'. Misprint KEPT as printed: 'necesssario' with three s (p. 332). Broken sorts written as the required letter: 'entia' in 'tria entia, esse etiam' (p. 332, printed with a broken final a that reads as v at 1000 dpi, the text layer giving 'entie'), 'Decimum' ('Dccimum'), 'enim' ('cnim'), 'superaddit', 'adjective', 'veritates', 'admittuntur'. Stray marks omitted: a dash above 'Decimum', specks over a few letters and in the margins. Doubts: 'tria entia' (see above). Header counts: Latin body words (regex [^\W\d_]+ over the body after this header, comments excluded, H1 line and column labels excluded, footnote lines included) 427. Drafted from the page images (400 dpi slices, three per column; 600-1800 dpi crops for doubtful sorts and the Greek) and word-diffed against the text layer; Second proof pass 23 Dec 2026: every line read again against 400 dpi column bands of the page images ('tria entia' at 1200 dpi: the final sort is a broken a, kept as 'entia' by context), with no change to the body; the header is unchanged otherwise. Footnotes given: 0. -->
+
+# CAPUT XVI. Diluitur argumentum decimum.
+
+<!-- p. 331 (PDF 354) -->
+
+[Right column]
+
+CAPUT XVI.
+
+*Diluitur argumentum decimum*.
+
+Decimum argumentum. Relatio ut distinguitur ab essentia distinguit personas : sed relatio ut distinguitur ab essentia non est in re, sed solum in mente; relatio enim supra essentiam non addit rem, sed rationem tantum, alias esset in Deo aliquid ab essentia realiter distinctum ; ergo personæ non distinguuntur re, sed ratione tantum.
+
+Præterea, vel tota realitas quæ est in Patre est etiam in Filio, vel non est : si est ; ergo non distinguuntur re Pater, et Filius : si non est ; ergo aliqua res est in Patre, quæ non est in Filio ; et cum res, unum, verum, et bonum convertantur, aliqua unitas, veritas, et bonitas erit in Patre, et non in Filio.
+
+Respondeo : respectum quem superaddit ad essentiam relatio, distinguere personas, sed eum respectum non esse solum in mente, sed etiam in re, et ut est in re distinguere, nam personæ distinguuntur realiter, etiam si cesset omnis operatio intellectus. Quare ad propositionem respondeo : non distingui personas relationibus, quatenus distinguuntur ipsæ relationes ab essentia quomodocumque, sed quatenus sunt relationes reales, sive ut sunt idem re cum essentia, et ab ea ratione distinguuntur.
+
+<!-- p. 332 (PDF 355) -->
+
+[Left column]
+
+Ad confirmationem dico : totam realitatem absolutam quæ est in Patre, esse etiam in Filio, et in Spiritu sancto, sed non totam realitatem relativam; vere enim sunt tria entia realia, sed relativa, Pater, et Filius, et Spiritus sanctus.
+
+Ad probationem cum dicitur, ens, verum, et bonum convertuntur etc. Respondeo : ista tria entia, esse etiam tria vera, et tria bona, si accipiantur hæc nomina adjective, hoc est, sunt tria habentia veritatem, et bonitatem : non autem sunt in illis tres veritates, aut bonitates, sed una. Et ratio est, quia relatio non dicit perfectionem quatenus est ad aliud, sed quatenus est aliquid ad aliud. In Deo autem illud aliquid relationis identificatur cum essentia, et proinde relatio in Deo non dicit aliam perfectionem, quam ipsam essentiam, quæ est una.
+
+Et hinc est : quod cum dicimus, in Deo esse tria entia, aut tres res, aut tres subsistentias, aut tres personas, semper addimus, vel subintelligimus, relativas, et nunquam multiplicamus, aut numeramus absoluta, quia sola relatio est ejus naturæ, ut veram afferat distinctionem sine multiplicatione perfectionum, quia ratione sui *Ad* habet oppositionem, et proinde distinctionem : et tamen ratione ipsius *Ad* non dicit perfectionem ; quatenus vero perfectionem dicit, cum essentia identificatur. Vide Anselmum lib. de Incarn. cap. 3. ubi dicit Patrem et Filium posse dici duas res, modo per res relationes, non substantiæ intelligantur : et Concilium Toletan. XI. can. I. ubi legimus, in relationibus numerum cerni, in divinitatis vero substantia quid enumeratum sit, non inveniri. Ubi enim verus numerus admittitur, ibi necesssario plura entia admittuntur.

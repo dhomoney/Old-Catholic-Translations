@@ -752,6 +752,56 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | persona ut persona dicit perfectionem | person as person speaketh perfection | ut talis "as such" | Controversiae, De Christo, II, 12 |
 | modi producendi aliquid intra seipsam: cognitio, et amor | manners of producing something within itself: knowledge, and love | why there are three persons only | Controversiae, De Christo, II, 12 |
 | relatio in genere sumpta; abstrahit ab ente reali, et rationis | relation taken in general; abstracteth from real being, and being of reason | relatio realis "real relation" | Controversiae, De Christo, II, 12 |
+| intellectio et volitio | intellection and volition | intellectus divinus et voluntas "the divine intellect and will" | Controversiae, De Christo, II, 13 |
+| intelligens; dicens | he that understandeth, understanding; he that speaketh, speaking | amans et amor "he that loveth and the love" | Controversiae, De Christo, II, 13 |
+| distinctio rationis; re distincti | a distinction of reason; distinct in reality | idem re, sed distingui ratione "the same in reality, but distinguished by reason" | Controversiae, De Christo, II, 13 |
+| dicit ordinem ad objectum | speaketh an order to the object | notitia "knowledge"; verbum "word" | Controversiae, De Christo, II, 13 |
+| relatio producentis et producti | the relation of producing and produced | | Controversiae, De Christo, II, 13 |
+| constitutum ex utroque | that which is constituted of both | of essence and relation | Controversiae, De Christo, II, 14 |
+| principium quod gignit; principium quo gignit | the principle which begetteth; the principle by which it begetteth | conditio sine qua non gigneret "the condition without which it would not beget" | Controversiae, De Christo, II, 14 |
+| ut intelligens, ut intellectus | as understanding, as understood | res intellecta "the thing understood" | Controversiae, De Christo, II, 14 |
+| non quomodo natus, sed quomodo datus | not as born, but as given | Augustine | Controversiae, De Christo, II, 14 |
+| ex vi productionis | by force of the production | similitudo quædam et imago producentis "a certain likeness and image of the producer" | Controversiae, De Christo, II, 14 |
+| impulsus quidam in rem amatam | a certain impulse toward the thing loved | of love | Controversiae, De Christo, II, 14 |
+| de (intrinseca) ratione essentiæ | of the (intrinsic) notion of the essence | of subsistence | Controversiae, De Christo, II, 15 |
+| subsistere dicitur ad se, non ad aliud | to subsist is said in respect of itself, not of another | absolutum "absolute" | Controversiae, De Christo, II, 15 |
+| suppositum subsistens; esse subsistens | a subsisting supposit; subsisting being | | Controversiae, De Christo, II, 15 |
+| numerabilis personalibus subsistentiis | numerable by personal subsistences | Sophronius | Controversiae, De Christo, II, 15 |
+| concreta substantiva; formæ | concrete substantives; forms | not multiplied unless the forms be multiplied | Controversiae, De Christo, II, 15 |
+| officia (subsistentiæ): constituere, distinguere | the offices (of subsistence): to constitute, to distinguish | esse in se "to be in itself" | Controversiae, De Christo, II, 15 |
+| superaddit respectum; aliquid ad aliud | superaddeth a respect; something toward another | of relation | Controversiae, De Christo, II, 15 |
+| identificatur cum essentia | is identified with the essence | relatio ut sic "relation as such" | Controversiae, De Christo, II, 15 |
+| esse per se; incommunicabilitas | being by itself; incommunicability | incommunicabiliter "incommunicably" | Controversiae, De Christo, II, 15 |
+| terminatur, et quasi modificatur | is terminated, and as it were modified | the essential subsistence by relation | Controversiae, De Christo, II, 15 |
+| purus respectus ad aliud | a pure respect to another | | Controversiae, De Christo, II, 15 |
+| paternitas subsistens; formaliter Pater | subsisting paternity; formally the Father | fundamentum "foundation" | Controversiae, De Christo, II, 15 |
+| non addit rem, sed rationem tantum | addeth not a thing, but a notion only | of relation over the essence | Controversiae, De Christo, II, 16 |
+| realitas absoluta; realitas relativa | absolute reality; relative reality | entia realia, sed relativa "real beings, but relative" | Controversiae, De Christo, II, 16 |
+| res, unum, verum, et bonum convertuntur | thing, one, true, and good are convertible | adjective "adjectively" | Controversiae, De Christo, II, 16 |
+| ratione sui *Ad* | by reason of its *Ad* (toward) | Latin word kept; oppositio "opposition" | Controversiae, De Christo, II, 16 |
+| actiones immanentes; actiones transeuntes | immanent actions; transient actions | steriles "barren" | Controversiae, De Christo, II, 17 |
+| intellectio et dilectio | intellection and dilection | acts of the understanding and of the will | Controversiae, De Christo, II, 17 |
+| prædicamentum actionis | the predicament of action | nuda et sola actio "bare and sole action" | Controversiae, De Christo, II, 17 |
+| per modum qualitatis; quasi terminus actionis | after the manner of a quality; as it were the term of the action | calefactio "heating" | Controversiae, De Christo, II, 17 |
+| in Deo intelligere est ipsum esse | in God to understand is being itself | | Controversiae, De Christo, II, 17 |
+| Quæ sunt eadem uni tertio, sunt eadem inter se | Things which are the same with one third, are the same with each other | maxima "maxim" | Controversiae, De Christo, II, 18 |
+| syllogismus expositorius | the expository syllogism | | Controversiae, De Christo, II, 18 |
+| habet se per modum termini communis | is after the manner of a common term | vox universalis "a universal word" | Controversiae, De Christo, II, 18 |
+| adæquate; summa adæquatio | adequately; the highest adequation | | Controversiae, De Christo, II, 18 |
+| figuræ, et modi syllogismorum | figures, and moods of syllogisms | duo extrema cum medio "the two extremes with the middle" | Controversiae, De Christo, II, 18 |
+| Autotheani; *autotheos* | the Autotheans; *autotheos* | Deus a seipso "God of himself"; Latinised Greek kept in italics | Controversiae, De Christo, II, 19 |
+| a se respectu essentiæ, non respectu personæ | of himself in respect of the essence, not in respect of the person | Calvin | Controversiae, De Christo, II, 19 |
+| una numero natura (essentia) | a nature (an essence) one in number | in three persons | Controversiae, De Christo, II, 19 |
+| fons Deitatis; fons essendi | the fount of the Deity; the fount of being | ipsum Esse "Being itself" | Controversiae, De Christo, II, 19 |
+| innascibiliter; nascibiliter | innascibly; nascibly | Justin | Controversiae, De Christo, II, 19 |
+| principium sine principio; principium de principio | a beginning without beginning; a beginning from a beginning | Augustine on John viii, 25 | Controversiae, De Christo, II, 19 |
+| Deus ad se; Deus a se | God in respect of himself; God of himself | relativum subsistens "a subsisting relative" | Controversiae, De Christo, II, 19 |
+| precario Deus; Deus titularis | God precariously; a titular God | Calvin's second reason | Controversiae, De Christo, II, 19 |
+| ingenitus et improductus | unbegotten and unproduced | of the Father | Controversiae, De Christo, II, 19 |
+| *autusia* | the *autusia* | of the Son, Simler; kept in italics | Controversiae, De Christo, II, 19 |
+| essentiator | essentiator | Valentine Gentilis, of the Father alone | Controversiae, De Christo, II, 20 |
+| particula *Filioque* | the particle *Filioque* (and from the Son) | Latin kept | Controversiae, De Christo, II, 20 |
+| Rutheni; Mosci | Ruthenians; Muscovites | | Controversiae, De Christo, II, 20 |
 
 ## Terms of exposition
 
