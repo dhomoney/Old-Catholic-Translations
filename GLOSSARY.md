@@ -802,6 +802,31 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | essentiator | essentiator | Valentine Gentilis, of the Father alone | Controversiae, De Christo, II, 20 |
 | particula *Filioque* | the particle *Filioque* (and from the Son) | Latin kept | Controversiae, De Christo, II, 20 |
 | Rutheni; Mosci | Ruthenians; Muscovites | | Controversiae, De Christo, II, 20 |
+| refutationes anathematismorum | refutations of the anathematisms | of St. Cyril, by Theodoret | Controversiae, De Christo, II, 21 |
+| pro *spirat* ... legendum est *separat* | for *spirat* (breatheth) ... there is to be read *separat* (separateth) | Latin words kept | Controversiae, De Christo, II, 21 |
+| perfectum schisma | the complete schism | year 1054 | Controversiae, De Christo, II, 21 |
+| universalis Patriarcha; prima Sedes | universal Patriarch; the first See | primatus Ecclesiæ "the primacy of the Church" | Controversiae, De Christo, II, 21 |
+| additio; particula *Filioque* | addition; the particle *Filioque* | *Filioque procedit* (and proceedeth from the Son) | Controversiae, De Christo, II, 21 |
+| collatio; Legati | conference; Legates | of Charles the Great with Leo III | Controversiae, De Christo, II, 21 |
+| spirator | spirator | of the Holy Ghost; spirans "him that breatheth" | Controversiae, De Christo, II, 22 |
+| thesaurus scientiæ | the treasure of knowledge | præcise ut persona "precisely as person" | Controversiae, De Christo, II, 22 |
+| acceptio; virtute | receiving; virtually | containeth virtually all times | Controversiae, De Christo, II, 22 |
+| missio per imperium, per consilium, per naturalem productionem | mission by command, by counsel, by natural production | | Controversiae, De Christo, II, 22 |
+| missio externa ad creaturam per donorum largitionem | an external mission to the creature by the bestowing of gifts | the Greeks' answer; dona creata "created gifts" | Controversiae, De Christo, II, 22 |
+| terminus ad quem; terminus a quo | the term to which; the term from which | of mission | Controversiae, De Christo, II, 22 |
+| Omnia quæ habet Pater mea sunt (John xvi, 15) | All things which the Father hath are mine | his words differ from the Vulgate; translator's note | Controversiae, De Christo, II, 22 |
+| Spiritus Domini super me, eo quod unxerit me (Luke iv, 18) | The Spirit of the Lord is upon me, because he hath anointed me | his words differ from the Vulgate; translator's note | Controversiae, De Christo, II, 22 |
+| Patriarcha Œcumenicus | Ecumenical Patriarch | Jeremias; censura "censure" | Controversiae, De Christo, II, 23 |
+| particula *solo*; *ex Filio* | the particle *solo* (alone); *ex Filio* (from the Son) | Latin words kept | Controversiae, De Christo, II, 23 |
+| obsignarunt | have sealed | of the Synods and the Creed | Controversiae, De Christo, II, 23 |
+| dissidium Græcorum | the dissension of the Greeks | pertinacia et levitas "obstinacy and levity" | Controversiae, De Christo, II, 23 |
+| *Per*; *Cum*; *Ex* | *Per* (through); *Cum* (with); *Ex* (from) | Latin particles kept; per Filium "through the Son" | Controversiae, De Christo, II, 24 |
+| consubstantialitas | consubstantiality | of the Father and the Son | Controversiae, De Christo, II, 24 |
+| Spirator | the Spirator | the Father as breathing the Holy Ghost | Controversiae, De Christo, II, 24 |
+| quaternarius | the quaternary | the four elements, Cyprian | Controversiae, De Christo, II, 24 |
+| de utroque procedens | proceeding from both | Rufinus, Leo | Controversiae, De Christo, II, 24 |
+| propter societatem naturæ | by reason of the fellowship of nature | Jerome; per unitatem naturæ "by unity of nature" (Ambrose) | Controversiae, De Christo, II, 24 |
+| Possedi hominem per Deum (Gen. iv, 1) | I have gotten a man through God | Douay-Rheims | Controversiae, De Christo, II, 24 |
 
 ## Terms of exposition
 

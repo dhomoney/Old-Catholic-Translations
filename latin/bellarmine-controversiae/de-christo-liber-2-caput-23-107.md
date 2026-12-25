@@ -1,0 +1,51 @@
+<!-- Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 364-365 (printed pp. 341-342; printed page = PDF - 23): Second controversy, De Christo, Liber II, Caput XXIII, whole chapter, from its heading in the left column of p. 341 (PDF 364, y about 333 pt, x about 71) through 'semper ad vomitum redierunt.' in the right column of p. 342 (PDF 365, y about 170 pt); Caput XXII above the heading is not included, and Caput XXIV begins below in the same column (PDF 365, y about 218 pt, x about 305) and is the next unit. Running heads, folios and signature figures are not transcribed (the running head 'CAPUT XXII.' / 'CAPUT XXIII.' / 'CAPUT XXIV.' at the top of the pages is not a chapter start); the Caput heading and its italic title are. Italic is in *asterisks*, closing punctuation after an italic phrase being given outside it (a footnote call after an italic phrase is also given outside). Line-end hyphenation within a column is joined; words divided across a column or page boundary stay divided. Spacing of : ; ? ! follows the text layer (hairline gaps not judged by eye); spaces before commas and full stops are closed up; words set tight are spaced; guillemets are written « » and follow the text layer for spacing; broken or partly printed sorts are written as the required letter. No footnote is called in this chapter and none is printed on pp. 341-342 (PDF 364-365). Words divided: 'ni-|hil' (p. 341, left to right column) and 'postu-|lant' (p. 341 right column to p. 342 left column, across a page boundary, PDF 364-365; the text layer drops the hyphen after 'postu', which is printed). Set tight and spaced: 'Græcis et Latinis' (p. 342, right column, 'Græciset'). Text-layer errors corrected from the images: 'Œcumenicum' (p. 341, left column, 'Œcu-|menicum'; the layer has E; the sort is the Œ ligature, confirmed at 400 dpi), and the Greek (below). Misprints and odd readings KEPT as printed: 'rccipiunt' (p. 341 right column, 'quæ sententiam illam rccipiunt'; the second sort reads as c at 800 dpi and at 3000 dpi, a closed c with no trace of a crossbar, identical to the c after it; a broken e is possible but not shown, so it is kept as printed). 'Græco-|rum.' (p. 342, left column) is joined; a speck after 'rum.' (the text layer has 'Græcorum..') is left out. Greek (p. 341, right column, one phrase in italic), read at 800-3000 dpi letter by letter and kept in the printed sequence: 'καὶ εις τὸ ἅγιον πνεῦμα' with a grave over the ι of 'καὶ' (as the text layer has; at 3000 dpi the ι carries no dot of its own and the mark above it is a small slanting tick, read as the grave), no accent or breathing on 'εις', a grave over the ο of 'τὸ', for 'ἅγιον' a rough breathing and acute written over the α, which print as one blurred mark (the text layer reads ἅ; at 3000 dpi it is a single wavy stroke with a bulb at its left end, so a circumflex cannot be wholly excluded; ἅγιον is kept as the intended form; doubtful), and a circumflex over the υ of 'πνεῦμα'; no Hebrew. Scripture quotations: none in this chapter (the Creed words 'Qui ex Patre procedit' and 'et in Spiritum sanctum' are not a Scripture text; the Vulgate has 'qui a Patre procedit' at Joan. XV, 26, not quoted here); Hieremias, Cyril, Nazianzen and the other authorities are not checked. Stray specks omitted: a mark above 'video' (p. 341, left column, 'non video quid'), marks near 'ratione' (p. 341, left column) and after 'obsignarunt.' (p. 341, right column), a mark after 'rum.' (p. 342, above). Header counts: Latin body words (regex [^\W\d_]+ over the body after this header, comments excluded, H1 line and column labels excluded; the 5 Greek words are matched by the regex and so are counted) 861. Drafted from 300 dpi column slices (two per column) read against the text layer, one pass by eye. Second independent proof (24 Dec 2026): every line of PDF 364-365 read against 400 dpi column bands (all displayed), the Greek phrase re-read at 1200 and 3000 dpi, with no change to the body text and the word count recomputed (861, unchanged). Footnotes given: 0. -->
+
+# CAPUT XXIII. Idem probatur testimoniis Conciliorum.
+
+<!-- p. 341 (PDF 364) -->
+
+[Left column]
+
+CAPUT XXIII.
+
+*Idem probatur testimoniis Conciliorum*.
+
+Non possum equidem satis mirari, qua fronte Hieremias, qui se Patriarcham Œcumenicum appellat, nuper in censura sua ad confessionem Lutheranorum scribere ausus sit, a Nicæna Synodo et omnibus aliis consequentibus generalibus Conciliis definitum esse, Spiritum sanctum ex solo Patre procedere. Sic enim ipse loquitur in ipso I. cap. Censuræ : « Nicæna Synodus, et reliquæ cum ea consentientes, omnes decreverunt ; Spiritum sanctum ex ipso solo Patre procedere. » Hæc ille. Quod si mendacium non est, non video quid unquam mendacium appellari poterit.
+
+Ac ne forte suspicemur, reconditum aliquem canonem esse, in quo ejusmodi decretum habeatur, subjungit idem Hieremias : « Quod quidem sacra illa et incorrupta Fidei Christianæ confessio, sacrum, inquam, Symbolum, hoc ita esse disertissimis verbis explicat ; Spiritum scilicet sanctum ex solo Patre procedere : quam quidem sententiam a trecentis decem et octo plenis Deo Patribus, in Nicæna primum Synodo, deinde in Constantinopolitana a 150 confirmata : reliquæ item universales quinque Synodi, ni-
+
+[Right column]
+
+hil addentes, nihil detrahentes, verum in idem plane uno Spiritu sancto conspirantes obsignarunt. » Hæc ille.
+
+Consulamus ergo Symbolum Nicænum, ac videamus, an disertissimis verbis doceat, Spiritum sanctum ex solo Patre procedere. Integrum Symbolum Nicænum recitant ex Græcis Cyrillus lib. I. de Trin. et in lib. de explicat. Symb.; ex Latinis Ruffinus lib. X, hist. cap. 6. nihil autem aliud in eo Symbolo legitur de Spiritu sancto quam hæc sententia, *καὶ εις τὸ ἅγιον πνεῦμα : et in Spiritum sanctum*. Testatur autem Nazianzenus in ep. 2. ad Celidonium, Nicænam Synodum non tradidisse perfectam doctrinam de Spiritu sancto, propterea quod nondum exorta erat quæstio de Spiritu sancto. Viderit ergo Hieremias, in quo Symbolo Nicæno legerit, Spiritum sanctum ex solo Patre procedere.
+
+Porro Concilium Constantinopolitanum Symbolo addidit illa verba *Qui ex Patre procedit* : sed non ait disertissimis verbis, ut Hieremias loquitur, qui ex solo Patre procedit : illa enim particula *solo* adjectio est Hieremiæ, non Concilii proprium verbum. Cur autem Concilium non adjecerit *ex Filio*, sed satis esse censuerit dicere, qui ex Patre procedit, ratio est certissima, quia eo tempore dubium non erat, an Spiritus ex Filio procederet; id enim hæretici concedebant, ut constat ex Basilio lib. II in Eunom. sed dubium erat de Patre, a quo alienum omnino Spiritum sanctum, tanquam solius Filii creaturam hæretici esse dicebant. Concilium igitur ut remedium morbo adferret, id posuit in Symbolo, quod necesse erat.
+
+His ergo omissis, proferamus nos Concilia, quæ Spiritum sanctum a Filio procedere testantur. Primum Alexandriæ Concilium celebratum est, ex quo Concilio scribit Cyrillus epistolam ad Nestorium, in qua hæc sunt verba : « Spiritus appellatus est veritatis ; et veritas Christus est, unde et ab isto similiter, sicut ex Patre procedit.» Habetur hæc epist. in Concilio Ephesino cap. 14. et est approbata, tam ab ipso Concilio Ephesino, quam a IV Synodo, act. V. et a V Synodo act. ult. et a VI Synodo act. XVII, et a VII Synodo act. VII.
+
+Habemus igitur quinque generalia Concilia apud Græcos celebrata, quæ sententiam illam rccipiunt apertissimam et clarissimam, Spiritus sanctus a Filio, sicut a Patre procedit: quid igitur jam quærunt? quid postu-
+
+<!-- p. 342 (PDF 365) -->
+
+[Left column]
+
+lant ? Quid, quod rursum in Concilio VII. generali act. VII, Symbolum legitur cum hac additione *Filioque* ; tamen illud Concilium maxima ex parte Græcorum fuit ?
+
+Græci quidem in Concilio Florentino sess. V et VII dicebant, in suis codicibus non ita haberi, tamen Latini protulerunt exemplum antiquissimum, et ubi nullum erat vestigium corruptionis, et præterea citaverunt historicum antiquum testem hujus rei : et certum est, nunquam fuisse morem Latinorum corrumpendi libros, sed Græcorum.
+
+Sed objicies : si in hoc Concilio fuisset receptum Symbolum cum particula *Filioque* ; quomodo S. Joannes Damascenus, qui tempore hujus Concilii vixit, tam aperte negasset Spiritum a Filio procedere lib. I, de Fide, cap. 11. Respondeo : probabile esse, Damascenum obiisse ante Concilium VII, nam florebat maxime tempore Leonis III, ut patet ex 2. Orat. de cult. imag. et Synodus celebrata est annis 48 post mortem Leonis. Unde ipse in suis operibus non citat Concilia, nisi usque ad sextum. Deinde etiamsi ad tempus VII Synodi fortasse pervenerit ; tamen sine dubio libros illos de Fide antea scripsit, ut aperte colligitur ex act. VI. Concilii Nicæni II.
+
+Jam vero præter Concilia ista Græca, exstant etiam permulta celebrata apud Latinos. Ac primum apud Barum Concilium est celebratum a Græcis simul et Latinis tempore Urbani II, paulo post inchoatum schisma circa annum 1090, in quo Anselmus evidentissimis rationibus Græcos convicit. Meminit hujus Concilii ipse Anselmus lib. de process. Spir. S. cap. 4. et fusius rem totam narrat auctor vitæ Anselmi lib. II, qui in eodem Concilio interfuit.
+
+Secundum est Concilium Lateranense sub Innocent. III, anno 1215, ubi etiam in I. cap. definitum est, Spiritum sanctum a Patre, Filioque procedere, et in Concilio interfuerunt Græci, et consenserunt, ut patet ex cap. 4. ejusdem Concilii.
+
+Tertium Concilium est Lugdunense sub Gregorio X, anno 1273, ubi Græci interfuerunt, et omnibus consentientibus, cantatum est Symbolum cum additione *Filioque* ter Græce, ter Latine. Exstat definitio hujus Concilii in Sexto decret. tit. I. cap. I.
+
+Quartum Concilium est Florentinum anno 1438, ubi rursum idem est definitum post
+
+[Right column]
+
+longissimas disputationes, consentientibus Græcis et Latinis.
+
+Adde Concilia Toletana I. cap. 21. III, cap. 1. IV, cap. 1. VIII, cap. 1. et XI, cap. 1. quæ omnia celebrata sunt ante dissidium Græcorum, nimirum ante annum Domini 700. Ex his apparet non solum sententia Ecclesiæ, sed etiam Græcorum pertinacia et levitas, qui toties victi in disputationibus, semper ad vomitum redierunt.
