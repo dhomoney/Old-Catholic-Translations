@@ -1,0 +1,71 @@
+<!-- Source: bellermine-de-controversiis-fidei-1.pdf (Bellarmini Opera omnia, ed. Justinus Fèvre, tomus I, Paris, Vivès), PDF pp. 373-375 (printed pp. 350-352; printed page = PDF - 23): Second controversy, De Christo, Liber II, Caput XXVI, whole chapter, from its heading in the left column of p. 350 (PDF 373, y about 531 pt, x about 104) through 'et confutemus.' at the foot of the text in the right column of p. 352 (PDF 375, y about 270 pt); Caput XXV above the heading is not included, and Caput XXVII begins below in the same column (PDF 375, y about 318 pt, x about 294) and is the next unit. Running heads (the 'CAPUT XXVI.' / 'LIBER II.' at the top of pp. 351 and 352 is not a chapter start), folios and signature figures are not transcribed; the Caput heading and its italic title are. Italic is in *asterisks*, closing punctuation after an italic phrase being given outside it (a footnote call after an italic phrase is also given outside). Line-end hyphenation within a column is joined; words divided across a column or page boundary stay divided. Spacing of : ; ? ! follows the text layer (hairline gaps not judged by eye); spaces before commas and full stops are closed up; words set tight are spaced; guillemets are written « » and follow the text layer for spacing; broken or partly printed sorts are written as the required letter. No footnote is called in this chapter (the footnote line at the foot of p. 352 belongs to Caput XXVII). No Greek or Hebrew, and no Scripture quotation (the references to Councils, Fathers and Aquinas are not checked). 'volunta-|ti' is divided across the columns (p. 351, left column to right column; the text layer puts 'ti :' at the head of the right column); no word is divided across a page boundary. Set tight and spaced: 'procedit a Filio Spiritus' (p. 350 right, printed 'procedita FilioSpiritus'), 'defendere Dei' (p. 350 right), 'patet, quia' (p. 350 right), 'personarum. Nam' (p. 350 right), 'aut Spiritum' and 'filiationi, et' and 'Nam amor' (p. 351), 'et Amor' and 'posset Verbum' (p. 352 left). Text-layer errors corrected from the images: 'sanctus' (p. 350 right, 'sanc-|tus' at the line end; the layer has 'sane-'), 'personæ' (p. 351 left, 'distinctæ personæ sunt'; the æ is broken and the layer reads 'personce'), the closing » after 'procedendo.' (p. 352 left) and after 'Trinitatem,' (p. 352 right), printed but read as '>>>' and '>>' in the layer. Odd readings KEPT as printed: 'Trinitatem, »' (comma before the closing guillemet, p. 352 right); the colon tight in 'relative: sed' (p. 351 right); the semicolon tight in 'alia; quare' (p. 350 right) and 'relationes originis; ergo' as in the layer; 'Concilio Toletano XI, cap. 1.' and 'Concilium Lateranense c. 2.' and 'lib. IV cont. Gent. cap. 24. et q. X de pot. art. 4.' as printed. Doubtful: 'Ratio' (p. 350 left, 'art. 4. Ratio'; the R is damaged and looks like K, read as R). Stray marks omitted: dots over 'ergo si' (p. 350 right) and 'quare' (p. 350 right, 'quare dubitari'), specks above 'ab ipso' (p. 351 left) and 'Spiritus' (p. 351 right, 'spirator'), a mark after 'volunta-' (p. 351 left). Header counts: Latin body words (regex [^\W\d_]+ over the body after this header, comments excluded, H1 line and column labels excluded) 1,486. Drafted 25 Dec 2026 from 400 dpi column slices (three overlapping slices per column, every slice displayed) read line by line against the text layer and word-diffed against it, with 700 dpi crops for doubtful sorts; one pass by the drafter; second proof 25 Dec 2026 (independent, every line of pp. 350-352 re-read against 400 dpi column images with each line's first and last words checked, 'Ratio' re-checked at 1000 dpi where the broken R matches the same damaged R in 'Rursum' on p. 350 right, so kept as R): no change to the text, header counts unchanged (1,486). Footnotes given: 0. -->
+
+# CAPUT XXVI. Et ratione idem confirmatur.
+
+<!-- p. 350 (PDF 373) -->
+
+[Left column]
+
+CAPUT XXVI.
+
+*Et ratione idem confirmatur*.
+
+Vide rationes multas apud S. Thomam lib. IV cont. Gent. cap. 24. et q. X de pot. art. 4. Ratio præcipua S. Thomæ est hæc. Si Spiritus sanctus non procederet a Filio, non distingueretur ab illo : hoc autem est contra Fidem, quia tunc esset Dualitas, non
+
+[Right column]
+
+Trinitas ; igitur procedit a Filio Spiritus sanctus.
+
+Propositio argumenti ita probatur. Omnis distinctio in Deo nascitur ex relationibus originis : at si Spiritus non procederet a Filio, non esset inter eos relatio originis ; ergo si Spiritus non procederet a Filio, non distingueretur a Filio. Hujus argumenti probatur iterum propositio. Nam in Deo nihil est nisi essentia et relatio, sive absolutum et relativum : sed essentia et omnia absoluta sunt communia ; ergo sola relatio distinguit. Unde in Concilio Toletano XI, cap. 1. dicitur, in solis relationibus numerum cerni ; proinde omnem distinctionem ex relationibus ortum ducere : ubi enim non est distinctio, nec numerus esse potest. Præterea, si non essent communia tribus personis omnia absoluta, non essent tres personæ una res, ut docet Concilium Lateranense c. 2. Item non possemus defendere Dei simplicitatem, nec possemus ostendere, nullam perfectionem esse in una persona, quæ non sit in alia; quare dubitari non debet, quin sola relatio distinguat Trinitatem.
+
+Rursum. Non quælibet relatio sufficit ad distinctionem faciendam : nam relationes non oppositæ non distinguunt, ut patet, quia in uno Patre sunt duæ relationes, paternitas et spiratio activa, et tamen non distinguunt duas personas ; ergo debent esse relationes oppositæ ut distinguant.
+
+Rursum. Non quælibet oppositæ distinguunt, sed reales esse debent : nam relatio identitatis dicit oppositionem, sed non distinguit, quia non dicit oppositionem realem. Rursum relationes oppositæ, et reales, vel fundantur super quantitate ut æqualitas, vel super qualitate ut similitudo, vel super actione ut paternitas, et filiatio : sed in Deo non sunt relationes reales fundatæ in quantitate, aut qualitate ; ergo solum remanent relationes fundatæ in actione, quæ dicuntur relationes originis, quæ distinguere possunt personas.
+
+Probatur assumptio. Nam in Deo est quidem æqualitas et similitudo, sed quia fundamentum horum omnium est sola essentia, quæ est una numero ; ideo istæ relationes rationis sunt, non reales : non enim possunt esse reales relationes, ubi non sunt fundamenta proxima distincta realiter. Et licet æqualitas et similitudo in Deo essent relationes reales, ut vult Scotus, tamen adhuc non posset inde sumi distinctio personarum. Nam
+
+<!-- p. 351 (PDF 374) -->
+
+[Left column]
+
+Scotus putat, ad hoc ut sint relationes reales, non requiri distincta fundamenta, sed sufficere distincta subjecta relationum : et quoniam Pater et Filius sunt extrema realia; ideo putat eorum æqualitatem et similitudinem esse relationes reales.
+
+Itaque secundum hanc sententiam non sunt distinctæ personæ, quia æquales aut similes, sunt reali relatione æqualitatis vel similitudinis : sed e contrario, ideo reali ratione sunt æquales aut similes, quia distinctæ personæ sunt. Solæ ergo relationes originis distinguuntur; et inde sequitur, ut jam probatum est, aut Spiritum sanctum originem ducere a Filio, et ad eum referri relatione originis, quod est ab ipso procedere : aut certe ab eo non distingui, quod ne Græci quidem unquam docuerunt.
+
+Sed contra hanc rationem est objectio molestissima : nam non videtur verum, solas relationes oppositas distingui in Deo realiter. Nam paternitas, et spiratio passiva distinguuntur realiter ; et tamen non opponuntur : similiter filiatio et spiratio passiva.
+
+Respondent aliqui : paternitatem distingui a spiratione passiva, quia identificatur cum spiratione activa, quæ passivæ opponitur. At contra. Nam tunc spiratio activa non posset esse in Filio, quia identificatur cum paternitate, quæ opponitur filiationi, et similiter essentia non posset esse in Filio aut Spiritu sancto, quia identificatur cum paternitate, quæ distinguitur realiter a filiatione et spiratione passiva.
+
+Respondent alii : paternitatem et spirationem passivam distingui, quia sunt in distinctis suppositis. At neque hoc satisfacit : nam etiam spiratio activa est in distinctis suppositis, nimirum in Patre et Filio ; et tamen est una et eadem in utroque. Et ipsa essentia nonne est in tribus suppositis re distinctis ; et tamen est una et eadem in omnibus? Et præterea ipsa supposita, id est, Pater et Spiritus sanctus non sunt opposita proprie ; ergo non omnis distinctio oritur ex oppositione.
+
+Respondent alii : paternitatem et spirationem passivam esse opposita virtualiter, quia paternitas fundatur in productione notitiæ, spiratio passiva in productione amoris, quæ productiones oppositæ sunt, cum includant relationes originis : nam amor ex cognitione nascitur. At contra. Nam amor non oritur ex cognitione effective ; intellectus enim solum proponit objectum volunta-
+
+[Right column]
+
+ti : non autem est distinctio realis necessario ponenda inter objectum et actum, ut patet in Deo, ubi essentia est objectum cognitionis et amoris, et non distinguitur a cognitione et amore.
+
+Respondeo igitur : paternitatem non opponi spirationi passivæ, et tamen distingui ab ea ratione alicujus oppositæ relationis. Est enim observandum, cum duæ relationes opponuntur, non solum ipsas distingui, sed etiam propter ipsas distingui ipsa supposita relativa. Itaque non solum distinguuntur spiratio activa et passiva, sed etiam distinguuntur spirator et spiratus : et quia ista relativa sunt personæ subsistentes : consequenter distinguuntur proprietates constitutivæ harum personarum, alioqui una esset alia.
+
+Quoniam igitur paternitas est constitutiva personæ spirantis, necessario distinguitur a spiratione passiva, quæ est constitutiva personæ spiratæ, alioqui Spiritus sanctus a seipso procederet. Nam a Patre procedit, et ipse esset Pater, si non distingueretur paternitas et spiratio passiva. Idem dico de filiatione, quæ distinguitur a spiratione passiva, quia filiatio constituit personam Filii, et proinde spiratoris, si a Filio procedit Spiritus sanctus : spiratio autem passiva constituit personam spirati ; opponuntur autem spirator et spiratus. Itaque aliqua distinguuntur in Deo, quæ non opponuntur relative: sed ratio distinctionis semper est aliqua oppositio relativa, quæ si tollatur, nulla remanet distinctio.
+
+Dices : si Spiritus non procederet a Patre, sed a solo Filio, nulla esset oppositio relativa inter Patrem et Spiritum ; et tamen ab eo distingueretur : nam alioqui Spiritus esset Pater, et sic produceret suum auctorem, id est, Filium. Respondeo : non posse ullo modo tolli a Patre spirationem activam, nisi tollatur etiam a Filio : nam si Filius spirat Spiritum sanctum, eo ipso etiam Pater spirat, saltem mediate, et sic mediate opponitur Spiritui sancto : at si tollatur a Filio spiratio activa, non necessario tolletur a Patre, sed tunc non distingueretur Filius a Spiritu sancto. Quod si fingamus tolli ab utroque, tolletur etiam ipsa processio Spiritus sancti, atque adeo ipse Spiritus sanctus.
+
+Alia est objectio adversus eamdem nostram rationem. Generari et spirari sunt duo modi productionis plane incompossibiles, et
+
+<!-- p. 352 (PDF 375) -->
+
+[Left column]
+
+in eis fundantur relationes incompossibiles, etiamsi nullo modo sint oppositæ, ut patet, quia nihil potest bis produci, aut duobus modis produci, et idem testantur exempla : nam nemo potest gignere filium per naturam, et eumdem producere ex arte, et facere ut sit idem filius et statua, etiamsi non opponantur hæc ullo modo. Accedit etiam S. Anselmi auctoritas, qui lib. de process. Spir. S. cap. 1. sic ait : « Quoniam nondum constat quod Spiritus S. de illo sit, et procedat ; ideo non est Spiritus S., nec Spiritus S. est Filius, quia Filius nascendo habet esse de Patre : Spiritus S. vero, non nascendo, sed procedendo. »
+
+Respondeo : quæ sunt in creaturis multa et divisa, in Deo esse unum et simplex, modo non impediat oppositio. Unde si a Filio non procederet active Spiritus sanctus, sine dubio generari et spirari non essent duo modi, sed unus realiter, qui tamen distingui possent ratione. Nam sicut in Deo idem sunt intellectus et voluntas, intelligere et velle, idem etiam esse posset Verbum et Amor, nisi unum ab altero vere procederet : et sicut non repugnat uni personæ ut sit dicens et amans, seu Pater et spirator ; ita non repugnat uni personæ ut sit Verbum et Amor, Filius et Spiritus sanctus.
+
+Adde, quod non deest etiam exemplum in creaturis : nam gignere et docere sunt diversissima formaliter, et similiter relationes Patris et Filii plurimum differunt a relationibus doctoris et discipuli ; et tamen unus et idem potest esse pater et doctor respectu ejusdem, qui erit filius et discipulus ejus. Quando autem id non videmus, ut in illo exemplo de filio et statua, id accidit propter multiplicationem et distinctionem materiæ, non propter incompossibilitatem relationum.
+
+Ratio ergo S. Thomæ solidissima est, et deducta ex fundamentis Fidei, et præterea est communis Patrum doctrina, quod sane Scotus non advertit. Nam Nazianzenus Orat. 5. de Theol., solum agnoscit distinctionem ob relationes originis. Nyssenus in fine libri ad Ablabium solum dicit, distingui in Deo personas per esse causam et causatum, quod est idem cum præcedente sententia. Augustinus lib. I Trin. cap. ult. et lib. XV, cap. 14. solum vult distingui personas per hoc, quod una est ad aliam. Boetius lib. I de
+
+[Right column]
+
+Trin. cap. 12. « Sola, inquit, relatio multiplicat Trinitatem, » Anselmus lib. de process. Spir. S. cap. 2. omnia dicit esse unum, ubi non obviat relationum oppositio. Richardus lib. II de Trin. dicit, distinctionem personarum nasci ex numero producentium, quia una persona producit, et non producitur, alia producit, et producitur, tertia producitur, et non producit.
+
+Ex his ad locum ex Anselmo citatum facile est respondere. Anselmus enim in 1. et 2. cap. exponit ea, in quibus nos cum Græcis convenimus, quorum unum est, quod Filius a Spiritu Sancto distinguatur, quia unus nascendo, alter procedendo accipit esse. Deinde autem ostendit, non posse esse hos duos modos distinctos, nisi Spiritus sanctus sit a Filio, quia omnia sunt unum, ubi non obviat relationis oppositio. Superest jam, ut argumenta Græcorum breviter proponamus, et confutemus.

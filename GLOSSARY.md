@@ -827,6 +827,27 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | de utroque procedens | proceeding from both | Rufinus, Leo | Controversiae, De Christo, II, 24 |
 | propter societatem naturæ | by reason of the fellowship of nature | Jerome; per unitatem naturæ "by unity of nature" (Ambrose) | Controversiae, De Christo, II, 24 |
 | Possedi hominem per Deum (Gen. iv, 1) | I have gotten a man through God | Douay-Rheims | Controversiae, De Christo, II, 24 |
+| *Imago Filii*; *Apparuit*; *Manifestatus*; *Procedit* | *Imago Filii* (image of the Son); *Apparuit* (appeared); *Manifestatus* (manifested); *Procedit* (proceedeth) | Latin words kept as words; also *Et filio* (and the Son), *Per quod solum* (by which alone) | Controversiae, De Christo, II, 25 |
+| principium productivum | productive principle | of the particle Per | Controversiae, De Christo, II, 25 |
+| causa activa; causa exemplaris | active cause; exemplary cause | res artificiatæ "things made by art" | Controversiae, De Christo, II, 25 |
+| habitudo (producti ad producentem) | relation | of the thing produced to the producer | Controversiae, De Christo, II, 25 |
+| emanare; emanatio æterna | to emanate; eternal emanation | opposed to creation | Controversiae, De Christo, II, 25 |
+| processio quoad esse | procession as to being | with the mission to creatures | Controversiae, De Christo, II, 25 |
+| causa et causatum | the cause and the caused | Nyssen; sine medio "without a mean" | Controversiae, De Christo, II, 25 |
+| Dualitas | a Duality | for the Trinity | Controversiae, De Christo, II, 25 |
+| spirator | spirator | Filius qua spirator "the Son as spirator" | Controversiae, De Christo, II, 25 |
+| figmentum Dei; segmentum figmenti; germen ex utroque | the thing formed of God; a portion cut from the thing formed; the offspring of both | Nazianzen on Adam, Eve, Seth | Controversiae, De Christo, II, 25 |
+| medius ingeniti et geniti | the mean between the unbegotten and the begotten | Damascene | Controversiae, De Christo, II, 25 |
+| Omnia mea tua sunt, et tua mea sunt (John xvii, 10) | All my things are thine, and thine are mine | Douay-Rheims; in Basil | Controversiae, De Christo, II, 25 |
+| relationes originis | relations of origin | all distinction in God ariseth from them | Controversiae, De Christo, II, 26 |
+| absolutum et relativum | the absolute and the relative | essentia et relatio "essence and relation" | Controversiae, De Christo, II, 26 |
+| relatio identitatis; relationes rationis | the relation of identity; relations of reason | not real | Controversiae, De Christo, II, 26 |
+| fundamenta proxima; extrema realia | proximate foundations; real extremes | Scotus | Controversiae, De Christo, II, 26 |
+| spirator et spiratus | the spirator and the spirated | persona spirans, spirata "the person breathing, breathed" | Controversiae, De Christo, II, 26 |
+| proprietates constitutivæ | constitutive properties | of the persons | Controversiae, De Christo, II, 26 |
+| generari et spirari | to be begotten and to be breathed | two manners of production | Controversiae, De Christo, II, 26 |
+| oppositio relativa | relative opposition | ubi non obviat relationum oppositio "where the opposition of relations standeth not in the way" (Anselm) | Controversiae, De Christo, II, 26 |
+| dicens et amans | speaking and loving | Verbum et Amor "Word and Love" | Controversiae, De Christo, II, 26 |
 
 ## Terms of exposition
 
