@@ -848,6 +848,56 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | generari et spirari | to be begotten and to be breathed | two manners of production | Controversiae, De Christo, II, 26 |
 | oppositio relativa | relative opposition | ubi non obviat relationum oppositio "where the opposition of relations standeth not in the way" (Anselm) | Controversiae, De Christo, II, 26 |
 | dicens et amans | speaking and loving | Verbum et Amor "Word and Love" | Controversiae, De Christo, II, 26 |
+| principalis auctor Spiritus sancti | the principal author of the Holy Ghost | the Father; Augustine | Controversiae, De Christo, II, 27 |
+| propria notio | proper notion | Basil; notio quæ est proprietas "the notion which is a property" | Controversiae, De Christo, II, 27 |
+| relativum per suum correlativum | a relative through its correlative |  | Controversiae, De Christo, II, 27 |
+| spirans seu spirator | the one breathing or spirator | duo spirantes "two breathing" | Controversiae, De Christo, II, 27 |
+| causalitas | causality | Nazianzen | Controversiae, De Christo, II, 27 |
+| Christipara; Deipara | Mother of Christ; Mother of God | after the heresy of Nestorius | Controversiae, De Christo, II, 27 |
+| ad Fidei cautelam | for the safeguard of the Faith | Leo III; in tabula argentea "on a silver tablet" | Controversiae, De Christo, II, 27 |
+| potentia spirativa; vis spirativa | spirative power; spirative force |  | Controversiae, De Christo, II, 27 |
+| necessitate producentis; necessitate producti | by necessity of the producer; by necessity of the thing produced |  | Controversiae, De Christo, II, 27 |
+| Ille vos docebit omnia (John xiv, 26) | He will teach you all things | Douay-Rheims | Controversiae, De Christo, II, 27 |
+| *Filioque* | *Filioque* (and from the Son) | the particle added to the Creed; kept in Latin | Controversiae, De Christo, II, 28 |
+| explicare Symbolum; explicatio | to explain the Creed; explanation | of the addition Filioque | Controversiae, De Christo, II, 28 |
+| positive asserere errores | positively to assert errors | we are bound never to do it | Controversiae, De Christo, II, 28 |
+| licite et rationabiliter | lawfully and reasonably | Council of Florence; imminente tunc necessitate "necessity then pressing" | Controversiae, De Christo, II, 28 |
+| Pastor et Doctor totius Ecclesiæ | Pastor and Doctor of the whole Church | the Roman Pope; res Fidei "matters of Faith" | Controversiae, De Christo, II, 28 |
+| primæ Sedis Episcopus | Bishop of the first See | ut minimum "at the least" | Controversiae, De Christo, II, 28 |
+| firmitas Conciliorum | the firmness of Councils | from connexion with the See of Peter; robur "strength" | Controversiae, De Christo, II, 28 |
+| Concilia provincialia vel nationalia | provincial or national Councils | ratum habuerunt "held it ratified" | Controversiae, De Christo, II, 28 |
+| Rogavi pro te, ut non deficiat Fides tua (Luke xxii, 32) | I have prayed for thee, that thy Faith fail not | Douay-Rheims | Controversiae, De Christo, II, 28 |
+| alteram Fidem proferre, aut scribere, aut exponere | to bring forth, or write, or set forth another Faith | decree of Ephesus | Controversiae, De Christo, II, 29 |
+| alieni ab Episcopatu, a clericatu | aliens from the Episcopate, from the clericate | anathematizati "anathematized" | Controversiae, De Christo, II, 29 |
+| mutatio quoad verba; quoad rem | change as to the words; as to the thing | of the Creed | Controversiae, De Christo, II, 29 |
+| corruptio per additionem, aut detractionem | corruption by addition, or taking away | contrarium sensum reddentem "rendering a contrary sense" | Controversiae, De Christo, II, 29 |
+| frequentari (Symbolum in Ecclesia) | to be used | of a Creed in the Church | Controversiae, De Christo, II, 29 |
+| obstrui os | the mouth to be stopped | of the Greeks | Controversiae, De Christo, II, 29 |
+| Concilium orbis terræ | a Council of the whole earth |  | Controversiae, De Christo, II, 29 |
+| divinum sive judicium, sive testimonium | the divine judgment, or testimony |  | Controversiae, De Christo, II, 30 |
+| miraculis clarus | renowned for miracles |  | Controversiae, De Christo, II, 30 |
+| Indi Orientales; novus orbis | the East Indians; the new world |  | Controversiae, De Christo, II, 30 |
+| feriæ Spiritus sancti | the feast days of the Holy Ghost | Pentecost | Controversiae, De Christo, II, 30 |
+| aureus numerus; littera dominicalis; festa mobilia | the golden number; the dominical letter; the moveable feasts |  | Controversiae, De Christo, II, 30 |
+| omni-præsentia; Ubiquitas | omnipresence; Ubiquity | of the flesh of Christ; the Lutherans | Controversiae, De Christo, III, 1 |
+| communicatio attributorum divinorum; communicatio idiomatum | communication of the divine attributes; communication of idioms | communicatio physica "physical communication" | Controversiae, De Christo, III, 1 |
+| essentialiter; accidentaliter; per inhabitationem | essentially; accidentally; by indwelling | Eutychian / Nestorian | Controversiae, De Christo, III, 1 |
+| creaturalis; supercreaturalis | creatural; supercreatural | Swenckfeld | Controversiae, De Christo, III, 1 |
+| localiter, id est, circumscriptive; per penetrationem | locally, that is, circumscriptively; by penetration | Luther's three manners of being in place | Controversiae, De Christo, III, 1 |
+| absque modo; non modus | without manner; no manner | Faber Stapulensis | Controversiae, De Christo, III, 1 |
+| Cœna Domini | the Lord's Supper | Lutheran titles | Controversiae, De Christo, III, 1 |
+| dotes divinæ | divine endowments | Chemnitz | Controversiae, De Christo, III, 1 |
+| farrago sententiarum | *A Medley of Sentences* | the name of Timann's book | Controversiae, De Christo, III, 1 |
+| commentitia | feigned | Synod of Dresden | Controversiae, De Christo, III, 1 |
+| Jacobus Faber Stapulensis; Memnon; Smidelinus, Schmidelinus; Claudius Sanctius; Gregorius de Valentia | James Faber Stapulensis; Memnon; Smidelin, Schmidelin; Claudius Sanctius; Gregory of Valencia | names; Wirtemberga "Würtemberg" as printed | Controversiae, De Christo, III, 1 |
+| Data est mihi omnis potestas in cœlo et in terra (Matt. xxviii, 18) | All power is given to me in heaven and in earth | Douay-Rheims | Controversiae, De Christo, III, 1 |
+| Quem oportet cœlum suscipere (Acts iii, 21) | Whom heaven must receive | Douay-Rheims without "indeed" | Controversiae, De Christo, III, 1 |
+| signifer hæreseos | the standard-bearer of the heresy | Eutyches | Controversiae, De Christo, III, 2 |
+| conversio divinitatis in carnem | the conversion of the divinity into flesh | verti in "to be turned into" | Controversiae, De Christo, III, 2 |
+| caro apparens et phantastica | apparent and phantastic flesh |  | Controversiae, De Christo, III, 2 |
+| sine ulla confusione, vel permixtione | without any confusion, or mingling | of the two natures | Controversiae, De Christo, III, 2 |
+| ejusdem speciei cum nostra | of the same species with ours | the human nature of Christ | Controversiae, De Christo, III, 2 |
+| Verbum caro factum est (John i, 14) | The Word was made flesh | Douay-Rheims | Controversiae, De Christo, III, 2 |
 
 ## Terms of exposition
 
