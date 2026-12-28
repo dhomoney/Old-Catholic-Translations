@@ -898,6 +898,55 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | sine ulla confusione, vel permixtione | without any confusion, or mingling | of the two natures | Controversiae, De Christo, III, 2 |
 | ejusdem speciei cum nostra | of the same species with ours | the human nature of Christ | Controversiae, De Christo, III, 2 |
 | Verbum caro factum est (John i, 14) | The Word was made flesh | Douay-Rheims | Controversiae, De Christo, III, 2 |
+| secundum idem | according to the same | idem secundum idem "the same according to the same"; ut sic "as such" | Controversiae, De Christo, III, 3 |
+| permixtæ (naturæ) | mingled | of the two natures; Eutyches' second error | Controversiae, De Christo, III, 3 |
+| extra passionem (Deus) | beyond suffering | Cyril; passibilitas "passibility"; Deitate a passione aliena "his Deity being a stranger to suffering" | Controversiae, De Christo, III, 3 |
+| creabilis (natura) | creatable | II Council of Seville; crucis exitium "the destruction of the cross" | Controversiae, De Christo, III, 3 |
+| simulatorie | feignedly | of Christ's birth, passion and death; phantasma "a phantasm" | Controversiae, De Christo, III, 3 |
+| inconfuse, incommutabiliter, indivise, inseparabiliter | without confusion, without change, without division, without separation | Chalcedon, act. V; unitio "the uniting" | Controversiae, De Christo, III, 3 |
+| effudit hoc donum quod (Act. ii, 33) | he hath poured forth this gift which | Bellarmine's words, with a note; the Vulgate has hunc, quem | Controversiae, De Christo, III, 3 |
+| Non est Deus ut Filius hominis ut mutetur (Num. xxiii, 19) | God is not as the Son of man that he should be changed | Douay-Rheims, shortened as he shortens it | Controversiae, De Christo, III, 3 |
+| Concilium Hispalense II; Tolet. VI, XI; Concilium Lateranense a Martino I celebratum | the II Council of Seville; the VI, the XI Council of Toledo; the Lateran Council celebrated by Martin I | consultatio "consultation" | Controversiae, De Christo, III, 3 |
+| dialogus Immutabilis; Inconfusus; Impatibilis (Theodoret) | the dialogue *The Immutable*; *The Unconfused*; *The Impassible* | titles, in italics | Controversiae, De Christo, III, 3 |
+| epist. ad Epictet.; lib. de duab. nat. Christ. (Gelasius); cont. Eutychet. (Vigilius) | the epistle to Epictetus; the book *Of the Two Natures of Christ*; *Against Eutyches* | titles and references; the print has 'du duab.' | Controversiae, De Christo, III, 3 |
+| una natura Dei Verbi incarnata | one incarnate nature of God the Word | the words Eustachius ascribed to Cyril at Chalcedon; natura Verbi incarnata "the incarnate nature of the Word" | Controversiae, De Christo, III, 4 |
+| caro deificata | flesh deified | Nazianzen; divinitas incarnata "divinity incarnate" | Controversiae, De Christo, III, 4 |
+| nomina concreta; supposita | concrete names; supposits | never multiplied unless the supposits be multiplied; privatio divisionis "the privation of division" | Controversiae, De Christo, III, 4 |
+| alium et alium; aliud et aliud | *alium et alium* (one and another person); *aliud et aliud* (one and another thing) | Latin kept, gloss at first mention; Nazianzen | Controversiae, De Christo, III, 4 |
+| Quaternitas | a Quaternity | as II, 8 | Controversiae, De Christo, III, 4 |
+| Aaron a Deo factus est Pontifex | Aaron was made High Priest by God | factus est "was made", not by conversion | Controversiae, De Christo, III, 4 |
+| consentionem (print) | the consequence | misprint for consecutionem, with a note; 'non naturam' for non naturarum, with a note | Controversiae, De Christo, III, 4 |
+| antecedens | the antecedent | verisimum (print) read verissimum "most true" | Controversiae, De Christo, III, 4 |
+| Eustachius Episcopus Beritensis; Joannes Antiochenus; ad Chelidon. | Eustachius Bishop of Berytus; John of Antioch; to Chelidonius | names, as printed | Controversiae, De Christo, III, 4 |
+| de Incarn. Dom. Sacram. (Ambrose) | *Of the Sacrament of the Lord's Incarnation* | title, in italics | Controversiae, De Christo, III, 4 |
+| purus homo | a mere man | Cerinthus, the Pelagians, Nestorius | Controversiae, De Christo, III, 5 |
+| Dei genitrix; Christi genitrix | the Mother of God; the Mother of Christ | Nestorius | Controversiae, De Christo, III, 5 |
+| substantialiter communicando hypostasim; accidentaliter | by substantially communicating the hypostasis; accidentally | Nestorian union | Controversiae, De Christo, III, 5 |
+| secundum habitationem; operationem; participationem | according to indwelling; operation; participation | the Nestorian modes of union; unio voluntatis et dilectionis "the union of will and love" | Controversiae, De Christo, III, 5 |
+| copula conjugalis; conjunctio spiritualis | the conjugal bond; the spiritual conjunction | Theodore's similitude | Controversiae, De Christo, III, 5 |
+| reprehensio 12 anathematismorum | the reprehension of the 12 anathematisms | Theodoret against St. Cyril | Controversiae, De Christo, III, 5 |
+| Eutychianista | a Eutychianist | of Luther | Controversiae, De Christo, III, 5 |
+| personam voca subsistentiam (Calvin) | call a person a subsistence | Sermo "the Word"; substantia incommunicabilis "an incommunicable substance" | Controversiae, De Christo, III, 5 |
+| vitiosa æquivocatio | a faulty equivocation | of Calvin's 'person of the Mediator' | Controversiae, De Christo, III, 5 |
+| Conc. de Nat. Dom. (Luther); de Majest. hom. Christ. (Brentius); Instit. | the Sermon *Of the Nativity of the Lord*; *Of the Majesty of the Man Christ*; the *Institutes* | titles, in italics | Controversiae, De Christo, III, 5 |
+| Cassianus; Anastasius Presbyter; Evagrius; Jacobus Andreæ | Cassian; Anastasius the Priest; Evagrius; James Andreæ | names | Controversiae, De Christo, III, 5 |
+| novi Samosateni; novi Ariani | the new Samosatenes; the new Arians | refuted in Book I | Controversiae, De Christo, III, 6 |
+| cæcus illuminatus | the blind man enlightened | John ix | Controversiae, De Christo, III, 6 |
+| nota exclamationis vel admirationis; articulus | the mark of exclamation or wonder; the article | ὦ and ὁ at John xx, 28 | Controversiae, De Christo, III, 6 |
+| unitas habitationis, voluntatis, operationis, participationis | unity of indwelling, of will, of operation, of participation | the Nestorians' answer; unitas personæ "unity of person" | Controversiae, De Christo, III, 6 |
+| carnalis copula | the carnal bond | of man and wife; as copula conjugalis III, 5 | Controversiae, De Christo, III, 6 |
+| Dii quidam per participationem et gratiam | Gods of a sort by participation and grace | of holy men, Ps. lxxxi, 6 | Controversiae, De Christo, III, 6 |
+| Jesus non est Christus (I Jo. ii, 22) | that Jesus is the Christ | Douay-Rheims kept, with a note; the Vulgate has no 'non' | Controversiae, De Christo, III, 6 |
+| duodecim capitula seu anathematismi | the twelve chapters or anathematisms | of Cyril, received at Ephesus | Controversiae, De Christo, III, 6 |
+| secundum substantiam unitum | united according to substance | Cyril's second chapter; veraciter "truly" | Controversiae, De Christo, III, 6 |
+| unitio; secundum compositionem, sive secundum subsistentiam | the uniting; according to composition, or according to subsistence | V Synod, can. 4; duæ subsistentiæ "two subsistences" | Controversiae, De Christo, III, 6 |
+| abusive et non vere | improperly and not truly | V Synod, can. 6, of the Mother of God | Controversiae, De Christo, III, 6 |
+| ex professo | professedly | of Cyril and Cassian against Nestorius | Controversiae, De Christo, III, 6 |
+| insubsistens | without subsistence | Damascene; ex utroque genere concretus "compounded of both kinds" (Cyprian) | Controversiae, De Christo, III, 6 |
+| Incarnationis Sacramenta | the Sacraments of the Incarnation | Ambrose | Controversiae, De Christo, III, 6 |
+| de Incarnat. Dom.; Apolog. pro duod. capit. (Cyril); in Eunom.; cont. Jud.; de virginit. custod. ad Eustoch.; Enchir. | *Of the Incarnation of the Lord*; the *Apology for the Twelve Chapters*; *Against Eunomius*; *Against the Jews*; the epistle *Of the Keeping of Virginity* to Eustochium; the *Enchiridion* | titles, in italics | Controversiae, De Christo, III, 6 |
+| Genuit; creavit (Basil on Prov. viii) | *Genuit* (Begot); *creavit* (created) | Latin kept with glosses; of God the Son / of him who took the form of a servant | Controversiae, De Christo, III, 6 |
+| filii Dei (Gal. iv, 6) | sons of God | Bellarmine's words, with a note; the Vulgate has filii only | Controversiae, De Christo, III, 6 |
 
 ## Terms of exposition
 
