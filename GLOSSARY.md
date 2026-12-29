@@ -947,6 +947,57 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | de Incarnat. Dom.; Apolog. pro duod. capit. (Cyril); in Eunom.; cont. Jud.; de virginit. custod. ad Eustoch.; Enchir. | *Of the Incarnation of the Lord*; the *Apology for the Twelve Chapters*; *Against Eunomius*; *Against the Jews*; the epistle *Of the Keeping of Virginity* to Eustochium; the *Enchiridion* | titles, in italics | Controversiae, De Christo, III, 6 |
 | Genuit; creavit (Basil on Prov. viii) | *Genuit* (Begot); *creavit* (created) | Latin kept with glosses; of God the Son / of him who took the form of a servant | Controversiae, De Christo, III, 6 |
 | filii Dei (Gal. iv, 6) | sons of God | Bellarmine's words, with a note; the Vulgate has filii only | Controversiae, De Christo, III, 6 |
+| Hominis vox (Philipp. ii, 7) | the word *Man* | as it ordinarily signifieth a mere man (purus homo) | Controversiae, De Christo, III, 7 |
+| Habitus (Philipp. ii, 7); indumentum; vestis | *Habitus* (habit); clothing; garment | Latin kept with a gloss, weighed against the Greek; externa figura "the outward figure" | Controversiae, De Christo, III, 7 |
+| retorqueri in adversarios (argumentum) | to be turned back upon the adversaries | Cassian; as the Suarez row | Controversiae, De Christo, III, 7 |
+| nomen Deus absolute positum | the name God put absolutely | mala consequentia "a bad consequence" | Controversiae, De Christo, III, 7 |
+| gignere (of Mary); anterior, posterior | to beget; prior, later | Dei genitrix "the Mother of God"; peperit "brought forth"; antiquior "more ancient" | Controversiae, De Christo, III, 7 |
+| homo Deifer; caro Deifera | a God-bearing man (*homo Deifer*); God-bearing flesh (*caro Deifera*) | Latin beside the English at first mention; caro Dei gestatrix "flesh the bearer of God" | Controversiae, De Christo, III, 7 |
+| domicilium ac sedes; templum ac sedes | the dwelling and seat; the temple and seat | of the flesh, of the humanity | Controversiae, De Christo, III, 7 |
+| domus hujus nostræ habitationis (II Cor. v, 1); Unus est Mediator (I Tim. ii, 5) | the house of this our habitation; There is one Mediator | Bellarmine's words, with notes giving the Vulgate | Controversiae, De Christo, III, 7 |
+| non debet dicit Maria genitrix; quæ Mariæ ullo modo conveniunt; in quo sunt duæ personæ | ought not to be called Mother; which in no manner befit Mary; in whom are two persons | the first two by the sense (dicit for dici; ullo for nullo), the third as printed; translator's notes | Controversiae, De Christo, III, 7 |
+| uniri essentialiter; accidentaliter; substantialiter | to be united essentially; accidentally; substantially | the three manners; hypostatice "hypostatically" | Controversiae, De Christo, III, 8 |
+| trahi ad esse alterius suppositi; ad subsistentiam | to be drawn to the being of another supposit; to the subsistence | of the human nature | Controversiae, De Christo, III, 8 |
+| per se existere; per se subsistere | to exist by itself; to subsist by itself | natura intellectualis per se existens "an intellectual nature existing by itself" | Controversiae, De Christo, III, 8 |
+| communicari per se / per accidens | to be communicated of themselves / by accident | attributa, seu proprietates "attributes, or properties" | Controversiae, De Christo, III, 8 |
+| Concordia; repetitio copiosa; liber Concordiæ | the Concord; the copious repetition; the book of the Concord | roman, as in III, 1 | Controversiae, De Christo, III, 8 |
+| per energiam | by energy | Brentius and Smidelin; energiam operans "working an energy" (Julius) | Controversiae, De Christo, III, 8 |
+| ferrum ignitum; ferrum candens | fired iron; glowing iron | the likeness of Basil, Damascene, Origen | Controversiae, De Christo, III, 8 |
+| pirus; malus; ramus insitus; insitio | pear tree; apple tree; grafted branch; grafting | the likeness of St. Thomas and St. Bonaventure; ramusculus "little branch" | Controversiae, De Christo, III, 8 |
+| ars Medicinæ et Jurisprudentiæ; Medicus; Jurisperitus | the art of Medicine and of Jurisprudence; Physician; Lawyer | two accidental forms in one supposit | Controversiae, De Christo, III, 8 |
+| dotes (naturæ) | endowments | as III, 1 | Controversiae, De Christo, III, 8 |
+| omnipotentia, omnipræsentia, omnijustitia; omnisapiens, omnijustus | omnipotence, omnipresence, all-justice; all-wise, all-just | the Lutherans' words; omnisapientia "all-wisdom" | Controversiae, De Christo, III, 8 |
+| Christus homo; Christus Deus | the man Christ; Christ God | in III, 8 to III, 11; "Christ as man" (II, 6) is of predestination | Controversiae, De Christo, III, 8 |
+| conjunctio extrinseca; navis et nauta | an extrinsic conjunction; the ship and the sailor | agens principale et instrumentum "the principal agent and the instrument" | Controversiae, De Christo, III, 8 |
+| communicatio accidentaria donorum | accidental communication of gifts | accidentaria as accidentalis | Controversiae, De Christo, III, 8 |
+| de rec. Fid. confess.; Orat. in S. Nativit.; de princip.; Serm. 3. in vig. Nat.; Apolog. cont. Orient.; hist. (Evagrii) | *Of the Right Confession of Faith*; the Oration *On the Holy Nativity*; *Of Principles*; Sermon 3 *On the Vigil of the Nativity*; the *Apology against the Orientals*; the *History* | titles, in italics | Controversiae, De Christo, III, 8 |
+| can. 4 and can. 5 of the V Synod (second non; unam subsistentiam ejus subsistentiam) | as printed; by the sense | translator's notes; a third note on the numbering of the arguments | Controversiae, De Christo, III, 8 |
+| communicatio realis; verbaliter / realiter; plane verbalis | real communication; verbally / really; merely verbal | of the divine attributes | Controversiae, De Christo, III, 9 |
+| Immensitas sive Ubiquitas; Omnipræsentia | Immensity or Ubiquity; Omnipresence | capitals as printed | Controversiae, De Christo, III, 9 |
+| de essentia unionis hypostaticæ | of the essence of the hypostatical union | Chemnitz against Brentius and Smidelin | Controversiae, De Christo, III, 9 |
+| concreta nomina; in concreto; formaliter | concrete names; in the concrete; formally | *homo* (man) kept in Latin with a gloss where it is named as a word | Controversiae, De Christo, III, 9 |
+| Nicolaus Selneccerus; Petrus Martyr; Theol. Wirtemb. | Nicholas Selneccer; Peter Martyr; the Theologians of Würtemberg | names | Controversiae, De Christo, III, 9 |
+| lib. de duab. nat. (Kemnitii); Pæd. (Selnecceri); cont. Brent. (Bezæ); Dial. de duab. nat. | *Of the Two Natures*; the *Pedagogy*; *Against Brentius*; the Dialogue *Of the Two Natures* | titles, in italics | Controversiae, De Christo, III, 9 |
+| ex vi hypostaticæ unionis | by force of the hypostatical union |  | Controversiae, De Christo, III, 10 |
+| inconfusus (naturæ, voluntates, operationes) | unconfused | VI Council; inconfuse stays "without confusion" | Controversiae, De Christo, III, 10 |
+| propria; communitates | the proper things; communities | "no longer properties, but communities" | Controversiae, De Christo, III, 10 |
+| incompossibiles | incompossible | of the properties of the two natures | Controversiae, De Christo, III, 10 |
+| actu replere infinitos Mundos | actually to fill infinite Worlds | Mundus with its capital "World" | Controversiae, De Christo, III, 10 |
+| reipsa | in very deed | as re ipsa, III, 8 | Controversiae, De Christo, III, 10 |
+| epitheta causæ principalis | the epithets of the principal cause | calamus "the pen" | Controversiae, De Christo, III, 10 |
+| per informationem | by informing | of fire in iron, opposed to per unionem "by a union" | Controversiae, De Christo, III, 10 |
+| nigror, nigredo; candor; durities | blackness; glow; hardness | of glowing iron | Controversiae, De Christo, III, 10 |
+| remotis miraculis et præstigiis | miracles and juggleries apart |  | Controversiae, De Christo, III, 10 |
+| Concilium Martini Papæ; serm. 191. de temp.; repetitio articulorum controversorum; IV. sent. | the Council of Pope Martin; sermon 191 *Of the Season*; the repetition of the controverted articles; IV *Sentences* | titles and references | Controversiae, De Christo, III, 10 |
+| Ubiquistæ; Brentiani | the Ubiquists; the Brentians | names | Controversiae, De Christo, III, 11 |
+| localiter; divino modo; sacramentaliter | locally; in a divine manner; sacramentally | of being in place | Controversiae, De Christo, III, 11 |
+| Cœna | the Supper | Cœna Domini "the Lord's Supper", III, 1 | Controversiae, De Christo, III, 11 |
+| ubiquitas accidentaria | accidental ubiquity | esse ubique per se / per accidens "to be everywhere of himself / by accident" | Controversiae, De Christo, III, 11 |
+| moveri proprie de loco ad locum; metaphorice; apparenter | to be moved properly from place to place; metaphorically; apparently | motus metaphoricus "metaphorical motion" | Controversiae, De Christo, III, 11 |
+| novi loci adeptio; deserere, acquirere locum | the gaining of a new place; to leave, to gain a place |  | Controversiae, De Christo, III, 11 |
+| qua scriptum est | inasmuch as it is written | as printed | Controversiae, De Christo, III, 11 |
+| lib. ad Donat. (Fulgentii); disput. Athan., Arii, et Sabellii; disput. cum Ario (Vigilii) | the book to Donatus; the *Disputation of Athanasius, Arius, and Sabellius*; the *Disputation with Arius* | titles | Controversiae, De Christo, III, 11 |
+| Jer. XXIII, 25; Genes. XIX; XXIX, 21 | kept as printed | wrong references; translator's notes give Jer. xxiii, 24 and Gen. xviii, 21 | Controversiae, De Christo, III, 11 |
 
 ## Terms of exposition
 
