@@ -998,6 +998,73 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | qua scriptum est | inasmuch as it is written | as printed | Controversiae, De Christo, III, 11 |
 | lib. ad Donat. (Fulgentii); disput. Athan., Arii, et Sabellii; disput. cum Ario (Vigilii) | the book to Donatus; the *Disputation of Athanasius, Arius, and Sabellius*; the *Disputation with Arius* | titles | Controversiae, De Christo, III, 11 |
 | Jer. XXIII, 25; Genes. XIX; XXIX, 21 | kept as printed | wrong references; translator's notes give Jer. xxiii, 24 and Gen. xviii, 21 | Controversiae, De Christo, III, 11 |
+| Descensus ad inferos; Descensus ad judicium | the Descent into hell; the Descent to judgment | articles of the Creed | Controversiae, De Christo, III, 12 |
+| apparentia; Nativitas apparens | appearance; an apparent Nativity | as the Manichees said | Controversiae, De Christo, III, 12 |
+| Quem oportet cœlum suscipere (Act. iii, 21); Quem oportet cœlo recipi | *Quem oportet cœlum suscipere* (Whom heaven must receive); *Quem oportet cœlo recipi* (Who must be received in heaven) | kept in Latin, the wording being weighed; the two senses in English, italic; note on usque ad / usque in tempora | Controversiae, De Christo, III, 12 |
+| penetravit cœlos (Hebr. iv, 14); penetrare cœlos | hath passed into the heavens (*penetravit cœlos*); to pass through the heavens | Douay-Rheims in the verse, with the Latin beside it; "pass through" in his own prose | Controversiae, De Christo, III, 12 |
+| cœlum corporeum; sedes Dei | the corporeal heaven; the seat of God | Douay-Rheims "throne" for sedes, Isa. lxvi, 1 (note) | Controversiae, De Christo, III, 12 |
+| localitas; umbras verberans | locality; beating shadows | Illyricus's word; of Illyricus | Controversiae, De Christo, III, 12 |
+| convexum summi cœli; convexum ultimum cœli | the convex of the highest heaven; the last convex of heaven | St. Thomas, Part III, quest. 57, art. 4 | Controversiae, De Christo, III, 12 |
+| propter veri corporis modum; moles corporis | by reason of the measure of a true body; the bulk of the body | Augustine to Dardanus | Controversiae, De Christo, III, 12 |
+| per tropos everti; præstigiator | to be overthrown by tropes; a juggler | præstigiæ "juggleries", III, 10 | Controversiae, De Christo, III, 12 |
+| locus locatum; mansio in loco | the place the thing placed; an abiding in a place |  | Controversiae, De Christo, III, 12 |
+| Pontifex Aaronicus; cœlestis Pontifex; interiora velaminis | the Aaronic High Priest; the heavenly High Priest; the inner parts of the veil | Heb. iv | Controversiae, De Christo, III, 12 |
+| cœlum empyreum; corpora gloriosa; status et motus | the empyrean heaven; glorious bodies; rest and motion |  | Controversiae, De Christo, III, 12 |
+| lib. de Ascens. Christi (Illyrici); lib. de duab. nat. Christ., et ascens. (Brentii); de Fid., et Symb.; de agon. Christ. | *Of the Ascension of Christ*; *Of the Two Natures of Christ, and the Ascension*; *Of Faith and the Creed*; *Of the Christian Combat* | titles, in italics; de Majest. Christ. "*Of the Majesty of Christ*" as printed | Controversiae, De Christo, III, 12 |
+| extendi; dedit (Philipp. ii, 9); Cœlum mihi sedes; Tunc apparebit signum Filii hominibus; Psal. CXIII, 16 | translated as printed, or by the Douay-Rheims | translator's notes: ostendi wanted; Vulgate donavit; Vulgate Cælum sedes mea; Vulgate Et tunc parebit, hominis; Douay-Rheims verse 24 | Controversiae, De Christo, III, 12 |
+| verba Cœnæ; templa | the words of the Supper; the temples | Cœna "the Supper", III, 11 | Controversiae, De Christo, III, 13 |
+| devorabo, et helluabor; scutellæ, pocula, canthari | I will devour, and guzzle; dishes, cups, tankards | Luther's words | Controversiae, De Christo, III, 13 |
+| canis fanatice; insulse asine; hara porcorum; sterquilinium | dog fanatic; witless ass; sty of swine; dunghill | Luther's words | Controversiae, De Christo, III, 13 |
+| personaliter; definitive, id est, ex definitione et decreto Dei | personally; definitively, that is, by the definition and decree of God | Brentius; the print has 'personatiter' | Controversiae, De Christo, III, 13 |
+| modus essendi; efficacia; efficaciter | manner of being; efficacy; efficaciously | energia "energy", III, 8 | Controversiae, De Christo, III, 13 |
+| Calvinismus; per realem sumptionem | Calvinism; by a real receiving |  | Controversiae, De Christo, III, 13 |
+| in suo Testamento (Brentii); lib. de duab. nat., et Ascens. Christ. | in his Testament; *Of the Two Natures, and the Ascension of Christ* | Testament roman; title in the order of the print | Controversiae, De Christo, III, 13 |
+| a minori substantia totum seipsum denominat | from the lesser substance he nameth his whole self | Chrysostom on John iii | Controversiae, De Christo, III, 14 |
+| Verbum Deus | God the Word | Rufinus | Controversiae, De Christo, III, 14 |
+| per id quod homo erat; per id quod Deus erat | by that which was man; by that which was God | Augustine, tract 78 on *John* | Controversiae, De Christo, III, 14 |
+| circumscriptibilis; circumscriptio; circumscriptum | circumscribable; circumscription; circumscribed | Cyril, Theodoret | Controversiae, De Christo, III, 14 |
+| corpus Dominicum; a corruptione et interitu alienum; impatibile | the Lord's body; free from corruption and destruction; impassible | Theodoret | Controversiae, De Christo, III, 14 |
+| divinitate præsentior; humanitate longinquior | more present in divinity; more distant in humanity | Leo | Controversiae, De Christo, III, 14 |
+| immensa, et illocalis divinitas | the immense, and illocal divinity | Chemnitz's first answer | Controversiae, De Christo, III, 14 |
+| localiter, circumscriptive, et sensibiliter | locally, circumscriptively, and sensibly | Chemnitz's third answer | Controversiae, De Christo, III, 14 |
+| fundamentum Patrum; ex professo | the foundation of the Fathers; expressly |  | Controversiae, De Christo, III, 14 |
+| in Symb. (Ruffini); tract. 78. in Jo.; serm. 2. de Ascens.; hom. 29. quæ est de Ascens.; lib. II. ad Trasimund. | in the *Explanation of the Creed*; tract 78 on *John*; sermon 2 *Of the Ascension*; homily 29 which is of the Ascension; Book II to Trasimund | titles and references | Controversiae, De Christo, III, 14 |
+| in illo vivimus, movemur, et sumus (Act. xvii, 28) | in him we live, move, and are | in Augustine's words; translator's note gives the Vulgate | Controversiae, De Christo, III, 14 |
+| dextera Dei; sedere a dextris, a sinistris; sessio | the right hand of God; to sit at the right hand, at the left; sitting | esse in dextera Dei "to be in the right hand of God" in Luther's gross sense | Controversiae, De Christo, III, 15 |
+| crasso modo; consequentia nulla; per extensionem | in a gross manner; the consequence is null; by extension | of the hand of God | Controversiae, De Christo, III, 15 |
+| sigilla plumbea Pontificum | the leaden seals of the Pontiffs | Peter placed at the left | Controversiae, De Christo, III, 15 |
+| pro latere, id est, pro loco æquali | for the side, that is, for an equal place | the right hand signifieth equality | Controversiae, De Christo, III, 15 |
+| Consedere nos fecit in cœlestibus in Christo (Ephes. ii, 6) | He hath made us sit together in the heavenly places, through Christ (*in Christo*) | Douay-Rheims, with the Latin beside it and a note on *nos*; "in Christ" in his answer | Controversiae, De Christo, III, 15 |
+| Filius a dextris Filii | the Son ... at the right hand of the Son | as printed; translator's note | Controversiae, De Christo, III, 15 |
+| evehi; consortium gloriæ; jussio | to be carried up; the fellowship of glory; bidding | Rufinus, Leo, Theodoret | Controversiae, De Christo, III, 15 |
+| non ipsi in se, sed in supposito | not to it in itself, but in the supposit | of the sitting given to the humanity; in concreto "in the concrete" | Controversiae, De Christo, III, 15 |
+| purpura Regis; solium; purpuratus Rex | the purple of a King; throne; the King clothed in purple | the similitude | Controversiae, De Christo, III, 15 |
+| habere naturaliter / per gratiam; participatio | to have naturally / by grace; participation |  | Controversiae, De Christo, III, 15 |
+| Antonius Nebrissensis, in explicatione quinquaginta locorum Scripturæ; lib. XII, thes. | Antony of Nebrija, in the *Explanation of Fifty Places of Scripture*; Book XII of the *Thesaurus* | name and titles | Controversiae, De Christo, III, 15 |
+| cui enim Angelorum (Hebr. i, 13); Psal. CIX, 6 | for to which of the angels; kept as printed | translator's notes: Vulgate Ad quem autem; the words are verse 5 | Controversiae, De Christo, III, 15 |
+| non in ipsa, sed in supposito; per gratiam unionis | not in itself, but in the supposit; by the grace of union | of the glory, power and judgment given to the humanity | Controversiae, De Christo, III, 16 |
+| jus habere in; præesse | to have right over; to be set over | of the humanity over all creatures | Controversiae, De Christo, III, 16 |
+| attributio dominii; fabulæ Judaicæ; proceritas | the attribution of dominion; Jewish fables; tallness | Rabbi Solomon on *Deut.* iv | Controversiae, De Christo, III, 16 |
+| dimittere peccata; remittere peccata | to forgive sins; to remit sins | propria auctoritate "by his own authority"; ut instrumentum divinitatis "as the instrument of the divinity" | Controversiae, De Christo, III, 16 |
+| infinita virtus; infinita potestas | infinite virtue; an infinite power | virtus "virtue", potestas "power" kept apart | Controversiae, De Christo, III, 16 |
+| per gratiam et auxilium; præsentia corporalis; alieni Dii | by grace and help; corporal presence; strange Gods |  | Controversiae, De Christo, III, 16 |
+| idiomata; potestas judicandi; virtus vivificandi | idioms; the power of judging; the virtue of giving life | three divine idioms | Controversiae, De Christo, III, 16 |
+| Quia Filius hominis est; Dedit ei judicium facere; nolite mirari hoc (Joan. v, 27-28) | kept in Latin with the English in round brackets | two ways of joining the words (Chrysostom) | Controversiae, De Christo, III, 16 |
+| exterius et sensibiliter; exterius judicium | outwardly and sensibly; the outward judgment |  | Controversiae, De Christo, III, 16 |
+| realis respectu suppositi, verbalis respectu naturarum | real in respect of the supposit, verbal in respect of the natures | of the communication of idioms | Controversiae, De Christo, III, 16 |
+| plenitudo Divinitatis (Col. ii, 9); corporaliter; umbratice | the fulness of the Godhead (verse, Douay-Rheims), of the Divinity (prose); corporeally; in a shadowy manner | gerere Dei personam "to bear the person of God" | Controversiae, De Christo, III, 16 |
+| adimpletio vaticiniorum; impletio, repletio locorum; per effectus suos | the fulfilment of the prophecies; the filling of places; by his effects | Ut impleret omnia "That he might fill all things" | Controversiae, De Christo, III, 16 |
+| repletio successiva; genera locorum; diffundere se | successive filling; the kinds of places; to diffuse himself |  | Controversiae, De Christo, III, 16 |
+| lib. de Incarn. (Cyrilli); epist. 83. ad Monach. Palæst. (Leonis) | *Of the Incarnation*; epistle 83 to the Monks of Palestine | title and reference | Controversiae, De Christo, III, 16 |
+| Joan : XIII, 9; Quartum argumentum XVIII; Matth. XVIII, 2; In Christo habitat; In ipso sunt; supra omnes cœlos | kept as printed, or translated by the sense | translator's notes: John xiii, 3; *Matt.* supplied; Matt. xviii, 20; Vulgate in ipso inhabitat; in quo sunt; super | Controversiae, De Christo, III, 16 |
+| persona est individua substantia; indivisio | a person is an individual substance; indivision | unum subsistens "one subsisting thing"; ratione subsistentiæ "by reason of subsistence" | Controversiae, De Christo, III, 17 |
+| ex duabus naturis indivisis inseparabiliter, et inconfuse | of two natures undivided inseparably, and unconfusedly | Chalcedon, the VI Council, Leo | Controversiae, De Christo, III, 17 |
+| indistanter; unio indistans; distare | indistantly; an indistant union; to be distant | Damascene's Greek word copied beside it | Controversiae, De Christo, III, 17 |
+| globus Solis; orbis Solis; orbis inferior | the globe of the Sun; the orb of the Sun; the lower orb | the example | Controversiae, De Christo, III, 17 |
+| secundum totum / secundum partem; adæquare immensitatem | according to the whole / according to a part; to equal the immensity |  | Controversiae, De Christo, III, 17 |
+| molis quantitate; quantitate virtutis | in quantity of bulk; in quantity of virtue | of a star and of the humanity | Controversiae, De Christo, III, 17 |
+| Verbum alicubi non est homo | *The Word somewhere is not man* | a proposition weighed for its meaning: English, italic | Controversiae, De Christo, III, 17 |
+| sustentat humanitatem ut suam et propriam; informat | sustaineth the humanity as its own and proper; informeth | of the Word; of the rational soul | Controversiae, De Christo, III, 17 |
 
 ## Terms of exposition
 
