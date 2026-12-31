@@ -1065,6 +1065,88 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | molis quantitate; quantitate virtutis | in quantity of bulk; in quantity of virtue | of a star and of the humanity | Controversiae, De Christo, III, 17 |
 | Verbum alicubi non est homo | *The Word somewhere is not man* | a proposition weighed for its meaning: English, italic | Controversiae, De Christo, III, 17 |
 | sustentat humanitatem ut suam et propriam; informat | sustaineth the humanity as its own and proper; informeth | of the Word; of the rational soul | Controversiae, De Christo, III, 17 |
+| omnia humana transcendit; humanæ passiones | transcendeth all human things; human passions | Cyril to Succensus; passibilis "passible", obnoxia "liable" | Controversiae, De Christo, III, 18 |
+| impartibiliter; partibiliter | impartibly; partibly | Cyril on the coat without seam; 'partibiliter transiens' translated as printed | Controversiae, De Christo, III, 18 |
+| litteris majusculis; argumentum insolubile | in capital letters; an insoluble argument | of Brentius | Controversiae, De Christo, III, 18 |
+| absolute ubique; hostiæ consecratæ | absolutely everywhere; consecrated hosts | typus Agni Paschalis "the type of the Paschal Lamb" | Controversiae, De Christo, III, 18 |
+| forma humana; forma Dei | human form; the form of God | Ambrose on Luke x, 35 | Controversiae, De Christo, III, 18 |
+| insignis impostor; incauti | a notable impostor; the unwary | impudentia "shamelessness" | Controversiae, De Christo, III, 18 |
+| corpusculum; parvitas; angustiæ | little body; smallness; straits | Jerome to Marcella; Volusian's question | Controversiae, De Christo, III, 18 |
+| Illic (Gelasii) | *Illic* (there) | the word weighed: Latin kept, English in round brackets | Controversiae, De Christo, III, 18 |
+| epist. 1. ad Success.; lib. cont. Vigilant.; epist. 148. ad Marcel.; Serm. 14. de verb. Apost.; lib. de duab. nat. | epistle 1 to Succensus; the book *Against Vigilantius*; epistle 148 to Marcella; Sermon 14 *Of the Words of the Apostle*; the book *Of the Two Natures* | titles and references | Controversiae, De Christo, III, 18 |
+| conditio humanitatis; proprietas | the condition of the humanity; property | Gelasius; mutabilis "mutable" | Controversiae, De Christo, III, 18 |
+| totus / totum (Magistri); totaliter | *totus* (whole, in the masculine) / *totum* (the whole, in the neuter); wholly | Latin kept, the forms weighed; *totus Christus* (the whole Christ), *totum Christi* (the whole of Christ) | Controversiae, De Christo, III, 19 |
+| Iste homo est ubique; singulare hominis | *Iste homo est ubique* (This man is everywhere); the singular of man | Bonaventure; the pronoun *Iste* kept in Latin | Controversiae, De Christo, III, 19 |
+| Compendium Theologicæ veritatis; Compendium illud Theologiæ | the *Compendium of Theological Truth*; that *Compendium of Theology* | titles, in italics | Controversiae, De Christo, III, 19 |
+| in pluribus locis; personalis unio | in several places; the personal union | pugnat secum "is at variance with itself" | Controversiae, De Christo, III, 19 |
+| 3. p. quæst. LII, art. 3; in corp. art.; in III. dist. 22. quæst. II; cont. Gent. | Part III, quest. 52, art. 3; in the body of the article; on Book III, dist. 22, quest. 2; *Against the Gentiles* | references; the Master's own work "in Book III" | Controversiae, De Christo, III, 19 |
+| de re / de sermone; modus loquendi; de plano | of the thing / of the speech; the manner of speaking; plainly | Bonaventure | Controversiae, De Christo, III, 19 |
+| locum sibi determinat; quantum est de se | determineth a place to itself; as far as is of itself | of the human nature | Controversiae, De Christo, III, 19 |
+| gratia unionis; gratia creata; Sacramentaliter | the grace of union; created grace; Sacramentally |  | Controversiae, De Christo, III, 19 |
+| ratio formalis et immediata; statuere; ponere | the formal and immediate reason; to set; to place | of the body in several places | Controversiae, De Christo, III, 19 |
+| supponit pro supposito; simpliciter | standeth for the supposit; simply | of the word *Homo* as subject | Controversiae, De Christo, III, 19 |
+| tenet se ex parte subjecti / prædicati | holdeth itself on the part of the subject / predicate | of the adverb *ubique*; *Christus homo est ubique*, *Christus ubique est homo* kept in Latin | Controversiae, De Christo, III, 19 |
+| summe felix, summe pulcher, summe beatus | supremely happy, supremely beautiful, supremely blessed | Brentius's last argument; Christus homo "Christ the man" | Controversiae, De Christo, III, 20 |
+| divina excellentia / corporea imbecillitas; cœlestis majestas / terrestris parvitas; spiritualis pulchritudo / carnalis deformitas | divine excellence / corporeal weakness; heavenly majesty / earthly smallness; spiritual beauty / carnal deformity | Brentius's words, twice | Controversiae, De Christo, III, 20 |
+| membrorum proportio, cum suavitate coloris | the proportion of the members, with sweetness of colour | Augustine's definition of beauty | Controversiae, De Christo, III, 20 |
+| instrumenta motus; malum et turpe | instruments of motion; evil and unseemly | of man | Controversiae, De Christo, III, 20 |
+| Eutychianismus; esse corporeum, terrenum, et carneum | Eutychianism; the being corporeal, earthly, and of flesh |  | Controversiae, De Christo, III, 20 |
+| Indulgentiarum, Purgatorii reprehensio | the censure of Indulgences, of Purgatory | of Luther | Controversiae, De Christo, III, 20 |
+| scientia animæ Christi; perfectio; descensus ad inferos | the knowledge of the soul of Christ; perfection; the descent into hell | the two controversies of Book IV | Controversiae, De Christo, IV, 1 |
+| Agnoitæ; Themistius Diaconus | the Agnoetæ; Themistius the Deacon | the ancient heresy; ignorare "to be ignorant of" | Controversiae, De Christo, IV, 1 |
+| mens humana ignorans; paulatim | an ignorant human mind; little by little | of the soul of Christ learning | Controversiae, De Christo, IV, 1 |
+| intempestiva narratio; commenta | an unseasonable narration; inventions | Luther | Controversiae, De Christo, IV, 1 |
+| proficere (Luc. ii, 52) | to advance | Douay-Rheims "advanced"; kept in his own prose and in the Fathers | Controversiae, De Christo, IV, 1 |
+| per intervalla; gravatim | by intervals; grudgingly | Bucer; Calvin | Controversiae, De Christo, IV, 1 |
+| abruptum votum; alternis votis vacillare; subito elapsum | an abrupt wish; to waver with alternate wishes; suddenly slipped from him | Calvin on the prayer in the garden | Controversiae, De Christo, IV, 1 |
+| mortem deprecari; frenum injicere; castigare ac revocare | to pray against death; to put a bridle on; to chastise and recall | Calvin | Controversiae, De Christo, IV, 1 |
+| ab ipsis carceribus; cogere in ordinem; meditata oratio | from the very starting-post; to bring into order; a premeditated prayer | Calvin | Controversiae, De Christo, IV, 1 |
+| plenus / qui implebatur (Luc. ii, 40) | *plenus* (full) / *qui implebatur* (who was being filled) | Latin kept beside the Greek; participium præsens "the present participle" | Controversiae, De Christo, IV, 1 |
+| hom. Dom. I. post Epiph.; Confess. ad Carol. V; lib. cont. Andream Jacobi de duab. nat. Chr. | the homily of the I Sunday after Epiphany; the *Confession to Charles V*; the book against James Andreæ *Of the Two Natures of Christ* | Luther (also Bede, IV, 3); Zwingli; Beza | Controversiae, De Christo, IV, 1 |
+| communis sententia; emendatio | the common opinion; amendment | of Catholics | Controversiae, De Christo, IV, 1 |
+| unctio; unctus (Christi) | anointing; anointed | in ipsa conceptione "in the conception itself"; Christus "anointed" | Controversiae, De Christo, IV, 2 |
+| in specie columbæ | in the form of a dove | of the Holy Ghost in the 30th year | Controversiae, De Christo, IV, 2 |
+| virga florens; partus; conceptus | a flowering rod; the birth; the conception | Isa. xi, 1; fruit and flower | Controversiae, De Christo, IV, 2 |
+| sapientia, intellectu, consilio, fortitudine, scientia, et pietate | with wisdom, understanding, counsel, fortitude, knowledge, and godliness | Douay-Rheims, Isa. xi, 2 | Controversiae, De Christo, IV, 2 |
+| plenum gratiæ; Verbum caro factum est plenum gratiæ et veritatis | *plenum gratiæ* (full of grace); *Verbum caro factum est plenum gratiæ et veritatis* (The Word was made flesh full of grace and truth) | Latin kept: nominative of the masculine gender in the Greek | Controversiae, De Christo, IV, 2 |
+| Præcursor | the Precursor | of John; Augustine, *Of the Trinity* XV, 26 | Controversiae, De Christo, IV, 2 |
+| unctio expleta; invisibiliter / visibiliter; exteriore signo | the anointing fulfilled; invisibly / visibly; by an outward sign | Jerome on Isa. lxi | Controversiae, De Christo, IV, 2 |
+| sine mensura / cum mensura | without measure / with measure | secundum mensuram "according to measure" (note on John iii, 34) | Controversiae, De Christo, IV, 2 |
+| perfectissima cognitio; constantia; absque usu rationis | most perfect knowledge; constancy; without the use of reason | Eusebius on Ps. xxi, 11; cella "cell" | Controversiae, De Christo, IV, 3 |
+| hominem egit; ignoratio | acted the man; ignorance | Ambrose, *Of the Faith* V, 18 | Controversiae, De Christo, IV, 3 |
+| proficere; profectus; incrementum | to advance; advancement; increase | internus profectus "inward advancement" | Controversiae, De Christo, IV, 3 |
+| detegi et elucere | to be uncovered, and shine forth | Nazianzen | Controversiae, De Christo, IV, 3 |
+| omnis fons Spiritus sancti; per partes | the whole fountain of the Holy Ghost; by parts | the Gospel which the Nazarenes read | Controversiae, De Christo, IV, 3 |
+| per vagitus et infantiam; solitis mensibus | through wailings and infancy; for the wonted months | Jerome on Jer. xxxi, 22 | Controversiae, De Christo, IV, 3 |
+| vulgus hominum; vulgaris homo | the common sort of men; a common man | Athanasius; Samosatensis "the Samosatene" | Controversiae, De Christo, IV, 3 |
+| externa demonstratio sapientiæ | the outward shewing of wisdom | Athanasius | Controversiae, De Christo, IV, 3 |
+| mutationes ætatum; dotes animæ | the changes of ages; the endowments of the soul | Augustine | Controversiae, De Christo, IV, 3 |
+| accessio additioque; secundum hypostasim unio | accession and addition; the union according to hypostasis | Damascene III, 22 | Controversiae, De Christo, IV, 3 |
+| grandiusculus; perfectæ ætatis | somewhat grown; of perfect age | Bernard on *Missus est* | Controversiae, De Christo, IV, 3 |
+| lib. X. demonst. Evang.; Orat. in Basil., parum a med.; ult. med.; lib. II de Peccat. mer. et rem.; epist. ad Serg. | Book X of the *Evangelical Demonstration*; the Oration *On Basil*, a little from the middle; beyond the middle; Book II *Of the Merits and Remission of Sins*; the epistle to Sergius | titles and references | Controversiae, De Christo, IV, 3 |
+| personaliter factus homo; capax | personally made man; capable | of the Word and the humanity | Controversiae, De Christo, IV, 4 |
+| anima sua propria; anima Sapientiæ; insipiens | his own proper soul; the soul of Wisdom; unwise | the first reason | Controversiae, De Christo, IV, 4 |
+| naturalis (sapientia et gratia); infusa | natural; infused | Augustine, *Enchiridion* 40 | Controversiae, De Christo, IV, 4 |
+| ab intrinseco principio; per modum naturæ; redundare; manare | from an intrinsic principle; by way of nature; to overflow; to flow forth | of gifts from one nature of Christ into the other | Controversiae, De Christo, IV, 4 |
+| hæres omnium bonorum paternorum; successio ex morte Patris | heir of all the Father's goods; the succession by the death of the Father | the third reason; munera "gifts" (Gen. xxv, 6) | Controversiae, De Christo, IV, 4 |
+| Caput hominum et Angelorum; beatitudo | Head of men and of Angels; beatitude | the fourth reason | Controversiae, De Christo, IV, 4 |
+| secundus Adam; animantia | the second Adam; living creatures | the fifth reason (Gen. ii, 20) | Controversiae, De Christo, IV, 4 |
+| natura integra; defectus consequentes naturam corruptam | the entire nature; defects following upon the corrupted nature | what Christ took in the Incarnation | Controversiae, De Christo, IV, 5 |
+| fomes | the *fomes* | kept in Latin, explained once in a note, as in Suarez | Controversiae, De Christo, IV, 5 |
+| conducere ad finem Incarnationis; mereri apud Deum | to conduce to the end of the Incarnation; to merit with God | noxia "hurtful" | Controversiae, De Christo, IV, 5 |
+| debuit assimilari (Hebr. ii, 17) | it behoved him to be made like | Douay-Rheims, kept in his paraphrases; excepto peccato "sin excepted" | Controversiae, De Christo, IV, 5 |
+| rebellio partis inferioris; podagra | the rebellion of the lower part; gout |  | Controversiae, De Christo, IV, 5 |
+| redundans; plenus; implebatur | *redundans* (overflowing); *plenus* (full); *implebatur* (was being filled) | Latin kept beside the Greek word; noster Interpres "our Interpreter" | Controversiae, De Christo, IV, 5 |
+| sapientia increata / creata; organa corporea | wisdom uncreated / created; the corporeal organs | Athanasius's sense of Luke ii, 40 | Controversiae, De Christo, IV, 5 |
+| sapientia acquisita per experimentum proprium; theorice / practice | wisdom acquired by his own experience; theoretically / practically | infusa scientia "infused knowledge" | Controversiae, De Christo, IV, 5 |
+| proficere apud Deum et homines; absolutæ res; gratior | to advance with God and men; absolute things; more pleasing | Luke ii, 52 | Controversiae, De Christo, IV, 5 |
+| signa benevolentiæ; opera maxime meritoria | signs of benevolence; works most meritorious |  | Controversiae, De Christo, IV, 5 |
+| in persona Ecclesiæ; de corpore, non de Capite | in the person of the Church; of the body, not of the Head | Gregory's first exposition of Mark xiii, 32 | Controversiae, De Christo, IV, 5 |
+| scire ad dicendum; nescientes facere | to know for telling; to make not to know | the last exposition | Controversiae, De Christo, IV, 5 |
+| Judex constitutus; sine spiritu | the appointed Judge; without the spirit |  | Controversiae, De Christo, IV, 5 |
+| secundum Dei beneplacitum; affectus naturalis | according to God's good pleasure; natural affection | of the prayer in the garden | Controversiae, De Christo, IV, 5 |
+| voluntas deliberata / naturalis; velleitas | a deliberate will / a natural will; a velleity | objectum secundum se tantum consideratum "the object considered according to itself only" | Controversiae, De Christo, IV, 5 |
+| lib. de XII grad. humil.; hom. de Trin.; Orat. 4. de Theol.; lib. IV in Eunom. | the book *Of the XII Degrees of Humility*; the homily *Of the Trinity*; Oration 4 *Of Theology*; Book IV *Against Eunomius* | Bernard; Chrysostom; Nazianzen; Basil | Controversiae, De Christo, IV, 5 |
 
 ## Terms of exposition
 
