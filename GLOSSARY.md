@@ -1242,6 +1242,91 @@ Owner: the Translator. One Latin term, one English rendering, unless the note sa
 | efficacia; per animæ præsentiam; mutatio personæ de loco ad locum | efficacy; by the presence of his soul; a change of the person from place to place | Calvin's 'spirit' | Controversiae, De Christo, IV, 13 |
 | participium; *inobedientibus seu non credentibus*; sententia singularis | participle; *inobedientibus seu non credentibus* (to the disobedient or the unbelieving); a singular opinion |  | Controversiae, De Christo, IV, 13 |
 | lib. VI Stromat.; lib. de Incarnat. qui incipit Mos pii hominis; expos. Symb.; quæst. Hebr. in Genes.; tract. in Psal. LXXXV | Book VI of the *Stromata*; the book *Of the Incarnation* which beginneth "It is the custom of a pious man."; the *Exposition of the Creed*; the *Hebrew Questions on Genesis*; the tract on *Ps.* lxxxv | titles and references | Controversiae, De Christo, IV, 13 |
+| traditio Patrum; consensus Patrum; recentiores hæretici | the tradition of the Fathers; the consent of the Fathers; later heretics | of the descent of Christ into hell | Controversiae, De Christo, IV, 14 |
+| compendium Fidei; repetitio; explicatio | compendium of the Faith; repetition; explication | of the Creed; notum per ignotum "the known by the unknown" | Controversiae, De Christo, IV, 14 |
+| maceries (Thaddæus) | wall | disrupit "broke through" | Controversiae, De Christo, IV, 14 |
+| lex mortuorum; primogenitus a mortuis; in inferioribus terræ | the law of the dead; the firstborn from the dead; in the lower parts of the earth | Irenæus; Col. i, 18 and Ephes. iv, 9, Douay-Rheims | Controversiae, De Christo, IV, 14 |
+| Protoplastus | the First-formed | Origen, of Adam | Controversiae, De Christo, IV, 14 |
+| plasmatio; dissolutio; ingenti intervallo | forming; dissolution; by a vast interval | Athanasius; the print has 'ingenii', with a note | Controversiae, De Christo, IV, 14 |
+| Myrrha, et gutta, et casia (Ps. xliv, 9); stacte | Myrrh and stacte and cassia; stacte | Douay-Rheims; Basil's 'gutta' and 'stacte' both "stacte" | Controversiae, De Christo, IV, 14 |
+| gratia dispensationis | for the sake of the dispensation | Basil | Controversiae, De Christo, IV, 14 |
+| e manu inferi (Ps. xlviii, 16); Non relinques animam meam in inferno (Ps. xv, 10) | from the hand of hell; Thou wilt not leave my soul in hell | Douay-Rheims, each with a note on the Vulgate wording | Controversiae, De Christo, IV, 14 |
+| inter mortuos liber; sine adjutorio (Ps. lxxxvii, 5-6) | free among the dead; without help | Douay-Rheims; in Epiphanius and Ambrose | Controversiae, De Christo, IV, 14 |
+| copulam unionem sortita; anima deificata | having obtained a bond, a union; the deified soul | Cyril; Damascene | Controversiae, De Christo, IV, 14 |
+| cavositas; sentina; triduum mortis expunctum; compotes sui | cavity; sink; fulfilled the three days of death; partakers of himself | Tertullian | Controversiae, De Christo, IV, 14 |
+| lex humanæ necessitatis; consummatio veri hominis | the law of human necessity; the consummation of true man | Hilary | Controversiae, De Christo, IV, 14 |
+| Ægyptus inferior; exanimis | the lower Egypt; lifeless | Gaudentius; Vigilius | Controversiae, De Christo, IV, 14 |
+| susceptor pleni hominis | the assumer of the full man | Fulgentius | Controversiae, De Christo, IV, 14 |
+| claustra inferni; infernalia vincula | the barriers of hell; the infernal bonds | Gregory, as Ps 68; Bede | Controversiae, De Christo, IV, 14 |
+| verses of Prudentius and Arator | kept in Latin, in italics, line for line, with the English in round brackets | as De Christo, I, 3 | Controversiae, De Christo, IV, 14 |
+| Orat. 2. de Pasch.; de mysterio Paschæ; Serm. de unct. Chrism.; tract. 6. de Exodo; lib. IV demonstr. Evang. | Oration 2 *Of the Pasch*; *Of the Paschal Mystery*; Sermon *Of the Anointing of the Chrism*; tract 6 *Of Exodus*; Book IV of the *Evangelical Demonstration* | titles and references | Controversiae, De Christo, IV, 14 |
+| proprie ac reipsa; reipsa | properly, and in very deed; in very deed | of the descent of Christ into hell | Controversiae, De Christo, IV, 15 |
+| secundum substantiam; secundum essentiam; per efficaciam, non per essentiam | according to substance; according to essence; by efficacy, not by essence | Durandus and Calvin | Controversiae, De Christo, IV, 15 |
+| per effectus; per effectum; secundum effectum; quoad effectum / quoad locum | by effects; by effect; according to effect; as to effect / as to place | Durandus's opinion | Controversiae, De Christo, IV, 15 |
+| beatificare; beatificatio; illuminare; illustrare; divina visio | to beatify; beatifying; to enlighten; to illumine; the divine vision | of the holy Fathers in Limbo | Controversiae, De Christo, IV, 15 |
+| *descendere ad inferos*; inferi reales; profectio | *descendere ad inferos* (to descend into hell); a real hell; going | Latin kept as the name Calvin refuseth | Controversiae, De Christo, IV, 15 |
+| pertinaciter asserere; sententia erronea; per tropum | to assert obstinately; an erroneous opinion; by a trope |  | Controversiae, De Christo, IV, 15 |
+| compositum; totus ille homo | the composite; that whole man | the chief cause | Controversiae, De Christo, IV, 15 |
+| Paradisus terrestris; compunctio; ad superos | the earthly Paradise; compunction; to those above | Enoch et Elias "Enoch and Elias" | Controversiae, De Christo, IV, 15 |
+| fundamentum; per operationem; animæ separatæ | foundation; by operation; separated souls | of Durandus | Controversiae, De Christo, IV, 15 |
+| per deputationem; deputatæ; Consules designati | by deputation; deputed; Consuls designate | esse futurum "to be about to be" | Controversiae, De Christo, IV, 15 |
+| applicari certo loco; alligari certo loco; naturaliter / supernaturaliter; Deo jubente | to be applied to a certain place; to be bound to a certain place; naturally / supernaturally; at God's bidding |  | Controversiae, De Christo, IV, 15 |
+| thermæ Puteolanæ; in caloribus illis | the baths of Puteoli; in those heats | the print has 'coloribus', with a note | Controversiae, De Christo, IV, 15 |
+| per motum verum, sed metaphoricum; argutiæ; *mox* | by a true motion, but a metaphorical one; subtleties; *mox* (presently) | Latin kept where the word is weighed | Controversiae, De Christo, IV, 15 |
+| pretium redemptionis; congruum; dilatio; imperceptibilis | the price of redemption; fitting; delay; imperceptible |  | Controversiae, De Christo, IV, 15 |
+| *Paradisus*; *pomarium*; *feci mihi hortos, et pomaria* (Eccles. ii, 5); *infernus* | *Paradisus* (Paradise); *pomarium* (an orchard); (I made me gardens, and orchards); *infernus* (hell) | Latin kept, Douay-Rheims in the brackets, with a note on 'mihi'; metaphorice / proprie "metaphorically / properly" | Controversiae, De Christo, IV, 15 |
+| Sanguis ejus emundat nos (I Jo. i, 7) | His blood cleanseth us | Douay-Rheims, shortened as he shorteneth it | Controversiae, De Christo, IV, 15 |
+| in III. d. 22. q. 3.; 1. p. q. CXVII.; per modum appendicis | on Book III, dist. 22, quest. 3; Part I, quest. 117; by way of appendix | references; B. Thomas "Blessed Thomas" | Controversiae, De Christo, IV, 15 |
+| dubium; per realem præsentiam | doubt; by real presence | of the descent into hell; per effectum "by effect" | Controversiae, De Christo, IV, 16 |
+| Penetrabo omnes inferiores partes terræ, inspiciam omnes dormientes, illuminabo omnes sperantes in Domino (Ecclus. xxiv, 45) | I will penetrate to all the lower parts of the earth, I will behold all that sleep, I will enlighten all that hope in the Lord | Douay-Rheims, without the two 'and'; printed 'Eccles. XXIV', written *Ecclus.* xxiv | Controversiae, De Christo, IV, 16 |
+| terror gehennæ ac Dæmonum; Damnati; Damnati ad gehennam | the terror of hell fire and of the Devils; the Damned; those Damned to hell fire |  | Controversiae, De Christo, IV, 16 |
+| pœna; pœnalitas; locus pœnæ; locus pœnalis; minor perfectio | punishment; penalty; a place of punishment; a penal place; a lesser perfection | whether it was a punishment to Christ to be in hell | Controversiae, De Christo, IV, 16 |
+| dolores mortis; Solutis doloribus mortis / inferni (Act. ii, 24) | the pains of death; Having loosed the sorrows of death / of hell | 'sorrows' in the words of Scripture (Douay-Rheims), 'pains' in his prose; a note on 'mortis' | Controversiae, De Christo, IV, 16 |
+| mansio; dignatio; liber et liberator aliorum | abiding; condescension; free and the deliverer of others | of Christ in hell | Controversiae, De Christo, IV, 16 |
+| beneficium; beatitudo essentialis; eductio ex carcere; deductio in cœlum | benefit; essential beatitude; the leading forth from the prison; the leading into heaven | what the descent conferred on the just | Controversiae, De Christo, IV, 16 |
+| visio beatifica; beatifica præsentia; sapientia beatificans; beari | the beatific vision; the beatific presence; the beatifying wisdom; to be made blessed | Augustine, epistle 99 | Controversiae, De Christo, IV, 16 |
+| implicare contradictionem; certitudo pœnæ nunquam finiendæ | to imply a contradiction; the certainty of a punishment never to be ended | of eternal damnation | Controversiae, De Christo, IV, 16 |
+| Venit nox, in qua nemo potest operari (Jo. ix, 4) | The night cometh, when no man can work | Douay-Rheims, with a note on 'in qua' | Controversiae, De Christo, IV, 16 |
+| Omnes stabimus ante tribunal Christi, ut referat unusquisque propria corporis | We shall all stand before the judgment seat of Christ, that every one may receive the proper things of the body | Rom. xiv, 10 with II Cor. v, 10, Douay-Rheims, with a note | Controversiae, De Christo, IV, 16 |
+| Quæ seminaverit homo, hæc et metet. Dum tempus habemus, operemur bonum (Gal. vi, 8, 10) | What things a man shall sow, those also shall he reap. Whilst we have time, let us work good | Douay-Rheims, with a note on the reference | Controversiae, De Christo, IV, 16 |
+| locus pœnitentiæ et reconciliationis; per quietem | place for penance, and reconciliation; in sleep | Nicetas's story of Plato | Controversiae, De Christo, IV, 16 |
+| animæ Purgatorii; purgatoriæ pœnæ; purgatio; dispositio | the souls of Purgatory; purgatorial punishments; purgation; disposition |  | Controversiae, De Christo, IV, 16 |
+| ex devotione particulari; e gratia speciali; alligatus Sacramentis | from a particular devotion; by special grace; bound to the Sacraments |  | Controversiae, De Christo, IV, 16 |
+| in lib. I de cult. Sanct.; lib. de hæresi, cap. 79.; lib. XII de Gen.; Orat. de Pascha (Eusebii Emisseni) | in Book I *Of the Worship of the Saints*; the book *Of Heresy*, chap. 79; Book XII *Of Genesis*; the Oration *Of the Pasch* | titles and references | Controversiae, De Christo, IV, 16 |
+| Controversiarum de Christo liber quintus, qui est de Mediatore, et ejus merito | Of the Controversies of Christ the Fifth Book, which is of the Mediator, and his merit | title block of Book V; libellus "little book" | Controversiae, De Christo, V, 1 |
+| Mediator; mediatio; substantialis mediatio; Mediatio quæ in opere consistit | Mediator; mediation; substantial mediation; the Mediation, which consisteth in work | per operationem "by operation" | Controversiae, De Christo, V, 1 |
+| dissidentes; medium se interponere; fœdus | those at variance; to interpose himself as a mean; covenant | the definition of a Mediator | Controversiae, De Christo, V, 1 |
+| arbiter; internuntius; pacta et conditiones | arbiter; messenger between; covenants, and conditions | the first and second ways of mediation | Controversiae, De Christo, V, 1 |
+| Ego sequester medius et fui inter Dominum et vos, in illo tempore (Deut. v, 5) | I was the mediator and stood between the Lord and you, at that time | Douay-Rheims; his order of the words differs from the Vulgate, no note | Controversiae, De Christo, V, 1 |
+| Ordinata est lex per Angelos in manu Mediatoris (Gal. iii, 19); Angelus Testamenti (Mal. iii, 1); Mediator novi Testamenti (Heb. ix, 15; xii, 24) | The law was ordained by Angels in the hand of a Mediator; The Angel of the testament; The Mediator of the new testament | Douay-Rheims, fitted as he fitteth them | Controversiae, De Christo, V, 1 |
+| Interpellare pro nobis (Rom. viii, 34); Advocatus noster (I Jo. ii, 1); interpellator | To make intercession for us; Our advocate; intercessor | Douay-Rheims | Controversiae, De Christo, V, 1 |
+| solvere et satisfacere; hostia pro peccato | to pay and make satisfaction; a victim for sin | the fourth way, proper to Christ | Controversiae, De Christo, V, 1 |
+| Unus Mediator Dei et hominum homo Christus Jesus; Qui dedit semetipsum redemptionem pro multis (I Tim. ii, 5-6) | One Mediator of God and men, the man Christ Jesus; Who gave himself a redemption for many | Douay-Rheims, with a note on 'pro multis' | Controversiae, De Christo, V, 1 |
+| Mediatoris officium; principium quod operabatur; principium quo | the office of Mediator; the principle which wrought; the principle, by which | as the De Christo II, 10 rows | Controversiae, De Christo, V, 1 |
+| Verbum incarnatum; Deus humanatus; Deus incarnatus; secundum formam servi / Dei | the Word incarnate; God made man; God incarnate; according to the form of a servant / of God | the print has 'hominum solum', with a note | Controversiae, De Christo, V, 1 |
+| Nestorianismus; deflectere ad | Nestorianism; to turn aside to | Eutychianismus as De Christo III, 20 | Controversiae, De Christo, V, 1 |
+| Franciscus Stancarus; Stancariani; Tigurini; Pinczoviani | Francis Stancarus; the Stancarians; the men of Zurich; the Pinczovians | sectarii "sectaries" | Controversiae, De Christo, V, 2 |
+| suppositum divinum / humanum; principium quod illius operis; agere suppositorum est | the divine / human supposit; the principle which wrought that work; to act belongeth to supposits | against Stancarus | Controversiae, De Christo, V, 2 |
+| verba suspecta et male sonantia; in abstracto; nomen abstractum pro concreto | words suspected, and ill-sounding; in the abstract; an abstract name for a concrete |  | Controversiae, De Christo, V, 2 |
+| acceptatio divina; ordinante et acceptante | the divine acceptation; ordaining and accepting | of the dignity of the prayers of Christ | Controversiae, De Christo, V, 2 |
+| mediatrix, conciliatrix, pacificatrix | mediatrix, conciliatrix, peacemaker | of the human nature, in Stancarus; mediatrix also in Augustine | Controversiae, De Christo, V, 2 |
+| Sacerdos et sacrificium; victima; *Mediator* (vox) | Priest and sacrifice; victim; the word *Mediator* | Stancarus's words | Controversiae, De Christo, V, 2 |
+| justificator; formaliter justificari; justitia seu obedientia imputata | justifier; to be formally justified; justice or obedience imputed | of the Stancarians | Controversiae, De Christo, V, 2 |
+| opera satisfactoria; evacuare mysterium redemptionis; ipsissima hæresis | satisfactory works; to make void the mystery of redemption; the very heresy |  | Controversiae, De Christo, V, 2 |
+| Frater non redimit, redimet homo (Ps. xlviii, 8) | No brother can redeem, nor shall man redeem | Douay-Rheims, as Ps 48 | Controversiae, De Christo, V, 2 |
+| purus homo; efficax Mediator; unicus Mediator | a mere man; an efficacious Mediator; the only Mediator |  | Controversiae, De Christo, V, 2 |
+| ex rigore justitiæ; opus personale / naturale; principium formale; multiplicatio | out of the rigour of justice; a personal / natural work; the formal principle; multiplication | Agatho's epistle | Controversiae, De Christo, V, 2 |
+| de Trin. et Mediat. cont. Tigurin.; exam. Pinczovianorum; de off. Mediat. et Pontif.; de particula Tantum | *Of the Trinity, and the Mediator* against the men of Zurich; the *Examination of the Pinczovians*; *Of the Office of the Mediator and High Priest*; of the particle *Tantum* (Only) | Stancarus's books | Controversiae, De Christo, V, 2 |
+| de success. et concord. discipul. Luther.; 2. dial. Dubitantii; hom. de ovibus; lib. de Fid. ad Pet. | *Of the Succession and Concord of the Disciples of Luther*; dialogue 2 of the *Dubitantius*; homily *Of the Sheep*; the book *Of the Faith* to Peter | titles and references | Controversiae, De Christo, V, 2 |
+| secundum utramque naturam; ratione suppositi / formalis principii | according to both natures; by reason of the supposit / of the formal principle | the error of the Calvinists and Lutherans | Controversiae, De Christo, V, 3 |
+| Ministri Tigurini; Josias Simlerus; Stanislaus Sarnicius | the Ministers of Zurich; Josias Simler; Stanislaus Sarnicius | colloquium "conference" | Controversiae, De Christo, V, 3 |
+| quoad rem; (quoad) efficaciam | as to the thing; as to the efficacy | of the works of the Mediator | Controversiae, De Christo, V, 3 |
+| Pontifex et Sacerdos; sacrificium; victima | High Priest and Priest; sacrifice; victim | Sarnicius's words; 'Credetis in Deum' (Calvin) "You shall believe in God", with a note giving the Vulgate 'Creditis' | Controversiae, De Christo, V, 3 |
+| Unus Deus, unus et Mediator Dei et hominum, homo Christus Jesus (I Tim. ii, 5) | There is one God, and one Mediator of God and men, the man Christ Jesus | Douay-Rheims, without 'For' | Controversiae, De Christo, V, 3 |
+| *Homo*; *Unus*; *Unus Deus*; *Deus* | *Homo* (the man); *Unus* (One); *Unus Deus* (One God); *Deus* (God) | Latin kept where the word is weighed | Controversiae, De Christo, V, 3 |
+| personaliter; quaternitas; Dii gentium | personally; quaternity; the Gods of the gentiles |  | Controversiae, De Christo, V, 3 |
+| infensus; placare; reconciliare; satisfactio | hostile; to appease; to reconcile; satisfaction | of the whole Trinity | Controversiae, De Christo, V, 3 |
+| in epist. duab. ad Polon.; in lib. cont. Stancar.; liber Concordiæ; lib. IV de pec. orig.; Ennarrat. I. in Psalm. XXIX | in the two epistles to the Poles; in the book *Against Stancarus*; the *Book of Concord*; Book IV *Of Original Sin*; Enarration I on *Ps.* xxix | titles and references | Controversiae, De Christo, V, 3 |
 
 ## Terms of exposition
 
